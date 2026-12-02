@@ -1,10 +1,10 @@
-{"/rva":330678,"/size":0,"/vaddr":6442781622,"@id":"#ordinal134"}
-{"/rva":331636,"/size":0,"/vaddr":6442782580,"@id":"#ordinal205"}
-{"/rva":330138,"/size":0,"/vaddr":6442781082,"@id":"#ordinal259"}
-{"/rva":120736,"/size":0,"/vaddr":6442571680,"@id":"#ordinal381"}
+{"/rva":330694,"/size":0,"/vaddr":6442781638,"@id":"#ordinal134"}
+{"/rva":331652,"/size":0,"/vaddr":6442782596,"@id":"#ordinal205"}
+{"/rva":330154,"/size":0,"/vaddr":6442781098,"@id":"#ordinal259"}
+{"/rva":120896,"/size":0,"/vaddr":6442571840,"@id":"#ordinal381"}
 {"/rva":238712,"/size":0,"/vaddr":6442689656,"@id":"??_C@_1M@PKIFHGMA@?$AA?4?$AAm?$AAp?$AA2?$AAv@"}
-{"/rva":102068,"/size":124,"/vaddr":6442553012,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
-{"/rva":138836,"/size":0,"/vaddr":6442589780,"@id":"?InternalRelease@?$ComPtr@UIIdentityPath@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":102152,"/size":120,"/vaddr":6442553096,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
+{"/rva":138996,"/size":0,"/vaddr":6442589940,"@id":"?InternalRelease@?$ComPtr@UIIdentityPath@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":64688,"/size":48,"/vaddr":6442515632,"@id":"CharLowerNoDBCSW"}
 {"/rva":5824,"/size":32,"/vaddr":6442456768,"@id":"SHStrDupWStub"}
 {"/rva":76688,"/size":32,"/vaddr":6442527632,"@id":"UrlCanonicalizeAStub"}

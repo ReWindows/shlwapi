@@ -1,10 +1,10 @@
-{"/rva":329270,"/size":0,"/vaddr":6442780214,"@id":"#ordinal492"}
-{"/rva":165696,"/size":0,"/vaddr":6442616640,"@id":"#ordinal508"}
-{"/rva":328838,"/size":0,"/vaddr":6442779782,"@id":"#ordinal576"}
+{"/rva":329286,"/size":0,"/vaddr":6442780230,"@id":"#ordinal492"}
+{"/rva":165856,"/size":0,"/vaddr":6442616800,"@id":"#ordinal508"}
+{"/rva":328854,"/size":0,"/vaddr":6442779798,"@id":"#ordinal576"}
 {"/rva":242632,"/size":0,"/vaddr":6442693576,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDe@"}
 {"/rva":236352,"/size":0,"/vaddr":6442687296,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
 {"/rva":243488,"/size":0,"/vaddr":6442694432,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp@"}
-{"/rva":131480,"/size":120,"/vaddr":6442582424,"@id":"DupAnsiToAnsi"}
+{"/rva":131640,"/size":120,"/vaddr":6442582584,"@id":"DupAnsiToAnsi"}
 {"/rva":234064,"/size":0,"/vaddr":6442685008,"@id":"POLID_HighRiskFileTypes"}
 {"/rva":73984,"/size":0,"/vaddr":6442524928,"@id":"PathCanonicalizeA"}
 {"/rva":75312,"/size":0,"/vaddr":6442526256,"@id":"SHRegEnumUSValueA"}

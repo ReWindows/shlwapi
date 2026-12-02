@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":20608,"/size":644,"@id":"#ordinal548"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186688,"/size":868,"@id":"?_GetPathAndVarType@CXMLPropStore@@IEAAJAEBU_tagpropertykey@@PEAPEAGPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112520,"/size":164,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142608,"/size":32,"@id":"MLLoadLibraryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186848,"/size":868,"@id":"?_GetPathAndVarType@CXMLPropStore@@IEAAJAEBU_tagpropertykey@@PEAPEAGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112684,"/size":164,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142768,"/size":32,"@id":"MLLoadLibraryA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76400,"/size":32,"@id":"StrRChrIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76464,"/size":32,"@id":"StrSpnA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60007,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}

@@ -1,12 +1,12 @@
-{"/rva":165760,"/size":0,"/vaddr":6442616704,"@id":"#ordinal497"}
-{"/rva":323876,"/size":0,"/vaddr":6442774820,"@id":"#ordinal59"}
+{"/rva":165920,"/size":0,"/vaddr":6442616864,"@id":"#ordinal497"}
+{"/rva":323892,"/size":0,"/vaddr":6442774836,"@id":"#ordinal59"}
 {"/rva":245232,"/size":0,"/vaddr":6442696176,"@id":"??_C@_1FC@IDHFAMPE@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
-{"/rva":117364,"/size":152,"/vaddr":6442568308,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
+{"/rva":117524,"/size":152,"/vaddr":6442568468,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
 {"/rva":43904,"/size":32,"/vaddr":6442494848,"@id":"ParseURLWStub"}
 {"/rva":74240,"/size":0,"/vaddr":6442525184,"@id":"PathIsLFNFileSpecA"}
 {"/rva":35840,"/size":0,"/vaddr":6442486784,"@id":"PathParseIconLocationW"}
 {"/rva":74800,"/size":0,"/vaddr":6442525744,"@id":"PathRemoveExtensionA"}
-{"/rva":89232,"/size":32,"/vaddr":6442540176,"@id":"SHGetThreadRefStub"}
+{"/rva":89280,"/size":32,"/vaddr":6442540224,"@id":"SHGetThreadRefStub"}
 {"/rva":32272,"/size":68,"/vaddr":6442483216,"@id":"__delayLoadHelper2"}
 {"/rva":373616,"/size":0,"/vaddr":6442824560,"@id":"__imp_SHRegisterClassW"}
 {"/rva":52429,"/size":18,"/vaddr":6442503373,"@id":"__imp_load_SHRegGetValueW"}

@@ -1,4 +1,4 @@
-{"/rva":330320,"/size":0,"/vaddr":6442781264,"@id":"#ordinal249"}
+{"/rva":330336,"/size":0,"/vaddr":6442781280,"@id":"#ordinal249"}
 {"/rva":243976,"/size":0,"/vaddr":6442694920,"@id":"??_C@_19HFCLLBAD@?$AA?4?$AAm?$AAs?$AAh@"}
 {"/rva":243344,"/size":0,"/vaddr":6442694288,"@id":"??_C@_19LHCJNLDM@?$AA?4?$AAa?$AAs?$AAp@"}
 {"/rva":242904,"/size":0,"/vaddr":6442693848,"@id":"??_C@_1BG@FIGGICF@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt@"}
@@ -8,7 +8,7 @@
 {"/rva":36736,"/size":32,"/vaddr":6442487680,"@id":"PathAppendWStub"}
 {"/rva":32592,"/size":0,"/vaddr":6442483536,"@id":"PathFindExtensionW"}
 {"/rva":74272,"/size":32,"/vaddr":6442525216,"@id":"PathIsLFNFileSpecWStub"}
-{"/rva":147104,"/size":64,"/vaddr":6442598048,"@id":"SHRestrictedMessageBox"}
+{"/rva":147264,"/size":64,"/vaddr":6442598208,"@id":"SHRestrictedMessageBox"}
 {"/rva":226488,"/size":0,"/vaddr":6442677432,"@id":"__imp_PathRenameExtensionW"}
 {"/rva":226968,"/size":0,"/vaddr":6442677912,"@id":"__imp_StrCmpIW"}
-{"/rva":306272,"/size":0,"/vaddr":6442757216,"@id":"__pobjectentrylast"}
+{"/rva":306288,"/size":0,"/vaddr":6442757232,"@id":"__pobjectentrylast"}

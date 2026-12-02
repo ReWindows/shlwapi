@@ -1,12 +1,13 @@
 {"/rva":12784,"/size":0,"/vaddr":6442463728,"@id":"#ordinal365"}
-{"/rva":329606,"/size":0,"/vaddr":6442780550,"@id":"#ordinal563"}
+{"/rva":329622,"/size":0,"/vaddr":6442780566,"@id":"#ordinal563"}
+{"/rva":79324,"/size":44,"/vaddr":6442530268,"@id":"??0last_error_context@wil@@QEAA@XZ"}
 {"/rva":242272,"/size":0,"/vaddr":6442693216,"@id":"??_C@_0BE@FPMIGPMK@?$CFProgramFiles?$CIx86?$CJ?$CF@"}
 {"/rva":243864,"/size":0,"/vaddr":6442694808,"@id":"??_C@_19BGPAMMKK@?$AA?4?$AAm?$AAd?$AAa@"}
 {"/rva":244672,"/size":0,"/vaddr":6442695616,"@id":"??_C@_19HIIPOLND@?$AA?4?$AAw?$AAs?$AAf@"}
 {"/rva":289696,"/size":0,"/vaddr":6442740640,"@id":"??_C@_1CG@BLCBKINC@?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAH?$AAo@"}
 {"/rva":24848,"/size":144,"/vaddr":6442475792,"@id":"IShellFolder_GetDisplayNameOf"}
 {"/rva":62816,"/size":0,"/vaddr":6442513760,"@id":"SHDeleteValueA"}
-{"/rva":131760,"/size":128,"/vaddr":6442582704,"@id":"StrFormatByteSize64A"}
+{"/rva":131920,"/size":128,"/vaddr":6442582864,"@id":"StrFormatByteSize64A"}
 {"/rva":225304,"/size":0,"/vaddr":6442676248,"@id":"__imp_GlobalUnlock"}
 {"/rva":226192,"/size":0,"/vaddr":6442677136,"@id":"__imp_PathParseIconLocationA"}
 {"/rva":226040,"/size":0,"/vaddr":6442676984,"@id":"__imp_SHRegWriteUSValueA"}

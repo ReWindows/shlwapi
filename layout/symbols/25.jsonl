@@ -1,7 +1,7 @@
 {"/rva":74528,"/size":0,"/vaddr":6442525472,"@id":"#ordinal455"}
-{"/rva":134928,"/size":0,"/vaddr":6442585872,"@id":"#ordinal504"}
+{"/rva":135088,"/size":0,"/vaddr":6442586032,"@id":"#ordinal504"}
 {"/rva":355496,"/size":0,"/vaddr":6442806440,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
-{"/rva":94000,"/size":84,"/vaddr":6442544944,"@id":"PathFileExistsDefExtA"}
+{"/rva":94048,"/size":84,"/vaddr":6442544992,"@id":"PathFileExistsDefExtA"}
 {"/rva":29088,"/size":176,"/vaddr":6442480032,"@id":"SHExpandEnvironmentStringsForUserW"}
 {"/rva":75696,"/size":0,"/vaddr":6442526640,"@id":"SHRegWriteUSValueW"}
 {"/rva":374896,"/size":0,"/vaddr":6442825840,"@id":"__imp_SHCreateThreadRef"}

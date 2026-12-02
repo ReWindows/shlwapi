@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":85704,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85752,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4972,"/size":157,"@id":"BindCtx_SetMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89072,"/size":32,"@id":"SHDeleteEmptyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89120,"/size":32,"@id":"SHDeleteEmptyKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75120,"/size":32,"@id":"SHRegDeleteEmptyUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52624,"/size":133,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55210,"/size":139,"@id":"__imp_load_ApphelpCheckShellObject"}

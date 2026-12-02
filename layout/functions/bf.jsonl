@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":58992,"/size":32,"@id":"?AddRef@CXMLPropStore@@WCI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80992,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101904,"/size":164,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81040,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101952,"/size":200,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51966,"/size":18,"@id":"__imp_load_SHRegGetValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57528,"/size":18,"@id":"__imp_load_SendNotifyMessageA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60304,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

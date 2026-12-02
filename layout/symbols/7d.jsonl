@@ -1,13 +1,13 @@
-{"/rva":330362,"/size":0,"/vaddr":6442781306,"@id":"#ordinal245"}
-{"/rva":158720,"/size":0,"/vaddr":6442609664,"@id":"#ordinal286"}
+{"/rva":330378,"/size":0,"/vaddr":6442781322,"@id":"#ordinal245"}
+{"/rva":158880,"/size":0,"/vaddr":6442609824,"@id":"#ordinal286"}
 {"/rva":243392,"/size":0,"/vaddr":6442694336,"@id":"??_C@_19MFCGFKFD@?$AA?4?$AAc?$AAn?$AAt@"}
 {"/rva":292912,"/size":0,"/vaddr":6442743856,"@id":"??_C@_1DK@JHHHCCDE@?$AAO?$AAn?$AAl?$AAy?$AAU?$AAs?$AAe?$AAA?$AAX?$AAI?$AAS?$AAf?$AAo?$AAr?$AAA@"}
-{"/rva":163120,"/size":328,"/vaddr":6442614064,"@id":"?Read@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/rva":178644,"/size":216,"/vaddr":6442629588,"@id":"?StringCchCopyNExW@@YAJPEAG_KPEBG1PEAPEAGPEA_KK@Z"}
+{"/rva":163280,"/size":328,"/vaddr":6442614224,"@id":"?Read@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/rva":178804,"/size":216,"/vaddr":6442629748,"@id":"?StringCchCopyNExW@@YAJPEAG_KPEBG1PEAPEAGPEA_KK@Z"}
 {"/rva":39472,"/size":160,"/vaddr":6442490416,"@id":"IUnknown_CPContainerOnChanged"}
 {"/rva":74736,"/size":32,"/vaddr":6442525680,"@id":"PathRemoveBackslashAStub"}
-{"/rva":159424,"/size":32,"/vaddr":6442610368,"@id":"RegCreateKeyExWrapW"}
-{"/rva":143520,"/size":32,"/vaddr":6442594464,"@id":"SHCheckMenuItem"}
+{"/rva":159584,"/size":32,"/vaddr":6442610528,"@id":"RegCreateKeyExWrapW"}
+{"/rva":143680,"/size":32,"/vaddr":6442594624,"@id":"SHCheckMenuItem"}
 {"/rva":65856,"/size":18,"/vaddr":6442516800,"@id":"StrRetToBSTRStub"}
 {"/rva":76784,"/size":32,"/vaddr":6442527728,"@id":"UrlCreateFromPathAStub"}
 {"/rva":227448,"/size":0,"/vaddr":6442678392,"@id":"__imp_AcquireSRWLockExclusive"}
@@ -16,4 +16,4 @@
 {"/rva":53773,"/size":0,"/vaddr":6442504717,"@id":"__tailMerge_api_ms_win_core_winrt_error_l1_1_0_dll"}
 {"/rva":225656,"/size":0,"/vaddr":6442676600,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":227352,"/size":0,"/vaddr":6442678296,"@id":"api-ms-win-core-string-l2-1-0_NULL_THUNK_DATA"}
-{"/rva":315984,"/size":0,"/vaddr":6442766928,"@id":"apphelp_NULL_THUNK_DATA_DLB"}
+{"/rva":316000,"/size":0,"/vaddr":6442766944,"@id":"apphelp_NULL_THUNK_DATA_DLB"}

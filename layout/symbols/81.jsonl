@@ -1,9 +1,9 @@
 {"/rva":32720,"/size":0,"/vaddr":6442483664,"@id":"#ordinal17"}
-{"/rva":329802,"/size":0,"/vaddr":6442780746,"@id":"#ordinal222"}
+{"/rva":329818,"/size":0,"/vaddr":6442780762,"@id":"#ordinal222"}
 {"/rva":73696,"/size":0,"/vaddr":6442524640,"@id":"#ordinal32"}
-{"/rva":158384,"/size":0,"/vaddr":6442609328,"@id":"#ordinal351"}
-{"/rva":328990,"/size":0,"/vaddr":6442779934,"@id":"#ordinal550"}
-{"/rva":329060,"/size":0,"/vaddr":6442780004,"@id":"#ordinal573"}
+{"/rva":158544,"/size":0,"/vaddr":6442609488,"@id":"#ordinal351"}
+{"/rva":329006,"/size":0,"/vaddr":6442779950,"@id":"#ordinal550"}
+{"/rva":329076,"/size":0,"/vaddr":6442780020,"@id":"#ordinal573"}
 {"/rva":243616,"/size":0,"/vaddr":6442694560,"@id":"??_C@_19GLHMFPNP@?$AA?4?$AAi?$AAt?$AAs@"}
 {"/rva":243848,"/size":0,"/vaddr":6442694792,"@id":"??_C@_19JGCCMEKL@?$AA?4?$AAm?$AAc?$AAf@"}
 {"/rva":25324,"/size":0,"/vaddr":6442476268,"@id":"?FreeViewStatePropertyBagCache@@YAXXZ"}
@@ -11,9 +11,9 @@
 {"/rva":14812,"/size":0,"/vaddr":6442465756,"@id":"?_EnsureGlobalDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
 {"/rva":38016,"/size":16,"/vaddr":6442488960,"@id":"?putDocumentLocator@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@@Z"}
 {"/rva":36800,"/size":224,"/vaddr":6442487744,"@id":"IUnknown_Exec"}
-{"/rva":127184,"/size":256,"/vaddr":6442578128,"@id":"PathIsDirectoryEmptyW"}
-{"/procedure_size":88,"/rva":157464,"/size":88,"/vaddr":6442608408,"@id":"RtlpGetNextVerSibling"}
-{"/rva":331237,"/size":0,"/vaddr":6442782181,"@id":"SHDeleteOrphanKeyW"}
+{"/rva":127344,"/size":256,"/vaddr":6442578288,"@id":"PathIsDirectoryEmptyW"}
+{"/procedure_size":88,"/rva":157624,"/size":88,"/vaddr":6442608568,"@id":"RtlpGetNextVerSibling"}
+{"/rva":331253,"/size":0,"/vaddr":6442782197,"@id":"SHDeleteOrphanKeyW"}
 {"/rva":225176,"/size":0,"/vaddr":6442676120,"@id":"__imp_CreateFileW"}
 {"/rva":226424,"/size":0,"/vaddr":6442677368,"@id":"__imp_PathStripToRootA"}
 {"/rva":50190,"/size":12,"/vaddr":6442501134,"@id":"_initterm"}

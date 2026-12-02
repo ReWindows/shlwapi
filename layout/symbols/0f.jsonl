@@ -1,12 +1,12 @@
 {"/rva":283360,"/size":0,"/vaddr":6442734304,"@id":"??_C@_1HI@FLEECLBC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":285832,"/size":0,"/vaddr":6442736776,"@id":"??_C@_1M@PIGKLJLL@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAd@"}
 {"/rva":37152,"/size":32,"/vaddr":6442488096,"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
-{"/rva":110912,"/size":88,"/vaddr":6442561856,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/rva":111040,"/size":88,"/vaddr":6442561984,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":240880,"/size":0,"/vaddr":6442691824,"@id":"?_tlgEvent@?BL@??FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z@4U<unnamed-type-_tlgEvent>@?BL@??123@YAXI01H23E4@Z@B"}
 {"/rva":57600,"/size":16,"/vaddr":6442508544,"@id":"ApiSetQueryApiSetPresence"}
 {"/rva":6096,"/size":32,"/vaddr":6442457040,"@id":"GetAcceptLanguagesAStub"}
 {"/rva":34288,"/size":32,"/vaddr":6442485232,"@id":"IUnknown_SetStub"}
-{"/procedure_size":596,"/rva":156692,"/size":596,"/vaddr":6442607636,"@id":"RtlpFindVersionResource"}
+{"/procedure_size":596,"/rva":156852,"/size":596,"/vaddr":6442607796,"@id":"RtlpFindVersionResource"}
 {"/rva":75792,"/size":0,"/vaddr":6442526736,"@id":"StrCSpnIA"}
 {"/rva":76304,"/size":0,"/vaddr":6442527248,"@id":"StrIsIntlEqualA"}
 {"/rva":372752,"/size":0,"/vaddr":6442823696,"@id":"__imp_GetObjectW"}

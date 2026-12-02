@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27104,"/size":80,"@id":"#ordinal22"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155048,"/size":1464,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87256,"/size":696,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155208,"/size":1464,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87304,"/size":696,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59560,"/size":84,"@id":"__DllMainCRTStartup$filt$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46797,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadLONG"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51984,"/size":18,"@id":"__imp_load_SHCopyKeyA"}

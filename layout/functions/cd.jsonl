@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":129508,"/size":364,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129668,"/size":364,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6556,"/size":309,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19360,"/size":64,"@id":"PathIsSystemFolderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95976,"/size":200,"@id":"PathIsValidCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96024,"/size":200,"@id":"PathIsValidCharA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61888,"/size":32,"@id":"PathStripPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61920,"/size":32,"@id":"PathStripPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46869,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadULONGLONG"}

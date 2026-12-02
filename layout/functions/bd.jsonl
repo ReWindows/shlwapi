@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":151584,"/size":592,"@id":"#ordinal580"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149900,"/size":132,"@id":"?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101728,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151744,"/size":592,"@id":"#ordinal580"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150060,"/size":132,"@id":"?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101776,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39024,"/size":168,"@id":"?PrettifyFileDescription@@YAXPEAGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19244,"/size":116,"@id":"?s_GetMRUSize@CViewStatePropertyBag@@SAKPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74368,"/size":32,"@id":"PathIsSameRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89232,"/size":32,"@id":"SHGetThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89488,"/size":32,"@id":"SHRegGetIntW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89280,"/size":32,"@id":"SHGetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89536,"/size":32,"@id":"SHRegGetIntW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62208,"/size":32,"@id":"StrCmpNIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53550,"/size":139,"@id":"__imp_load_SysAllocString"}

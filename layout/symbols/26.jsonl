@@ -1,12 +1,12 @@
-{"/rva":328892,"/size":0,"/vaddr":6442779836,"@id":"#ordinal296"}
+{"/rva":328908,"/size":0,"/vaddr":6442779852,"@id":"#ordinal296"}
 {"/rva":65554,"/size":76,"/vaddr":6442516498,"@id":"??0CStrInW@@QEAA@PEBD@Z"}
 {"/rva":280784,"/size":0,"/vaddr":6442731728,"@id":"??_C@_1EK@BMILMOBJ@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":202516,"/size":268,"/vaddr":6442653460,"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"}
+{"/rva":202676,"/size":268,"/vaddr":6442653620,"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"}
 {"/rva":218512,"/size":0,"/vaddr":6442669456,"@id":"?c_aDefExtList@@3QBQEBGB"}
 {"/rva":5408,"/size":144,"/vaddr":6442456352,"@id":"DupWideToAnsi"}
 {"/rva":44112,"/size":32,"/vaddr":6442495056,"@id":"PathSkipRootWStub"}
 {"/rva":62880,"/size":0,"/vaddr":6442513824,"@id":"SHGetValueW"}
-{"/rva":145424,"/size":368,"/vaddr":6442596368,"@id":"SHMessageBoxCheckA"}
+{"/rva":145584,"/size":368,"/vaddr":6442596528,"@id":"SHMessageBoxCheckA"}
 {"/rva":75088,"/size":32,"/vaddr":6442526032,"@id":"SHRegCreateUSKeyWStub"}
 {"/rva":65696,"/size":0,"/vaddr":6442516640,"@id":"Shlwapi_StrCatW"}
 {"/rva":76304,"/size":32,"/vaddr":6442527248,"@id":"StrIsIntlEqualAStub"}

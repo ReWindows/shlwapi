@@ -3,6 +3,6 @@
 {"/rva":54692,"/size":0,"/vaddr":6442505636,"@id":"IsUnregisterClassAPresent"}
 {"/rva":44144,"/size":32,"/vaddr":6442495088,"@id":"PathAddBackslashAStub"}
 {"/rva":61648,"/size":0,"/vaddr":6442512592,"@id":"PathIsUNCServerW"}
-{"/rva":204432,"/size":288,"/vaddr":6442655376,"@id":"SHRegisterValidateTemplate"}
-{"/rva":131680,"/size":80,"/vaddr":6442582624,"@id":"StrNCatW"}
+{"/rva":204592,"/size":288,"/vaddr":6442655536,"@id":"SHRegisterValidateTemplate"}
+{"/rva":131840,"/size":80,"/vaddr":6442582784,"@id":"StrNCatW"}
 {"/rva":225848,"/size":0,"/vaddr":6442676792,"@id":"__imp_SHRegQueryInfoUSKeyW"}

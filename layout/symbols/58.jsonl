@@ -1,10 +1,10 @@
-{"/rva":159712,"/size":0,"/vaddr":6442610656,"@id":"#ordinal124"}
-{"/rva":323492,"/size":0,"/vaddr":6442774436,"@id":"#ordinal53"}
-{"/rva":168828,"/size":0,"/vaddr":6442619772,"@id":"??1?$CComPtr@UIXMLDOMElement@@@ATL@@QEAA@XZ"}
+{"/rva":159872,"/size":0,"/vaddr":6442610816,"@id":"#ordinal124"}
+{"/rva":323508,"/size":0,"/vaddr":6442774452,"@id":"#ordinal53"}
+{"/rva":168988,"/size":0,"/vaddr":6442619932,"@id":"??1?$CComPtr@UIXMLDOMElement@@@ATL@@QEAA@XZ"}
 {"/rva":243284,"/size":0,"/vaddr":6442694228,"@id":"??_C@_15FBMLFFBN@?$AA?$CF?$AA1@"}
-{"/rva":106948,"/size":288,"/vaddr":6442557892,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
+{"/rva":107072,"/size":288,"/vaddr":6442558016,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
 {"/rva":14332,"/size":168,"/vaddr":6442465276,"@id":"?_EnsureUserDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/procedure_size":129,"/rva":157560,"/size":129,"/vaddr":6442608504,"@id":"RtlpGetVerValue"}
+{"/procedure_size":129,"/rva":157720,"/size":129,"/vaddr":6442608664,"@id":"RtlpGetVerValue"}
 {"/rva":32720,"/size":176,"/vaddr":6442483664,"@id":"SHWriteDataBlockList"}
 {"/procedure_size":133,"/rva":66010,"/size":133,"/vaddr":6442516954,"@id":"StringVPrintfWorkerW"}
 {"/rva":62560,"/size":0,"/vaddr":6442513504,"@id":"UrlCreateFromPathW"}

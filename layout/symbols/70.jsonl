@@ -1,12 +1,12 @@
 {"/rva":42384,"/size":0,"/vaddr":6442493328,"@id":"#ordinal179"}
-{"/rva":132512,"/size":0,"/vaddr":6442583456,"@id":"#ordinal23"}
+{"/rva":132672,"/size":0,"/vaddr":6442583616,"@id":"#ordinal23"}
 {"/rva":217488,"/size":0,"/vaddr":6442668432,"@id":"??_7CBasePropertyBag@@6BIPropertyBag2@@@"}
 {"/rva":219152,"/size":0,"/vaddr":6442670096,"@id":"??_7TraceLoggingProvider@wil@@6B@"}
 {"/rva":281704,"/size":0,"/vaddr":6442732648,"@id":"??_C@_19HLLKLINL@?$AAw?$AAs?$AAt?$AAr@"}
-{"/rva":81600,"/size":68,"/vaddr":6442532544,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
-{"/rva":192752,"/size":220,"/vaddr":6442643696,"@id":"?_NodeFromXPath@CXMLPropStore@@IEAAJPEBGAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":81648,"/size":68,"/vaddr":6442532592,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":192912,"/size":220,"/vaddr":6442643856,"@id":"?_NodeFromXPath@CXMLPropStore@@IEAAJPEBGAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":26768,"/size":336,"/vaddr":6442477712,"@id":"IUnknown_GetWindow"}
-{"/rva":123936,"/size":304,"/vaddr":6442574880,"@id":"RunRegCommand"}
+{"/rva":124096,"/size":304,"/vaddr":6442575040,"@id":"RunRegCommand"}
 {"/rva":372776,"/size":0,"/vaddr":6442823720,"@id":"__imp_DeleteDC"}
 {"/rva":373096,"/size":0,"/vaddr":6442824040,"@id":"__imp_PSPropertyBag_ReadPOINTS"}
 {"/rva":374864,"/size":0,"/vaddr":6442825808,"@id":"__imp_SHCreateStreamOnFileW"}
