@@ -1,5 +1,5 @@
 {"/rva":55128,"/size":0,"/vaddr":6442506072,"@id":"??_C@_1CM@EOIBFIHC@?$AAS?$AAH?$AAG?$AAe?$AAt?$AAP?$AAe?$AAr?$AAS?$AAc?$AAr?$AAe?$AAe?$AAn?$AAR@"}
-{"/rva":96416,"/size":0,"/vaddr":6442547360,"@id":"HotPatchSpareGlobals"}
+{"/rva":96384,"/size":0,"/vaddr":6442547328,"@id":"HotPatchSpareGlobals"}
 {"/rva":77602,"/size":0,"/vaddr":6442528546,"@id":"PathMatchSpecA"}
 {"/rva":84154,"/size":0,"/vaddr":6442535098,"@id":"SHRegOpenUSKeyA"}
 {"/rva":85589,"/size":0,"/vaddr":6442536533,"@id":"SHUnicodeToUnicode"}
