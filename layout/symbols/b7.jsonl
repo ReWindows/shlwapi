@@ -1,15 +1,1 @@
-{"/rva":117344,"/size":0,"/vaddr":6442568288,"@id":"#ordinal450"}
-{"/rva":152672,"/size":0,"/vaddr":6442603616,"@id":"#ordinal528"}
-{"/rva":290370,"/size":0,"/vaddr":6442741314,"@id":"#ordinal599"}
-{"/rva":176840,"/size":0,"/vaddr":6442627784,"@id":"??_7CBasePropertyBag@@6BIPropertyBag@@@"}
-{"/rva":111464,"/size":88,"/vaddr":6442562408,"@id":"?_OpenClasses@@YAJKPEAPEAUHKEY__@@@Z"}
-{"/rva":314656,"/size":0,"/vaddr":6442765600,"@id":"?g_pfnTelemetryCallback@details@wil@@3P6AX_NAEBUFailureInfo@2@@ZEA"}
-{"/rva":87776,"/size":16,"/vaddr":6442538720,"@id":"PathIsValidCharAStub"}
-{"/rva":87792,"/size":16,"/vaddr":6442538736,"@id":"PathIsValidCharWStub"}
-{"/rva":147984,"/size":16,"/vaddr":6442598928,"@id":"SHFreeSharedStub"}
-{"/rva":146448,"/size":144,"/vaddr":6442597392,"@id":"WppControlCallback"}
-{"/rva":266432,"/size":0,"/vaddr":6442717376,"@id":"__DELAY_IMPORT_DESCRIPTOR_PROPSYS_dll"}
-{"/rva":328768,"/size":0,"/vaddr":6442779712,"@id":"__imp_IUnknown_Set"}
-{"/rva":188560,"/size":0,"/vaddr":6442639504,"@id":"__imp__vsnwprintf"}
-{"/rva":60704,"/size":32,"/vaddr":6442511648,"@id":"__imp_load_PSPropertyBag_ReadStr"}
-{"/rva":329296,"/size":0,"/vaddr":6442780240,"@id":"apphelp_NULL_THUNK_DATA_DLA"}
+{"/rva":36968,"/size":0,"/vaddr":6442487912,"@id":"__dllonexit_data"}

@@ -1,15 +1,2 @@
-{"/rva":287494,"/size":0,"/vaddr":6442738438,"@id":"#ordinal417"}
-{"/rva":280799,"/size":0,"/vaddr":6442731743,"@id":"#ordinal52"}
-{"/rva":202428,"/size":0,"/vaddr":6442653372,"@id":"??_C@_04CHAOBCAN@?4?4?4?1?$AA@"}
-{"/rva":247504,"/size":0,"/vaddr":6442698448,"@id":"??_C@_1BI@PPEELMEM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAR?$AAI?$AAE?$AAD?$AA?$AA@"}
-{"/rva":192968,"/size":0,"/vaddr":6442643912,"@id":"??_C@_1CI@BNPGCIHJ@?$AA?$CF?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8?$AA6?$AA?$CJ?$AA?$CF?$AA?$AA@"}
-{"/rva":110784,"/size":120,"/vaddr":6442561728,"@id":"?_AssocOpenRegKey@@YAJPEAUHKEY__@@PEBGKPEAPEAU1@H@Z"}
-{"/rva":96864,"/size":0,"/vaddr":6442547808,"@id":"IStream_Size"}
-{"/rva":266944,"/size":0,"/vaddr":6442717888,"@id":"__DELAY_IMPORT_DESCRIPTOR_msiltcfg_dll"}
-{"/rva":188712,"/size":0,"/vaddr":6442639656,"@id":"__guard_fids_table"}
-{"/rva":327832,"/size":0,"/vaddr":6442778776,"@id":"__imp_PSStrFormatByteSizeW"}
-{"/rva":185952,"/size":0,"/vaddr":6442636896,"@id":"__imp_RegOpenKeyExW"}
-{"/rva":329112,"/size":0,"/vaddr":6442780056,"@id":"__imp_SHOpenRegStream2W"}
-{"/rva":188320,"/size":0,"/vaddr":6442639264,"@id":"__imp__unlock"}
-{"/rva":65536,"/size":32,"/vaddr":6442516480,"@id":"__imp_load_SHAnsiToAnsi"}
-{"/rva":68432,"/size":32,"/vaddr":6442519376,"@id":"__imp_load_SHGlobalCounterGetValue"}
+{"/rva":14528,"/size":0,"/vaddr":6442465472,"@id":"IStream_Size"}
+{"/rva":8784,"/size":0,"/vaddr":6442459728,"@id":"__guard_fids_table"}

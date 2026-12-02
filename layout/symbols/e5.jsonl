@@ -1,13 +1,1 @@
-{"/rva":135104,"/size":0,"/vaddr":6442586048,"@id":"#ordinal292"}
-{"/rva":201752,"/size":0,"/vaddr":6442652696,"@id":"??_C@_17BJIMGCPJ@?$AA?4?$AAw?$AAs?$AA?$AA@"}
-{"/rva":159632,"/size":428,"/vaddr":6442610576,"@id":"?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z"}
-{"/rva":314036,"/size":0,"/vaddr":6442764980,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
-{"/rva":32572,"/size":100,"/vaddr":6442483516,"@id":"DSA_Create"}
-{"/rva":97344,"/size":0,"/vaddr":6442548288,"@id":"SHRegDuplicateHKey"}
-{"/rva":195752,"/size":0,"/vaddr":6442646696,"@id":"WPP_ThisDir_CTLGUID_ShellTraceProvider"}
-{"/rva":186752,"/size":0,"/vaddr":6442637696,"@id":"__imp_IsCharPunctW"}
-{"/rva":186552,"/size":0,"/vaddr":6442637496,"@id":"__imp_PathIsLFNFileSpecA"}
-{"/rva":329224,"/size":0,"/vaddr":6442780168,"@id":"__imp_SHCreateThreadWithHandle"}
-{"/rva":329304,"/size":0,"/vaddr":6442780248,"@id":"__imp_SaferiIsExecutableFileType"}
-{"/rva":66688,"/size":32,"/vaddr":6442517632,"@id":"__imp_load_SHRegGetPathW"}
-{"/rva":197328,"/size":0,"/vaddr":6442648272,"@id":"__sz_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":24149,"/size":0,"/vaddr":6442475093,"@id":"SHRegDuplicateHKey"}

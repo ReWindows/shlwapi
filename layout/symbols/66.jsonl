@@ -1,15 +1,2 @@
-{"/rva":195232,"/size":0,"/vaddr":6442646176,"@id":"??_C@_17ICHCHNNG@?$AAX?$AAS?$AAD?$AA?$AA@"}
-{"/rva":95256,"/size":40,"/vaddr":6442546200,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
-{"/rva":23184,"/size":0,"/vaddr":6442474128,"@id":"?_CreateSchemaCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMSchemaCollection@@@Z"}
-{"/rva":96752,"/size":96,"/vaddr":6442547696,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/procedure_size":128,"/rva":25892,"/size":128,"/vaddr":6442476836,"@id":"CXMLPropStoreSaxParser::_AddEntryForOpenMetadata"}
-{"/rva":87184,"/size":16,"/vaddr":6442538128,"@id":"IsCharCntrlWStub"}
-{"/rva":117344,"/size":224,"/vaddr":6442568288,"@id":"NextPathW"}
-{"/rva":52192,"/size":0,"/vaddr":6442503136,"@id":"PathRemoveBlanksW"}
-{"/rva":97104,"/size":0,"/vaddr":6442548048,"@id":"SHDeleteKeyA"}
-{"/rva":313880,"/size":0,"/vaddr":6442764824,"@id":"__hmod__ext_ms_win_advapi32_safer_l1_1_0_dll"}
-{"/rva":185064,"/size":0,"/vaddr":6442636008,"@id":"__imp_GetPropA"}
-{"/rva":184624,"/size":0,"/vaddr":6442635568,"@id":"__imp_SetStretchBltMode"}
-{"/rva":187408,"/size":0,"/vaddr":6442638352,"@id":"__imp_StrCmpNW"}
-{"/rva":188384,"/size":0,"/vaddr":6442639328,"@id":"__imp__get_errno"}
-{"/rva":272840,"/size":0,"/vaddr":6442723784,"@id":"api-ms-win-shcore-comhelpers-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":19892,"/size":0,"/vaddr":6442470836,"@id":"PathRemoveBlanksW"}
+{"/rva":22289,"/size":0,"/vaddr":6442473233,"@id":"SHDeleteKeyA"}
