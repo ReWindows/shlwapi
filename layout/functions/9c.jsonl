@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":189856,"/size":48,"@id":"#ordinal198"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189792,"/size":48,"@id":"#ordinal198"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58464,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141572,"/size":52,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116640,"/size":32,"@id":"SHRegWriteUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141508,"/size":52,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116576,"/size":32,"@id":"SHRegWriteUSValueA"}
