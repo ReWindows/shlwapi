@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10912,"/size":288,"@id":"#ordinal545"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37902,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138064,"/size":288,"@id":"#ordinal545"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33584,"/size":16,"@id":"?GetObjectCount@ModuleBase@Details@WRL@Microsoft@@UEBAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165564,"/size":108,"@id":"?InitVariantFromString@@YAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204484,"/size":100,"@id":"DSA_InsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6240,"/size":32,"@id":"IStream_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137264,"/size":304,"@id":"SHAutoComplete"}
