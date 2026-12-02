@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35392,"/size":272,"@id":"#ordinal187"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33024,"/size":144,"@id":"#ordinal187"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136936,"/size":992,"@id":"?SHAboutInfoWorker@@YAHPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176444,"/size":28,"@id":"?SkipLeadingSpaces@@YAPEBGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42396,"/size":236,"@id":"?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65972,"/size":156,"@id":"ConstructMessageStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73462,"/size":139,"@id":"__imp_load_IUnknown_SetSite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74239,"/size":18,"@id":"__imp_load_SHQueryValueExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210246,"/size":27,"@id":"_onexit$fin$0"}

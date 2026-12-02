@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":158640,"/size":32,"@id":"#ordinal120"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140960,"/size":32,"@id":"#ordinal436"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106048,"/size":48,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74792,"/size":18,"@id":"__imp_load_IStream_WriteStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74684,"/size":18,"@id":"__imp_load_SHRegGetIntW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76299,"/size":18,"@id":"__imp_load_SysFreeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56336,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
