@@ -1,8 +1,1 @@
-{"@id":"#ordinal186","symbol_ids":["#ordinal186","SHSimulateDrop"]}
-{"@id":"?Release@CBasePropertyBag@@UEAAKXZ","symbol_ids":["?Release@CBasePropertyBag@@UEAAKXZ","CBasePropertyBag::Release"]}
-{"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"]}
-{"@id":"SHCopyKeyA","symbol_ids":["SHCopyKeyA","SHCopyKeyAStub"]}
-{"@id":"SHQueryValueExW","symbol_ids":["SHQueryValueExW","SHQueryValueExWStub"]}
-{"@id":"SHRegCreateUSKeyA","symbol_ids":["SHRegCreateUSKeyA","SHRegCreateUSKeyAStub"]}
-{"@id":"UrlCompareW","symbol_ids":["UrlCompareW","UrlCompareWStub"]}
 {"@id":"__imp_load_StrRetToStrW","symbol_ids":["__imp_load_StrRetToStrW"]}

@@ -1,6 +1,3 @@
-{"@id":"#ordinal195","symbol_ids":["#ordinal195","SHIsExpandableFolder"]}
-{"@id":"#ordinal317","symbol_ids":["#ordinal317","IShellFolder_ParseDisplayName"]}
-{"@id":"#ordinal342","symbol_ids":["#ordinal342","SHInterlockedCompareExchange"]}
-{"@id":"SHGetValueA","symbol_ids":["SHGetValueA","SHGetValueAStub"]}
-{"@id":"SHRegCreateUSKeyW","symbol_ids":["SHRegCreateUSKeyW","SHRegCreateUSKeyWStub"]}
-{"@id":"wnsprintfW","symbol_ids":["wnsprintfW"]}
+{"@id":"SHCreatePropertyBagOnProfileSection","symbol_ids":["SHCreatePropertyBagOnProfileSection","SHCreatePropertyBagOnProfileSection_Forwarder"]}
+{"@id":"SHSimulateDrop","symbol_ids":["SHSimulateDrop","SHSimulateDrop_Forwarder"]}
+{"@id":"__imp_load_ColorHLSToRGB","symbol_ids":["__imp_load_ColorHLSToRGB"]}

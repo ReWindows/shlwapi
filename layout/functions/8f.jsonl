@@ -1,11 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":75792,"/size":24,"@id":"#ordinal170"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5344,"/size":112,"@id":"#ordinal464"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147416,"/size":644,"@id":"?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81536,"/size":32,"@id":"AssocIsDangerous"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86044,"/size":163,"@id":"CaseConvertPathExceptDBCS#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17712,"/size":304,"@id":"ConnectToConnectionPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16080,"/size":16,"@id":"QISearch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66336,"/size":16,"@id":"SHCopyKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20656,"/size":444,"@id":"SHGetViewStatePropertyBag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126772,"/size":242,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_InitializeHelper<<lambda_ba3db7aa6f4c4ff7c0aefa43081dccfe> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44499,"/size":12,"@id":"__imp_load_SHRegGetPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7216,"/size":240,"@id":"AssocIsDangerous"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23984,"/size":272,"@id":"SHGetViewStatePropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36790,"/size":12,"@id":"__imp_load_SHClearViewStatePropertyBag"}

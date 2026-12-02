@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56288,"/size":16,"@id":"#ordinal455"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96448,"/size":28,"@id":"#ordinal504"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57072,"/size":16,"@id":"SHRegWriteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19072,"/size":256,"@id":"SHExpandEnvironmentStringsForUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37030,"/size":12,"@id":"__imp_load_PathFindOnPathExW"}

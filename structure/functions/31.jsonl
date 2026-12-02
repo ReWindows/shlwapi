@@ -1,3 +1,1 @@
-{"@id":"#ordinal365","symbol_ids":["#ordinal365","DoesStringRoundTripW"]}
-{"@id":"SHDeleteValueA","symbol_ids":["SHDeleteValueA","SHDeleteValueAStub"]}
-{"@id":"StrFormatByteSize64A","symbol_ids":["StrFormatByteSize64A"]}
+{"@id":"IShellFolder_GetDisplayNameOf","symbol_ids":["IShellFolder_GetDisplayNameOf","IShellFolder_GetDisplayNameOf_Forwarder"]}

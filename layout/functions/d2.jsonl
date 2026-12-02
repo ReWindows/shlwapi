@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35280,"/size":160,"@id":"#ordinal192"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14304,"/size":76,"@id":"#ordinal239"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73680,"/size":48,"@id":"#ordinal465"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58528,"/size":144,"@id":"??_GNode@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150608,"/size":20,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55600,"/size":16,"@id":"ChrCmpIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56512,"/size":16,"@id":"PathRemoveFileSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57872,"/size":16,"@id":"UrlGetLocationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39903,"/size":12,"@id":"__imp_load_PropVariantChangeType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8896,"/size":256,"@id":"SHWeakReleaseInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37306,"/size":12,"@id":"__imp_load_SHGetViewStatePropertyBag"}

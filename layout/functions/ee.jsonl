@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34264,"/size":72,"@id":"?GetConnectionPointSink@@YAJPEAUIUnknown@@PEBU_GUID@@PEAPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70080,"/size":528,"@id":"PathCompactPathExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39615,"/size":12,"@id":"__imp_load_PSPropertyBag_WriteSHORT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44825,"/size":12,"@id":"__imp_load_SHCreateMemStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37174,"/size":12,"@id":"__imp_load_AssocCopyVerbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37054,"/size":12,"@id":"__imp_load_IUnknown_OnFocusChangeIS"}

@@ -1,4 +1,2 @@
-{"@id":"#ordinal438","symbol_ids":["#ordinal438","SHLoadRegUIStringA"]}
-{"@id":"IsSaferiIsExecutableFileTypePresent","symbol_ids":["IsSaferiIsExecutableFileTypePresent"]}
-{"@id":"PathGetCharTypeA","symbol_ids":["PathGetCharTypeA","PathGetCharTypeAStub"]}
+{"@id":"SHLoadMenuPopup","symbol_ids":["SHLoadMenuPopup","SHLoadMenuPopup_Forwarder"]}
 {"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}

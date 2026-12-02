@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17184,"/size":80,"@id":"?Alloc@CTCoAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9824,"/size":128,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23456,"/size":96,"@id":"?_ReadUpgradeBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96476,"/size":172,"@id":"StringCchVPrintfExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47316,"/size":12,"@id":"__imp_load_SetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29744,"/size":240,"@id":"FDSA_InsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36201,"/size":12,"@id":"__imp_load_PathFileExistsDefExtAndAttributesW"}

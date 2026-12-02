@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14720,"/size":128,"@id":"#ordinal187"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97696,"/size":896,"@id":"?SHAboutInfoWorker@@YAHPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25128,"/size":275,"@id":"?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91636,"/size":136,"@id":"ConstructMessageStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44233,"/size":133,"@id":"__imp_load_IUnknown_SetSite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44993,"/size":12,"@id":"__imp_load_SHQueryValueExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49952,"/size":27,"@id":"_onexit$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4256,"/size":10,"@id":"`dynamic initializer for 'g_csrwlockRestrictions''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32704,"/size":272,"@id":"SHCreatePropertyStoreOnXML"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31568,"/size":304,"@id":"SHInvokeCommandWithFlagsAndSite"}
