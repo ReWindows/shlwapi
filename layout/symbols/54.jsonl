@@ -1,10 +1,3 @@
-{"/rva":277891,"/size":0,"/vaddr":6442728835,"@id":"#ordinal318"}
-{"/rva":196712,"/size":0,"/vaddr":6442647656,"@id":"??_C@_19GPFKLHM@?$AA?4?$AAm?$AAh?$AAt@"}
-{"/rva":192512,"/size":0,"/vaddr":6442643456,"@id":"??_C@_1BK@HCAHJHON@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF@"}
-{"/rva":192792,"/size":0,"/vaddr":6442643736,"@id":"??_C@_1O@PDIAFMCE@?$AAF?$AAF?$AAl?$AAa?$AAg?$AAs@"}
-{"/rva":69344,"/size":240,"/vaddr":6442520288,"@id":"NextPathA"}
-{"/rva":184584,"/size":0,"/vaddr":6442635528,"@id":"__imp_FindFirstFileA"}
-{"/rva":325280,"/size":0,"/vaddr":6442776224,"@id":"__imp_UnregisterClassW"}
-{"/rva":308056,"/size":0,"/vaddr":6442759000,"@id":"__security_cookie"}
-{"/rva":194240,"/size":0,"/vaddr":6442645184,"@id":"__sz_ADVAPI32_dll"}
-{"/rva":265384,"/size":0,"/vaddr":6442716328,"@id":"apphelp_NULL_THUNK_DATA_DLN"}
+{"/rva":23184,"/size":240,"/vaddr":6442474128,"@id":"CalculateAspectRatio_Forwarder"}
+{"/rva":23904,"/size":240,"/vaddr":6442474848,"@id":"PathMakeSystemFolderW_Forwarder"}
+{"/rva":86080,"/size":0,"/vaddr":6442537024,"@id":"__security_cookie"}

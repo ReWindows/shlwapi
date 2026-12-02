@@ -1,6 +1,0 @@
-{"@id":"#ordinal496","symbol_ids":["#ordinal496","SHPropertyBag_ReadInt"]}
-{"@id":"SHLoadIndirectString","symbol_ids":["SHLoadIndirectString","SHLoadIndirectStringStub"]}
-{"@id":"Shlwapi_StrNCatA","symbol_ids":["Shlwapi_StrNCatA","StrNCatA"]}
-{"@id":"StringCchVPrintfExW","symbol_ids":["StringCchVPrintfExW"]}
-{"@id":"UrlIsOpaqueA","symbol_ids":["UrlIsOpaqueA","UrlIsOpaqueAStub"]}
-{"@id":"__imp_load_SHRegGetBoolValueFromHKCUHKLM","symbol_ids":["__imp_load_SHRegGetBoolValueFromHKCUHKLM"]}

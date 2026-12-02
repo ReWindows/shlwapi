@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":114096,"/size":592,"@id":"#ordinal580"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112444,"/size":132,"@id":"?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89896,"/size":196,"@id":"?PrettifyFileDescription@@YAXPEAGPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11332,"/size":104,"@id":"?s_GetMRUSize@CViewStatePropertyBag@@SAKPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55872,"/size":16,"@id":"PathIsSameRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66784,"/size":16,"@id":"SHGetThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66960,"/size":16,"@id":"SHRegGetIntW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57072,"/size":16,"@id":"StrCmpNIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45758,"/size":139,"@id":"__imp_load_SysAllocString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39906,"/size":18,"@id":"__imp_load_IUnknown_QueryServiceForWebBrowserApp"}

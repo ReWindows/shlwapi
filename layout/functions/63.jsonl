@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109808,"/size":64,"@id":"#ordinal221"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75248,"/size":160,"@id":"#ordinal463"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115392,"/size":1072,"@id":"#ordinal582"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14464,"/size":592,"@id":"AssocGetPerceivedType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45710,"/size":12,"@id":"CompareStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48229,"/size":12,"@id":"__chkstk"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38296,"/size":18,"@id":"__imp_load_ILClone"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38723,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadInt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39047,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31216,"/size":224,"@id":"#ordinal221"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6976,"/size":256,"@id":"AssocGetPerceivedType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38754,"/size":18,"@id":"__imp_load_SHPinDllOfCLSID"}
