@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40328,"/size":34,"@id":"__DllMainCRTStartup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27840,"/size":16,"@id":"PathIsURLW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101068,"/size":184,"@id":"StringExHandleOtherFlagsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48704,"/size":84,"@id":"__DllMainCRTStartup$filt$0"}

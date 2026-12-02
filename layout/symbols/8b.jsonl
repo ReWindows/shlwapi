@@ -1,3 +1,10 @@
-{"/rva":47360,"/size":0,"/vaddr":6442498304,"@id":"??_C@_1CE@FLAHNIFN@?$AAS?$AAH?$AAF?$AAo?$AAr?$AAm?$AAa?$AAt?$AAD?$AAa?$AAt?$AAe?$AAT?$AAi?$AAm@"}
-{"/rva":78413,"/size":0,"/vaddr":6442529357,"@id":"StrPBrkW"}
-{"/rva":94552,"/size":0,"/vaddr":6442545496,"@id":"__imp_PathFileExistsAndAttributesA"}
+{"/rva":196120,"/size":0,"/vaddr":6442647064,"@id":"??_C@_1M@DPKCEAKN@?$AAa?$AAu?$AAd?$AAi?$AAo@"}
+{"/rva":69296,"/size":48,"/vaddr":6442520240,"@id":"FixSlashesAndColonA"}
+{"/rva":55680,"/size":16,"/vaddr":6442506624,"@id":"PathFindExtensionAStub"}
+{"/rva":30576,"/size":16,"/vaddr":6442481520,"@id":"PathIsPrefixWStub"}
+{"/rva":36048,"/size":0,"/vaddr":6442486992,"@id":"StrPBrkW"}
+{"/rva":289524,"/size":0,"/vaddr":6442740468,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-winrt-error-l1-1-0"}
+{"/rva":184848,"/size":0,"/vaddr":6442635792,"@id":"__imp_FreeLibrary"}
+{"/rva":184880,"/size":0,"/vaddr":6442635824,"@id":"__imp_LoadLibraryExA"}
+{"/rva":185840,"/size":0,"/vaddr":6442636784,"@id":"__imp_PathCanonicalizeA"}
+{"/rva":185168,"/size":0,"/vaddr":6442636112,"@id":"__imp_RegCreateKeyExW"}

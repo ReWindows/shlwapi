@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":121712,"/size":16,"@id":"#ordinal125"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55744,"/size":16,"@id":"PathGetDriveNumberA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57360,"/size":16,"@id":"StrStrNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42465,"/size":12,"@id":"__dllonexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45674,"/size":18,"@id":"__imp_load_CoGetMalloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41432,"/size":256,"@id":"__report_rangecheckfailure"}

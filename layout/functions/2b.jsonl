@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21104,"/size":272,"@id":"#ordinal540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107536,"/size":64,"@id":"#ordinal540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171380,"/size":316,"@id":"IERegInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56384,"/size":16,"@id":"PathUnquoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119716,"/size":159,"@id":"RtlpGetFirstVerChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57520,"/size":16,"@id":"UrlCompareA"}

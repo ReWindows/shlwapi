@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20848,"/size":256,"@id":"PathCompactPathExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120912,"/size":48,"@id":"#ordinal285"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127392,"/size":16,"@id":"#ordinal531"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77552,"/size":500,"@id":"?Reg_GetCommand@@YAHPEAUHKEY__@@PEBG1PEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48624,"/size":16,"@id":"?Release@CXMLPropStore@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9024,"/size":136,"@id":"PathCompactPathExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56064,"/size":16,"@id":"PathMatchSpecExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30512,"/size":16,"@id":"StrCmpNICW"}

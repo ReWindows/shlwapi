@@ -1,5 +1,9 @@
-{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsSHMenuIndexFromIDPresent"}
-{"/rva":30976,"/size":240,"/vaddr":6442481920,"@id":"SHSetDefaultDialogFont_Forwarder"}
-{"/rva":79998,"/size":0,"/vaddr":6442530942,"@id":"UrlCanonicalizeW"}
-{"/rva":35192,"/size":12,"/vaddr":6442486136,"@id":"_TlgDefineProvider_annotation__Tlgg_hForwarderLoggingProviderProv"}
-{"/rva":94648,"/size":0,"/vaddr":6442545592,"@id":"__imp_IUnknown_SetOwner"}
+{"/rva":200752,"/size":0,"/vaddr":6442651696,"@id":"??_C@_19EPFBBLOB@?$AA?4?$AAw?$AAs?$AAc@"}
+{"/rva":62988,"/size":28,"/vaddr":6442513932,"@id":"?RecordException@details@wil@@YAHJ@Z"}
+{"/rva":66368,"/size":16,"/vaddr":6442517312,"@id":"IStream_ResetStub"}
+{"/rva":285140,"/size":0,"/vaddr":6442736084,"@id":"SHDeleteOrphanKeyA"}
+{"/rva":110640,"/size":96,"/vaddr":6442561584,"@id":"SHUnregisterClassesA"}
+{"/rva":27872,"/size":0,"/vaddr":6442478816,"@id":"UrlCanonicalizeW"}
+{"/rva":186176,"/size":0,"/vaddr":6442637120,"@id":"__imp_PathMatchSpecExW"}
+{"/rva":185632,"/size":0,"/vaddr":6442636576,"@id":"__imp_PathUnExpandEnvStringsA"}
+{"/rva":38368,"/size":139,"/vaddr":6442489312,"@id":"__imp_load_PSFormatDateTimeW"}
