@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62848,"/size":120,"@id":"?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190160,"/size":208,"@id":"?error@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80192,"/size":32,"@id":"PathAppendW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83552,"/size":32,"@id":"StrRStrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51288,"/size":18,"@id":"__imp_load_GetSystemPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169472,"/size":208,"@id":"?error@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60176,"/size":32,"@id":"PathAppendW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63536,"/size":32,"@id":"StrRStrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50760,"/size":18,"@id":"__imp_load_GetSystemPaletteEntries"}

@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91396,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63360,"/size":84,"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176300,"/size":352,"@id":"?_CreateSchemaCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMSchemaCollection@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33040,"/size":32,"@id":"PathRemoveBlanksW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94928,"/size":32,"@id":"SHDeleteKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52490,"/size":18,"@id":"__imp_load_RemoveMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71176,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155612,"/size":352,"@id":"?_CreateSchemaCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMSchemaCollection@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32880,"/size":32,"@id":"PathRemoveBlanksW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74432,"/size":32,"@id":"SHDeleteKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51962,"/size":18,"@id":"__imp_load_RemoveMenu"}

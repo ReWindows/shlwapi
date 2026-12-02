@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159328,"/size":32,"@id":"#ordinal577"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56440,"/size":128,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165976,"/size":48,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81216,"/size":32,"@id":"PathParseIconLocationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52596,"/size":28,"@id":"__imp_load_DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138640,"/size":32,"@id":"#ordinal577"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145288,"/size":48,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61200,"/size":32,"@id":"PathParseIconLocationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52068,"/size":28,"@id":"__imp_load_DefWindowProcW"}

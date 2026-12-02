@@ -1,8 +1,4 @@
-{"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ","symbol_ids":["??0FeatureStateManager@details@wil@@QEAA@XZ"]}
-{"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ","symbol_ids":["?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"]}
 {"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z","symbol_ids":["?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z","InvokeWithCancelProc"]}
-{"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z","symbol_ids":["?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"]}
 {"@id":"__imp_load_CreateSolidBrush","symbol_ids":["__imp_load_CreateSolidBrush"]}
 {"@id":"__imp_load_PSPropertyBag_WritePOINTL","symbol_ids":["__imp_load_PSPropertyBag_WritePOINTL"]}
 {"@id":"__imp_load_PSPropertyBag_WriteRECTL","symbol_ids":["__imp_load_PSPropertyBag_WriteRECTL"]}
-{"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''","symbol_ids":["wil::details::`dynamic initializer for 'g_enabledStateManager''"]}

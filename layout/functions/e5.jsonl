@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":139984,"/size":256,"@id":"#ordinal292"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176652,"/size":464,"@id":"?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41224,"/size":65,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204320,"/size":84,"@id":"DSA_Create"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95504,"/size":32,"@id":"SHRegDuplicateHKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47290,"/size":18,"@id":"__imp_load_SHRegGetPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67376,"/size":124,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119296,"/size":256,"@id":"#ordinal292"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155964,"/size":464,"@id":"?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183632,"/size":84,"@id":"DSA_Create"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75008,"/size":32,"@id":"SHRegDuplicateHKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46762,"/size":18,"@id":"__imp_load_SHRegGetPathW"}

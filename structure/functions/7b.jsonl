@@ -2,9 +2,7 @@
 {"@id":"#ordinal549","symbol_ids":["#ordinal549","SHCoCreateInstanceAC"]}
 {"@id":"?AppendPtr@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAAJPEAUPROPVALUERESULT@@PEAH@Z","symbol_ids":["?AppendPtr@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAAJPEAUPROPVALUERESULT@@PEAH@Z"]}
 {"@id":"?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z","symbol_ids":["?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z"]}
-{"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"IStream_WriteStr","symbol_ids":["IStream_WriteStr","IStream_WriteStrStub"]}
 {"@id":"TaskDialogIndirect","symbol_ids":["TaskDialogIndirect"]}
 {"@id":"__imp_load_PathIsNetworkPathW","symbol_ids":["__imp_load_PathIsNetworkPathW"]}
 {"@id":"__imp_load_SHEvaluateSystemCommandTemplate","symbol_ids":["__imp_load_SHEvaluateSystemCommandTemplate"]}
-{"@id":"wil_StagingConfig_QueryFeatureState","symbol_ids":["wil_StagingConfig_QueryFeatureState"]}

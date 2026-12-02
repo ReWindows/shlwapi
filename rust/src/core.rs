@@ -9,7 +9,7 @@ unsafe extern "C" {
 
 /// Method | PDB Internal | ABI __cdecl | ?InternalRelease@?$ComPtr@UIXMLDOMElement@@@WRL@Microsoft@@IEAAKXZ
 pub unsafe fn Microsoft_WRL_ComPtr_struct_IXMLDOMElement_InternalRelease(this: *mut Microsoft_WRL_ComPtr_struct_IXMLDOMElement) -> u32 {
-    let address = crate::resolve(0x20758);
+    let address = crate::resolve(0x1b688);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut Microsoft_WRL_ComPtr_struct_IXMLDOMElement) -> u32 = ::core::mem::transmute(address);
     f(this)
@@ -17,7 +17,7 @@ pub unsafe fn Microsoft_WRL_ComPtr_struct_IXMLDOMElement_InternalRelease(this: *
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtr@UIXMLDOMElement@@@ATL@@QEAA@XZ
 pub unsafe fn ATL_CComPtr_struct_IXMLDOMElement_CComPtr_struct_IXMLDOMElement(this: *mut ATL_CComPtr_struct_IXMLDOMElement) -> () {
-    let address = crate::resolve(0x278d0);
+    let address = crate::resolve(0x22800);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ATL_CComPtr_struct_IXMLDOMElement) -> () = ::core::mem::transmute(address);
     f(this)
