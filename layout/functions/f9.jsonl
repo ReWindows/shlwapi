@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46640,"/size":432,"@id":"#ordinal233"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158752,"/size":32,"@id":"#ordinal435"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63632,"/size":176,"@id":"PathFindSuffixArrayW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227296,"/size":12,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23536,"/size":272,"@id":"PathFindSuffixArrayW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44848,"/size":12,"@id":"_guard_xfg_dispatch_icall_nop"}
