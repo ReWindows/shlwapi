@@ -1,11 +1,11 @@
-{"/rva":301245,"/size":0,"/vaddr":6442752189,"@id":"#ordinal138"}
+{"/rva":301293,"/size":0,"/vaddr":6442752237,"@id":"#ordinal138"}
 {"/rva":63248,"/size":0,"/vaddr":6442514192,"@id":"#ordinal399"}
 {"/rva":132672,"/size":0,"/vaddr":6442583616,"@id":"#ordinal641"}
 {"/rva":140752,"/size":108,"/vaddr":6442591696,"@id":"??0CStubSaxParser2@CXMLPropStoreSaxParser@@QEAA@XZ"}
-{"/rva":208752,"/size":0,"/vaddr":6442659696,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
-{"/rva":257648,"/size":0,"/vaddr":6442708592,"@id":"??_C@_1BK@FMEPAILI@?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr@"}
-{"/rva":256520,"/size":0,"/vaddr":6442707464,"@id":"??_C@_1CK@GOKGLOFO@?$AAB?$AAa?$AAc?$AAk?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAS?$AAy?$AAn?$AAc?$AAS@"}
-{"/rva":212528,"/size":0,"/vaddr":6442663472,"@id":"??_C@_1M@LAJNLKJI@?$AA?4?$AAv?$AAh?$AAd?$AAx@"}
+{"/rva":208768,"/size":0,"/vaddr":6442659712,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
+{"/rva":257696,"/size":0,"/vaddr":6442708640,"@id":"??_C@_1BK@FMEPAILI@?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr@"}
+{"/rva":256568,"/size":0,"/vaddr":6442707512,"@id":"??_C@_1CK@GOKGLOFO@?$AAB?$AAa?$AAc?$AAk?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAS?$AAy?$AAn?$AAc?$AAS@"}
+{"/rva":212576,"/size":0,"/vaddr":6442663520,"@id":"??_C@_1M@LAJNLKJI@?$AA?4?$AAv?$AAh?$AAd?$AAx@"}
 {"/rva":40040,"/size":168,"/vaddr":6442490984,"@id":"?SHGetDesktopUpgradePropertyBag@@YAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":83716,"/size":0,"/vaddr":6442534660,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
 {"/rva":322256,"/size":0,"/vaddr":6442773200,"@id":"HotPatchSpareGlobal12"}
@@ -14,5 +14,5 @@
 {"/rva":20280,"/size":104,"/vaddr":6442471224,"@id":"SHFusionLoadLibrary"}
 {"/rva":64144,"/size":0,"/vaddr":6442515088,"@id":"UrlCreateFromPathA"}
 {"/rva":25840,"/size":176,"/vaddr":6442476784,"@id":"WppInitUm"}
-{"/rva":275000,"/size":0,"/vaddr":6442725944,"@id":"__DELAY_IMPORT_DESCRIPTOR_MrmCoreR_dll"}
-{"/rva":196280,"/size":0,"/vaddr":6442647224,"@id":"__imp_GlobalFree"}
+{"/rva":275048,"/size":0,"/vaddr":6442725992,"@id":"__DELAY_IMPORT_DESCRIPTOR_MrmCoreR_dll"}
+{"/rva":196296,"/size":0,"/vaddr":6442647240,"@id":"__imp_GlobalFree"}

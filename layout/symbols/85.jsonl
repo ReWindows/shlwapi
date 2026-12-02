@@ -1,6 +1,6 @@
-{"/rva":294334,"/size":0,"/vaddr":6442745278,"@id":"#ordinal107"}
-{"/rva":292041,"/size":0,"/vaddr":6442742985,"@id":"#ordinal62"}
-{"/rva":212888,"/size":0,"/vaddr":6442663832,"@id":"??_C@_19FMFEEEON@?$AAO?$AAp?$AAe?$AAn@"}
+{"/rva":294382,"/size":0,"/vaddr":6442745326,"@id":"#ordinal107"}
+{"/rva":292089,"/size":0,"/vaddr":6442743033,"@id":"#ordinal62"}
+{"/rva":212936,"/size":0,"/vaddr":6442663880,"@id":"??_C@_19FMFEEEON@?$AAO?$AAp?$AAe?$AAn@"}
 {"/rva":127448,"/size":472,"/vaddr":6442578392,"@id":"?GetCacheEntry@Details@WRL@Microsoft@@YAJPEAVModuleBase@123@PEAIAEBU_GUID@@PEBUCreatorMap@123@PEAPEAUIUnknown@@@Z"}
 {"/rva":71096,"/size":80,"/vaddr":6442522040,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/rva":25764,"/size":76,"/vaddr":6442476708,"@id":"McGenEventRegister_EtwEventRegister"}
@@ -13,6 +13,6 @@
 {"/procedure_size":123,"/rva":108528,"/size":123,"/vaddr":6442559472,"@id":"StringVPrintfWorkerA"}
 {"/rva":336056,"/size":0,"/vaddr":6442787000,"@id":"__imp_GetTextExtentPointA"}
 {"/rva":336384,"/size":0,"/vaddr":6442787328,"@id":"__imp_PSGetPropertyDescription"}
-{"/rva":199200,"/size":0,"/vaddr":6442650144,"@id":"__imp___C_specific_handler"}
+{"/rva":199216,"/size":0,"/vaddr":6442650160,"@id":"__imp___C_specific_handler"}
 {"/rva":51872,"/size":18,"/vaddr":6442502816,"@id":"__imp_load_DestroyMenu"}
-{"/rva":198672,"/size":0,"/vaddr":6442649616,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":198688,"/size":0,"/vaddr":6442649632,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

@@ -1,7 +1,7 @@
 {"/rva":120320,"/size":0,"/vaddr":6442571264,"@id":"#ordinal384"}
-{"/rva":298010,"/size":0,"/vaddr":6442748954,"@id":"#ordinal386"}
+{"/rva":298058,"/size":0,"/vaddr":6442749002,"@id":"#ordinal386"}
 {"/rva":47648,"/size":0,"/vaddr":6442498592,"@id":"#ordinal631"}
-{"/rva":256120,"/size":0,"/vaddr":6442707064,"@id":"??_C@_1CA@BIDAFMBF@?$AAU?$AAs?$AAe?$AA?5?$AAF?$AAo?$AAr?$AAm?$AAS?$AAu?$AAg?$AAg?$AAe?$AAs?$AAt@"}
+{"/rva":256168,"/size":0,"/vaddr":6442707112,"@id":"??_C@_1CA@BIDAFMBF@?$AAU?$AAs?$AAe?$AA?5?$AAF?$AAo?$AAr?$AAm?$AAS?$AAu?$AAg?$AAg?$AAe?$AAs?$AAt@"}
 {"/rva":142304,"/size":0,"/vaddr":6442593248,"@id":"??_ECStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z"}
 {"/rva":53440,"/size":16,"/vaddr":6442504384,"@id":"?QueryInterface@CXMLPropStore@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":26448,"/size":28,"/vaddr":6442477392,"@id":"?StaticInitialize@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@CA_NXZ"}
@@ -11,10 +11,10 @@
 {"/rva":74880,"/size":0,"/vaddr":6442525824,"@id":"SHQueryInfoKeyA"}
 {"/rva":106368,"/size":132,"/vaddr":6442557312,"@id":"StrFromTimeIntervalW"}
 {"/rva":63952,"/size":0,"/vaddr":6442514896,"@id":"UrlApplySchemeA"}
-{"/rva":274744,"/size":0,"/vaddr":6442725688,"@id":"__DELAY_IMPORT_DESCRIPTOR_OLEAUT32_dll"}
-{"/rva":303212,"/size":0,"/vaddr":6442754156,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
-{"/rva":197584,"/size":0,"/vaddr":6442648528,"@id":"__imp_PathFindNextComponentA"}
-{"/rva":197232,"/size":0,"/vaddr":6442648176,"@id":"__imp_PathIsSameRootA"}
-{"/rva":198928,"/size":0,"/vaddr":6442649872,"@id":"__imp_UrlEscapeW"}
-{"/rva":199368,"/size":0,"/vaddr":6442650312,"@id":"__imp__vsnprintf"}
+{"/rva":274792,"/size":0,"/vaddr":6442725736,"@id":"__DELAY_IMPORT_DESCRIPTOR_OLEAUT32_dll"}
+{"/rva":303260,"/size":0,"/vaddr":6442754204,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":197600,"/size":0,"/vaddr":6442648544,"@id":"__imp_PathFindNextComponentA"}
+{"/rva":197248,"/size":0,"/vaddr":6442648192,"@id":"__imp_PathIsSameRootA"}
+{"/rva":198944,"/size":0,"/vaddr":6442649888,"@id":"__imp_UrlEscapeW"}
+{"/rva":199384,"/size":0,"/vaddr":6442650328,"@id":"__imp__vsnprintf"}
 {"/rva":336848,"/size":0,"/vaddr":6442787792,"@id":"SHCORE_NULL_THUNK_DATA_DLA"}
