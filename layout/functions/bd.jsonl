@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165936,"/size":624,"@id":"#ordinal580"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173712,"/size":124,"@id":"??$?RAEA_N@output_archive@tson@@QEAAAEAV01@AEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175036,"/size":48,"@id":"??$?RV?$nvp@Uansistring_tag@tson@@@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@Uansistring_tag@tson@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163432,"/size":132,"@id":"?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115368,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56840,"/size":120,"@id":"?s_GetMRUSize@CViewStatePropertyBag@@SAKPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90848,"/size":32,"@id":"PathIsSameRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104752,"/size":32,"@id":"SHGetThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105040,"/size":32,"@id":"SHRegGetIntW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47808,"/size":32,"@id":"StrCmpNIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85796,"/size":18,"@id":"__imp_load_SysAllocString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8295,"/size":18,"@id":"__imp_load_IUnknown_QueryServiceForWebBrowserApp"}

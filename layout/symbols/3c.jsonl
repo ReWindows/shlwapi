@@ -1,12 +1,4 @@
-{"/rva":359800,"/size":0,"/vaddr":6442810744,"@id":"#ordinal272"}
-{"/rva":358568,"/size":0,"/vaddr":6442809512,"@id":"#ordinal297"}
-{"/rva":114516,"/size":48,"/vaddr":6442565460,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
-{"/rva":199332,"/size":92,"/vaddr":6442650276,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
-{"/rva":41324,"/size":112,"/vaddr":6442492268,"@id":"?_GetStreamSize@CRegPropertyBag@@AEAAJPEAUIStream@@PEAK@Z"}
-{"/rva":384352,"/size":0,"/vaddr":6442835296,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_1511946555@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_1511946555@@@details@3@XZ@4V453@A"}
-{"/rva":383352,"/size":0,"/vaddr":6442834296,"@id":"Feature_60747555__private_lastUsedTickCount"}
-{"/rva":54912,"/size":0,"/vaddr":6442505856,"@id":"PathIsFileSpecW"}
-{"/rva":105040,"/size":32,"/vaddr":6442555984,"@id":"SHRegGetIntWStub"}
-{"/rva":402464,"/size":0,"/vaddr":6442853408,"@id":"__imp_SHEvaluateSystemCommandTemplate"}
-{"/rva":84204,"/size":18,"/vaddr":6442535148,"@id":"__imp_load_SHDeleteKeyW"}
-{"/rva":81968,"/size":12,"/vaddr":6442532912,"@id":"_get_startup_argv_mode"}
+{"/rva":5392,"/size":84,"/vaddr":6442456336,"@id":"IsStrRetToStrWPresent"}
+{"/rva":14512,"/size":80,"/vaddr":6442465456,"@id":"PathFileExistsDefExtW_Forwarder"}
+{"/rva":44445,"/size":0,"/vaddr":6442495389,"@id":"PathIsFileSpecW"}
+{"/rva":69872,"/size":0,"/vaddr":6442520816,"@id":"__imp_PathFindOnPathW"}

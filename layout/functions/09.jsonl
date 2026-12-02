@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44144,"/size":128,"@id":"#ordinal193"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114880,"/size":56,"@id":"??_EFeatureLogging@details@wil@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115316,"/size":52,"@id":"?Compare@UsageIndexProperty@details_abi@wil@@QEBAHPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124064,"/size":112,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191732,"/size":84,"@id":"TestClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82699,"/size":139,"@id":"__imp_load_SHCreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17248,"/size":64,"@id":"#ordinal193"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7292,"/size":18,"@id":"__imp_load_IUnknown_GetWindow"}

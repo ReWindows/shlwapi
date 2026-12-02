@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94020,"/size":16,"@id":"??$?0$00X@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68612,"/size":248,"@id":"?SHWindowsPolicyAllocValue@@YAJAEBU_GUID@@PEAPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101400,"/size":400,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130248,"/size":216,"@id":"ResourceCStrToStrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170140,"/size":142,"@id":"RtlpFindNamedVerChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173136,"/size":32,"@id":"SHAllocShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104400,"/size":32,"@id":"SHCreateThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88636,"/size":18,"@id":"__imp_load_SetupDiGetClassDevsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5000,"/size":84,"@id":"IsIsCharBlankWPresent"}

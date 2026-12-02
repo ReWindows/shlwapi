@@ -1,7 +1,1 @@
-{"@id":"#ordinal165","symbol_ids":["#ordinal165","SHSetWindowBits"]}
-{"@id":"#ordinal524","symbol_ids":["#ordinal524","SHPropertyBag_WriteRECTL"]}
-{"@id":"?AddRef@CXMLPropStore@@WBA@EAAKXZ","symbol_ids":["?AddRef@CXMLPropStore@@WBA@EAAKXZ"]}
-{"@id":"?GetCount@CXMLPropStore@@UEAAJPEAK@Z","symbol_ids":["?GetCount@CXMLPropStore@@UEAAJPEAK@Z"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
-{"@id":"__imp_load_SHDeleteEmptyKeyA","symbol_ids":["__imp_load_SHDeleteEmptyKeyA"]}
+{"@id":"#ordinal165","symbol_ids":["#ordinal165","SHSetWindowBits_Forwarder"]}

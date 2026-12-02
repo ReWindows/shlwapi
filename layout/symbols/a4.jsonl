@@ -1,11 +1,5 @@
-{"/rva":353943,"/size":0,"/vaddr":6442804887,"@id":"#ordinal66"}
-{"/rva":197184,"/size":180,"/vaddr":6442648128,"@id":"??0CXMLPropStoreSaxParser@@QEAA@XZ"}
-{"/rva":268944,"/size":0,"/vaddr":6442719888,"@id":"??_C@_19GEMMMAIJ@?$AA?4?$AAi?$AAs?$AAp@"}
-{"/rva":310816,"/size":0,"/vaddr":6442761760,"@id":"??_C@_1CA@FBDBHEFP@?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAs@"}
-{"/rva":198944,"/size":16,"/vaddr":6442649888,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/rva":208940,"/size":136,"/vaddr":6442659884,"@id":"?VarTypeFromStringCch@@YAJPEBGHPEAG@Z"}
-{"/rva":133520,"/size":216,"/vaddr":6442584464,"@id":"?_AllowExeVerb@@YAHPEBGPEBUQUERYEXECB@@@Z"}
-{"/rva":56544,"/size":0,"/vaddr":6442507488,"@id":"PathCommonPrefixW"}
-{"/rva":50528,"/size":224,"/vaddr":6442501472,"@id":"SHPackDispParamsV"}
-{"/rva":256240,"/size":0,"/vaddr":6442707184,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":402104,"/size":0,"/vaddr":6442853048,"@id":"__imp_PSStrFormatKBSizeW"}
+{"/rva":13888,"/size":112,"/vaddr":6442464832,"@id":"MayExecForward_Forwarder"}
+{"/rva":42896,"/size":0,"/vaddr":6442493840,"@id":"PathCommonPrefixW"}
+{"/rva":19040,"/size":128,"/vaddr":6442469984,"@id":"SHMessageBoxCheckExW_Forwarder"}
+{"/rva":63032,"/size":0,"/vaddr":6442513976,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_2_0_dll"}
+{"/rva":6168,"/size":18,"/vaddr":6442457112,"@id":"__imp_load_CharUpperNoDBCSW"}
