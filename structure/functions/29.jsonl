@@ -1,4 +1,2 @@
-{"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z","symbol_ids":["?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"]}
-{"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z","symbol_ids":["?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"]}
-{"@id":"MLLoadLibraryW","symbol_ids":["MLLoadLibraryW"]}
-{"@id":"PathIsUNCServerA","symbol_ids":["PathIsUNCServerA","PathIsUNCServerAStub"]}
+{"@id":"IUnknown_EnableModeless","symbol_ids":["IUnknown_EnableModeless","IUnknown_EnableModeless_Forwarder"]}
+{"@id":"__imp_load_StrFromTimeIntervalW","symbol_ids":["__imp_load_StrFromTimeIntervalW"]}

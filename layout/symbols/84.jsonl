@@ -1,13 +1,4 @@
-{"/rva":284093,"/size":0,"/vaddr":6442735037,"@id":"#ordinal138"}
-{"/rva":56720,"/size":0,"/vaddr":6442507664,"@id":"#ordinal399"}
-{"/rva":119280,"/size":0,"/vaddr":6442570224,"@id":"#ordinal641"}
-{"/rva":126572,"/size":100,"/vaddr":6442577516,"@id":"??0CStubSaxParser2@CXMLPropStoreSaxParser@@QEAA@XZ"}
-{"/rva":38452,"/size":172,"/vaddr":6442489396,"@id":"?SHGetDesktopUpgradePropertyBag@@YAJAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":73496,"/size":0,"/vaddr":6442524440,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/rva":19056,"/size":0,"/vaddr":6442470000,"@id":"PathCreateFromUrlW"}
-{"/rva":55296,"/size":0,"/vaddr":6442506240,"@id":"PathFindExtensionA"}
-{"/rva":40321,"/size":6,"/vaddr":6442491265,"@id":"RtlAcquireSRWLockExclusive"}
-{"/rva":30144,"/size":88,"/vaddr":6442481088,"@id":"SHFusionLoadLibrary"}
-{"/rva":57120,"/size":0,"/vaddr":6442508064,"@id":"UrlCreateFromPathA"}
-{"/rva":260488,"/size":0,"/vaddr":6442711432,"@id":"__DELAY_IMPORT_DESCRIPTOR_MrmCoreR_dll"}
-{"/rva":180576,"/size":0,"/vaddr":6442631520,"@id":"__imp_GlobalFree"}
+{"/rva":35316,"/size":0,"/vaddr":6442486260,"@id":"IsPathFileExistsDefExtAndAttributesWPresent"}
+{"/rva":65808,"/size":0,"/vaddr":6442516752,"@id":"PathCreateFromUrlW"}
+{"/rva":66099,"/size":0,"/vaddr":6442517043,"@id":"PathFindExtensionA"}
+{"/rva":81693,"/size":0,"/vaddr":6442532637,"@id":"UrlCreateFromPathA"}

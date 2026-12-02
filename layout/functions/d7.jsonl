@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":161296,"/size":432,"@id":"#ordinal382"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62800,"/size":36,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100216,"/size":180,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9904,"/size":192,"@id":"PathFileExistsAndAttributesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65744,"/size":16,"@id":"SHEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44125,"/size":12,"@id":"__imp_load_IUnknown_Set"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45386,"/size":12,"@id":"__imp_load_SHLockShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29248,"/size":224,"@id":"SHRemoveDefaultDialogFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37098,"/size":12,"@id":"__imp_load_StrFormatByteSizeEx"}

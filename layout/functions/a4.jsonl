@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":126812,"/size":176,"@id":"??0CXMLPropStoreSaxParser@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48240,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137352,"/size":152,"@id":"?VarTypeFromStringCch@@YAJPEBGHPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77856,"/size":200,"@id":"?_AllowExeVerb@@YAHPEBGPEBUQUERYEXECB@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23716,"/size":116,"@id":"?_ReadPidlBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19344,"/size":16,"@id":"PathCommonPrefixW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34960,"/size":256,"@id":"SHPackDispParamsV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6656,"/size":304,"@id":"SHQueueUserWorkItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35836,"/size":12,"@id":"__imp_load_CharUpperNoDBCSW"}

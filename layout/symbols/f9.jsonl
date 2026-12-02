@@ -1,12 +1,3 @@
-{"/rva":18672,"/size":0,"/vaddr":6442469616,"@id":"#ordinal233"}
-{"/rva":101168,"/size":0,"/vaddr":6442552112,"@id":"#ordinal435"}
-{"/rva":240264,"/size":0,"/vaddr":6442691208,"@id":"??_C@_1CG@NFGPEHMN@?$AAF?$AAo?$AAr?$AAm?$AAS?$AAu?$AAg?$AAg?$AAe?$AAs?$AAt?$AA?5?$AAP?$AAW?$AA?5?$AAA?$AAs?$AAk?$AA?$AA@"}
-{"/rva":306504,"/size":0,"/vaddr":6442757448,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
-{"/rva":190768,"/size":0,"/vaddr":6442641712,"@id":"CLSID_ACListISF"}
-{"/rva":18288,"/size":160,"/vaddr":6442469232,"@id":"PathFindSuffixArrayW"}
-{"/rva":180016,"/size":0,"/vaddr":6442630960,"@id":"__imp_GetMenuItemInfoW"}
-{"/rva":181672,"/size":0,"/vaddr":6442632616,"@id":"__imp_PathMatchSpecW"}
-{"/rva":320648,"/size":0,"/vaddr":6442771592,"@id":"__imp_SHQueryValueExA"}
-{"/rva":182624,"/size":0,"/vaddr":6442633568,"@id":"__imp_WideCharToMultiByte"}
-{"/rva":259760,"/size":0,"/vaddr":6442710704,"@id":"__pobjectentryfirst"}
-{"/rva":319536,"/size":0,"/vaddr":6442770480,"@id":"MrmCoreR_NULL_THUNK_DATA_DLA"}
+{"/rva":20080,"/size":0,"/vaddr":6442471024,"@id":"PathFindSuffixArrayW"}
+{"/rva":27520,"/size":256,"/vaddr":6442478464,"@id":"SHFormatDateTimeW_Forwarder"}
+{"/rva":94520,"/size":0,"/vaddr":6442545464,"@id":"__imp_MayQSForward"}

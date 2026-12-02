@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":117936,"/size":16,"@id":"#ordinal352"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17552,"/size":192,"@id":"GetMenuPosFromID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34540,"/size":148,"@id":"IUnknown_FindConnectionPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44269,"/size":12,"@id":"__imp_load_IStream_Read"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44570,"/size":12,"@id":"__imp_load_SHSetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33536,"/size":16,"@id":"GetMenuPosFromID"}

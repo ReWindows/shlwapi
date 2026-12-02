@@ -1,10 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19088,"/size":144,"@id":"#ordinal17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55024,"/size":16,"@id":"#ordinal32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117888,"/size":48,"@id":"#ordinal351"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14348,"/size":62,"@id":"?FreeViewStatePropertyBagCache@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21668,"/size":108,"@id":"?Init@CViewStatePropertyBag@@QEAAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22260,"/size":150,"@id":"?_EnsureGlobalDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30768,"/size":192,"@id":"IUnknown_Exec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87424,"/size":208,"@id":"PathIsDirectoryEmptyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117128,"/size":96,"@id":"RtlpGetNextVerSibling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43013,"/size":6,"@id":"_initterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9904,"/size":288,"@id":"IUnknown_Exec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7936,"/size":240,"@id":"PathIsDirectoryEmptyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34495,"/size":9,"@id":"_initterm"}

@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57924,"/size":416,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55520,"/size":16,"@id":"PathIsUNCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65552,"/size":16,"@id":"SHAnsiToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56096,"/size":16,"@id":"SHRegDeleteEmptyUSKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45410,"/size":12,"@id":"__imp_load_SHUnlockShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28256,"/size":256,"@id":"PathFileExistsAndAttributesA"}

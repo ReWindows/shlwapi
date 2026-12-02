@@ -1,12 +1,1 @@
-{"/rva":11680,"/size":0,"/vaddr":6442462624,"@id":"#ordinal197"}
-{"/rva":102640,"/size":0,"/vaddr":6442553584,"@id":"#ordinal638"}
-{"/procedure_size":51,"/rva":127748,"/size":51,"/vaddr":6442578692,"@id":"<lambda_0cc3b98b8705d0bb9bf0e95b5e816a0a>::operator()"}
-{"/rva":187552,"/size":0,"/vaddr":6442638496,"@id":"??_C@_1BK@HCAHJHON@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAR?$AAo?$AAo?$AAt?$AA?$CF?$AA?$AA@"}
-{"/rva":59308,"/size":244,"/vaddr":6442510252,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/rva":159632,"/size":32,"/vaddr":6442610576,"@id":"?_ZoneAddPropSheetPage@@YAHPEAU_PSP@@_J@Z"}
-{"/rva":28784,"/size":564,"/vaddr":6442479728,"@id":"SHAreIconsEqual"}
-{"/rva":65840,"/size":16,"/vaddr":6442516784,"@id":"SHOpenRegStreamWStub"}
-{"/rva":42569,"/size":6,"/vaddr":6442493513,"@id":"_XcptFilter"}
-{"/rva":182824,"/size":0,"/vaddr":6442633768,"@id":"__imp_ReleaseSRWLockShared"}
-{"/rva":181360,"/size":0,"/vaddr":6442632304,"@id":"__imp_RtlVirtualUnwind"}
-{"/rva":321200,"/size":0,"/vaddr":6442772144,"@id":"__imp_SetWindowLongW"}
+{"/rva":41560,"/size":0,"/vaddr":6442492504,"@id":"__imp_RtlVirtualUnwind"}

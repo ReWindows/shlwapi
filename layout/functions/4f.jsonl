@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":139308,"/size":112,"@id":"?_Concat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86160,"/size":1088,"@id":"PathCompactPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47487,"/size":133,"@id":"__imp_load_CreateBindCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44137,"/size":12,"@id":"__imp_load_SHGetValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45374,"/size":12,"@id":"__imp_load_SHLockSharedEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15520,"/size":256,"@id":"PathCompactPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36870,"/size":12,"@id":"__imp_load_IUnknown_TranslateAcceleratorIO"}

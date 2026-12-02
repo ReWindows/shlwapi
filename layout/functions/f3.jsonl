@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25456,"/size":592,"@id":"?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77280,"/size":156,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55552,"/size":16,"@id":"PathIsUNCServerShareA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20240,"/size":16,"@id":"SHCreateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95512,"/size":312,"@id":"_StrOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40071,"/size":12,"@id":"__imp_load_PSGetPropertyDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20336,"/size":272,"@id":"SHInvokeCommandOnContextMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36029,"/size":12,"@id":"__imp_load_PathUndecorateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36642,"/size":12,"@id":"__imp_load_SHGetFileDescriptionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36137,"/size":12,"@id":"__imp_load_SHQueueUserWorkItem"}

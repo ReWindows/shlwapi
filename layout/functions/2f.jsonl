@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":133824,"/size":128,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48400,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@WCA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134948,"/size":60,"@id":"?SHSysAllocString@@YAJPEBGPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13456,"/size":240,"@id":"SHInvokeDefaultCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36017,"/size":12,"@id":"__imp_load_AssocQueryStringByKeyW"}
