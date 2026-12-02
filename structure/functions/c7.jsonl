@@ -1,5 +1,2 @@
-{"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ","symbol_ids":["?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"]}
-{"@id":"GetAcceptLanguagesA","symbol_ids":["GetAcceptLanguagesA","GetAcceptLanguagesAStub"]}
-{"@id":"__imp_load_IsWindowUnicode","symbol_ids":["__imp_load_IsWindowUnicode"]}
-{"@id":"__imp_load_PSPropertyBag_ReadPOINTS","symbol_ids":["__imp_load_PSPropertyBag_ReadPOINTS"]}
-{"@id":"__imp_load_SHCreateStreamOnFileEx","symbol_ids":["__imp_load_SHCreateStreamOnFileEx"]}
+{"@id":"__imp_load_SHFormatDateTimeW","symbol_ids":["__imp_load_SHFormatDateTimeW"]}
+{"@id":"__imp_load_StrFormatByteSizeW","symbol_ids":["__imp_load_StrFormatByteSizeW"]}

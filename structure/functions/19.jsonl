@@ -1,10 +1,1 @@
-{"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z","symbol_ids":["?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"]}
-{"@id":"?SHAddSkipBindCtx@@YAJPEAUIBindCtx@@PEAUIUnknown@@@Z","symbol_ids":["?SHAddSkipBindCtx@@YAJPEAUIBindCtx@@PEAUIUnknown@@@Z"]}
-{"@id":"GetMIMETypeStringValueW","symbol_ids":["GetMIMETypeStringValueW"]}
-{"@id":"IStream_Read","symbol_ids":["IStream_Read","IStream_ReadStub"]}
-{"@id":"IUnknown_SetSite","symbol_ids":["IUnknown_SetSite","IUnknown_SetSiteStub"]}
-{"@id":"StrChrIW","symbol_ids":["StrChrIW","StrChrIWStub"]}
-{"@id":"StrFormatByteSizeEx","symbol_ids":["StrFormatByteSizeEx"]}
-{"@id":"StrRetToBufA","symbol_ids":["StrRetToBufA"]}
-{"@id":"__imp_load_PSPropertyBag_WriteUnknown","symbol_ids":["__imp_load_PSPropertyBag_WriteUnknown"]}
-{"@id":"__imp_load_SHStrDupA","symbol_ids":["__imp_load_SHStrDupA"]}
+{"@id":"StrFormatByteSizeEx","symbol_ids":["StrFormatByteSizeEx","StrFormatByteSizeEx_Forwarder"]}
