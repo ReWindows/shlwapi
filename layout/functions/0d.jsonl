@@ -1,1 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36080,"/size":272,"@id":"StrFromTimeIntervalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141008,"/size":64,"@id":"#ordinal384"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48176,"/size":12,"@id":"#ordinal631"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162992,"/size":64,"@id":"??_ECStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73424,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91680,"/size":96,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26608,"/size":28,"@id":"?StaticInitialize@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@CA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11680,"/size":108,"@id":"?Write@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173248,"/size":488,"@id":"?_AddPropKeysToDSA@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190432,"/size":112,"@id":"?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95376,"/size":32,"@id":"SHQueryInfoKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127056,"/size":132,"@id":"StrFromTimeIntervalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83968,"/size":32,"@id":"UrlApplySchemeA"}

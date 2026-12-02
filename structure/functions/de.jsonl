@@ -1,3 +1,8 @@
-{"@id":"__imp_load_AssocIsDangerous","symbol_ids":["__imp_load_AssocIsDangerous"]}
-{"@id":"__imp_load_MayExecForward","symbol_ids":["__imp_load_MayExecForward"]}
-{"@id":"__imp_load_SHReadDataBlockList","symbol_ids":["__imp_load_SHReadDataBlockList"]}
+{"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z","symbol_ids":["??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"]}
+{"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z","symbol_ids":["?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"]}
+{"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ","symbol_ids":["?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"]}
+{"@id":"ShellMessageBoxW","symbol_ids":["ShellMessageBoxW"]}
+{"@id":"UrlCombineA","symbol_ids":["UrlCombineA","UrlCombineAStub"]}
+{"@id":"_ValidateImageBase","symbol_ids":["_ValidateImageBase"]}
+{"@id":"__imp_load_PSPropertyBag_ReadBOOL","symbol_ids":["__imp_load_PSPropertyBag_ReadBOOL"]}
+{"@id":"__imp_load_PropVariantClear","symbol_ids":["__imp_load_PropVariantClear"]}
