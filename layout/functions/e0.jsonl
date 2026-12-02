@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":142464,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_55070915@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53156,"/size":56,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143424,"/size":384,"@id":"PathSetDlgItemPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87936,"/size":32,"@id":"SHRegEnumUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75572,"/size":32,"@id":"atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15808,"/size":96,"@id":"PathSetDlgItemPathW"}

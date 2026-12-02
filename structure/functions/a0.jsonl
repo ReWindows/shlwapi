@@ -1,9 +1,2 @@
-{"@id":"#ordinal21","symbol_ids":["#ordinal21","SHRemoveDataBlock"]}
-{"@id":"#ordinal456","symbol_ids":["#ordinal456","PathIsValidCharWStub"]}
-{"@id":"??$?RV?$nvp@AEAE@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAE@1@@Z","symbol_ids":["??$?RV?$nvp@AEAE@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAE@1@@Z"]}
-{"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ","symbol_ids":["?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"]}
-{"@id":"?EnterCriticalSection@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_CRITICAL_SECTION@@@Z","symbol_ids":["?EnterCriticalSection@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_CRITICAL_SECTION@@@Z"]}
-{"@id":"GetSafeSaveStream","symbol_ids":["GetSafeSaveStream"]}
-{"@id":"UrlCanonicalizeA","symbol_ids":["UrlCanonicalizeA","UrlCanonicalizeAStub"]}
-{"@id":"__imp_load_PathBuildRootA","symbol_ids":["__imp_load_PathBuildRootA"]}
-{"@id":"wil_details_RtlUnregisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlUnregisterFeatureConfigurationChangeNotification"]}
+{"@id":"#ordinal21","symbol_ids":["#ordinal21","SHRemoveDataBlock_Forwarder"]}
+{"@id":"#ordinal456","symbol_ids":["#ordinal456","PathIsValidCharW_Forwarder"]}
