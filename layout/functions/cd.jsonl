@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":120120,"/size":360,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154608,"/size":16,"@id":"?InternalAddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58464,"/size":121,"@id":"?_OpenKey@@YAPEAUHKEY__@@PEAU1@PEBGHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7532,"/size":308,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8272,"/size":56,"@id":"PathIsSystemFolderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103440,"/size":192,"@id":"PathIsValidCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88064,"/size":16,"@id":"PathStripPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88080,"/size":16,"@id":"PathStripPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61088,"/size":32,"@id":"__imp_load_PSPropertyBag_ReadULONGLONG"}

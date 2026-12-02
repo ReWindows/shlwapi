@@ -1,0 +1,13 @@
+{"/rva":291251,"/size":0,"/vaddr":6442742195,"@id":"#ordinal367"}
+{"/rva":280098,"/size":0,"/vaddr":6442731042,"@id":"#ordinal426"}
+{"/rva":56816,"/size":0,"/vaddr":6442507760,"@id":"#ordinal454"}
+{"/rva":14008,"/size":0,"/vaddr":6442464952,"@id":"?_CreateBag@CViewStatePropertyBag@@AEAAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGKKAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":22828,"/size":0,"/vaddr":6442473772,"@id":"?_InitVariantStringProperty@CXMLPropStoreSaxParser@@AEAAJPEBGGAEBU_tagpropertykey@@0PEAUtagPROPVARIANT@@@Z"}
+{"/rva":41152,"/size":508,"/vaddr":6442492096,"@id":"?_ProcessAttach@@YAXPEAUHINSTANCE__@@@Z"}
+{"/rva":72896,"/size":0,"/vaddr":6442523840,"@id":"?startPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"}
+{"/rva":87168,"/size":16,"/vaddr":6442538112,"@id":"IsCharBlankWStub"}
+{"/rva":150880,"/size":224,"/vaddr":6442601824,"@id":"SHCreatePropertyBagOnCachedProfileSection"}
+{"/rva":292120,"/size":0,"/vaddr":6442743064,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-obsolete-l1-1-0"}
+{"/rva":266088,"/size":0,"/vaddr":6442717032,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":185224,"/size":0,"/vaddr":6442636168,"@id":"__imp_SHRegGetBoolUSValueW"}
+{"/rva":69520,"/size":32,"/vaddr":6442520464,"@id":"__imp_load_VariantChangeType"}

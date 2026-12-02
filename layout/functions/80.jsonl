@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":50240,"/size":224,"@id":"#ordinal533"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72624,"/size":16,"@id":"?AddRef@CXMLPropStore@@WCA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146468,"/size":44,"@id":"?IsBogusHRESULT@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88768,"/size":16,"@id":"StrCmpNCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122544,"/size":16,"@id":"StrFormatKBSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71520,"/size":128,"@id":"__tailMerge_ADVAPI32_dll"}

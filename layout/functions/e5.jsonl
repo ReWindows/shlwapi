@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":134592,"/size":240,"@id":"#ordinal292"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159120,"/size":428,"@id":"?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32572,"/size":100,"@id":"DSA_Create"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97456,"/size":16,"@id":"SHRegDuplicateHKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66688,"/size":32,"@id":"__imp_load_SHRegGetPathW"}
