@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":84420,"/size":152,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ID54921556@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223544,"/size":160,"@id":"?_AddEntryForOpenMetadata@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131152,"/size":32,"@id":"SHQueryValueExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117296,"/size":32,"@id":"SHRegSetUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103936,"/size":32,"@id":"StrStrIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84412,"/size":152,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ID54921556@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223464,"/size":160,"@id":"?_AddEntryForOpenMetadata@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131072,"/size":32,"@id":"SHQueryValueExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117216,"/size":32,"@id":"SHRegSetUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103856,"/size":32,"@id":"StrStrIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47299,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteDWORD"}

@@ -1,13 +1,13 @@
-{"/rva":249472,"/size":0,"/vaddr":6442700416,"@id":"#ordinal383"}
+{"/rva":249392,"/size":0,"/vaddr":6442700336,"@id":"#ordinal383"}
 {"/rva":34828,"/size":56,"/vaddr":6442485772,"@id":"??1?$StaticStorage@V?$DefaultModule@$00@Details@WRL@Microsoft@@$0A@H@Details@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":258448,"/size":0,"/vaddr":6442709392,"@id":"??_7CRegPropertyBag@@6BIPropertyBag2@@@"}
 {"/rva":278280,"/size":0,"/vaddr":6442729224,"@id":"??_C@_0M@BENCEGID@WilError_03@"}
-{"/rva":282112,"/size":0,"/vaddr":6442733056,"@id":"??_C@_19LDEELIIE@?$AA?4?$AAk?$AAs?$AAh@"}
-{"/rva":134608,"/size":68,"/vaddr":6442585552,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/rva":282096,"/size":0,"/vaddr":6442733040,"@id":"??_C@_19LDEELIIE@?$AA?4?$AAk?$AAs?$AAh@"}
+{"/rva":134528,"/size":68,"/vaddr":6442585472,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/rva":35664,"/size":192,"/vaddr":6442486608,"@id":"IUnknown_OnFocusChangeIS"}
-{"/rva":131088,"/size":0,"/vaddr":6442582032,"@id":"SHOpenRegStreamW"}
-{"/rva":117584,"/size":0,"/vaddr":6442568528,"@id":"StrCatChainW"}
-{"/rva":328824,"/size":0,"/vaddr":6442779768,"@id":"_GUID_d960050c_f4e1_4294_ac4b_598913605923"}
+{"/rva":131008,"/size":0,"/vaddr":6442581952,"@id":"SHOpenRegStreamW"}
+{"/rva":117504,"/size":0,"/vaddr":6442568448,"@id":"StrCatChainW"}
+{"/rva":328816,"/size":0,"/vaddr":6442779760,"@id":"_GUID_d960050c_f4e1_4294_ac4b_598913605923"}
 {"/rva":395936,"/size":0,"/vaddr":6442846880,"@id":"__hmod__api_ms_win_core_registry_l2_1_0_dll"}
 {"/rva":419208,"/size":0,"/vaddr":6442870152,"@id":"__imp_EndDialog"}
 {"/rva":267696,"/size":0,"/vaddr":6442718640,"@id":"__imp_SHRegGetUSValueA"}
@@ -17,4 +17,4 @@
 {"/rva":52841,"/size":18,"/vaddr":6442503785,"@id":"__imp_load_SHDeleteValueW"}
 {"/rva":55670,"/size":0,"/vaddr":6442506614,"@id":"__tailMerge_apphelp_dll"}
 {"/rva":266792,"/size":0,"/vaddr":6442717736,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":358216,"/size":0,"/vaddr":6442809160,"@id":"api-ms-win-shcore-stream-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":358224,"/size":0,"/vaddr":6442809168,"@id":"api-ms-win-shcore-stream-l1-1-0_NULL_THUNK_DATA_DLB"}
