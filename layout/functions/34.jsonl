@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27360,"/size":196,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125332,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126756,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43888,"/size":28,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132180,"/size":156,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133948,"/size":156,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56538,"/size":18,"@id":"__imp_load_CreateSolidBrush"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47407,"/size":18,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47479,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}

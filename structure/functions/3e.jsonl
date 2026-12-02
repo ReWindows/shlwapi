@@ -1,6 +1,7 @@
 {"@id":"#ordinal177","symbol_ids":["#ordinal177","SHLoadMenuPopup"]}
 {"@id":"#ordinal24","symbol_ids":["#ordinal24","SHStringFromGUIDW"]}
 {"@id":"??$_AllocArray@GVCTCoAllocPolicy@@@@YAJPEAXK_KPEAPEAG@Z","symbol_ids":["??$_AllocArray@GVCTCoAllocPolicy@@@@YAJPEAXK_KPEAPEAG@Z"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FEGB18030_Compliance@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FEGB18030_Compliance@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?ResultFromKnownLastError@@YAJXZ","symbol_ids":["?ResultFromKnownLastError@@YAJXZ"]}
 {"@id":"IStream_Copy","symbol_ids":["IStream_Copy","IStream_CopyStub"]}
 {"@id":"PathCombineW","symbol_ids":["PathCombineW","PathCombineWStub"]}

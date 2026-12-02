@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202360,"/size":160,"@id":"?_AddEntryForOpenMetadata@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110784,"/size":32,"@id":"SHQueryValueExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96944,"/size":32,"@id":"SHRegSetUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83632,"/size":32,"@id":"StrStrIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211528,"/size":160,"@id":"?_AddEntryForOpenMetadata@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119264,"/size":32,"@id":"SHQueryValueExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105424,"/size":32,"@id":"SHRegSetUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92112,"/size":32,"@id":"StrStrIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47299,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteDWORD"}

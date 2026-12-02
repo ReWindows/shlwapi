@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36352,"/size":32,"@id":"PathIsUNCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96048,"/size":32,"@id":"PathRemoveBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104528,"/size":32,"@id":"PathRemoveBackslashA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10176,"/size":712,"@id":"SHPinDllOfCLSID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80876,"/size":84,"@id":"__DllMainCRTStartup$filt$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89356,"/size":84,"@id":"__DllMainCRTStartup$filt$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53980,"/size":18,"@id":"__imp_load_CoTaskMemAlloc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52360,"/size":18,"@id":"__imp_load_SHOpenRegStreamW"}
