@@ -1,5 +1,11 @@
-{"/rva":6108,"/size":0,"/vaddr":6442457052,"@id":"IsPathIsDirectoryEmptyWPresent"}
-{"/rva":84925,"/size":0,"/vaddr":6442535869,"@id":"SHRegWriteUSValueA"}
-{"/rva":49744,"/size":0,"/vaddr":6442500688,"@id":"__imp_DisableThreadLibraryCalls"}
-{"/rva":102760,"/size":0,"/vaddr":6442553704,"@id":"__imp_SHSetWindowBits"}
-{"/rva":103376,"/size":0,"/vaddr":6442554320,"@id":"__imp_SHSimulateDrop"}
+{"/rva":146720,"/size":0,"/vaddr":6442597664,"@id":"#ordinal198"}
+{"/rva":104640,"/size":112,"/vaddr":6442555584,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/rva":282168,"/size":0,"/vaddr":6442733112,"@id":"??_C@_1BI@IOJAJGMI@?$AAP?$AAr?$AAo?$AAh?$AAi?$AAb?$AAi?$AAt?$AAD?$AAT?$AAD@"}
+{"/rva":236360,"/size":0,"/vaddr":6442687304,"@id":"POLID_DefaultFileTypeRisk"}
+{"/rva":56304,"/size":32,"/vaddr":6442507248,"@id":"PathGetDriveNumberWStub"}
+{"/rva":52512,"/size":32,"/vaddr":6442503456,"@id":"PathIsURLWStub"}
+{"/rva":82704,"/size":0,"/vaddr":6442533648,"@id":"SHRegWriteUSValueA"}
+{"/rva":225320,"/size":0,"/vaddr":6442676264,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":226624,"/size":0,"/vaddr":6442677568,"@id":"__imp_IsCharXDigitW"}
+{"/rva":228272,"/size":0,"/vaddr":6442679216,"@id":"__imp_NtQueryInformationToken"}
+{"/rva":226936,"/size":0,"/vaddr":6442677880,"@id":"__imp_StrCmpW"}

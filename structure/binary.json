@@ -1,9 +1,14 @@
 {
+  "dependencies": [
+    "KERNELBASE.dll",
+    "msvcrt.dll",
+    "ntdll.dll"
+  ],
   "file": "shlwapi.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "79A1C44CB1800699B4FC8FD974149EF1",
+  "pdb_guid": "C5E43DFB03A57C465344D090C5821D42",
   "pdb_name": "shlwapi.pdb",
-  "sha256": "6e0e91b2a8e1cba0c865a3fce05129fc07c68aa115bcb139fe019adbe160e40b",
-  "timestamp": "3357438258"
+  "sha256": "66c5f6eda886136be2dcfca0f75068c0cf9ab04eb56e108f3d6c7a17ab5e024a",
+  "timestamp": "1679685956"
 }
