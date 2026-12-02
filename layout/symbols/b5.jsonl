@@ -1,8 +1,8 @@
-{"/rva":278233,"/size":0,"/vaddr":6442729177,"@id":"#ordinal67"}
-{"/rva":279302,"/size":0,"/vaddr":6442730246,"@id":"#ordinal93"}
+{"/rva":278281,"/size":0,"/vaddr":6442729225,"@id":"#ordinal67"}
+{"/rva":279350,"/size":0,"/vaddr":6442730294,"@id":"#ordinal93"}
 {"/rva":130392,"/size":60,"/vaddr":6442581336,"@id":"??4CComBSTR@ATL@@QEAAAEAV01@PEBG@Z"}
-{"/rva":241528,"/size":0,"/vaddr":6442692472,"@id":"??_C@_1BK@OLDEOCGM@?$AAX?$AAM?$AAL?$AAP?$AAr?$AAo?$AAp?$AAS?$AAt?$AAo?$AAr?$AAe@"}
-{"/rva":196832,"/size":0,"/vaddr":6442647776,"@id":"??_C@_1M@DKLHOHF@?$AA?4?$AAm?$AAp?$AAe?$AAg@"}
+{"/rva":241576,"/size":0,"/vaddr":6442692520,"@id":"??_C@_1BK@OLDEOCGM@?$AAX?$AAM?$AAL?$AAP?$AAr?$AAo?$AAp?$AAS?$AAt?$AAo?$AAr?$AAe@"}
+{"/rva":196848,"/size":0,"/vaddr":6442647792,"@id":"??_C@_1M@DKLHOHF@?$AA?4?$AAm?$AAp?$AAe?$AAg@"}
 {"/rva":136512,"/size":96,"/vaddr":6442587456,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":32480,"/size":176,"/vaddr":6442483424,"@id":"IUnknown_QueryServiceExec"}
 {"/rva":4528,"/size":16,"/vaddr":6442455472,"@id":"IsCharSpaceWStub"}
@@ -10,8 +10,8 @@
 {"/rva":67088,"/size":0,"/vaddr":6442518032,"@id":"SHReleaseThreadRef"}
 {"/rva":57120,"/size":0,"/vaddr":6442508064,"@id":"StrCmpNICA"}
 {"/rva":18080,"/size":16,"/vaddr":6442469024,"@id":"StrToIntWStub"}
-{"/rva":263560,"/size":0,"/vaddr":6442714504,"@id":"__DELAY_IMPORT_DESCRIPTOR_apphelp_dll"}
-{"/rva":289124,"/size":0,"/vaddr":6442740068,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":263608,"/size":0,"/vaddr":6442714552,"@id":"__DELAY_IMPORT_DESCRIPTOR_apphelp_dll"}
+{"/rva":289172,"/size":0,"/vaddr":6442740116,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":323832,"/size":0,"/vaddr":6442774776,"@id":"__imp_PSPropertyBag_WriteBSTR"}
-{"/rva":187808,"/size":0,"/vaddr":6442638752,"@id":"__imp___chkstk"}
-{"/rva":193296,"/size":0,"/vaddr":6442644240,"@id":"__sz_api_ms_win_shcore_path_l1_1_0_dll"}
+{"/rva":187824,"/size":0,"/vaddr":6442638768,"@id":"__imp___chkstk"}
+{"/rva":193312,"/size":0,"/vaddr":6442644256,"@id":"__sz_api_ms_win_shcore_path_l1_1_0_dll"}

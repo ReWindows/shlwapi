@@ -6,9 +6,9 @@
 {"/rva":57360,"/size":16,"/vaddr":6442508304,"@id":"StrStrIAStub"}
 {"/procedure_size":74,"/rva":68548,"/size":74,"/vaddr":6442519492,"@id":"StringCopyWorkerA"}
 {"/rva":57648,"/size":0,"/vaddr":6442508592,"@id":"UrlGetLocationA"}
-{"/rva":184992,"/size":0,"/vaddr":6442635936,"@id":"__imp_CompareStringA"}
-{"/rva":187696,"/size":0,"/vaddr":6442638640,"@id":"__imp_EtwEventRegister"}
-{"/rva":185032,"/size":0,"/vaddr":6442635976,"@id":"__imp_GetPrivateProfileStringW"}
-{"/rva":185728,"/size":0,"/vaddr":6442636672,"@id":"__imp_PathIsUNCW"}
+{"/rva":185008,"/size":0,"/vaddr":6442635952,"@id":"__imp_CompareStringA"}
+{"/rva":187712,"/size":0,"/vaddr":6442638656,"@id":"__imp_EtwEventRegister"}
+{"/rva":185048,"/size":0,"/vaddr":6442635992,"@id":"__imp_GetPrivateProfileStringW"}
+{"/rva":185744,"/size":0,"/vaddr":6442636688,"@id":"__imp_PathIsUNCW"}
 {"/rva":324784,"/size":0,"/vaddr":6442775728,"@id":"__imp_SHQueryInfoKeyW"}
-{"/rva":186840,"/size":0,"/vaddr":6442637784,"@id":"api-ms-win-core-string-obsolete-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":186856,"/size":0,"/vaddr":6442637800,"@id":"api-ms-win-core-string-obsolete-l1-1-0_NULL_THUNK_DATA"}

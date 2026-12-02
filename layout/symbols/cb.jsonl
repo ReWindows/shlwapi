@@ -1,8 +1,8 @@
-{"/rva":278700,"/size":0,"/vaddr":6442729644,"@id":"#ordinal458"}
+{"/rva":278748,"/size":0,"/vaddr":6442729692,"@id":"#ordinal458"}
 {"/rva":126592,"/size":0,"/vaddr":6442577536,"@id":"#ordinal472"}
-{"/rva":238792,"/size":0,"/vaddr":6442689736,"@id":"??_C@_07KCCHMJJI@WorkerA@"}
-{"/rva":237856,"/size":0,"/vaddr":6442688800,"@id":"??_C@_19CGKOHEDH@?$AAb?$AAl?$AAo?$AAb@"}
-{"/rva":196728,"/size":0,"/vaddr":6442647672,"@id":"??_C@_1BA@CHNACMIO@?$AA?4?$AAd?$AAv?$AAr?$AA?9?$AAm?$AAs@"}
+{"/rva":238840,"/size":0,"/vaddr":6442689784,"@id":"??_C@_07KCCHMJJI@WorkerA@"}
+{"/rva":237904,"/size":0,"/vaddr":6442688848,"@id":"??_C@_19CGKOHEDH@?$AAb?$AAl?$AAo?$AAb@"}
+{"/rva":196744,"/size":0,"/vaddr":6442647688,"@id":"??_C@_1BA@CHNACMIO@?$AA?4?$AAd?$AAv?$AAr?$AA?9?$AAm?$AAs@"}
 {"/rva":31456,"/size":112,"/vaddr":6442482400,"@id":"IConnectionPoint_InvokeWithCancel"}
 {"/rva":121360,"/size":160,"/vaddr":6442572304,"@id":"MIME_GetExtensionW"}
 {"/rva":4928,"/size":0,"/vaddr":6442455872,"@id":"PathBuildRootW"}
@@ -10,8 +10,8 @@
 {"/rva":96400,"/size":80,"/vaddr":6442547344,"@id":"SHGetInverseCMAP"}
 {"/procedure_size":78,"/rva":9232,"/size":78,"/vaddr":6442460176,"@id":"StringCopyWorkerW"}
 {"/rva":324696,"/size":0,"/vaddr":6442775640,"@id":"__imp_PathIsNetworkPathA"}
-{"/rva":186928,"/size":0,"/vaddr":6442637872,"@id":"__imp_ReleaseMutex"}
-{"/rva":185272,"/size":0,"/vaddr":6442636216,"@id":"__imp_SHRegGetUSValueW"}
+{"/rva":186944,"/size":0,"/vaddr":6442637888,"@id":"__imp_ReleaseMutex"}
+{"/rva":185288,"/size":0,"/vaddr":6442636232,"@id":"__imp_SHRegGetUSValueW"}
 {"/rva":45658,"/size":18,"/vaddr":6442496602,"@id":"__imp_load_ExpandEnvironmentStringsForUserW"}
-{"/rva":187400,"/size":0,"/vaddr":6442638344,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":269504,"/size":0,"/vaddr":6442720448,"@id":"api-ms-win-shcore-path-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":187416,"/size":0,"/vaddr":6442638360,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":269552,"/size":0,"/vaddr":6442720496,"@id":"api-ms-win-shcore-path-l1-1-0_NULL_THUNK_DATA_DLB"}

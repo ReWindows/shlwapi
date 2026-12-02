@@ -1,8 +1,8 @@
-{"/rva":287288,"/size":0,"/vaddr":6442738232,"@id":"#ordinal141"}
-{"/rva":277385,"/size":0,"/vaddr":6442728329,"@id":"#ordinal51"}
+{"/rva":287336,"/size":0,"/vaddr":6442738280,"@id":"#ordinal141"}
+{"/rva":277433,"/size":0,"/vaddr":6442728377,"@id":"#ordinal51"}
 {"/rva":36496,"/size":0,"/vaddr":6442487440,"@id":"#ordinal536"}
-{"/rva":196496,"/size":0,"/vaddr":6442647440,"@id":"??_C@_19FBNAJGAK@?$AA?4?$AAr?$AAm?$AAi@"}
-{"/rva":243920,"/size":0,"/vaddr":6442694864,"@id":"??_C@_1BG@OFKJGFMP@?$AAD?$AAa?$AAy?$AAs?$AAT?$AAo?$AAK?$AAe?$AAe?$AAp@"}
+{"/rva":196512,"/size":0,"/vaddr":6442647456,"@id":"??_C@_19FBNAJGAK@?$AA?4?$AAr?$AAm?$AAi@"}
+{"/rva":243968,"/size":0,"/vaddr":6442694912,"@id":"??_C@_1BG@OFKJGFMP@?$AAD?$AAa?$AAy?$AAs?$AAT?$AAo?$AAK?$AAe?$AAe?$AAp@"}
 {"/rva":121984,"/size":64,"/vaddr":6442572928,"@id":"?StringCbLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/rva":156816,"/size":64,"/vaddr":6442607760,"@id":"?s_PropVariantResultClear@CXMLPropStoreSaxParser@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}
 {"/rva":55488,"/size":16,"/vaddr":6442506432,"@id":"IsCharSpaceAStub"}
@@ -10,9 +10,9 @@
 {"/rva":88400,"/size":176,"/vaddr":6442539344,"@id":"PathIsContentTypeW"}
 {"/rva":55840,"/size":0,"/vaddr":6442506784,"@id":"PathIsLFNFileSpecW"}
 {"/rva":57392,"/size":16,"/vaddr":6442508336,"@id":"StrStrNWStub"}
-{"/rva":289184,"/size":0,"/vaddr":6442740128,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
-{"/rva":185704,"/size":0,"/vaddr":6442636648,"@id":"__imp_PathStripPathW"}
-{"/rva":185360,"/size":0,"/vaddr":6442636304,"@id":"__imp_SHRegDeleteUSValueA"}
-{"/rva":186880,"/size":0,"/vaddr":6442637824,"@id":"__imp_SetEvent"}
+{"/rva":289232,"/size":0,"/vaddr":6442740176,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":185720,"/size":0,"/vaddr":6442636664,"@id":"__imp_PathStripPathW"}
+{"/rva":185376,"/size":0,"/vaddr":6442636320,"@id":"__imp_SHRegDeleteUSValueA"}
+{"/rva":186896,"/size":0,"/vaddr":6442637840,"@id":"__imp_SetEvent"}
 {"/rva":38569,"/size":18,"/vaddr":6442489513,"@id":"__imp_load_PSPropertyBag_ReadBSTR"}
 {"/rva":44410,"/size":0,"/vaddr":6442495354,"@id":"__tailMerge_api_ms_win_shcore_sysinfo_l1_1_0_dll"}

@@ -1,7 +1,7 @@
-{"/rva":285269,"/size":0,"/vaddr":6442736213,"@id":"#ordinal336"}
-{"/rva":249456,"/size":0,"/vaddr":6442700400,"@id":"??_C@_1BC@EAHCMADO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe@"}
-{"/rva":239976,"/size":0,"/vaddr":6442690920,"@id":"??_C@_1CE@NDHHJAIJ@?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AA?9?$AAv?$AAa?$AAl?$AAi?$AAd?$AAa?$AAt?$AAi@"}
-{"/rva":244256,"/size":0,"/vaddr":6442695200,"@id":"??_C@_1EC@POKOKMC@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":285317,"/size":0,"/vaddr":6442736261,"@id":"#ordinal336"}
+{"/rva":249504,"/size":0,"/vaddr":6442700448,"@id":"??_C@_1BC@EAHCMADO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe@"}
+{"/rva":240024,"/size":0,"/vaddr":6442690968,"@id":"??_C@_1CE@NDHHJAIJ@?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AA?9?$AAv?$AAa?$AAl?$AAi?$AAd?$AAa?$AAt?$AAi@"}
+{"/rva":244304,"/size":0,"/vaddr":6442695248,"@id":"??_C@_1EC@POKOKMC@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
 {"/rva":55680,"/size":16,"/vaddr":6442506624,"@id":"PathCreateFromUrlAStub"}
 {"/rva":56400,"/size":0,"/vaddr":6442507344,"@id":"PathUnExpandEnvStringsW"}
 {"/rva":66784,"/size":16,"/vaddr":6442517728,"@id":"SHEnumValueAStub"}
@@ -9,11 +9,11 @@
 {"/rva":56928,"/size":0,"/vaddr":6442507872,"@id":"StrCatBuffW"}
 {"/rva":4944,"/size":16,"/vaddr":6442455888,"@id":"StrCmpIWStub"}
 {"/rva":57472,"/size":0,"/vaddr":6442508416,"@id":"StrTrimA"}
-{"/rva":242064,"/size":0,"/vaddr":6442693008,"@id":"_GUID_1545cdfa_9e4e_4497_a8a4_2bf7d0112c44"}
+{"/rva":242112,"/size":0,"/vaddr":6442693056,"@id":"_GUID_1545cdfa_9e4e_4497_a8a4_2bf7d0112c44"}
 {"/rva":309712,"/size":0,"/vaddr":6442760656,"@id":"__hmod__api_ms_win_shcore_thread_l1_1_0_dll"}
-{"/rva":184072,"/size":0,"/vaddr":6442635016,"@id":"__imp_GetPropW"}
-{"/rva":187360,"/size":0,"/vaddr":6442638304,"@id":"__imp_UrlGetLocationA"}
+{"/rva":184088,"/size":0,"/vaddr":6442635032,"@id":"__imp_GetPropW"}
+{"/rva":187376,"/size":0,"/vaddr":6442638320,"@id":"__imp_UrlGetLocationA"}
 {"/rva":43467,"/size":18,"/vaddr":6442494411,"@id":"__imp_load_SHEnumKeyExA"}
 {"/rva":38250,"/size":18,"/vaddr":6442489194,"@id":"__imp_load_SHGetDesktopFolder"}
 {"/rva":42368,"/size":9,"/vaddr":6442493312,"@id":"_guard_check_icall_nop"}
-{"/rva":264304,"/size":0,"/vaddr":6442715248,"@id":"SETUPAPI_NULL_THUNK_DATA_DLN"}
+{"/rva":264352,"/size":0,"/vaddr":6442715296,"@id":"SETUPAPI_NULL_THUNK_DATA_DLN"}

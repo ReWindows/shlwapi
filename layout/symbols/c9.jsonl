@@ -1,10 +1,10 @@
-{"/rva":282700,"/size":0,"/vaddr":6442733644,"@id":"#ordinal117"}
-{"/rva":284242,"/size":0,"/vaddr":6442735186,"@id":"#ordinal247"}
+{"/rva":282748,"/size":0,"/vaddr":6442733692,"@id":"#ordinal117"}
+{"/rva":284290,"/size":0,"/vaddr":6442735234,"@id":"#ordinal247"}
 {"/rva":35824,"/size":0,"/vaddr":6442486768,"@id":"#ordinal269"}
-{"/rva":279849,"/size":0,"/vaddr":6442730793,"@id":"#ordinal303"}
-{"/rva":284826,"/size":0,"/vaddr":6442735770,"@id":"#ordinal627"}
-{"/rva":196272,"/size":0,"/vaddr":6442647216,"@id":"??_C@_19FEENMNMN@?$AA?4?$AAt?$AAi?$AAf@"}
-{"/rva":200200,"/size":0,"/vaddr":6442651144,"@id":"??_C@_19GPOEFJCE@?$AA?4?$AAm?$AAs?$AAt@"}
+{"/rva":279897,"/size":0,"/vaddr":6442730841,"@id":"#ordinal303"}
+{"/rva":284874,"/size":0,"/vaddr":6442735818,"@id":"#ordinal627"}
+{"/rva":196288,"/size":0,"/vaddr":6442647232,"@id":"??_C@_19FEENMNMN@?$AA?4?$AAt?$AAi?$AAf@"}
+{"/rva":200248,"/size":0,"/vaddr":6442651192,"@id":"??_C@_19GPOEFJCE@?$AA?4?$AAm?$AAs?$AAt@"}
 {"/rva":160424,"/size":180,"/vaddr":6442611368,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
 {"/rva":11436,"/size":0,"/vaddr":6442462380,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
 {"/rva":87216,"/size":48,"/vaddr":6442538160,"@id":"CharUpperNoDBCSW"}
@@ -13,9 +13,9 @@
 {"/rva":56384,"/size":0,"/vaddr":6442507328,"@id":"PathUnExpandEnvStringsA"}
 {"/rva":122096,"/size":16,"/vaddr":6442573040,"@id":"SHLockSharedExStub"}
 {"/rva":324024,"/size":0,"/vaddr":6442774968,"@id":"__imp_PSPropertyBag_ReadGUID"}
-{"/rva":185816,"/size":0,"/vaddr":6442636760,"@id":"__imp_PathCombineA"}
-{"/rva":185784,"/size":0,"/vaddr":6442636728,"@id":"__imp_PathQuoteSpacesA"}
+{"/rva":185832,"/size":0,"/vaddr":6442636776,"@id":"__imp_PathCombineA"}
+{"/rva":185800,"/size":0,"/vaddr":6442636744,"@id":"__imp_PathQuoteSpacesA"}
 {"/rva":324584,"/size":0,"/vaddr":6442775528,"@id":"__imp_RegEnumKeyW"}
-{"/rva":186672,"/size":0,"/vaddr":6442637616,"@id":"__imp_StrStrIA"}
+{"/rva":186688,"/size":0,"/vaddr":6442637632,"@id":"__imp_StrStrIA"}
 {"/rva":323688,"/size":0,"/vaddr":6442774632,"@id":"__imp_VariantClear"}
 {"/procedure_size":5,"/rva":49616,"/size":5,"/vaddr":6442500560,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

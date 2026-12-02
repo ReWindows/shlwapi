@@ -1,6 +1,6 @@
-{"/rva":282800,"/size":0,"/vaddr":6442733744,"@id":"#ordinal411"}
-{"/rva":247000,"/size":0,"/vaddr":6442697944,"@id":"??_C@_1BM@EEPAMGNI@?$AAU?$AAN?$AAC?$AAA?$AAs?$AAI?$AAn?$AAt?$AAr?$AAa?$AAn?$AAe?$AAt@"}
-{"/rva":195072,"/size":0,"/vaddr":6442646016,"@id":"??_C@_1CK@JNHMEPDP@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAT?$AAy?$AAp?$AAe?$AAA?$AAt?$AAt?$AAr@"}
+{"/rva":282848,"/size":0,"/vaddr":6442733792,"@id":"#ordinal411"}
+{"/rva":247048,"/size":0,"/vaddr":6442697992,"@id":"??_C@_1BM@EEPAMGNI@?$AAU?$AAN?$AAC?$AAA?$AAs?$AAI?$AAn?$AAt?$AAr?$AAa?$AAn?$AAe?$AAt@"}
+{"/rva":195088,"/size":0,"/vaddr":6442646032,"@id":"??_C@_1CK@JNHMEPDP@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAT?$AAy?$AAp?$AAe?$AAA?$AAt?$AAt?$AAr@"}
 {"/rva":99284,"/size":316,"/vaddr":6442550228,"@id":"?GetCipherStrength@@YAKXZ"}
 {"/rva":102380,"/size":0,"/vaddr":6442553324,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMDocument2@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":80288,"/size":236,"/vaddr":6442531232,"@id":"?_AssocMakeCommand@@YAJKPEAUHKEY__@@PEBG1@Z"}
@@ -11,9 +11,9 @@
 {"/rva":57312,"/size":16,"/vaddr":6442508256,"@id":"StrSpnAStub"}
 {"/procedure_size":58,"/rva":9160,"/size":58,"/vaddr":6442460104,"@id":"StringCchCopyW"}
 {"/rva":40224,"/size":68,"/vaddr":6442491168,"@id":"_DllMainCRTStartup"}
-{"/rva":239096,"/size":0,"/vaddr":6442690040,"@id":"_GUID_6915c085_510b_44cd_94af_28dfa56cf92b"}
-{"/rva":289404,"/size":0,"/vaddr":6442740348,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/rva":184264,"/size":0,"/vaddr":6442635208,"@id":"__imp_IsWindowUnicode"}
+{"/rva":239144,"/size":0,"/vaddr":6442690088,"@id":"_GUID_6915c085_510b_44cd_94af_28dfa56cf92b"}
+{"/rva":289452,"/size":0,"/vaddr":6442740396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":184280,"/size":0,"/vaddr":6442635224,"@id":"__imp_IsWindowUnicode"}
 {"/rva":45134,"/size":18,"/vaddr":6442496078,"@id":"__imp_load_SHCreateWorkerWindowW"}
 {"/rva":98992,"/size":80,"/vaddr":6442549936,"@id":"wnsprintfA"}
-{"/rva":269008,"/size":0,"/vaddr":6442719952,"@id":"PROPSYS_NULL_THUNK_DATA_DLB"}
+{"/rva":269056,"/size":0,"/vaddr":6442720000,"@id":"PROPSYS_NULL_THUNK_DATA_DLB"}

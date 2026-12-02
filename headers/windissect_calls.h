@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2621234776U || rva >= image_size) return nullptr;
+if (live_timestamp != 1156230074U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "b16c1f50d5856232cd4e6db7d09bdaff3a6761e37ecd1e1d9d17a3c231b3f25c"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "2e995242660e25d013cfd4c16d2e9cbc4ea12fea9d6eb072cb9bf7337e8430ef"; }
 
 // RVA 0x2518; ?_LUAIsElevatedToken@@YAJPEAXPEA_N1@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global__LUAIsElevatedToken(void* p0, void* p1, void* p2) {

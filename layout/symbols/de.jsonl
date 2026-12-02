@@ -1,7 +1,7 @@
-{"/rva":283500,"/size":0,"/vaddr":6442734444,"@id":"#ordinal262"}
+{"/rva":283548,"/size":0,"/vaddr":6442734492,"@id":"#ordinal262"}
 {"/rva":116496,"/size":208,"/vaddr":6442567440,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
-{"/rva":200040,"/size":0,"/vaddr":6442650984,"@id":"??_C@_19JBOIBMDE@?$AA?4?$AAm?$AAd?$AAz@"}
-{"/rva":199352,"/size":0,"/vaddr":6442650296,"@id":"??_C@_1DM@EGLCEBFC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
+{"/rva":200088,"/size":0,"/vaddr":6442651032,"@id":"??_C@_19JBOIBMDE@?$AA?4?$AAm?$AAd?$AAz@"}
+{"/rva":199368,"/size":0,"/vaddr":6442650312,"@id":"??_C@_1DM@EGLCEBFC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
 {"/rva":165448,"/size":308,"/vaddr":6442616392,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
 {"/rva":62584,"/size":80,"/vaddr":6442513528,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
 {"/rva":31232,"/size":0,"/vaddr":6442482176,"@id":"?endDocument@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJXZ"}
@@ -10,7 +10,7 @@
 {"/rva":93904,"/size":528,"/vaddr":6442544848,"@id":"ShellMessageBoxW"}
 {"/rva":57536,"/size":0,"/vaddr":6442508480,"@id":"UrlCombineA"}
 {"/rva":42064,"/size":52,"/vaddr":6442493008,"@id":"_ValidateImageBase"}
-{"/rva":289464,"/size":0,"/vaddr":6442740408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
+{"/rva":289512,"/size":0,"/vaddr":6442740456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
 {"/rva":324088,"/size":0,"/vaddr":6442775032,"@id":"__imp_PSPropertyKeyFromString"}
 {"/rva":38839,"/size":18,"/vaddr":6442489783,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
 {"/rva":45959,"/size":18,"/vaddr":6442496903,"@id":"__imp_load_PropVariantClear"}

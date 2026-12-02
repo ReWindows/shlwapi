@@ -1,6 +1,6 @@
-{"/rva":278344,"/size":0,"/vaddr":6442729288,"@id":"#ordinal110"}
+{"/rva":278392,"/size":0,"/vaddr":6442729336,"@id":"#ordinal110"}
 {"/rva":176704,"/size":0,"/vaddr":6442627648,"@id":"??_7?$DefaultModule@$00@Details@WRL@Microsoft@@6B@"}
-{"/rva":200400,"/size":0,"/vaddr":6442651344,"@id":"??_C@_1BA@ELGLFFCC@?$AA?4?$AAp?$AAs?$AA2?$AAx?$AAm?$AAl@"}
+{"/rva":200448,"/size":0,"/vaddr":6442651392,"@id":"??_C@_1BA@ELGLFFCC@?$AA?4?$AAp?$AAs?$AA2?$AAx?$AAm?$AAl@"}
 {"/rva":93048,"/size":328,"/vaddr":6442543992,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
 {"/rva":103592,"/size":148,"/vaddr":6442554536,"@id":"?_OpenKey@@YAPEAUHKEY__@@PEAU1@PEBGHK@Z"}
 {"/rva":33132,"/size":0,"/vaddr":6442484076,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
@@ -13,11 +13,11 @@
 {"/rva":67104,"/size":16,"/vaddr":6442518048,"@id":"SHSetValueAStub"}
 {"/rva":30512,"/size":16,"/vaddr":6442481456,"@id":"StrCmpNICWStub"}
 {"/rva":57280,"/size":16,"/vaddr":6442508224,"@id":"StrRStrIAStub"}
-{"/rva":185112,"/size":0,"/vaddr":6442636056,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":185128,"/size":0,"/vaddr":6442636072,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":324688,"/size":0,"/vaddr":6442775632,"@id":"__imp_PathBuildRootA"}
 {"/rva":324904,"/size":0,"/vaddr":6442775848,"@id":"__imp_SHEnumValueA"}
 {"/rva":324120,"/size":0,"/vaddr":6442775064,"@id":"__imp_SetupDiGetDeviceInterfaceDetailW"}
-{"/rva":186520,"/size":0,"/vaddr":6442637464,"@id":"__imp_StrIsIntlEqualA"}
+{"/rva":186536,"/size":0,"/vaddr":6442637480,"@id":"__imp_StrIsIntlEqualA"}
 {"/rva":38803,"/size":18,"/vaddr":6442489747,"@id":"__imp_load_PSPropertyBag_ReadULONGLONG"}
-{"/rva":204080,"/size":0,"/vaddr":6442655024,"@id":"g_abCMAP"}
+{"/rva":204128,"/size":0,"/vaddr":6442655072,"@id":"g_abCMAP"}
 {"/rva":324096,"/size":0,"/vaddr":6442775040,"@id":"PROPSYS_NULL_THUNK_DATA_DLA"}
