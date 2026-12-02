@@ -1,10 +1,10 @@
-{"/rva":50288,"/size":0,"/vaddr":6442501232,"@id":"#ordinal233"}
-{"/rva":117792,"/size":0,"/vaddr":6442568736,"@id":"#ordinal435"}
+{"/rva":50336,"/size":0,"/vaddr":6442501280,"@id":"#ordinal233"}
+{"/rva":117744,"/size":0,"/vaddr":6442568688,"@id":"#ordinal435"}
 {"/rva":235800,"/size":0,"/vaddr":6442686744,"@id":"??_C@_1CG@NFGPEHMN@?$AAF?$AAo?$AAr?$AAm?$AAS?$AAu?$AAg?$AAg?$AAe?$AAs?$AAt?$AA?5?$AAP?$AAW?$AA?5?$AAA?$AAs?$AAk?$AA?$AA@"}
 {"/rva":186864,"/size":0,"/vaddr":6442637808,"@id":"CLSID_ACListISF"}
-{"/rva":49520,"/size":160,"/vaddr":6442500464,"@id":"PathFindSuffixArrayW"}
+{"/rva":49568,"/size":160,"/vaddr":6442500512,"@id":"PathFindSuffixArrayW"}
 {"/rva":174264,"/size":0,"/vaddr":6442625208,"@id":"__imp_PathMatchSpecW"}
 {"/rva":320784,"/size":0,"/vaddr":6442771728,"@id":"__imp_SHQueryValueExA"}
 {"/rva":175016,"/size":0,"/vaddr":6442625960,"@id":"__imp_WideCharToMultiByte"}
-{"/rva":260120,"/size":0,"/vaddr":6442711064,"@id":"__pobjectentryfirst"}
+{"/rva":260088,"/size":0,"/vaddr":6442711032,"@id":"__pobjectentryfirst"}
 {"/rva":319536,"/size":0,"/vaddr":6442770480,"@id":"MrmCoreR_NULL_THUNK_DATA_DLA"}

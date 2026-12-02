@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":85392,"/size":16,"@id":"#ordinal399"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133584,"/size":16,"@id":"#ordinal641"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57248,"/size":192,"@id":"?SHGetDesktopUpgradePropertyBag@@YAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111500,"/size":124,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50688,"/size":16,"@id":"PathCreateFromUrlW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84000,"/size":16,"@id":"PathFindExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33404,"/size":80,"@id":"SHFusionLoadLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85776,"/size":16,"@id":"UrlCreateFromPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85344,"/size":16,"@id":"#ordinal399"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133536,"/size":16,"@id":"#ordinal641"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57264,"/size":192,"@id":"?SHGetDesktopUpgradePropertyBag@@YAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111452,"/size":124,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50736,"/size":16,"@id":"PathCreateFromUrlW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83952,"/size":16,"@id":"PathFindExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33452,"/size":80,"@id":"SHFusionLoadLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85728,"/size":16,"@id":"UrlCreateFromPathA"}

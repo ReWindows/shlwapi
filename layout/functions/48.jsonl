@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":41408,"/size":236,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25488,"/size":140,"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38464,"/size":919,"@id":"ApplyDefaultExts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84816,"/size":16,"@id":"SHRegDeleteUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41456,"/size":236,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25536,"/size":140,"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38512,"/size":919,"@id":"ApplyDefaultExts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84768,"/size":16,"@id":"SHRegDeleteUSValueA"}

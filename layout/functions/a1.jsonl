@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9908,"/size":396,"@id":"?_AddUniversalSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAUIXMLDOMSchemaCollection2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53744,"/size":16,"@id":"PathRemoveExtensionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112256,"/size":316,"@id":"_StrOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58960,"/size":32,"@id":"__imp_load_PSStrFormatKBSizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64976,"/size":32,"@id":"__imp_load_SHDeleteEmptyKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66656,"/size":32,"@id":"__imp_load_StrRetToBufW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9892,"/size":396,"@id":"?_AddUniversalSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAUIXMLDOMSchemaCollection2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53792,"/size":16,"@id":"PathRemoveExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112208,"/size":316,"@id":"_StrOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58976,"/size":32,"@id":"__imp_load_PSStrFormatKBSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64992,"/size":32,"@id":"__imp_load_SHDeleteEmptyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66672,"/size":32,"@id":"__imp_load_StrRetToBufW"}
