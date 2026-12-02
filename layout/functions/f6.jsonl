@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":64736,"/size":36,"@id":"#ordinal448"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148048,"/size":128,"@id":"#ordinal518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106256,"/size":184,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148208,"/size":128,"@id":"#ordinal518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106356,"/size":184,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43968,"/size":32,"@id":"PathFindNextComponentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95904,"/size":72,"@id":"PathIsSystemFolderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95952,"/size":72,"@id":"PathIsSystemFolderA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49744,"/size":80,"@id":"_FindPESection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56530,"/size":18,"@id":"__imp_load_SetupDiEnumDeviceInterfaces"}

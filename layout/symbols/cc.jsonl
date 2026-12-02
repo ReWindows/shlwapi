@@ -1,12 +1,12 @@
-{"/rva":158352,"/size":0,"/vaddr":6442609296,"@id":"#ordinal350"}
+{"/rva":158512,"/size":0,"/vaddr":6442609456,"@id":"#ordinal350"}
 {"/rva":284104,"/size":0,"/vaddr":6442735048,"@id":"??_C@_1BM@MFKOLPPG@?$AAV?$AAa?$AAl?$AAu?$AAe?$AAO?$AAv?$AAe?$AAr?$AAr?$AAi?$AAd?$AAe@"}
 {"/rva":285392,"/size":0,"/vaddr":6442736336,"@id":"??_C@_1O@HBKDAIGN@?$AAP?$AAr?$AAo?$AAp?$AAI?$AAD@"}
-{"/rva":80128,"/size":192,"/vaddr":6442531072,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/rva":108744,"/size":360,"/vaddr":6442559688,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/rva":80172,"/size":192,"/vaddr":6442531116,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/rva":108868,"/size":360,"/vaddr":6442559812,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
 {"/rva":73632,"/size":32,"/vaddr":6442524576,"@id":"HashDataStub"}
-{"/rva":95664,"/size":240,"/vaddr":6442546608,"@id":"PathIsDirectoryEmptyA"}
-{"/rva":89040,"/size":0,"/vaddr":6442539984,"@id":"SHDeleteEmptyKeyA"}
-{"/rva":89264,"/size":0,"/vaddr":6442540208,"@id":"SHOpenRegStream2A"}
+{"/rva":95712,"/size":240,"/vaddr":6442546656,"@id":"PathIsDirectoryEmptyA"}
+{"/rva":89088,"/size":0,"/vaddr":6442540032,"@id":"SHDeleteEmptyKeyA"}
+{"/rva":89312,"/size":0,"/vaddr":6442540256,"@id":"SHOpenRegStream2A"}
 {"/rva":36672,"/size":0,"/vaddr":6442487616,"@id":"StrStrIW"}
 {"/rva":373944,"/size":0,"/vaddr":6442824888,"@id":"__imp_GetWindowTextW"}
 {"/rva":374168,"/size":0,"/vaddr":6442825112,"@id":"__imp_IsChild"}
@@ -14,4 +14,4 @@
 {"/rva":52447,"/size":18,"/vaddr":6442503391,"@id":"__imp_load_SHSetValueA"}
 {"/rva":45997,"/size":139,"/vaddr":6442496941,"@id":"__imp_load_WNetGetResourceInformationW"}
 {"/rva":355128,"/size":0,"/vaddr":6442806072,"@id":"__onexitbegin"}
-{"/rva":135312,"/size":80,"/vaddr":6442586256,"@id":"wvnsprintfA"}
+{"/rva":135472,"/size":80,"/vaddr":6442586416,"@id":"wvnsprintfA"}

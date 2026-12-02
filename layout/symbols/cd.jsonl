@@ -1,11 +1,11 @@
-{"/rva":324408,"/size":0,"/vaddr":6442775352,"@id":"#ordinal110"}
+{"/rva":324424,"/size":0,"/vaddr":6442775368,"@id":"#ordinal110"}
 {"/rva":217824,"/size":0,"/vaddr":6442668768,"@id":"??_7?$DefaultModule@$00@Details@WRL@Microsoft@@6B@"}
 {"/rva":244304,"/size":0,"/vaddr":6442695248,"@id":"??_C@_1BA@ELGLFFCC@?$AA?4?$AAp?$AAs?$AA2?$AAx?$AAm?$AAl@"}
-{"/rva":129508,"/size":364,"/vaddr":6442580452,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
+{"/rva":129668,"/size":364,"/vaddr":6442580612,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
 {"/rva":6556,"/size":0,"/vaddr":6442457500,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/rva":12784,"/size":112,"/vaddr":6442463728,"@id":"DoesStringRoundTripW"}
 {"/rva":19360,"/size":64,"/vaddr":6442470304,"@id":"PathIsSystemFolderW"}
-{"/rva":95976,"/size":200,"/vaddr":6442546920,"@id":"PathIsValidCharA"}
+{"/rva":96024,"/size":200,"/vaddr":6442546968,"@id":"PathIsValidCharA"}
 {"/rva":74800,"/size":32,"/vaddr":6442525744,"@id":"PathRemoveExtensionAStub"}
 {"/rva":61888,"/size":0,"/vaddr":6442512832,"@id":"PathStripPathA"}
 {"/rva":61920,"/size":0,"/vaddr":6442512864,"@id":"PathStripPathW"}

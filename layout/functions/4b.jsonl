@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91920,"/size":64,"@id":"#ordinal447"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91968,"/size":64,"@id":"#ordinal447"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78660,"/size":180,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162800,"/size":144,"@id":"??1CIniPropertyBag@@EEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113312,"/size":144,"@id":"DisplayNameOfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162960,"/size":144,"@id":"??1CIniPropertyBag@@EEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113476,"/size":140,"@id":"DisplayNameOfA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61296,"/size":32,"@id":"PathAddBackslashW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74208,"/size":32,"@id":"PathIsFileSpecA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75280,"/size":32,"@id":"SHRegEnumUSKeyW"}

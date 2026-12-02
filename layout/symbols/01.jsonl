@@ -1,9 +1,9 @@
-{"/rva":204768,"/size":0,"/vaddr":6442655712,"@id":"#ordinal235"}
-{"/rva":324879,"/size":0,"/vaddr":6442775823,"@id":"#ordinal79"}
+{"/rva":204928,"/size":0,"/vaddr":6442655872,"@id":"#ordinal235"}
+{"/rva":324895,"/size":0,"/vaddr":6442775839,"@id":"#ordinal79"}
 {"/rva":238504,"/size":0,"/vaddr":6442689448,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm@"}
 {"/rva":244088,"/size":0,"/vaddr":6442695032,"@id":"??_C@_19OAIGMOHD@?$AA?4?$AAm?$AAs?$AAp@"}
 {"/rva":58928,"/size":32,"/vaddr":6442509872,"@id":"?AddRef@CXMLPropStore@@WBI@EAAKXZ"}
-{"/rva":159968,"/size":32,"/vaddr":6442610912,"@id":"RegSetValueExWrapW"}
+{"/rva":160128,"/size":32,"/vaddr":6442611072,"@id":"RegSetValueExWrapW"}
 {"/rva":62048,"/size":32,"/vaddr":6442512992,"@id":"SHRegSetUSValueWStub"}
 {"/rva":35744,"/size":32,"/vaddr":6442486688,"@id":"UrlCombineWStub"}
 {"/rva":374080,"/size":0,"/vaddr":6442825024,"@id":"__imp_DefWindowProcW"}

@@ -1,8 +1,8 @@
-{"/rva":330516,"/size":0,"/vaddr":6442781460,"@id":"#ordinal226"}
-{"/rva":323244,"/size":0,"/vaddr":6442774188,"@id":"#ordinal46"}
-{"/rva":324482,"/size":0,"/vaddr":6442775426,"@id":"#ordinal69"}
-{"/rva":166100,"/size":164,"/vaddr":6442617044,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/rva":168180,"/size":68,"/vaddr":6442619124,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
+{"/rva":330532,"/size":0,"/vaddr":6442781476,"@id":"#ordinal226"}
+{"/rva":323260,"/size":0,"/vaddr":6442774204,"@id":"#ordinal46"}
+{"/rva":324498,"/size":0,"/vaddr":6442775442,"@id":"#ordinal69"}
+{"/rva":166260,"/size":164,"/vaddr":6442617204,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/rva":168340,"/size":68,"/vaddr":6442619284,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
 {"/rva":217920,"/size":0,"/vaddr":6442668864,"@id":"??_7CDesktopUpgradePropertyBag@@6BIPropertyBag@@@"}
 {"/rva":238440,"/size":0,"/vaddr":6442689384,"@id":"??_C@_19FNFMGDFE@?$AA?4?$AAr?$AAe?$AAg@"}
 {"/rva":238488,"/size":0,"/vaddr":6442689432,"@id":"??_C@_19FNMGMAFF@?$AA?4?$AAh?$AAt?$AAa@"}
@@ -10,7 +10,7 @@
 {"/rva":283328,"/size":0,"/vaddr":6442734272,"@id":"??_C@_1BC@PFDDLKEP@?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs@"}
 {"/rva":74048,"/size":0,"/vaddr":6442524992,"@id":"PathCreateFromUrlA"}
 {"/rva":61616,"/size":32,"/vaddr":6442512560,"@id":"PathIsUNCServerShareWStub"}
-{"/rva":96816,"/size":352,"/vaddr":6442547760,"@id":"PathSetDlgItemPathA"}
+{"/rva":96864,"/size":352,"/vaddr":6442547808,"@id":"PathSetDlgItemPathA"}
 {"/rva":75568,"/size":0,"/vaddr":6442526512,"@id":"SHRegQueryUSValueA"}
 {"/rva":62144,"/size":32,"/vaddr":6442513088,"@id":"StrCmpLogicalWStub"}
 {"/rva":281640,"/size":0,"/vaddr":6442732584,"@id":"_GUID_649e2263_dc09_466f_9d66_3eb133ee8f81"}

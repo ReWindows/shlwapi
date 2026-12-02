@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":158672,"/size":48,"@id":"#ordinal285"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165504,"/size":32,"@id":"#ordinal531"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116688,"/size":556,"@id":"?Reg_GetCommand@@YAHPEAUHKEY__@@PEBG1PEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158832,"/size":48,"@id":"#ordinal285"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165664,"/size":32,"@id":"#ordinal531"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116848,"/size":556,"@id":"?Reg_GetCommand@@YAHPEAUHKEY__@@PEBG1PEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59248,"/size":32,"@id":"?Release@CXMLPropStore@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29684,"/size":167,"@id":"?TerminateMap@Details@WRL@Microsoft@@YA_NPEAVModuleBase@123@PEBG_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110848,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110976,"/size":64,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7136,"/size":160,"@id":"PathCompactPathExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74576,"/size":32,"@id":"PathMatchSpecExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36416,"/size":32,"@id":"StrCmpNICW"}

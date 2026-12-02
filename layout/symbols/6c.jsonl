@@ -1,13 +1,13 @@
-{"/rva":326053,"/size":0,"/vaddr":6442776997,"@id":"#ordinal25"}
+{"/rva":326069,"/size":0,"/vaddr":6442777013,"@id":"#ordinal25"}
 {"/rva":242800,"/size":0,"/vaddr":6442693744,"@id":"??_C@_0BB@EALMJGGC@pszDesktopTitleW@"}
 {"/rva":233672,"/size":0,"/vaddr":6442684616,"@id":"??_C@_0O@BKMDNGIM@WilStaging_02@"}
-{"/rva":183116,"/size":392,"/vaddr":6442634060,"@id":"?_CreateRelativeXPath@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGPEAPEAU2@@Z"}
+{"/rva":183276,"/size":392,"/vaddr":6442634220,"@id":"?_CreateRelativeXPath@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGPEAPEAU2@@Z"}
 {"/rva":241559,"/size":0,"/vaddr":6442692503,"@id":"?_tlgEvent@?3??ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
 {"/rva":355416,"/size":0,"/vaddr":6442806360,"@id":"?module_@ModuleBase@Details@WRL@Microsoft@@2PEAV1234@EA"}
 {"/rva":30416,"/size":256,"/vaddr":6442481360,"@id":"AssocQueryKeyW"}
-{"/procedure_size":74,"/rva":125176,"/size":74,"/vaddr":6442576120,"@id":"IsOtherDir#1"}
+{"/procedure_size":74,"/rva":125336,"/size":74,"/vaddr":6442576280,"@id":"IsOtherDir#1"}
 {"/rva":75248,"/size":0,"/vaddr":6442526192,"@id":"SHRegEnumUSKeyA"}
-{"/rva":205520,"/size":64,"/vaddr":6442656464,"@id":"ZoneCheckUrlW"}
+{"/rva":205680,"/size":64,"/vaddr":6442656624,"@id":"ZoneCheckUrlW"}
 {"/rva":49824,"/size":96,"/vaddr":6442500768,"@id":"_IsNonwritableInCurrentImage"}
 {"/rva":52411,"/size":18,"/vaddr":6442503355,"@id":"__imp_load_IStream_Reset"}
 {"/rva":46833,"/size":18,"/vaddr":6442497777,"@id":"__imp_load_PSPropertyBag_ReadDWORD"}

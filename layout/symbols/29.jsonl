@@ -1,10 +1,10 @@
 {"/rva":232712,"/size":0,"/vaddr":6442683656,"@id":"??_C@_1CE@HGFDMDMC@?$AA?$CF?$AAA?$AAL?$AAL?$AAU?$AAS?$AAE?$AAR?$AAS?$AAP?$AAR?$AAO?$AAF?$AAI?$AAL@"}
 {"/rva":239568,"/size":0,"/vaddr":6442690512,"@id":"??_C@_1HI@BLMFIFOK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":201364,"/size":508,"/vaddr":6442652308,"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"}
+{"/rva":201524,"/size":508,"/vaddr":6442652468,"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"}
 {"/rva":37856,"/size":16,"/vaddr":6442488800,"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"}
 {"/rva":235888,"/size":0,"/vaddr":6442686832,"@id":"IID_IPropertyNotifySink"}
-{"/rva":140944,"/size":544,"/vaddr":6442591888,"@id":"IUnknown_EnableModeless"}
-{"/rva":142640,"/size":32,"/vaddr":6442593584,"@id":"MLLoadLibraryW"}
+{"/rva":141104,"/size":544,"/vaddr":6442592048,"@id":"IUnknown_EnableModeless"}
+{"/rva":142800,"/size":32,"/vaddr":6442593744,"@id":"MLLoadLibraryW"}
 {"/rva":74432,"/size":0,"/vaddr":6442525376,"@id":"PathIsUNCServerA"}
 {"/rva":74896,"/size":32,"/vaddr":6442525840,"@id":"PathStripToRootAStub"}
 {"/rva":353456,"/size":0,"/vaddr":6442804400,"@id":"__hmod__PROPSYS_dll"}

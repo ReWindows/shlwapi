@@ -1,12 +1,12 @@
-{"/rva":322977,"/size":0,"/vaddr":6442773921,"@id":"#ordinal39"}
+{"/rva":322993,"/size":0,"/vaddr":6442773937,"@id":"#ordinal39"}
 {"/rva":21308,"/size":60,"/vaddr":6442472252,"@id":"??3@YAXPEAX@Z"}
 {"/rva":235952,"/size":0,"/vaddr":6442686896,"@id":"??_C@_00CNPNBAHC@@"}
 {"/rva":238536,"/size":0,"/vaddr":6442689480,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt@"}
 {"/rva":42288,"/size":0,"/vaddr":6442493232,"@id":"?PropagateCallback@@YAHPEAUHWND__@@_J@Z"}
 {"/rva":13160,"/size":0,"/vaddr":6442464104,"@id":"?_EnsureWriteBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/rva":203736,"/size":696,"/vaddr":6442654680,"@id":"?_ZoneComputePaneStringSize@@YAHPEAUHWND__@@PEAUHFONT__@@@Z"}
+{"/rva":203896,"/size":696,"/vaddr":6442654840,"@id":"?_ZoneComputePaneStringSize@@YAHPEAUHWND__@@PEAUHFONT__@@@Z"}
 {"/rva":29264,"/size":64,"/vaddr":6442480208,"@id":"CalculateAspectRatio"}
-{"/rva":145072,"/size":208,"/vaddr":6442596016,"@id":"SHIsExpandableFolder"}
+{"/rva":145232,"/size":208,"/vaddr":6442596176,"@id":"SHIsExpandableFolder"}
 {"/rva":225360,"/size":0,"/vaddr":6442676304,"@id":"__imp_GetProcAddress"}
 {"/rva":227600,"/size":0,"/vaddr":6442678544,"@id":"__imp_InitOnceBeginInitialize"}
-{"/rva":316264,"/size":0,"/vaddr":6442767208,"@id":"ole32_NULL_THUNK_DATA_DLB"}
+{"/rva":316280,"/size":0,"/vaddr":6442767224,"@id":"ole32_NULL_THUNK_DATA_DLB"}

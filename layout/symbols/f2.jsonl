@@ -1,5 +1,5 @@
 {"/rva":73728,"/size":0,"/vaddr":6442524672,"@id":"#ordinal33"}
-{"/rva":329494,"/size":0,"/vaddr":6442780438,"@id":"#ordinal565"}
+{"/rva":329510,"/size":0,"/vaddr":6442780454,"@id":"#ordinal565"}
 {"/rva":28800,"/size":32,"/vaddr":6442479744,"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?UnsubscribeProcessWideUsageFlush@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/rva":236424,"/size":0,"/vaddr":6442687368,"@id":"??_C@_0BJ@JLKDKHFJ@WilFailureNotifyWatchers@"}
 {"/rva":236232,"/size":0,"/vaddr":6442687176,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
@@ -8,5 +8,5 @@
 {"/rva":355448,"/size":0,"/vaddr":6442806392,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
 {"/rva":74208,"/size":32,"/vaddr":6442525152,"@id":"PathIsFileSpecAStub"}
 {"/rva":54080,"/size":18,"/vaddr":6442505024,"@id":"__imp_load_CoInitializeEx"}
-{"/rva":307248,"/size":0,"/vaddr":6442758192,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
+{"/rva":307264,"/size":0,"/vaddr":6442758208,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
 {"/rva":228496,"/size":0,"/vaddr":6442679440,"@id":"ntdll_NULL_THUNK_DATA"}

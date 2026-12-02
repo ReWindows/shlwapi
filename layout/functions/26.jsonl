@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":65554,"/size":76,"@id":"??0CStrInW@@QEAA@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202516,"/size":268,"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202676,"/size":268,"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62880,"/size":32,"@id":"SHGetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145424,"/size":368,"@id":"SHMessageBoxCheckA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145584,"/size":368,"@id":"SHMessageBoxCheckA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65696,"/size":80,"@id":"Shlwapi_StrCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26624,"/size":32,"@id":"StrToIntW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56216,"/size":18,"@id":"__imp_load_CreateDIBSection"}

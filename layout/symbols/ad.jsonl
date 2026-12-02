@@ -1,9 +1,9 @@
-{"/rva":323034,"/size":0,"/vaddr":6442773978,"@id":"#ordinal41"}
+{"/rva":323050,"/size":0,"/vaddr":6442773994,"@id":"#ordinal41"}
 {"/rva":244952,"/size":0,"/vaddr":6442695896,"@id":"??_C@_17ECHFBE@?$AA?$CK?$AA?4?$AA?$CK@"}
 {"/rva":238264,"/size":0,"/vaddr":6442689208,"@id":"??_C@_19IOLHIMCH@?$AA?4?$AAm?$AAp?$AAa@"}
-{"/rva":157856,"/size":48,"/vaddr":6442608800,"@id":"?UnregisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_RO_REGISTRATION_COOKIE@@@Z"}
+{"/rva":158016,"/size":48,"/vaddr":6442608960,"@id":"?UnregisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_RO_REGISTRATION_COOKIE@@@Z"}
 {"/rva":44576,"/size":160,"/vaddr":6442495520,"@id":"FDSA_Initialize"}
-{"/rva":165344,"/size":32,"/vaddr":6442616288,"@id":"SHPropertyBag_ReadPropertyKey"}
+{"/rva":165504,"/size":32,"/vaddr":6442616448,"@id":"SHPropertyBag_ReadPropertyKey"}
 {"/rva":75696,"/size":32,"/vaddr":6442526640,"@id":"SHRegWriteUSValueWStub"}
 {"/rva":75952,"/size":0,"/vaddr":6442526896,"@id":"StrChrIA"}
 {"/rva":62272,"/size":32,"/vaddr":6442513216,"@id":"StrIsIntlEqualWStub"}

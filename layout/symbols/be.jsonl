@@ -1,12 +1,12 @@
-{"/rva":165184,"/size":0,"/vaddr":6442616128,"@id":"#ordinal505"}
+{"/rva":165344,"/size":0,"/vaddr":6442616288,"@id":"#ordinal505"}
 {"/rva":16240,"/size":0,"/vaddr":6442467184,"@id":"#ordinal635"}
 {"/rva":242144,"/size":0,"/vaddr":6442693088,"@id":"??_C@_0DD@JMLEBMOJ@Software?2Microsoft?2Windows?2Curr@"}
 {"/rva":285224,"/size":0,"/vaddr":6442736168,"@id":"??_C@_19BIEPDBPA@?$AAT?$AAy?$AAp?$AAe@"}
 {"/rva":243912,"/size":0,"/vaddr":6442694856,"@id":"??_C@_19HBDHGLAH@?$AA?4?$AAm?$AAd?$AAt@"}
 {"/rva":37344,"/size":16,"/vaddr":6442488288,"@id":"?GetPropertyInfo@CBasePropertyBag@@UEAAJKKPEAUtagPROPBAG2@@PEAK@Z"}
-{"/rva":138836,"/size":0,"/vaddr":6442589780,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMSchemaCollection2@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":155008,"/size":40,"/vaddr":6442605952,"@id":"?RegisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAPEBGPEAPEAU_RO_REGISTRATION_COOKIE@@I@Z"}
-{"/rva":111900,"/size":52,"/vaddr":6442562844,"@id":"?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
+{"/rva":138996,"/size":0,"/vaddr":6442589940,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMSchemaCollection2@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":155168,"/size":40,"/vaddr":6442606112,"@id":"?RegisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAPEBGPEAPEAU_RO_REGISTRATION_COOKIE@@I@Z"}
+{"/rva":112028,"/size":52,"/vaddr":6442562972,"@id":"?lock_exclusive@srwlock@wil@@QEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ"}
 {"/rva":373344,"/size":0,"/vaddr":6442824288,"@id":"__imp_PSPropertyBag_WriteInt"}
 {"/rva":226584,"/size":0,"/vaddr":6442677528,"@id":"__imp_PathUnquoteSpacesW"}
 {"/rva":226000,"/size":0,"/vaddr":6442676944,"@id":"__imp_SHRegQueryUSValueW"}
