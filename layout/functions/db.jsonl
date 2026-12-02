@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12000,"/size":128,"@id":"#ordinal208"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13248,"/size":96,"@id":"#ordinal509"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6325,"/size":18,"@id":"__imp_load_PathIsDirectoryEmptyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7328,"/size":18,"@id":"__imp_load_SHGetMenuFromID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6631,"/size":18,"@id":"__imp_load_SKAllocValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50448,"/size":160,"@id":"#ordinal208"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47648,"/size":160,"@id":"#ordinal509"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91192,"/size":676,"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87664,"/size":32,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80927,"/size":33,"@id":"__imp_load_IUnknown_AtomicRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83146,"/size":18,"@id":"__imp_load_UnregisterClassW"}

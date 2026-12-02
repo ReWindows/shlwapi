@@ -1,3 +1,16 @@
-{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHGetFileDescriptionWPresent"}
-{"/rva":42642,"/size":0,"/vaddr":6442493586,"@id":"PathCanonicalizeA"}
-{"/rva":51638,"/size":0,"/vaddr":6442502582,"@id":"SHRegEnumUSValueA"}
+{"/rva":364912,"/size":0,"/vaddr":6442815856,"@id":"#ordinal492"}
+{"/rva":198512,"/size":0,"/vaddr":6442649456,"@id":"#ordinal508"}
+{"/rva":364480,"/size":0,"/vaddr":6442815424,"@id":"#ordinal576"}
+{"/rva":272680,"/size":0,"/vaddr":6442723624,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDe@"}
+{"/rva":271624,"/size":0,"/vaddr":6442722568,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
+{"/rva":273664,"/size":0,"/vaddr":6442724608,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp@"}
+{"/rva":135304,"/size":256,"/vaddr":6442586248,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MSRC97090_57295446@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":388568,"/size":0,"/vaddr":6442839512,"@id":"?wil_details_ntdllModuleHandle@?1??wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ@4PEAU2@EA"}
+{"/rva":148584,"/size":120,"/vaddr":6442599528,"@id":"DupAnsiToAnsi"}
+{"/rva":268688,"/size":0,"/vaddr":6442719632,"@id":"POLID_HighRiskFileTypes"}
+{"/rva":86528,"/size":0,"/vaddr":6442537472,"@id":"PathCanonicalizeA"}
+{"/rva":88144,"/size":0,"/vaddr":6442539088,"@id":"SHRegEnumUSValueA"}
+{"/rva":312496,"/size":0,"/vaddr":6442763440,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
+{"/rva":260680,"/size":0,"/vaddr":6442711624,"@id":"__imp_StrChrIA"}
+{"/rva":259344,"/size":0,"/vaddr":6442710288,"@id":"__imp_WritePrivateProfileStringW"}
+{"/procedure_size":27,"/rva":243606,"/size":27,"/vaddr":6442694550,"@id":"`operator new'::`1'::catch$0"}

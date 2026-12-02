@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7832,"/size":18,"@id":"__imp_load_AssocGetPerceivedType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5944,"/size":760,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184208,"/size":160,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableViewStatePidlNormalization_55063784@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87536,"/size":32,"@id":"PathRemoveBlanksA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40656,"/size":32,"@id":"StrCmpICW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150272,"/size":144,"@id":"StrFromTimeIntervalA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89872,"/size":32,"@id":"UrlEscapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81398,"/size":18,"@id":"__imp_load_SHMapHandle"}

@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":182468,"/size":60,"@id":"??1?$shared_data@$0A@$0A@$0A@@details@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53548,"/size":356,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12996,"/size":636,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63488,"/size":80,"@id":"PathIsSystemFolderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120600,"/size":200,"@id":"PathIsValidCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87728,"/size":32,"@id":"PathStripPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44720,"/size":32,"@id":"PathStripPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72998,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadULONGLONG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7472,"/size":16,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

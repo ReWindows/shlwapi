@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20912,"/size":112,"@id":"#ordinal165"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44352,"/size":128,"@id":"#ordinal165"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198736,"/size":32,"@id":"#ordinal524"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202768,"/size":16,"@id":"?AddRef@CXMLPropStore@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203856,"/size":80,"@id":"?GetCount@CXMLPropStore@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114524,"/size":48,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80230,"/size":18,"@id":"__imp_load_SHDeleteEmptyKeyA"}
