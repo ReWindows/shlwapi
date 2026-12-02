@@ -1,8 +1,8 @@
-{"/rva":284130,"/size":0,"/vaddr":6442735074,"@id":"#ordinal243"}
-{"/rva":283304,"/size":0,"/vaddr":6442734248,"@id":"#ordinal275"}
-{"/rva":196448,"/size":0,"/vaddr":6442647392,"@id":"??_C@_19HKLPDE@?$AA?4?$AAb?$AAm?$AAp@"}
-{"/rva":196152,"/size":0,"/vaddr":6442647096,"@id":"??_C@_19MKPFFCJK@?$AA?4?$AAa?$AAv?$AAi@"}
-{"/rva":246056,"/size":0,"/vaddr":6442697000,"@id":"??_C@_1BG@FAKKIFCJ@?$AAA?$AAu?$AAt?$AAo?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh@"}
+{"/rva":284178,"/size":0,"/vaddr":6442735122,"@id":"#ordinal243"}
+{"/rva":283352,"/size":0,"/vaddr":6442734296,"@id":"#ordinal275"}
+{"/rva":196464,"/size":0,"/vaddr":6442647408,"@id":"??_C@_19HKLPDE@?$AA?4?$AAb?$AAm?$AAp@"}
+{"/rva":196168,"/size":0,"/vaddr":6442647112,"@id":"??_C@_19MKPFFCJK@?$AA?4?$AAa?$AAv?$AAi@"}
+{"/rva":246104,"/size":0,"/vaddr":6442697048,"@id":"??_C@_1BG@FAKKIFCJ@?$AAA?$AAu?$AAt?$AAo?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh@"}
 {"/rva":63048,"/size":28,"/vaddr":6442513992,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
 {"/rva":310696,"/size":0,"/vaddr":6442761640,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/rva":66672,"/size":0,"/vaddr":6442517616,"@id":"SHDeleteEmptyKeyW"}
@@ -10,7 +10,7 @@
 {"/rva":66960,"/size":16,"/vaddr":6442517904,"@id":"SHQueryValueExWStub"}
 {"/rva":56496,"/size":0,"/vaddr":6442507440,"@id":"SHRegDeleteEmptyUSKeyA"}
 {"/rva":44768,"/size":133,"/vaddr":6442495712,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
-{"/rva":263496,"/size":0,"/vaddr":6442714440,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/rva":187048,"/size":0,"/vaddr":6442637992,"@id":"__imp_DeleteTimerQueueTimer"}
-{"/rva":184168,"/size":0,"/vaddr":6442635112,"@id":"__imp_DialogBoxParamW"}
+{"/rva":263544,"/size":0,"/vaddr":6442714488,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":187064,"/size":0,"/vaddr":6442638008,"@id":"__imp_DeleteTimerQueueTimer"}
+{"/rva":184184,"/size":0,"/vaddr":6442635128,"@id":"__imp_DialogBoxParamW"}
 {"/rva":47214,"/size":139,"/vaddr":6442498158,"@id":"__imp_load_ApphelpCheckShellObject"}

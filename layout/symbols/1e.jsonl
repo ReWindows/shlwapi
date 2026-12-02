@@ -1,4 +1,4 @@
-{"/rva":287093,"/size":0,"/vaddr":6442738037,"@id":"#ordinal135"}
+{"/rva":287141,"/size":0,"/vaddr":6442738085,"@id":"#ordinal135"}
 {"/rva":107520,"/size":0,"/vaddr":6442558464,"@id":"#ordinal363"}
 {"/rva":127600,"/size":0,"/vaddr":6442578544,"@id":"#ordinal526"}
 {"/rva":131504,"/size":352,"/vaddr":6442582448,"@id":"?Commit@CXMLPropStore@@UEAAJXZ"}
@@ -8,9 +8,9 @@
 {"/procedure_size":251,"/rva":86896,"/size":251,"/vaddr":6442537840,"@id":"IsSystemSpecialCase#1"}
 {"/rva":31296,"/size":16,"/vaddr":6442482240,"@id":"PathGetCharTypeWStub"}
 {"/rva":34928,"/size":16,"/vaddr":6442485872,"@id":"StrRChrWStub"}
-{"/rva":183968,"/size":0,"/vaddr":6442634912,"@id":"__imp_ChrCmpIW"}
-{"/rva":184424,"/size":0,"/vaddr":6442635368,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":183984,"/size":0,"/vaddr":6442634928,"@id":"__imp_ChrCmpIW"}
+{"/rva":184440,"/size":0,"/vaddr":6442635384,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":44290,"/size":18,"/vaddr":6442495234,"@id":"__imp_load_PathBuildRootW"}
 {"/rva":41624,"/size":148,"/vaddr":6442492568,"@id":"_onexit"}
-{"/rva":184696,"/size":0,"/vaddr":6442635640,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}
-{"/rva":265272,"/size":0,"/vaddr":6442716216,"@id":"api-ms-win-shcore-sysinfo-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":184712,"/size":0,"/vaddr":6442635656,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":265320,"/size":0,"/vaddr":6442716264,"@id":"api-ms-win-shcore-sysinfo-l1-1-0_NULL_THUNK_DATA_DLN"}

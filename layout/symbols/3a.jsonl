@@ -1,6 +1,6 @@
-{"/rva":198432,"/size":0,"/vaddr":6442649376,"@id":"??_C@_0M@NNNKMEPA@desktop?4ini@"}
-{"/rva":242328,"/size":0,"/vaddr":6442693272,"@id":"??_C@_15FADDAFEC@?$AA?4?$AAA@"}
-{"/rva":196288,"/size":0,"/vaddr":6442647232,"@id":"??_C@_19NAFKPKBH@?$AA?4?$AAr?$AAl?$AAe@"}
+{"/rva":198448,"/size":0,"/vaddr":6442649392,"@id":"??_C@_0M@NNNKMEPA@desktop?4ini@"}
+{"/rva":242376,"/size":0,"/vaddr":6442693320,"@id":"??_C@_15FADDAFEC@?$AA?4?$AAA@"}
+{"/rva":196304,"/size":0,"/vaddr":6442647248,"@id":"??_C@_19NAFKPKBH@?$AA?4?$AAr?$AAl?$AAe@"}
 {"/rva":133952,"/size":300,"/vaddr":6442584896,"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"}
 {"/rva":149628,"/size":172,"/vaddr":6442600572,"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
 {"/procedure_size":163,"/rva":86724,"/size":163,"/vaddr":6442537668,"@id":"CaseConvertPathExceptDBCS"}
@@ -10,10 +10,10 @@
 {"/rva":30352,"/size":0,"/vaddr":6442481296,"@id":"SHCreateMemStream"}
 {"/rva":56800,"/size":16,"/vaddr":6442507744,"@id":"SHRegWriteUSValueAStub"}
 {"/rva":29808,"/size":0,"/vaddr":6442480752,"@id":"StrCmpCW"}
-{"/rva":192224,"/size":0,"/vaddr":6442643168,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
+{"/rva":192240,"/size":0,"/vaddr":6442643184,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
 {"/rva":323816,"/size":0,"/vaddr":6442774760,"@id":"__imp_PSPropertyBag_ReadStrAlloc"}
-{"/rva":187144,"/size":0,"/vaddr":6442638088,"@id":"__imp_PathCreateFromUrlAlloc"}
-{"/rva":186200,"/size":0,"/vaddr":6442637144,"@id":"__imp_StrStrW"}
-{"/rva":183800,"/size":0,"/vaddr":6442634744,"@id":"__imp_StretchDIBits"}
+{"/rva":187160,"/size":0,"/vaddr":6442638104,"@id":"__imp_PathCreateFromUrlAlloc"}
+{"/rva":186216,"/size":0,"/vaddr":6442637160,"@id":"__imp_StrStrW"}
+{"/rva":183816,"/size":0,"/vaddr":6442634760,"@id":"__imp_StretchDIBits"}
 {"/rva":45332,"/size":139,"/vaddr":6442496276,"@id":"__imp_load_ExpandEnvironmentStringsForUserA"}
 {"/rva":43183,"/size":0,"/vaddr":6442494127,"@id":"__tailMerge_api_ms_win_shcore_unicodeansi_l1_1_0_dll"}

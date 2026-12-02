@@ -1,6 +1,6 @@
-{"/rva":280286,"/size":0,"/vaddr":6442731230,"@id":"#ordinal107"}
-{"/rva":277993,"/size":0,"/vaddr":6442728937,"@id":"#ordinal62"}
-{"/rva":201032,"/size":0,"/vaddr":6442651976,"@id":"??_C@_19FMFEEEON@?$AAO?$AAp?$AAe?$AAn@"}
+{"/rva":280334,"/size":0,"/vaddr":6442731278,"@id":"#ordinal107"}
+{"/rva":278041,"/size":0,"/vaddr":6442728985,"@id":"#ordinal62"}
+{"/rva":201080,"/size":0,"/vaddr":6442652024,"@id":"??_C@_19FMFEEEON@?$AAO?$AAp?$AAe?$AAn@"}
 {"/rva":117064,"/size":408,"/vaddr":6442568008,"@id":"?GetCacheEntry@Details@WRL@Microsoft@@YAJPEAVModuleBase@123@PEAIAEBU_GUID@@PEBUCreatorMap@123@PEAPEAUIUnknown@@@Z"}
 {"/rva":63920,"/size":80,"/vaddr":6442514864,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
 {"/rva":56016,"/size":0,"/vaddr":6442506960,"@id":"PathIsURLA"}
@@ -10,7 +10,7 @@
 {"/rva":37552,"/size":0,"/vaddr":6442488496,"@id":"SHSetValueW"}
 {"/rva":35968,"/size":0,"/vaddr":6442486912,"@id":"StrToIntExW"}
 {"/procedure_size":116,"/rva":98736,"/size":116,"/vaddr":6442549680,"@id":"StringVPrintfWorkerA"}
-{"/rva":183760,"/size":0,"/vaddr":6442634704,"@id":"__imp_GetTextExtentPointA"}
+{"/rva":183776,"/size":0,"/vaddr":6442634720,"@id":"__imp_GetTextExtentPointA"}
 {"/rva":323736,"/size":0,"/vaddr":6442774680,"@id":"__imp_PSGetPropertyDescription"}
-{"/rva":187560,"/size":0,"/vaddr":6442638504,"@id":"__imp___C_specific_handler"}
-{"/rva":187040,"/size":0,"/vaddr":6442637984,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":187576,"/size":0,"/vaddr":6442638520,"@id":"__imp___C_specific_handler"}
+{"/rva":187056,"/size":0,"/vaddr":6442638000,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

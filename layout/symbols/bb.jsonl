@@ -5,5 +5,5 @@
 {"/rva":15328,"/size":356,"/vaddr":6442466272,"@id":"SHCreatePropertyBagOnRegKey"}
 {"/rva":37232,"/size":0,"/vaddr":6442488176,"@id":"SHCreateWorkerWindowW"}
 {"/rva":324512,"/size":0,"/vaddr":6442775456,"@id":"__imp_CLSIDFromString"}
-{"/rva":187632,"/size":0,"/vaddr":6442638576,"@id":"__imp_RtlSleepConditionVariableSRW"}
+{"/rva":187648,"/size":0,"/vaddr":6442638592,"@id":"__imp_RtlSleepConditionVariableSRW"}
 {"/rva":44200,"/size":18,"/vaddr":6442495144,"@id":"__imp_load_SHQueryInfoKeyW"}

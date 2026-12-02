@@ -1,8 +1,8 @@
-{"/rva":282663,"/size":0,"/vaddr":6442733607,"@id":"#ordinal116"}
-{"/rva":200784,"/size":0,"/vaddr":6442651728,"@id":"??_C@_19JIFAJMOA@?$AA?4?$AAw?$AAs?$AAh@"}
-{"/rva":240352,"/size":0,"/vaddr":6442691296,"@id":"??_C@_1CE@KOPJDDCE@?$AAA?$AAd?$AAd?$AAi?$AAt?$AAi?$AAo?$AAn?$AAa?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe@"}
-{"/rva":249344,"/size":0,"/vaddr":6442700288,"@id":"??_C@_1EC@DNAALBNE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAm?$AAm?$AAe?$AAr@"}
-{"/rva":237712,"/size":0,"/vaddr":6442688656,"@id":"??_C@_1M@OCJIBIJ@?$AAi?$AAn?$AAt?$AA3?$AA2@"}
+{"/rva":282711,"/size":0,"/vaddr":6442733655,"@id":"#ordinal116"}
+{"/rva":200832,"/size":0,"/vaddr":6442651776,"@id":"??_C@_19JIFAJMOA@?$AA?4?$AAw?$AAs?$AAh@"}
+{"/rva":240400,"/size":0,"/vaddr":6442691344,"@id":"??_C@_1CE@KOPJDDCE@?$AAA?$AAd?$AAd?$AAi?$AAt?$AAi?$AAo?$AAn?$AAa?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe@"}
+{"/rva":249392,"/size":0,"/vaddr":6442700336,"@id":"??_C@_1EC@DNAALBNE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAm?$AAm?$AAe?$AAr@"}
+{"/rva":237760,"/size":0,"/vaddr":6442688704,"@id":"??_C@_1M@OCJIBIJ@?$AAi?$AAn?$AAt?$AA3?$AA2@"}
 {"/rva":31232,"/size":0,"/vaddr":6442482176,"@id":"?InitNew@CXMLPropStore@@UEAAJXZ"}
 {"/rva":138768,"/size":204,"/vaddr":6442589712,"@id":"?SetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
 {"/rva":152296,"/size":588,"/vaddr":6442603240,"@id":"?_ReadProp@CXMLPropStore@@IEAAJPEBGGAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"}
@@ -11,8 +11,8 @@
 {"/rva":127264,"/size":16,"/vaddr":6442578208,"@id":"SHPropertyBag_ReadGUID"}
 {"/rva":48128,"/size":36,"/vaddr":6442499072,"@id":"__GSHandlerCheck"}
 {"/rva":309856,"/size":0,"/vaddr":6442760800,"@id":"__hmod__ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/rva":186760,"/size":0,"/vaddr":6442637704,"@id":"__imp_CharNextW"}
-{"/rva":183824,"/size":0,"/vaddr":6442634768,"@id":"__imp_GetTextExtentPointW"}
-{"/rva":185888,"/size":0,"/vaddr":6442636832,"@id":"__imp_PathIsUNCA"}
+{"/rva":186776,"/size":0,"/vaddr":6442637720,"@id":"__imp_CharNextW"}
+{"/rva":183840,"/size":0,"/vaddr":6442634784,"@id":"__imp_GetTextExtentPointW"}
+{"/rva":185904,"/size":0,"/vaddr":6442636848,"@id":"__imp_PathIsUNCA"}
 {"/rva":38443,"/size":18,"/vaddr":6442489387,"@id":"__imp_load_PSStrFormatByteSizeW"}
-{"/rva":186800,"/size":0,"/vaddr":6442637744,"@id":"__imp_lstrlenW"}
+{"/rva":186816,"/size":0,"/vaddr":6442637760,"@id":"__imp_lstrlenW"}
