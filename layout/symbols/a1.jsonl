@@ -1,5 +1,5 @@
 {"/rva":28848,"/size":256,"/vaddr":6442479792,"@id":"DupWideToAnsi_Forwarder"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsIUnknown_QueryServicePropertyBagPresent"}
-{"/rva":73667,"/size":0,"/vaddr":6442524611,"@id":"PathRemoveExtensionW"}
+{"/rva":73747,"/size":0,"/vaddr":6442524691,"@id":"PathRemoveExtensionW"}
 {"/rva":99200,"/size":0,"/vaddr":6442550144,"@id":"__imp_SHFormatDateTimeW"}
 {"/rva":40652,"/size":18,"/vaddr":6442491596,"@id":"__imp_load_StrRetToBufW"}

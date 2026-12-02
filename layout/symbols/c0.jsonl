@@ -1,8 +1,8 @@
 {"/rva":26816,"/size":0,"/vaddr":6442477760,"@id":"#ordinal267"}
-{"/rva":48112,"/size":0,"/vaddr":6442499056,"@id":"??_C@_1CA@KBKMGHMF@?$AAS?$AAH?$AAG?$AAe?$AAt?$AAS?$AAh?$AAe?$AAl?$AAl?$AAK?$AAe?$AAy?$AAE?$AAx@"}
+{"/rva":48144,"/size":0,"/vaddr":6442499088,"@id":"??_C@_1CA@KBKMGHMF@?$AAS?$AAH?$AAG?$AAe?$AAt?$AAS?$AAh?$AAe?$AAl?$AAl?$AAK?$AAe?$AAy?$AAE?$AAx@"}
 {"/rva":7088,"/size":256,"/vaddr":6442458032,"@id":"AssocGetPerceivedType_Forwarder"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHFindDataBlockPresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsStrFormatByteSizeExPresent"}
-{"/rva":71359,"/size":0,"/vaddr":6442522303,"@id":"PathIsNetworkPathW"}
-{"/rva":84126,"/size":0,"/vaddr":6442535070,"@id":"StrTrimW"}
+{"/rva":71439,"/size":0,"/vaddr":6442522383,"@id":"PathIsNetworkPathW"}
+{"/rva":84206,"/size":0,"/vaddr":6442535150,"@id":"StrTrimW"}
 {"/rva":39793,"/size":18,"/vaddr":6442490737,"@id":"__imp_load_SHRegisterClassW"}

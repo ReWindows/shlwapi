@@ -2,7 +2,7 @@
 {"/rva":92256,"/size":0,"/vaddr":6442543200,"@id":"HotPatchSpareGlobal1"}
 {"/rva":7584,"/size":0,"/vaddr":6442458528,"@id":"PathIsDirectoryA"}
 {"/rva":7584,"/size":240,"/vaddr":6442458528,"@id":"PathIsDirectoryA_Forwarder"}
-{"/rva":74240,"/size":0,"/vaddr":6442525184,"@id":"PathSkipRootA"}
+{"/rva":74320,"/size":0,"/vaddr":6442525264,"@id":"PathSkipRootA"}
 {"/rva":8560,"/size":0,"/vaddr":6442459504,"@id":"StrRetToBufW"}
 {"/rva":99312,"/size":0,"/vaddr":6442550256,"@id":"__imp_AssocQueryKeyW"}
 {"/rva":39474,"/size":18,"/vaddr":6442490418,"@id":"__imp_load_SHWeakQueryInterface"}

@@ -1,5 +1,5 @@
-{"/rva":50648,"/size":0,"/vaddr":6442501592,"@id":"??_C@_1CE@KKPAMPFP@?$AAS?$AAH?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAr?$AAo?$AAm?$AAG?$AAU?$AAI@"}
+{"/rva":50680,"/size":0,"/vaddr":6442501624,"@id":"??_C@_1CE@KKPAMPFP@?$AAS?$AAH?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAr?$AAo?$AAm?$AAG?$AAU?$AAI@"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHGetFileDescriptionWPresent"}
-{"/rva":69198,"/size":0,"/vaddr":6442520142,"@id":"PathCanonicalizeA"}
-{"/rva":78162,"/size":0,"/vaddr":6442529106,"@id":"SHRegEnumUSValueA"}
+{"/rva":69278,"/size":0,"/vaddr":6442520222,"@id":"PathCanonicalizeA"}
+{"/rva":78242,"/size":0,"/vaddr":6442529186,"@id":"SHRegEnumUSValueA"}
 {"/rva":45776,"/size":0,"/vaddr":6442496720,"@id":"__imp_EventSetInformation"}

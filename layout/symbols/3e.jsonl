@@ -1,6 +1,6 @@
 {"/rva":11200,"/size":0,"/vaddr":6442462144,"@id":"#ordinal177"}
 {"/rva":24448,"/size":0,"/vaddr":6442475392,"@id":"#ordinal24"}
-{"/rva":67466,"/size":0,"/vaddr":6442518410,"@id":"IStream_Copy"}
-{"/rva":69405,"/size":0,"/vaddr":6442520349,"@id":"PathCombineW"}
+{"/rva":67546,"/size":0,"/vaddr":6442518490,"@id":"IStream_Copy"}
+{"/rva":69485,"/size":0,"/vaddr":6442520429,"@id":"PathCombineW"}
 {"/rva":39420,"/size":18,"/vaddr":6442490364,"@id":"__imp_load_AssocQueryStringA"}
 {"/rva":41763,"/size":18,"/vaddr":6442492707,"@id":"__imp_load_IStream_ReadPidl"}

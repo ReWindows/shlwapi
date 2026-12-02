@@ -2,7 +2,7 @@
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsPathCompactPathWPresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHGetPerScreenResNamePresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHSkipJunctionPresent"}
-{"/rva":71229,"/size":0,"/vaddr":6442522173,"@id":"PathIsLFNFileSpecW"}
-{"/rva":85656,"/size":0,"/vaddr":6442536600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":71309,"/size":0,"/vaddr":6442522253,"@id":"PathIsLFNFileSpecW"}
+{"/rva":85736,"/size":0,"/vaddr":6442536680,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":98704,"/size":0,"/vaddr":6442549648,"@id":"__imp_PathCompactPathW"}
 {"/rva":98768,"/size":0,"/vaddr":6442549712,"@id":"__imp_StrFormatByteSizeW"}

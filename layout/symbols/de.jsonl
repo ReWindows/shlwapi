@@ -1,8 +1,8 @@
-{"/rva":49544,"/size":0,"/vaddr":6442500488,"@id":"??_C@_1CI@FGKPHCHE@?$AAF?$AAi?$AAx?$AAS?$AAl?$AAa?$AAs?$AAh?$AAe?$AAs?$AAA?$AAn?$AAd?$AAC?$AAo@"}
+{"/rva":49576,"/size":0,"/vaddr":6442500520,"@id":"??_C@_1CI@FGKPHCHE@?$AAF?$AAi?$AAx?$AAS?$AAl?$AAa?$AAs?$AAh?$AAe?$AAs?$AAA?$AAn?$AAd?$AAC?$AAo@"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsIUnknown_TranslateAcceleratorIOPresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHCreatePropertyBagOnProfileSectionPresent"}
-{"/rva":80620,"/size":0,"/vaddr":6442531564,"@id":"ShellMessageBoxW"}
-{"/rva":84427,"/size":0,"/vaddr":6442535371,"@id":"UrlCombineA"}
+{"/rva":80700,"/size":0,"/vaddr":6442531644,"@id":"ShellMessageBoxW"}
+{"/rva":84507,"/size":0,"/vaddr":6442535451,"@id":"UrlCombineA"}
 {"/rva":99216,"/size":0,"/vaddr":6442550160,"@id":"__imp_AssocMakeApplicationByKeyW"}
 {"/rva":40346,"/size":18,"/vaddr":6442491290,"@id":"__imp_load_AssocIsDangerous"}
 {"/rva":41048,"/size":18,"/vaddr":6442491992,"@id":"__imp_load_MayExecForward"}

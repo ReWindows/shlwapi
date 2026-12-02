@@ -1,8 +1,8 @@
-{"/rva":47256,"/size":0,"/vaddr":6442498200,"@id":"??_C@_1CE@JKOLEOBH@?$AAA?$AAs?$AAs?$AAo?$AAc?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAS?$AAt?$AAr?$AAi?$AAn@"}
+{"/rva":47288,"/size":0,"/vaddr":6442498232,"@id":"??_C@_1CE@JKOLEOBH@?$AAA?$AAs?$AAs?$AAo?$AAc?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAS?$AAt?$AAr?$AAi?$AAn@"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHRegisterClassWPresent"}
-{"/rva":73903,"/size":0,"/vaddr":6442524847,"@id":"PathRenameExtensionA"}
+{"/rva":73983,"/size":0,"/vaddr":6442524927,"@id":"PathRenameExtensionA"}
 {"/rva":15408,"/size":272,"/vaddr":6442466352,"@id":"SHSetIniStringW_Forwarder"}
 {"/rva":36996,"/size":236,"/vaddr":6442487940,"@id":"_CRT_INIT"}
 {"/procedure_size":16,"/rva":42197,"/size":16,"/vaddr":6442493141,"@id":"__DllMainCRTStartup$fin$5"}
-{"/rva":52760,"/size":0,"/vaddr":6442503704,"@id":"__pfnDliFailureHook2"}
-{"/rva":61744,"/size":0,"/vaddr":6442512688,"@id":"ext-ms-win-shell-shlwapi-l1-1-2_NULL_THUNK_DATA_DLB"}
+{"/rva":52792,"/size":0,"/vaddr":6442503736,"@id":"__pfnDliFailureHook2"}
+{"/rva":61824,"/size":0,"/vaddr":6442512768,"@id":"ext-ms-win-shell-shlwapi-l1-1-2_NULL_THUNK_DATA_DLB"}

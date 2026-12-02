@@ -1,5 +1,5 @@
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsMayExecForwardPresent"}
-{"/rva":68900,"/size":0,"/vaddr":6442519844,"@id":"PathAddExtensionW"}
+{"/rva":68980,"/size":0,"/vaddr":6442519924,"@id":"PathAddExtensionW"}
 {"/rva":5728,"/size":256,"/vaddr":6442456672,"@id":"SHIsChildOrSelf_Forwarder"}
-{"/rva":80259,"/size":0,"/vaddr":6442531203,"@id":"SHStrDupA"}
-{"/rva":81454,"/size":0,"/vaddr":6442532398,"@id":"StrCmpCA"}
+{"/rva":80339,"/size":0,"/vaddr":6442531283,"@id":"SHStrDupA"}
+{"/rva":81534,"/size":0,"/vaddr":6442532478,"@id":"StrCmpCA"}

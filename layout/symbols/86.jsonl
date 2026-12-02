@@ -1,8 +1,8 @@
-{"/rva":49264,"/size":0,"/vaddr":6442500208,"@id":"??_C@_1CO@JJHEICLP@?$AAA?$AAs?$AAs?$AAo?$AAc?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAS?$AAt?$AAr?$AAi?$AAn@"}
+{"/rva":49296,"/size":0,"/vaddr":6442500240,"@id":"??_C@_1CO@JJHEICLP@?$AAA?$AAs?$AAs?$AAo?$AAc?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAS?$AAt?$AAr?$AAi?$AAn@"}
 {"/rva":92344,"/size":0,"/vaddr":6442543288,"@id":"HotPatchSpareGlobal7"}
 {"/rva":38716,"/size":0,"/vaddr":6442489660,"@id":"IsSHLoadFromPropertyBagPresent"}
-{"/rva":69659,"/size":0,"/vaddr":6442520603,"@id":"PathCreateFromUrlA"}
-{"/rva":79373,"/size":0,"/vaddr":6442530317,"@id":"SHRegQueryUSValueA"}
+{"/rva":69739,"/size":0,"/vaddr":6442520683,"@id":"PathCreateFromUrlA"}
+{"/rva":79453,"/size":0,"/vaddr":6442530397,"@id":"SHRegQueryUSValueA"}
 {"/rva":45568,"/size":0,"/vaddr":6442496512,"@id":"__imp_HeapFree"}
 {"/rva":98872,"/size":0,"/vaddr":6442549816,"@id":"__imp_IUnknown_CPContainerInvokeIndirect"}
 {"/rva":39829,"/size":18,"/vaddr":6442490773,"@id":"__imp_load_SHGetPerScreenResName"}

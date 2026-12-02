@@ -1,6 +1,6 @@
-{"/rva":50464,"/size":0,"/vaddr":6442501408,"@id":"??_C@_1DC@NGKHGEKJ@?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAS?$AAo?$AAu?$AAr?$AAc?$AAe?$AAC?$AAr?$AAe?$AAa@"}
-{"/rva":72084,"/size":0,"/vaddr":6442523028,"@id":"PathIsUNCServerShareA"}
-{"/rva":75614,"/size":0,"/vaddr":6442526558,"@id":"SHCreateThread"}
+{"/rva":50496,"/size":0,"/vaddr":6442501440,"@id":"??_C@_1DC@NGKHGEKJ@?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAS?$AAo?$AAu?$AAr?$AAc?$AAe?$AAC?$AAr?$AAe?$AAa@"}
+{"/rva":72164,"/size":0,"/vaddr":6442523108,"@id":"PathIsUNCServerShareA"}
+{"/rva":75694,"/size":0,"/vaddr":6442526638,"@id":"SHCreateThread"}
 {"/rva":39757,"/size":18,"/vaddr":6442490701,"@id":"__imp_load_PathUndecorateW"}
 {"/rva":40688,"/size":18,"/vaddr":6442491632,"@id":"__imp_load_SHGetFileDescriptionW"}
 {"/rva":39937,"/size":18,"/vaddr":6442490881,"@id":"__imp_load_SHQueueUserWorkItem"}

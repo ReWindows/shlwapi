@@ -1,5 +1,5 @@
 {"/rva":36352,"/size":0,"/vaddr":6442487296,"@id":"AssocQueryKeyW"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsCalculateAspectRatioPresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHSetDefaultDialogFontPresent"}
-{"/rva":78008,"/size":0,"/vaddr":6442528952,"@id":"SHRegEnumUSKeyA"}
+{"/rva":78088,"/size":0,"/vaddr":6442529032,"@id":"SHRegEnumUSKeyA"}
 {"/rva":98952,"/size":0,"/vaddr":6442549896,"@id":"__imp_SHClearViewStatePropertyBag"}

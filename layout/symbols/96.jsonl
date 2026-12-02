@@ -1,4 +1,4 @@
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHRemoveDataBlockPresent"}
-{"/rva":75921,"/size":0,"/vaddr":6442526865,"@id":"SHDeleteEmptyKeyW"}
-{"/rva":77595,"/size":0,"/vaddr":6442528539,"@id":"SHRegDeleteEmptyUSKeyA"}
+{"/rva":76001,"/size":0,"/vaddr":6442526945,"@id":"SHDeleteEmptyKeyW"}
+{"/rva":77675,"/size":0,"/vaddr":6442528619,"@id":"SHRegDeleteEmptyUSKeyA"}
 {"/rva":98520,"/size":0,"/vaddr":6442549464,"@id":"__imp_SKGetValueW"}

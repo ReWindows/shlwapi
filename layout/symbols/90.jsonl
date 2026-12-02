@@ -1,5 +1,5 @@
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsMIME_GetExtensionWPresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHWeakQueryInterfacePresent"}
-{"/rva":75679,"/size":0,"/vaddr":6442526623,"@id":"SHCreateThreadRef"}
+{"/rva":75759,"/size":0,"/vaddr":6442526703,"@id":"SHCreateThreadRef"}
 {"/rva":45768,"/size":0,"/vaddr":6442496712,"@id":"__imp_EventWriteTransfer"}
 {"/rva":99224,"/size":0,"/vaddr":6442550168,"@id":"__imp_IUnknown_QueryServiceForWebBrowserApp"}

@@ -1,6 +1,6 @@
-{"/rva":48368,"/size":0,"/vaddr":6442499312,"@id":"??_C@_1DA@EGDKGFKM@?$AAS?$AAH?$AAS?$AAe?$AAn?$AAd?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAB?$AAr@"}
+{"/rva":48400,"/size":0,"/vaddr":6442499344,"@id":"??_C@_1DA@EGDKGFKM@?$AAS?$AAH?$AAS?$AAe?$AAn?$AAd?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAB?$AAr@"}
 {"/rva":5984,"/size":288,"/vaddr":6442456928,"@id":"AssocQueryStringA_Forwarder"}
 {"/rva":92320,"/size":0,"/vaddr":6442543264,"@id":"HotPatchSpareGlobal5"}
 {"/rva":31760,"/size":256,"/vaddr":6442482704,"@id":"SHGetRestriction_Forwarder"}
-{"/rva":80917,"/size":0,"/vaddr":6442531861,"@id":"StrCatBuffA"}
+{"/rva":80997,"/size":0,"/vaddr":6442531941,"@id":"StrCatBuffA"}
 {"/rva":40508,"/size":18,"/vaddr":6442491452,"@id":"__imp_load_SHIsChildOrSelf"}

@@ -1,5 +1,5 @@
 {"/rva":23648,"/size":288,"/vaddr":6442474592,"@id":"SKGetValueW_Forwarder"}
-{"/rva":82903,"/size":0,"/vaddr":6442533847,"@id":"StrRChrIA"}
-{"/rva":83225,"/size":0,"/vaddr":6442534169,"@id":"StrSpnA"}
+{"/rva":82983,"/size":0,"/vaddr":6442533927,"@id":"StrRChrIA"}
+{"/rva":83305,"/size":0,"/vaddr":6442534249,"@id":"StrSpnA"}
 {"/rva":98984,"/size":0,"/vaddr":6442549928,"@id":"__imp_CalculateAspectRatio"}
 {"/rva":98616,"/size":0,"/vaddr":6442549560,"@id":"__imp_IntlStrEqWorkerW"}

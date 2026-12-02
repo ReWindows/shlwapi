@@ -1,7 +1,7 @@
 {"/rva":19968,"/size":0,"/vaddr":6442470912,"@id":"#ordinal192"}
-{"/rva":50424,"/size":0,"/vaddr":6442501368,"@id":"??_C@_1CE@DCKAFHPH@?$AAP?$AAa?$AAt?$AAh?$AAF?$AAi?$AAn?$AAd?$AAO?$AAn?$AAP?$AAa?$AAt?$AAh?$AAE@"}
+{"/rva":50456,"/size":0,"/vaddr":6442501400,"@id":"??_C@_1CE@DCKAFHPH@?$AAP?$AAa?$AAt?$AAh?$AAF?$AAi?$AAn?$AAd?$AAO?$AAn?$AAP?$AAa?$AAt?$AAh?$AAE@"}
 {"/rva":38968,"/size":0,"/vaddr":6442489912,"@id":"IsSHCreateWorkerWindowWPresent"}
-{"/rva":73746,"/size":0,"/vaddr":6442524690,"@id":"PathRemoveFileSpecA"}
-{"/rva":84969,"/size":0,"/vaddr":6442535913,"@id":"UrlGetLocationW"}
+{"/rva":73826,"/size":0,"/vaddr":6442524770,"@id":"PathRemoveFileSpecA"}
+{"/rva":85049,"/size":0,"/vaddr":6442535993,"@id":"UrlGetLocationW"}
 {"/rva":98936,"/size":0,"/vaddr":6442549880,"@id":"__imp_SHInvokeDefaultCommand"}
 {"/rva":41817,"/size":18,"/vaddr":6442492761,"@id":"__imp_load_SHGetViewStatePropertyBag"}

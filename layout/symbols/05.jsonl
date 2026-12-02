@@ -1,6 +1,6 @@
-{"/rva":47928,"/size":0,"/vaddr":6442498872,"@id":"??_C@_1BK@ECKCEIFK@?$AAS?$AAt?$AAr?$AAR?$AAe?$AAt?$AAT?$AAo?$AAB?$AAu?$AAf?$AAW@"}
+{"/rva":47960,"/size":0,"/vaddr":6442498904,"@id":"??_C@_1BK@ECKCEIFK@?$AAS?$AAt?$AAr?$AAR?$AAe?$AAt?$AAT?$AAo?$AAB?$AAu?$AAf?$AAW@"}
 {"/rva":36628,"/size":300,"/vaddr":6442487572,"@id":"DllMain"}
-{"/rva":79455,"/size":0,"/vaddr":6442530399,"@id":"SHRegQueryUSValueW"}
-{"/rva":80554,"/size":0,"/vaddr":6442531498,"@id":"ShellMessageBoxA"}
+{"/rva":79535,"/size":0,"/vaddr":6442530479,"@id":"SHRegQueryUSValueW"}
+{"/rva":80634,"/size":0,"/vaddr":6442531578,"@id":"ShellMessageBoxA"}
 {"/rva":40580,"/size":18,"/vaddr":6442491524,"@id":"__imp_load_SHGetIniStringW"}
 {"/rva":41457,"/size":18,"/vaddr":6442492401,"@id":"__imp_load_SKSetValueW"}

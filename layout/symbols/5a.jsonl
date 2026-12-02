@@ -1,4 +1,4 @@
-{"/rva":71678,"/size":0,"/vaddr":6442522622,"@id":"PathIsRootA"}
+{"/rva":71758,"/size":0,"/vaddr":6442522702,"@id":"PathIsRootA"}
 {"/rva":5728,"/size":0,"/vaddr":6442456672,"@id":"SHIsChildOrSelf"}
-{"/rva":85816,"/size":0,"/vaddr":6442536760,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
+{"/rva":85896,"/size":0,"/vaddr":6442536840,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-1-0"}
 {"/rva":41781,"/size":18,"/vaddr":6442492725,"@id":"__imp_load_PathMakeSystemFolderW"}

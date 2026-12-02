@@ -1,6 +1,6 @@
 {"/rva":18624,"/size":0,"/vaddr":6442469568,"@id":"#ordinal572"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsDoesStringRoundTripWPresent"}
-{"/rva":72579,"/size":0,"/vaddr":6442523523,"@id":"PathMatchSpecExA"}
-{"/rva":75468,"/size":0,"/vaddr":6442526412,"@id":"SHCreateStreamOnFileEx"}
+{"/rva":72659,"/size":0,"/vaddr":6442523603,"@id":"PathMatchSpecExA"}
+{"/rva":75548,"/size":0,"/vaddr":6442526492,"@id":"SHCreateStreamOnFileEx"}
 {"/rva":14592,"/size":272,"/vaddr":6442465536,"@id":"SHSetWindowBits_Forwarder"}
-{"/rva":46976,"/size":0,"/vaddr":6442497920,"@id":"__sz_ext_ms_win_shell_shlwapi_l1_1_1_dll"}
+{"/rva":47008,"/size":0,"/vaddr":6442497952,"@id":"__sz_ext_ms_win_shell_shlwapi_l1_1_1_dll"}

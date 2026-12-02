@@ -1,4 +1,4 @@
 {"/rva":25200,"/size":256,"/vaddr":6442476144,"@id":"IUnknown_SetOwner_Forwarder"}
-{"/rva":69095,"/size":0,"/vaddr":6442520039,"@id":"PathBuildRootA"}
-{"/rva":85024,"/size":0,"/vaddr":6442535968,"@id":"UrlGetPartA"}
+{"/rva":69175,"/size":0,"/vaddr":6442520119,"@id":"PathBuildRootA"}
+{"/rva":85104,"/size":0,"/vaddr":6442536048,"@id":"UrlGetPartA"}
 {"/rva":98400,"/size":0,"/vaddr":6442549344,"@id":"__imp_AssocGetPerceivedType"}

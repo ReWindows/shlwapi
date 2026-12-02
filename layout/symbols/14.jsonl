@@ -1,7 +1,7 @@
 {"/rva":26272,"/size":0,"/vaddr":6442477216,"@id":"#ordinal186"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsIUnknown_QueryServiceForWebBrowserAppPresent"}
-{"/rva":75179,"/size":0,"/vaddr":6442526123,"@id":"SHCopyKeyA"}
-{"/rva":77286,"/size":0,"/vaddr":6442528230,"@id":"SHQueryValueExW"}
-{"/rva":77430,"/size":0,"/vaddr":6442528374,"@id":"SHRegCreateUSKeyA"}
-{"/rva":84580,"/size":0,"/vaddr":6442535524,"@id":"UrlCompareW"}
+{"/rva":75259,"/size":0,"/vaddr":6442526203,"@id":"SHCopyKeyA"}
+{"/rva":77366,"/size":0,"/vaddr":6442528310,"@id":"SHQueryValueExW"}
+{"/rva":77510,"/size":0,"/vaddr":6442528454,"@id":"SHRegCreateUSKeyA"}
+{"/rva":84660,"/size":0,"/vaddr":6442535604,"@id":"UrlCompareW"}
 {"/rva":41799,"/size":18,"/vaddr":6442492743,"@id":"__imp_load_StrRetToStrW"}
