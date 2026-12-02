@@ -5,7 +5,7 @@
 {"/rva":117516,"/size":228,"/vaddr":6442568460,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
 {"/rva":146980,"/size":572,"/vaddr":6442597924,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
 {"/rva":306256,"/size":0,"/vaddr":6442757200,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":234912,"/size":0,"/vaddr":6442685856,"@id":"PKEY_LowKeywords"}
+{"/rva":234960,"/size":0,"/vaddr":6442685904,"@id":"PKEY_LowKeywords"}
 {"/rva":86144,"/size":16,"/vaddr":6442537088,"@id":"SHDeleteEmptyKeyAStub"}
 {"/rva":152176,"/size":348,"/vaddr":6442603120,"@id":"ZoneConfigureW"}
 {"/rva":58528,"/size":32,"/vaddr":6442509472,"@id":"__imp_load_ShellExecuteExW"}

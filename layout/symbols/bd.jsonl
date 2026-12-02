@@ -5,7 +5,7 @@
 {"/rva":55496,"/size":0,"/vaddr":6442506440,"@id":"?PrettifyFileDescription@@YAXPEAGPEBG@Z"}
 {"/rva":31988,"/size":104,"/vaddr":6442482932,"@id":"?s_GetMRUSize@CViewStatePropertyBag@@SAKPEAUHKEY__@@@Z"}
 {"/rva":86000,"/size":16,"/vaddr":6442536944,"@id":"IUnknown_GetSiteStub"}
-{"/rva":234864,"/size":0,"/vaddr":6442685808,"@id":"POLID_ModRiskFileTypes"}
+{"/rva":234912,"/size":0,"/vaddr":6442685856,"@id":"POLID_ModRiskFileTypes"}
 {"/rva":84144,"/size":0,"/vaddr":6442535088,"@id":"PathIsSameRootA"}
 {"/rva":86272,"/size":0,"/vaddr":6442537216,"@id":"SHGetThreadRef"}
 {"/rva":86448,"/size":0,"/vaddr":6442537392,"@id":"SHRegGetIntW"}
