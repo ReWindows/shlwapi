@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17088,"/size":288,"@id":"#ordinal519"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35828,"/size":316,"@id":"__DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35552,"/size":256,"@id":"#ordinal519"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141328,"/size":16,"@id":"#ordinal578"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107088,"/size":212,"@id":"??0CStrOutW@@QEAA@PEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74504,"/size":52,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79948,"/size":44,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95520,"/size":76,"@id":"?_TryEnvSubst@@YAHAEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32016,"/size":16,"@id":"SHStrDupW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40836,"/size":588,"@id":"__DllMainCRTStartup"}

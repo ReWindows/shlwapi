@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38183,"/size":18,"@id":"__imp_load_AssocQueryStringByKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149952,"/size":160,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61760,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@WCA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54384,"/size":528,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151180,"/size":68,"@id":"?SHSysAllocString@@YAJPEBGPEAPEAG@Z"}

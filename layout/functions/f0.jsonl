@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":140864,"/size":16,"@id":"#ordinal520"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145808,"/size":304,"@id":"?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146112,"/size":208,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94700,"/size":180,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58528,"/size":128,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119168,"/size":176,"@id":"IUnknown_QueryStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29152,"/size":16,"@id":"IUnknown_Set"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16656,"/size":288,"@id":"McGenControlCallbackV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31680,"/size":16,"@id":"PathRemoveFileSpecW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4288,"/size":25,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

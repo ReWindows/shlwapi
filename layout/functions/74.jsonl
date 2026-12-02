@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27680,"/size":256,"@id":"#ordinal22"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40396,"/size":34,"@id":"__DllMainCRTStartup$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":64,"@id":"#ordinal22"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130916,"/size":1424,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79044,"/size":652,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18412,"/size":68,"@id":"McGenEventRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62056,"/size":84,"@id":"__DllMainCRTStartup$filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39279,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadLONG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44672,"/size":18,"@id":"__imp_load_SHCopyKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48489,"/size":23,"@id":"__imp_load_SetupDiDestroyDeviceInfoList"}

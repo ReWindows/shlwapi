@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30720,"/size":256,"@id":"#ordinal271"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178368,"/size":64,"@id":"#ordinal229"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121680,"/size":208,"@id":"#ordinal271"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119744,"/size":224,"@id":"#ordinal575"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127312,"/size":560,"@id":"?GetSharpenedBITMAPINFO@CThumbnailMaker@@QEAAJIPEAPEAUtagBITMAPINFO@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81056,"/size":16,"@id":"SHRegSetPathA"}
