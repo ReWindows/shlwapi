@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":18,"@id":"__imp_load_AssocMakeApplicationByKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39438,"/size":18,"@id":"__imp_load_DupWideToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135888,"/size":16,"@id":"#ordinal130"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136048,"/size":124,"@id":"#ordinal263"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186052,"/size":576,"@id":"?IERegQueryInfoKey@@YAJPEBGHPEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92380,"/size":64,"@id":"?Reset@ShStrW@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77960,"/size":40,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93068,"/size":82,"@id":"StringCopyWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45750,"/size":18,"@id":"__imp_load_SHAllocShared"}

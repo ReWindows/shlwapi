@@ -1,5 +1,15 @@
-{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsPathFileExistsDefExtAndAttributesWPresent"}
-{"/rva":65842,"/size":0,"/vaddr":6442516786,"@id":"PathCreateFromUrlW"}
-{"/rva":66047,"/size":0,"/vaddr":6442516991,"@id":"PathFindExtensionA"}
-{"/rva":72800,"/size":0,"/vaddr":6442523744,"@id":"SHExpandEnvironmentStringsW"}
-{"/rva":81307,"/size":0,"/vaddr":6442532251,"@id":"UrlCreateFromPathA"}
+{"/rva":302493,"/size":0,"/vaddr":6442753437,"@id":"#ordinal138"}
+{"/rva":70944,"/size":0,"/vaddr":6442521888,"@id":"#ordinal399"}
+{"/rva":135936,"/size":0,"/vaddr":6442586880,"@id":"#ordinal641"}
+{"/rva":143188,"/size":108,"/vaddr":6442594132,"@id":"??0CStubSaxParser2@CXMLPropStoreSaxParser@@QEAA@XZ"}
+{"/rva":37568,"/size":176,"/vaddr":6442488512,"@id":"?SHGetDesktopUpgradePropertyBag@@YAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":89016,"/size":0,"/vaddr":6442539960,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/rva":58968,"/size":428,"/vaddr":6442509912,"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"}
+{"/rva":30640,"/size":0,"/vaddr":6442481584,"@id":"PathCreateFromUrlW"}
+{"/rva":69488,"/size":0,"/vaddr":6442520432,"@id":"PathFindExtensionA"}
+{"/rva":40081,"/size":12,"/vaddr":6442491025,"@id":"RtlAcquireSRWLockExclusive"}
+{"/rva":24468,"/size":92,"/vaddr":6442475412,"@id":"SHFusionLoadLibrary"}
+{"/rva":71392,"/size":0,"/vaddr":6442522336,"@id":"UrlCreateFromPathA"}
+{"/rva":278888,"/size":0,"/vaddr":6442729832,"@id":"__DELAY_IMPORT_DESCRIPTOR_MrmCoreR_dll"}
+{"/rva":197960,"/size":0,"/vaddr":6442648904,"@id":"__imp_GlobalFree"}
+{"/procedure_size":43,"/rva":4320,"/size":43,"/vaddr":6442455264,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
