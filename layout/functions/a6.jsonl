@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":160896,"/size":64,"@id":"#ordinal541"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206240,"/size":56,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211272,"/size":428,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174720,"/size":136,"@id":"IStream_WritePidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143648,"/size":84,"@id":"PathUnmakeSystemFolderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73652,"/size":16,"@id":"__local_stdio_printf_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160992,"/size":64,"@id":"#ordinal541"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206368,"/size":56,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211400,"/size":428,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174816,"/size":136,"@id":"IStream_WritePidl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143728,"/size":84,"@id":"PathUnmakeSystemFolderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73668,"/size":16,"@id":"__local_stdio_printf_options"}

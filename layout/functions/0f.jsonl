@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65152,"/size":16,"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123024,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65168,"/size":16,"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123056,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20788,"/size":140,"@id":"?_LookupKnownTypeByExt@@YAPEBUKNOWNTYPE@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85778,"/size":14,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172976,"/size":590,"@id":"RtlpFindVersionResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88400,"/size":32,"@id":"StrCSpnIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85794,"/size":14,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173072,"/size":590,"@id":"RtlpFindVersionResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88416,"/size":32,"@id":"StrCSpnIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32244,"/size":76,"@id":"UninitializeShellKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72523,"/size":18,"@id":"__imp_load_ILGetSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85652,"/size":18,"@id":"__imp_load_IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72539,"/size":18,"@id":"__imp_load_ILGetSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85668,"/size":18,"@id":"__imp_load_IsChild"}

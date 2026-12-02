@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205120,"/size":144,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205360,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@WCA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118912,"/size":516,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206296,"/size":64,"@id":"?SHSysAllocString@@YAJPEBGPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188248,"/size":64,"@id":"?make_string_tag@tson@@YA?AUstring_tag@1@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205248,"/size":144,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205488,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@WCA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118928,"/size":516,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206424,"/size":64,"@id":"?SHSysAllocString@@YAJPEBGPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188376,"/size":64,"@id":"?make_string_tag@tson@@YA?AUstring_tag@1@PEBG@Z"}

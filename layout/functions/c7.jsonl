@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96012,"/size":780,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119928,"/size":156,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182608,"/size":112,"@id":"?SetViewStateCachedNormalized@CViewStatePropertyBag@@SAJPEBU_ITEMIDLIST_ABSOLUTE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54640,"/size":32,"@id":"GetAcceptLanguagesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85344,"/size":32,"@id":"__imp_load_IsWindowUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73238,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadPOINTS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79153,"/size":18,"@id":"__imp_load_SHCreateStreamOnFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96028,"/size":780,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119944,"/size":156,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182728,"/size":112,"@id":"?SetViewStateCachedNormalized@CViewStatePropertyBag@@SAJPEBU_ITEMIDLIST_ABSOLUTE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54656,"/size":32,"@id":"GetAcceptLanguagesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85360,"/size":32,"@id":"__imp_load_IsWindowUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73254,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadPOINTS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79169,"/size":18,"@id":"__imp_load_SHCreateStreamOnFileEx"}
