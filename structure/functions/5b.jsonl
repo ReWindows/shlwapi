@@ -1,7 +1,2 @@
-{"@id":"??1?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@QEAA@XZ","symbol_ids":["??1?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@QEAA@XZ"]}
-{"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z","symbol_ids":["?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"]}
-{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_60747555@@@details@wil@@QEAA_NW4ReportingKind@3@@Z","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_60747555@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"]}
-{"@id":"?advance@read_buffer@tson@@QEAAPEAEXZ","symbol_ids":["?advance@read_buffer@tson@@QEAAPEAEXZ"]}
-{"@id":"AssocQueryStringByKeyW","symbol_ids":["AssocQueryStringByKeyW"]}
-{"@id":"SHEnumKeyExW","symbol_ids":["SHEnumKeyExW","SHEnumKeyExWStub"]}
-{"@id":"__imp_load_GetCurrentHwProfileW","symbol_ids":["__imp_load_GetCurrentHwProfileW"]}
+{"@id":"AssocQueryStringByKeyW","symbol_ids":["AssocQueryStringByKeyW","AssocQueryStringByKeyW_Forwarder"]}
+{"@id":"__imp_load_PathUnExpandEnvStringsForUserW","symbol_ids":["__imp_load_PathUnExpandEnvStringsForUserW"]}

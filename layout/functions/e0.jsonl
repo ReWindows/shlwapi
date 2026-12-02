@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":52900,"/size":56,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144384,"/size":384,"@id":"PathSetDlgItemPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88496,"/size":32,"@id":"SHRegEnumUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75668,"/size":32,"@id":"atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15840,"/size":96,"@id":"PathSetDlgItemPathW"}

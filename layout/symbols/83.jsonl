@@ -1,14 +1,1 @@
-{"/rva":358379,"/size":0,"/vaddr":6442809323,"@id":"#ordinal39"}
-{"/rva":49380,"/size":60,"/vaddr":6442500324,"@id":"??3@YAXPEAX@Z"}
-{"/rva":272040,"/size":0,"/vaddr":6442722984,"@id":"??_C@_00CNPNBAHC@@"}
-{"/rva":267576,"/size":0,"/vaddr":6442718520,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt@"}
-{"/rva":45376,"/size":112,"/vaddr":6442496320,"@id":"?PropagateCallback@@YAHPEAUHWND__@@_J@Z"}
-{"/rva":19004,"/size":180,"/vaddr":6442469948,"@id":"?_EnsureWriteBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/rva":233256,"/size":696,"/vaddr":6442684200,"@id":"?_ZoneComputePaneStringSize@@YAHPEAUHWND__@@PEAUHFONT__@@@Z"}
-{"/rva":32528,"/size":320,"/vaddr":6442483472,"@id":"CalculateAspectRatio"}
-{"/rva":161328,"/size":192,"/vaddr":6442612272,"@id":"SHIsExpandableFolder"}
-{"/rva":258296,"/size":0,"/vaddr":6442709240,"@id":"__imp_GetProcAddress"}
-{"/rva":260528,"/size":0,"/vaddr":6442711472,"@id":"__imp_InitOnceBeginInitialize"}
-{"/rva":261192,"/size":0,"/vaddr":6442712136,"@id":"__imp__o__configure_narrow_argv"}
-{"/rva":78662,"/size":12,"/vaddr":6442529606,"@id":"_o__get_errno"}
-{"/rva":351648,"/size":0,"/vaddr":6442802592,"@id":"ole32_NULL_THUNK_DATA_DLB"}
+{"/rva":21408,"/size":112,"/vaddr":6442472352,"@id":"SHWeakQueryInterface_Forwarder"}

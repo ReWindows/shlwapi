@@ -1,9 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61648,"/size":112,"@id":"#ordinal211"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86560,"/size":32,"@id":"#ordinal31"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27984,"/size":224,"@id":"#ordinal316"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57648,"/size":20,"@id":"#ordinal460"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145472,"/size":844,"@id":"?GetBatteryState@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207280,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88560,"/size":32,"@id":"SHRegGetUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85676,"/size":18,"@id":"__imp_load_CreatePopupMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73744,"/size":29,"@id":"initialize_msvcrt_compatibility"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11920,"/size":80,"@id":"#ordinal211"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9536,"/size":80,"@id":"#ordinal31"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12384,"/size":112,"@id":"#ordinal316"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9968,"/size":112,"@id":"#ordinal460"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7850,"/size":18,"@id":"__imp_load_IUnknown_Exec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7526,"/size":18,"@id":"__imp_load_SHFreeDataBlockList"}

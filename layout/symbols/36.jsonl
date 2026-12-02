@@ -1,13 +1,3 @@
-{"/rva":359123,"/size":0,"/vaddr":6442810067,"@id":"#ordinal373"}
-{"/rva":324808,"/size":0,"/vaddr":6442775752,"@id":"??_C@_1DI@GCGOIJFJ@?$AAB?$AAl?$AAo?$AAc?$AAk?$AAN?$AAo?$AAn?$AAA?$AAd?$AAm?$AAi?$AAn?$AAA?$AAc@"}
-{"/rva":268752,"/size":0,"/vaddr":6442719696,"@id":"??_C@_1M@FNEBKBNN@?$AA?4?$AAp?$AAs?$AAm?$AA1@"}
-{"/rva":62992,"/size":56,"/vaddr":6442513936,"@id":"??_GCViewStatePropertyBag@@EEAAPEAXI@Z"}
-{"/rva":164716,"/size":1648,"/vaddr":6442615660,"@id":"?AddDIBSECTION@CThumbnailMaker@@QEAAJPEAUtagBITMAPINFO@@PEAX@Z"}
-{"/rva":118220,"/size":184,"/vaddr":6442569164,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
-{"/rva":58272,"/size":288,"/vaddr":6442509216,"@id":"?_ValidateMUICache@@YAXPEAUHKEY__@@@Z"}
-{"/rva":87792,"/size":0,"/vaddr":6442538736,"@id":"PathRelativePathToW"}
-{"/rva":326896,"/size":0,"/vaddr":6442777840,"@id":"_TraceLoggingMetadata"}
-{"/rva":75556,"/size":48,"/vaddr":6442526500,"@id":"__scrt_uninitialize_crt"}
-{"/rva":78614,"/size":12,"/vaddr":6442529558,"@id":"_o__configure_narrow_argv"}
-{"/procedure_size":143,"/rva":76316,"/size":143,"/vaddr":6442527260,"@id":"capture_previous_context"}
-{"/rva":349672,"/size":0,"/vaddr":6442800616,"@id":"SHELL32_NULL_THUNK_DATA_DLB"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathMakePrettyWPresent"}
+{"/rva":46645,"/size":0,"/vaddr":6442497589,"@id":"PathRelativePathToW"}
+{"/rva":70136,"/size":0,"/vaddr":6442521080,"@id":"__imp_SHStringFromGUIDW"}
