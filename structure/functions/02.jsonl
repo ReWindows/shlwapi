@@ -1,8 +1,2 @@
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID53375151@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID53375151@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"PathUnExpandEnvStringsW","symbol_ids":["PathUnExpandEnvStringsW","PathUnExpandEnvStringsWStub"]}
-{"@id":"SHRegGetValueW","symbol_ids":["SHRegGetValueW","SHRegGetValueWStub"]}
-{"@id":"StrCatBuffW","symbol_ids":["StrCatBuffW","StrCatBuffWStub"]}
-{"@id":"StrTrimA","symbol_ids":["StrTrimA","StrTrimAStub"]}
-{"@id":"__imp_load_SHEnumKeyExA","symbol_ids":["__imp_load_SHEnumKeyExA"]}
-{"@id":"__imp_load_SHGetDesktopFolder","symbol_ids":["__imp_load_SHGetDesktopFolder"]}
+{"@id":"IsAssocQueryStringWPresent","symbol_ids":["IsAssocQueryStringWPresent","IsPathIsDirectoryWPresent","IsSHCreateWorkerWindowWPresent","IsSHIsChildOrSelfPresent","IsSHPinDllOfCLSIDPresent"]}
 {"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}
