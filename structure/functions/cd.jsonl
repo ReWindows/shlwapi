@@ -1,0 +1,7 @@
+{"@id":"?Init@CStrInW@@IEAAXPEBDH@Z","symbol_ids":["?Init@CStrInW@@IEAAXPEBDH@Z"]}
+{"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"]}
+{"@id":"PathIsSystemFolderW","symbol_ids":["PathIsSystemFolderW"]}
+{"@id":"PathIsValidCharA","symbol_ids":["PathIsValidCharA"]}
+{"@id":"PathStripPathA","symbol_ids":["PathStripPathA","PathStripPathAStub"]}
+{"@id":"PathStripPathW","symbol_ids":["PathStripPathW","PathStripPathWStub"]}
+{"@id":"__imp_load_PSPropertyBag_ReadULONGLONG","symbol_ids":["__imp_load_PSPropertyBag_ReadULONGLONG"]}
