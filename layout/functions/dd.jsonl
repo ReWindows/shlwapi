@@ -1,8 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":234832,"/size":412,"@id":"#ordinal383"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115752,"/size":68,"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102816,"/size":32,"@id":"SHOpenRegStreamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89040,"/size":32,"@id":"StrCatChainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82117,"/size":18,"@id":"__imp_load_CoTaskMemFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84614,"/size":18,"@id":"__imp_load_CreatePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82551,"/size":18,"@id":"__imp_load_RoOriginateError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80923,"/size":18,"@id":"__imp_load_SHDeleteValueW"}
