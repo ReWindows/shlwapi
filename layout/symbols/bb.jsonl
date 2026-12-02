@@ -1,8 +1,8 @@
-{"/rva":219248,"/size":0,"/vaddr":6442670192,"@id":"#ordinal230"}
-{"/rva":186812,"/size":0,"/vaddr":6442637756,"@id":"??1?$CComPtr@UIObjectWithRegistryKey@@@ATL@@QEAA@XZ"}
-{"/rva":190768,"/size":48,"/vaddr":6442641712,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
+{"/rva":217952,"/size":0,"/vaddr":6442668896,"@id":"#ordinal230"}
+{"/rva":185516,"/size":0,"/vaddr":6442636460,"@id":"??1?$CComPtr@UIObjectWithRegistryKey@@@ATL@@QEAA@XZ"}
+{"/rva":189472,"/size":48,"/vaddr":6442640416,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
 {"/rva":93592,"/size":192,"/vaddr":6442544536,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/rva":227692,"/size":548,"/vaddr":6442678636,"@id":"IERegGetBool"}
+{"/rva":226396,"/size":548,"/vaddr":6442677340,"@id":"IERegGetBool"}
 {"/rva":82704,"/size":32,"/vaddr":6442533648,"@id":"PathCreateFromUrlAllocStub"}
 {"/rva":24320,"/size":388,"/vaddr":6442475264,"@id":"SHCreatePropertyBagOnRegKey"}
 {"/rva":67184,"/size":0,"/vaddr":6442518128,"@id":"SHCreateWorkerWindowW"}

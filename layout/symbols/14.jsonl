@@ -1,10 +1,10 @@
-{"/rva":166496,"/size":0,"/vaddr":6442617440,"@id":"#ordinal186"}
-{"/rva":341461,"/size":0,"/vaddr":6442792405,"@id":"#ordinal315"}
+{"/rva":165200,"/size":0,"/vaddr":6442616144,"@id":"#ordinal186"}
+{"/rva":341557,"/size":0,"/vaddr":6442792501,"@id":"#ordinal315"}
 {"/rva":257128,"/size":0,"/vaddr":6442708072,"@id":"??_C@_19GDFGACMF@?$AA?4?$AAm?$AAa?$AAg@"}
-{"/rva":305928,"/size":0,"/vaddr":6442756872,"@id":"??_C@_1BI@HBNFLGE@?$AAP?$AAr?$AAo?$AAx?$AAy?$AAB?$AAy?$AAP?$AAa?$AAs?$AAs@"}
+{"/rva":305960,"/size":0,"/vaddr":6442756904,"@id":"??_C@_1BI@HBNFLGE@?$AAP?$AAr?$AAo?$AAx?$AAy?$AAB?$AAy?$AAP?$AAa?$AAs?$AAs@"}
 {"/rva":35616,"/size":64,"/vaddr":6442486560,"@id":"?Release@CBasePropertyBag@@UEAAKXZ"}
 {"/rva":372144,"/size":0,"/vaddr":6442823088,"@id":"?userStoreProbe@?1??IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z@4Twil_details_FeatureStateCache@@A"}
-{"/rva":170432,"/size":608,"/vaddr":6442621376,"@id":"ConvertDIBSECTIONToThumbnail"}
+{"/rva":169136,"/size":608,"/vaddr":6442620080,"@id":"ConvertDIBSECTIONToThumbnail"}
 {"/rva":97312,"/size":0,"/vaddr":6442548256,"@id":"SHCopyKeyA"}
 {"/rva":67872,"/size":0,"/vaddr":6442518816,"@id":"SHQueryValueExW"}
 {"/rva":83936,"/size":0,"/vaddr":6442534880,"@id":"SHRegCreateUSKeyA"}

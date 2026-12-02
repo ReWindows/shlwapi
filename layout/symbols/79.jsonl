@@ -1,12 +1,12 @@
-{"/rva":343075,"/size":0,"/vaddr":6442794019,"@id":"#ordinal27"}
-{"/rva":340197,"/size":0,"/vaddr":6442791141,"@id":"#ordinal45"}
+{"/rva":343171,"/size":0,"/vaddr":6442794115,"@id":"#ordinal27"}
+{"/rva":340293,"/size":0,"/vaddr":6442791237,"@id":"#ordinal45"}
 {"/rva":235424,"/size":0,"/vaddr":6442686368,"@id":"??_7CXMLPropStoreSaxParser@@6BISAXContentHandler@@@"}
-{"/rva":306120,"/size":0,"/vaddr":6442757064,"@id":"??_C@_1BG@LHJOAABI@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAT?$AAa?$AAb@"}
+{"/rva":306152,"/size":0,"/vaddr":6442757096,"@id":"??_C@_1BG@LHJOAABI@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAT?$AAa?$AAb@"}
 {"/rva":89264,"/size":52,"/vaddr":6442540208,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":105932,"/size":136,"/vaddr":6442556876,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
 {"/rva":29616,"/size":108,"/vaddr":6442480560,"@id":"IConnectionPoint_SimpleInvoke"}
 {"/rva":96992,"/size":32,"/vaddr":6442547936,"@id":"IStream_ReadStub"}
-{"/rva":142544,"/size":144,"/vaddr":6442593488,"@id":"RunIndirectRegCommand"}
+{"/rva":141248,"/size":144,"/vaddr":6442592192,"@id":"RunIndirectRegCommand"}
 {"/rva":68160,"/size":0,"/vaddr":6442519104,"@id":"StrCatBuffA"}
 {"/rva":243600,"/size":0,"/vaddr":6442694544,"@id":"__imp_PathGetArgsA"}
 {"/rva":243200,"/size":0,"/vaddr":6442694144,"@id":"__imp_SHRegGetBoolUSValueA"}

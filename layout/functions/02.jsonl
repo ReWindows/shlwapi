@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127224,"/size":268,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID53375151@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126696,"/size":268,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID53375151@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67936,"/size":32,"@id":"PathUnExpandEnvStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60816,"/size":32,"@id":"SHRegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84736,"/size":32,"@id":"StrCatBuffW"}

@@ -1,5 +1,5 @@
-{"/rva":343003,"/size":0,"/vaddr":6442793947,"@id":"#ordinal308"}
-{"/rva":184016,"/size":0,"/vaddr":6442634960,"@id":"#ordinal499"}
+{"/rva":343099,"/size":0,"/vaddr":6442794043,"@id":"#ordinal308"}
+{"/rva":182720,"/size":0,"/vaddr":6442633664,"@id":"#ordinal499"}
 {"/rva":46288,"/size":48,"/vaddr":6442497232,"@id":"?<lambda_invoker_cdecl>@<lambda_5f1dd388c03885d19ee806198d2ac5ef>@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
 {"/rva":87388,"/size":284,"/vaddr":6442538332,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
 {"/rva":253968,"/size":0,"/vaddr":6442704912,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
@@ -13,4 +13,4 @@
 {"/rva":243192,"/size":0,"/vaddr":6442694136,"@id":"__imp_SHRegDeleteUSValueW"}
 {"/rva":75562,"/size":0,"/vaddr":6442526506,"@id":"__tailMerge_api_ms_win_shcore_path_l1_1_0_dll"}
 {"/rva":117868,"/size":132,"/vaddr":6442568812,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
-{"/rva":326200,"/size":0,"/vaddr":6442777144,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":326304,"/size":0,"/vaddr":6442777248,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLN"}

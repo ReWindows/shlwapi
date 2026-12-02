@@ -233,7 +233,7 @@ pub unsafe fn CViewStatePropertyBag_GetViewStateKey(this: *mut CViewStatePropert
 
 /// Ctor | PDB Internal | ABI __cdecl | ??0CViewStatePropertyBag@@QEAA@XZ
 pub unsafe fn CViewStatePropertyBag_CViewStatePropertyBag_2() -> () {
-    let address = crate::resolve(0x2bad8);
+    let address = crate::resolve(0x2b5c8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> () = ::core::mem::transmute(address);
     f()
@@ -241,7 +241,7 @@ pub unsafe fn CViewStatePropertyBag_CViewStatePropertyBag_2() -> () {
 
 /// Method | PDB Internal | ABI __cdecl | ?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
 pub unsafe fn CViewStatePropertyBag_EnsureReadBag(this: *mut CViewStatePropertyBag, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let address = crate::resolve(0x2bd18);
+    let address = crate::resolve(0x2b808);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CViewStatePropertyBag, u32, *mut ::core::ffi::c_void) -> i32 = ::core::mem::transmute(address);
     f(this, p0, p1)
@@ -249,7 +249,7 @@ pub unsafe fn CViewStatePropertyBag_EnsureReadBag(this: *mut CViewStatePropertyB
 
 /// Method | PDB Internal | ABI __cdecl | ?_PruneMRUTree@CViewStatePropertyBag@@AEAAXXZ
 pub unsafe fn CViewStatePropertyBag_PruneMRUTree(this: *mut CViewStatePropertyBag) -> () {
-    let address = crate::resolve(0x2c03c);
+    let address = crate::resolve(0x2bb2c);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut CViewStatePropertyBag) -> () = ::core::mem::transmute(address);
     f(this)
@@ -257,7 +257,7 @@ pub unsafe fn CViewStatePropertyBag_PruneMRUTree(this: *mut CViewStatePropertyBa
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtr@UIXMLDOMNodeList@@@ATL@@QEAA@XZ
 pub unsafe fn ATL_CComPtr_struct_IXMLDOMNodeList_CComPtr_struct_IXMLDOMNodeList(this: *mut ATL_CComPtr_struct_IXMLDOMNodeList) -> () {
-    let address = crate::resolve(0x2d9bc);
+    let address = crate::resolve(0x2d4ac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ATL_CComPtr_struct_IXMLDOMNodeList) -> () = ::core::mem::transmute(address);
     f(this)
@@ -265,7 +265,7 @@ pub unsafe fn ATL_CComPtr_struct_IXMLDOMNodeList_CComPtr_struct_IXMLDOMNodeList(
 
 /// Dtor | PDB Internal | ABI __cdecl | ??1?$CComPtr@UIXMLDOMText@@@ATL@@QEAA@XZ
 pub unsafe fn ATL_CComPtr_struct_IXMLDOMText_CComPtr_struct_IXMLDOMText(this: *mut ATL_CComPtr_struct_IXMLDOMText) -> () {
-    let address = crate::resolve(0x2d9bc);
+    let address = crate::resolve(0x2d4ac);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut ATL_CComPtr_struct_IXMLDOMText) -> () = ::core::mem::transmute(address);
     f(this)

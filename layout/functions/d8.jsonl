@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":184080,"/size":32,"@id":"#ordinal508"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148696,"/size":120,"@id":"DupAnsiToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182784,"/size":32,"@id":"#ordinal508"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147400,"/size":120,"@id":"DupAnsiToAnsi"}
 {"/cfg_edges":[],"/instructions":[],"/rva":82576,"/size":32,"@id":"PathCanonicalizeA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84192,"/size":32,"@id":"SHRegEnumUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":228774,"/size":27,"@id":"`operator new'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227478,"/size":27,"@id":"`operator new'::`1'::catch$0"}

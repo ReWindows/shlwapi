@@ -1,10 +1,10 @@
-{"/rva":187720,"/size":48,"/vaddr":6442638664,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
+{"/rva":186424,"/size":48,"/vaddr":6442637368,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
 {"/rva":295528,"/size":0,"/vaddr":6442746472,"@id":"??_C@_19FBAKEJHE@?$AAa?$AAs?$AAt?$AAr@"}
-{"/rva":134908,"/size":168,"/vaddr":6442585852,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
-{"/rva":130580,"/size":156,"/vaddr":6442581524,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":133612,"/size":168,"/vaddr":6442584556,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/rva":129360,"/size":148,"/vaddr":6442580304,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":25072,"/size":160,"/vaddr":6442476016,"@id":"?_EnsurePidlBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/rva":140864,"/size":512,"/vaddr":6442591808,"@id":"AssocMakeShell"}
-{"/rva":141376,"/size":256,"/vaddr":6442592320,"@id":"AssocQueryKeyA"}
+{"/rva":139568,"/size":512,"/vaddr":6442590512,"@id":"AssocMakeShell"}
+{"/rva":140080,"/size":256,"/vaddr":6442591024,"@id":"AssocQueryKeyA"}
 {"/rva":83024,"/size":0,"/vaddr":6442533968,"@id":"PathIsPrefixA"}
 {"/rva":83488,"/size":32,"/vaddr":6442534432,"@id":"PathRelativePathToAStub"}
 {"/rva":83680,"/size":32,"/vaddr":6442534624,"@id":"PathRenameExtensionWStub"}

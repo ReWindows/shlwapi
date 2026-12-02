@@ -1,10 +1,10 @@
-{"/rva":170432,"/size":0,"/vaddr":6442621376,"@id":"#ordinal580"}
-{"/rva":341083,"/size":0,"/vaddr":6442792027,"@id":"#ordinal64"}
+{"/rva":169136,"/size":0,"/vaddr":6442620080,"@id":"#ordinal580"}
+{"/rva":341179,"/size":0,"/vaddr":6442792123,"@id":"#ordinal64"}
 {"/rva":254436,"/size":0,"/vaddr":6442705380,"@id":"??_C@_05OILEHMGB@LogHr@"}
-{"/rva":168748,"/size":132,"/vaddr":6442619692,"@id":"?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z"}
+{"/rva":167452,"/size":132,"/vaddr":6442618396,"@id":"?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z"}
 {"/rva":101352,"/size":76,"/vaddr":6442552296,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/rva":18364,"/size":224,"/vaddr":6442469308,"@id":"?PrettifyFileDescription@@YAXPEAGPEBG@Z"}
-{"/rva":310761,"/size":0,"/vaddr":6442761705,"@id":"?_tlgEvent@?3??ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
+{"/rva":310865,"/size":0,"/vaddr":6442761809,"@id":"?_tlgEvent@?3??ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@3@@Z@4U<unnamed-type-_tlgEvent>@?3??123@IEAAX0@Z@B"}
 {"/rva":237872,"/size":0,"/vaddr":6442688816,"@id":"?c_pttovtt@@3QBU<unnamed-type-c_pttovtt>@@B"}
 {"/rva":23968,"/size":116,"/vaddr":6442474912,"@id":"?s_GetMRUSize@CViewStatePropertyBag@@SAKPEAUHKEY__@@@Z"}
 {"/rva":68064,"/size":32,"/vaddr":6442519008,"@id":"IUnknown_GetSiteStub"}
@@ -13,8 +13,8 @@
 {"/rva":97760,"/size":0,"/vaddr":6442548704,"@id":"SHGetThreadRef"}
 {"/rva":98048,"/size":0,"/vaddr":6442548992,"@id":"SHRegGetIntW"}
 {"/rva":47584,"/size":0,"/vaddr":6442498528,"@id":"StrCmpNIA"}
-{"/rva":300488,"/size":0,"/vaddr":6442751432,"@id":"_GUID_2933bf80_7b36_11d2_b20e_00c04f983e60"}
-{"/rva":352516,"/size":0,"/vaddr":6442803460,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":298280,"/size":0,"/vaddr":6442749224,"@id":"_GUID_2933bf80_7b36_11d2_b20e_00c04f983e60"}
+{"/rva":352612,"/size":0,"/vaddr":6442803556,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":371648,"/size":0,"/vaddr":6442822592,"@id":"__hmod__ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
 {"/rva":242696,"/size":0,"/vaddr":6442693640,"@id":"__imp_LCMapStringW"}
 {"/rva":243040,"/size":0,"/vaddr":6442693984,"@id":"__imp_SHRegCloseUSKey"}

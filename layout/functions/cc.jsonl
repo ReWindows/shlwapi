@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177040,"/size":32,"@id":"#ordinal350"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175744,"/size":32,"@id":"#ordinal350"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88524,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121044,"/size":360,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115648,"/size":256,"@id":"PathIsDirectoryEmptyA"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":78109,"/size":18,"@id":"__imp_load_CoCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76849,"/size":18,"@id":"__imp_load_SHSetValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68992,"/size":139,"@id":"__imp_load_WNetGetResourceInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152368,"/size":64,"@id":"wvnsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151072,"/size":64,"@id":"wvnsprintfA"}

@@ -1,5 +1,5 @@
-{"/rva":346314,"/size":0,"/vaddr":6442797258,"@id":"#ordinal129"}
-{"/rva":347378,"/size":0,"/vaddr":6442798322,"@id":"#ordinal605"}
+{"/rva":346410,"/size":0,"/vaddr":6442797354,"@id":"#ordinal129"}
+{"/rva":347474,"/size":0,"/vaddr":6442798418,"@id":"#ordinal605"}
 {"/rva":99576,"/size":36,"/vaddr":6442550520,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
 {"/rva":255344,"/size":0,"/vaddr":6442706288,"@id":"??_C@_04CHAOBCAN@?4?4?4?1@"}
 {"/rva":250992,"/size":0,"/vaddr":6442701936,"@id":"??_C@_19HIPAKEND@?$AAt?$AAe?$AAx?$AAt@"}
@@ -11,8 +11,8 @@
 {"/rva":371984,"/size":0,"/vaddr":6442822928,"@id":"?wil_details_kernelbaseModuleHandle@?1??wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z@4PEAUHINSTANCE__@@EA"}
 {"/rva":68128,"/size":0,"/vaddr":6442519072,"@id":"IntlStrEqWorkerW"}
 {"/rva":85472,"/size":0,"/vaddr":6442536416,"@id":"StrStrNIW"}
-{"/rva":300672,"/size":0,"/vaddr":6442751616,"@id":"_GUID_7fd52380_4e07_101b_ae2d_08002b2ec713"}
+{"/rva":298464,"/size":0,"/vaddr":6442749408,"@id":"_GUID_7fd52380_4e07_101b_ae2d_08002b2ec713"}
 {"/rva":390128,"/size":0,"/vaddr":6442841072,"@id":"__imp_GUIDFromStringW"}
 {"/rva":81422,"/size":18,"/vaddr":6442532366,"@id":"__imp_load_GetMenuDefaultItem"}
-{"/procedure_size":54,"/rva":228684,"/size":54,"/vaddr":6442679628,"@id":"`dllmain_dispatch'::`1'::filt$0"}
+{"/procedure_size":54,"/rva":227388,"/size":54,"/vaddr":6442678332,"@id":"`dllmain_dispatch'::`1'::filt$0"}
 {"/rva":390600,"/size":0,"/vaddr":6442841544,"@id":"USER32_NULL_THUNK_DATA_DLA"}

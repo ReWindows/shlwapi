@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":1548,"@id":"#ordinal348"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186400,"/size":20,"@id":"??0?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185104,"/size":20,"@id":"??0?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@IEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79092,"/size":84,"@id":"IsUnregisterClassAPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63296,"/size":32,"@id":"PathIsUNCServerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218560,"/size":288,"@id":"SHRegisterValidateTemplate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217264,"/size":288,"@id":"SHRegisterValidateTemplate"}

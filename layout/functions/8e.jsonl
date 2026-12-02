@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":122432,"/size":1168,"@id":"#ordinal349"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171040,"/size":800,"@id":"#ordinal583"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187000,"/size":48,"@id":"??1CStubSaxParser2@CXMLPropStoreSaxParser@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169744,"/size":800,"@id":"#ordinal583"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185704,"/size":48,"@id":"??1CStubSaxParser2@CXMLPropStoreSaxParser@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43280,"/size":144,"@id":"?_CoTaskMemSize@CTCoAllocPolicy@@CA_KPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225864,"/size":76,"@id":"DPA_Create"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224568,"/size":76,"@id":"DPA_Create"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67808,"/size":32,"@id":"StrCmpLogicalW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80948,"/size":18,"@id":"__imp_load_SetupDiGetDeviceInterfaceDetailW"}

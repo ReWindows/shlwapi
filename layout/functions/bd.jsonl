@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":170432,"/size":608,"@id":"#ordinal580"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168748,"/size":132,"@id":"?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169136,"/size":608,"@id":"#ordinal580"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167452,"/size":132,"@id":"?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101352,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18364,"/size":224,"@id":"?PrettifyFileDescription@@YAXPEAGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23968,"/size":116,"@id":"?s_GetMRUSize@CViewStatePropertyBag@@SAKPEAUHKEY__@@@Z"}

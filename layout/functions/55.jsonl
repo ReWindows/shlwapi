@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177888,"/size":32,"@id":"#ordinal120"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160080,"/size":32,"@id":"#ordinal436"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176592,"/size":32,"@id":"#ordinal120"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158784,"/size":32,"@id":"#ordinal436"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99784,"/size":56,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76584,"/size":18,"@id":"__imp_load_IStream_WriteStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76476,"/size":18,"@id":"__imp_load_SHRegGetIntW"}

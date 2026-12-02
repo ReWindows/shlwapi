@@ -1,7 +1,7 @@
 {"/rva":255056,"/size":0,"/vaddr":6442706000,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
 {"/rva":256520,"/size":0,"/vaddr":6442707464,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
-{"/rva":304344,"/size":0,"/vaddr":6442755288,"@id":"??_C@_1BM@LBFDGIL@?$AAI?$AAE?$AAA?$AAK?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAU?$AAr?$AAl@"}
-{"/rva":306576,"/size":0,"/vaddr":6442757520,"@id":"??_C@_1GE@DLDFJPFM@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":304376,"/size":0,"/vaddr":6442755320,"@id":"??_C@_1BM@LBFDGIL@?$AAI?$AAE?$AAA?$AAK?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAU?$AAr?$AAl@"}
+{"/rva":306608,"/size":0,"/vaddr":6442757552,"@id":"??_C@_1GE@DLDFJPFM@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
 {"/rva":67904,"/size":32,"/vaddr":6442518848,"@id":"PathBuildRootWStub"}
 {"/rva":54848,"/size":32,"/vaddr":6442505792,"@id":"PathIsFileSpecWStub"}
 {"/rva":49824,"/size":32,"/vaddr":6442500768,"@id":"PathIsNetworkPathWStub"}

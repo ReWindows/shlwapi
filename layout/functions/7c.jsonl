@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15216,"/size":1144,"@id":"#ordinal18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160880,"/size":160,"@id":"#ordinal538"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159584,"/size":160,"@id":"#ordinal538"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123704,"/size":136,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155752,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154456,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104500,"/size":84,"@id":"?OnTimer@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29724,"/size":484,"@id":"IConnectionPoint_InvokeIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60736,"/size":80,"@id":"PathRemoveArgsW"}
