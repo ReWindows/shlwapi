@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33568,"/size":16,"@id":"?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132264,"/size":92,"@id":"?IsBiDiLocale@@YAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":179504,"/size":604,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80160,"/size":32,"@id":"PathIsSameRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133000,"/size":92,"@id":"?IsBiDiLocale@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180240,"/size":604,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80832,"/size":32,"@id":"PathIsSameRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20544,"/size":112,"@id":"SHActivateContext"}
