@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20720,"/size":272,"@id":"#ordinal331"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13856,"/size":288,"@id":"ColorRGBToHLS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7810,"/size":18,"@id":"__imp_load_SHMenuIndexFromID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177072,"/size":160,"@id":"#ordinal331"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75000,"/size":36,"@id":"??2@YAPEAX_KAEBUnothrow_t@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169172,"/size":172,"@id":"?Init@CThumbnailMaker@@QEAAJIIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129068,"/size":220,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193236,"/size":440,"@id":"?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58224,"/size":432,"@id":"ColorRGBToHLS"}

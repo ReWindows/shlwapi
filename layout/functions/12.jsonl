@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20432,"/size":288,"@id":"IntlStrEqWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5800,"/size":205,"@id":"IsSHUnicodeToAnsiCPPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101448,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107060,"/size":272,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69952,"/size":32,"@id":"IntlStrEqWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87344,"/size":32,"@id":"StrStrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83294,"/size":18,"@id":"__imp_load_GetMenuDefaultItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242764,"/size":54,"@id":"`dllmain_dispatch'::`1'::filt$0"}
