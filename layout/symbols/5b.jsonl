@@ -1,9 +1,9 @@
-{"/rva":275257,"/size":0,"/vaddr":6442726201,"@id":"#ordinal370"}
-{"/rva":192784,"/size":0,"/vaddr":6442643728,"@id":"??_C@_19IIFKHNNO@?$AA?4?$AAp?$AAs?$AAt?$AA?$AA@"}
-{"/rva":192848,"/size":0,"/vaddr":6442643792,"@id":"??_C@_19PCBDLANM@?$AA?4?$AAs?$AAh?$AAs?$AA?$AA@"}
+{"/rva":275305,"/size":0,"/vaddr":6442726249,"@id":"#ordinal370"}
+{"/rva":192816,"/size":0,"/vaddr":6442643760,"@id":"??_C@_19IIFKHNNO@?$AA?4?$AAp?$AAs?$AAt?$AA?$AA@"}
+{"/rva":192880,"/size":0,"/vaddr":6442643824,"@id":"??_C@_19PCBDLANM@?$AA?4?$AAs?$AAh?$AAs?$AA?$AA@"}
 {"/rva":188432,"/size":0,"/vaddr":6442639376,"@id":"??_C@_1BG@NJOGOKOK@?$AA?4?$AAs?$AAe?$AAa?$AAr?$AAc?$AAh?$AA?9?$AAm?$AAs?$AA?$AA@"}
 {"/rva":16680,"/size":0,"/vaddr":6442467624,"@id":"?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEAUHKEY__@@PEBG@Z"}
-{"/rva":140244,"/size":60,"/vaddr":6442591188,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
+{"/rva":140260,"/size":60,"/vaddr":6442591204,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
 {"/rva":57740,"/size":116,"/vaddr":6442508684,"@id":"?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z"}
 {"/rva":54192,"/size":384,"/vaddr":6442505136,"@id":"AssocQueryStringByKeyW"}
 {"/procedure_size":255,"/rva":26712,"/size":255,"/vaddr":6442477656,"@id":"CRegPropertyBag::_WriteStream"}

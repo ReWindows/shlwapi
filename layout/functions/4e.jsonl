@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56248,"/size":318,"@id":"??1CViewStatePropertyBag@@EEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71040,"/size":16,"@id":"?QueryInterface@CBasePropertyBag@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26256,"/size":450,"@id":"?Write@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134740,"/size":124,"@id":"?s_ClearRegKey@CViewStatePropertyBag@@CAJPEAUHKEY__@@KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134756,"/size":124,"@id":"?s_ClearRegKey@CViewStatePropertyBag@@CAJPEAUHKEY__@@KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86336,"/size":16,"@id":"SHOpenRegStreamA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85888,"/size":16,"@id":"UrlIsNoHistoryA"}

@@ -1,13 +1,13 @@
-{"/rva":151776,"/size":0,"/vaddr":6442602720,"@id":"#ordinal382"}
-{"/rva":282913,"/size":0,"/vaddr":6442733857,"@id":"#ordinal647"}
+{"/rva":151792,"/size":0,"/vaddr":6442602736,"@id":"#ordinal382"}
+{"/rva":282961,"/size":0,"/vaddr":6442733905,"@id":"#ordinal647"}
 {"/rva":186592,"/size":0,"/vaddr":6442637536,"@id":"??_C@_1EK@FCDKNAOF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAe?$AAv?$AAc?$AAa?$AAp?$AAs?$AA?9?$AAl?$AA1@"}
-{"/rva":162812,"/size":164,"/vaddr":6442613756,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
+{"/rva":162828,"/size":164,"/vaddr":6442613772,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
 {"/rva":37296,"/size":192,"/vaddr":6442488240,"@id":"PathFileExistsAndAttributesW"}
 {"/rva":86256,"/size":0,"/vaddr":6442537200,"@id":"SHEnumValueW"}
 {"/rva":124192,"/size":64,"/vaddr":6442575136,"@id":"SHRemoveDefaultDialogFont"}
 {"/rva":109600,"/size":64,"/vaddr":6442560544,"@id":"StrNCatA"}
 {"/rva":183584,"/size":0,"/vaddr":6442634528,"@id":"_GUID_0000000c_0000_0000_c000_000000000046"}
-{"/rva":231216,"/size":0,"/vaddr":6442682160,"@id":"_GUID_00bb2761_6a77_11d0_a535_00c04fd7d062"}
+{"/rva":231264,"/size":0,"/vaddr":6442682208,"@id":"_GUID_00bb2761_6a77_11d0_a535_00c04fd7d062"}
 {"/rva":320984,"/size":0,"/vaddr":6442771928,"@id":"__imp_IsOS"}
 {"/rva":320632,"/size":0,"/vaddr":6442771576,"@id":"__imp_SHDeleteValueA"}
 {"/rva":174816,"/size":0,"/vaddr":6442625760,"@id":"__imp_StrCmpNCA"}

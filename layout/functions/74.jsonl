@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46144,"/size":64,"@id":"#ordinal22"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156544,"/size":1260,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156560,"/size":1260,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40680,"/size":56,"@id":"McGenEventRegister"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71678,"/size":84,"@id":"__DllMainCRTStartup$filt$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59424,"/size":32,"@id":"__imp_load_PSPropertyBag_ReadLONG"}

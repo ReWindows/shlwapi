@@ -1,7 +1,7 @@
-{"/rva":137872,"/size":0,"/vaddr":6442588816,"@id":"#ordinal530"}
+{"/rva":137888,"/size":0,"/vaddr":6442588832,"@id":"#ordinal530"}
 {"/rva":191257,"/size":0,"/vaddr":6442642201,"@id":"??_C@_00CNPNBAHC@?$AA@"}
 {"/rva":119984,"/size":208,"/vaddr":6442570928,"@id":"MayExecForward"}
-{"/rva":133104,"/size":80,"/vaddr":6442584048,"@id":"RegEnumKeyExWrapW"}
+{"/rva":133120,"/size":80,"/vaddr":6442584064,"@id":"RegEnumKeyExWrapW"}
 {"/rva":86240,"/size":0,"/vaddr":6442537184,"@id":"SHEnumValueA"}
 {"/rva":174056,"/size":0,"/vaddr":6442625000,"@id":"__imp_IsCharCntrlW"}
 {"/rva":173032,"/size":0,"/vaddr":6442623976,"@id":"__imp_LockResource"}

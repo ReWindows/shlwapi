@@ -1,7 +1,7 @@
-{"/rva":237448,"/size":0,"/vaddr":6442688392,"@id":"??_C@_1BG@FAKKIFCJ@?$AAA?$AAu?$AAt?$AAo?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AA?$AA@"}
+{"/rva":237496,"/size":0,"/vaddr":6442688440,"@id":"??_C@_1BG@FAKKIFCJ@?$AAA?$AAu?$AAt?$AAo?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AA?$AA@"}
 {"/rva":110608,"/size":320,"/vaddr":6442561552,"@id":"GetStringType3ExW"}
 {"/rva":53760,"/size":16,"/vaddr":6442504704,"@id":"SHExpandEnvironmentStringsWStub"}
-{"/rva":137952,"/size":16,"/vaddr":6442588896,"@id":"SHPropertyBag_WriteSHORT"}
+{"/rva":137968,"/size":16,"/vaddr":6442588912,"@id":"SHPropertyBag_WriteSHORT"}
 {"/rva":86544,"/size":16,"/vaddr":6442537488,"@id":"SHReleaseThreadRefStub"}
 {"/rva":21920,"/size":16,"/vaddr":6442472864,"@id":"SHUnicodeToAnsiStub"}
 {"/rva":85376,"/size":0,"/vaddr":6442536320,"@id":"StrDupA"}
@@ -11,4 +11,4 @@
 {"/rva":173448,"/size":0,"/vaddr":6442624392,"@id":"__imp_RegOpenCurrentUser"}
 {"/rva":320648,"/size":0,"/vaddr":6442771592,"@id":"__imp_SHEnumValueW"}
 {"/rva":69024,"/size":20,"/vaddr":6442519968,"@id":"__imp_load_RegisterClassA"}
-{"/rva":262032,"/size":0,"/vaddr":6442712976,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":262080,"/size":0,"/vaddr":6442713024,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLN"}

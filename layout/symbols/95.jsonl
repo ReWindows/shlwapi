@@ -1,10 +1,10 @@
 {"/rva":122432,"/size":0,"/vaddr":6442573376,"@id":"#ordinal195"}
 {"/rva":51728,"/size":0,"/vaddr":6442502672,"@id":"#ordinal317"}
 {"/rva":121776,"/size":0,"/vaddr":6442572720,"@id":"#ordinal342"}
-{"/rva":237056,"/size":0,"/vaddr":6442688000,"@id":"??_C@_1EK@PKOMPADJ@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAS?$AAe?$AAt?$AAt@"}
+{"/rva":237104,"/size":0,"/vaddr":6442688048,"@id":"??_C@_1EK@PKOMPADJ@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAS?$AAe?$AAt?$AAt@"}
 {"/rva":130784,"/size":0,"/vaddr":6442581728,"@id":"??_E?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":163924,"/size":168,"/vaddr":6442614868,"@id":"IContextMenu_SetInvokeVerbs"}
-{"/rva":136880,"/size":256,"/vaddr":6442587824,"@id":"SHCreatePropertyBagOnProfileSection"}
+{"/rva":163940,"/size":168,"/vaddr":6442614884,"@id":"IContextMenu_SetInvokeVerbs"}
+{"/rva":136896,"/size":256,"/vaddr":6442587840,"@id":"SHCreatePropertyBagOnProfileSection"}
 {"/rva":86288,"/size":0,"/vaddr":6442537232,"@id":"SHGetValueA"}
 {"/rva":84720,"/size":0,"/vaddr":6442535664,"@id":"SHRegCreateUSKeyW"}
 {"/rva":124656,"/size":240,"/vaddr":6442575600,"@id":"SHSimulateDrop"}

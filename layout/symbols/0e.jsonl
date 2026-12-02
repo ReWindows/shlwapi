@@ -1,8 +1,8 @@
-{"/rva":277261,"/size":0,"/vaddr":6442728205,"@id":"#ordinal100"}
-{"/rva":281662,"/size":0,"/vaddr":6442732606,"@id":"#ordinal132"}
+{"/rva":277309,"/size":0,"/vaddr":6442728253,"@id":"#ordinal100"}
+{"/rva":281710,"/size":0,"/vaddr":6442732654,"@id":"#ordinal132"}
 {"/rva":305792,"/size":0,"/vaddr":6442756736,"@id":"??_B?1??Create@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@SAAEAV?$DefaultModule@$00@Details@23@XZ@51"}
-{"/rva":238784,"/size":0,"/vaddr":6442689728,"@id":"??_C@_1DA@LDHCBDBC@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAP?$AAo?$AAp?$AAu?$AAp?$AAF?$AAi?$AAl?$AAt?$AAe?$AAr?$AAL?$AAe?$AAv?$AAe?$AAl?$AA?$AA@"}
-{"/rva":236176,"/size":0,"/vaddr":6442687120,"@id":"??_C@_1FG@IHENMBG@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAF?$AAe?$AAe?$AAd@"}
+{"/rva":238832,"/size":0,"/vaddr":6442689776,"@id":"??_C@_1DA@LDHCBDBC@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAP?$AAo?$AAp?$AAu?$AAp?$AAF?$AAi?$AAl?$AAt?$AAe?$AAr?$AAL?$AAe?$AAv?$AAe?$AAl?$AA?$AA@"}
+{"/rva":236224,"/size":0,"/vaddr":6442687168,"@id":"??_C@_1FG@IHENMBG@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAF?$AAe?$AAe?$AAd@"}
 {"/rva":71216,"/size":16,"/vaddr":6442522160,"@id":"?GetClassID@CXMLPropStore@@UEAAJPEAU_GUID@@@Z"}
 {"/rva":116504,"/size":160,"/vaddr":6442567448,"@id":"?IUnknown_SetOptions@@YAJPEAUIUnknown@@K@Z"}
 {"/rva":16572,"/size":56,"/vaddr":6442467516,"@id":"?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJAEBV123@@Z"}

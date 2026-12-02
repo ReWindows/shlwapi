@@ -1,8 +1,8 @@
-{"/rva":280160,"/size":0,"/vaddr":6442731104,"@id":"#ordinal470"}
+{"/rva":280208,"/size":0,"/vaddr":6442731152,"@id":"#ordinal470"}
 {"/rva":5288,"/size":136,"/vaddr":6442456232,"@id":"??0CStubSaxParser@@QEAA@XZ"}
 {"/rva":189312,"/size":0,"/vaddr":6442640256,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":70960,"/size":16,"/vaddr":6442521904,"@id":"?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
-{"/rva":166320,"/size":544,"/vaddr":6442617264,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/rva":166336,"/size":544,"/vaddr":6442617280,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
 {"/rva":46720,"/size":16,"/vaddr":6442497664,"@id":"PathFindExtensionWStub"}
 {"/rva":84128,"/size":16,"/vaddr":6442535072,"@id":"PathIsRootAStub"}
 {"/rva":84144,"/size":16,"/vaddr":6442535088,"@id":"PathIsSameRootAStub"}

@@ -1,5 +1,5 @@
-{"/rva":281504,"/size":0,"/vaddr":6442732448,"@id":"#ordinal326"}
-{"/rva":277571,"/size":0,"/vaddr":6442728515,"@id":"#ordinal340"}
+{"/rva":281552,"/size":0,"/vaddr":6442732496,"@id":"#ordinal326"}
+{"/rva":277619,"/size":0,"/vaddr":6442728563,"@id":"#ordinal340"}
 {"/rva":120704,"/size":0,"/vaddr":6442571648,"@id":"#ordinal537"}
 {"/rva":190784,"/size":0,"/vaddr":6442641728,"@id":"??_C@_0O@CFGPNODG@?$CFSystemDrive?$CF?$AA@"}
 {"/rva":8000,"/size":160,"/vaddr":6442458944,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z"}
@@ -8,4 +8,4 @@
 {"/rva":320152,"/size":0,"/vaddr":6442771096,"@id":"__imp_IUnknown_GetClassID"}
 {"/rva":174712,"/size":0,"/vaddr":6442625656,"@id":"__imp_StrCmpNA"}
 {"/rva":176016,"/size":0,"/vaddr":6442626960,"@id":"__imp_memset"}
-{"/rva":262400,"/size":0,"/vaddr":6442713344,"@id":"api-ms-win-shcore-stream-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":262448,"/size":0,"/vaddr":6442713392,"@id":"api-ms-win-shcore-stream-l1-1-0_NULL_THUNK_DATA_DLN"}

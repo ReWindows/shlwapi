@@ -1,11 +1,11 @@
-{"/rva":280524,"/size":0,"/vaddr":6442731468,"@id":"#ordinal264"}
-{"/rva":276235,"/size":0,"/vaddr":6442727179,"@id":"#ordinal389"}
+{"/rva":280572,"/size":0,"/vaddr":6442731516,"@id":"#ordinal264"}
+{"/rva":276283,"/size":0,"/vaddr":6442727227,"@id":"#ordinal389"}
 {"/rva":188520,"/size":0,"/vaddr":6442639464,"@id":"??_C@_19NAFKPKBH@?$AA?4?$AAr?$AAl?$AAe?$AA?$AA@"}
 {"/rva":31600,"/size":388,"/vaddr":6442482544,"@id":"?s_GetMRUSlots@CViewStatePropertyBag@@CAJPEBU_ITEMIDLIST_ABSOLUTE@@KPEAUHKEY__@@QEAKKPEAKPEAH@Z"}
 {"/rva":42416,"/size":192,"/vaddr":6442493360,"@id":"IUnknown_TranslateAcceleratorIO"}
 {"/rva":86112,"/size":0,"/vaddr":6442537056,"@id":"SHCreateStreamOnFileA"}
 {"/rva":43424,"/size":96,"/vaddr":6442494368,"@id":"SHDefWindowProc"}
-{"/rva":163440,"/size":196,"/vaddr":6442614384,"@id":"SHGetCachedPrivateProfile"}
+{"/rva":163456,"/size":196,"/vaddr":6442614400,"@id":"SHGetCachedPrivateProfile"}
 {"/rva":85088,"/size":16,"/vaddr":6442536032,"@id":"StrCSpnIAStub"}
 {"/rva":320496,"/size":0,"/vaddr":6442771440,"@id":"__imp_CLSIDFromProgID"}
 {"/rva":319920,"/size":0,"/vaddr":6442770864,"@id":"__imp_PSPropertyBag_WriteRECTL"}

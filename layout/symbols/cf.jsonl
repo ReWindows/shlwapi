@@ -4,7 +4,7 @@
 {"/rva":84496,"/size":0,"/vaddr":6442535440,"@id":"PathRenameExtensionW"}
 {"/rva":123360,"/size":240,"/vaddr":6442574304,"@id":"SHMessageBoxCheckExW"}
 {"/rva":84736,"/size":16,"/vaddr":6442535680,"@id":"SHRegDeleteEmptyUSKeyAStub"}
-{"/rva":231232,"/size":0,"/vaddr":6442682176,"@id":"_GUID_f729fc5e_8769_4f3e_bdb2_d7b50fd2275b"}
+{"/rva":231280,"/size":0,"/vaddr":6442682224,"@id":"_GUID_f729fc5e_8769_4f3e_bdb2_d7b50fd2275b"}
 {"/rva":173336,"/size":0,"/vaddr":6442624280,"@id":"__imp_GetEnvironmentVariableW"}
 {"/rva":175632,"/size":0,"/vaddr":6442626576,"@id":"__imp_GetFileVersionInfoExW"}
 {"/rva":174240,"/size":0,"/vaddr":6442625184,"@id":"__imp_PathRemoveBackslashA"}
@@ -13,4 +13,4 @@
 {"/rva":172600,"/size":0,"/vaddr":6442623544,"@id":"__imp_SystemParametersInfoA"}
 {"/rva":176088,"/size":0,"/vaddr":6442627032,"@id":"__xi_a"}
 {"/rva":172992,"/size":0,"/vaddr":6442623936,"@id":"api-ms-win-core-heap-obsolete-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":266560,"/size":0,"/vaddr":6442717504,"@id":"api-ms-win-shcore-thread-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":266608,"/size":0,"/vaddr":6442717552,"@id":"api-ms-win-shcore-thread-l1-1-0_NULL_THUNK_DATA_DLB"}

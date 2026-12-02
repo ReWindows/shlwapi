@@ -1,11 +1,11 @@
-{"/rva":137744,"/size":0,"/vaddr":6442588688,"@id":"#ordinal493"}
-{"/rva":134864,"/size":0,"/vaddr":6442585808,"@id":"#ordinal616"}
+{"/rva":137760,"/size":0,"/vaddr":6442588704,"@id":"#ordinal493"}
+{"/rva":134880,"/size":0,"/vaddr":6442585824,"@id":"#ordinal616"}
 {"/rva":69044,"/size":92,"/vaddr":6442519988,"@id":"IsUnregisterClassWPresent"}
 {"/rva":84304,"/size":16,"/vaddr":6442535248,"@id":"PathMatchSpecAStub"}
 {"/rva":52928,"/size":16,"/vaddr":6442503872,"@id":"SHCreateWorkerWindowWStub"}
-{"/rva":133600,"/size":0,"/vaddr":6442584544,"@id":"SHUnlockShared"}
+{"/rva":133616,"/size":0,"/vaddr":6442584560,"@id":"SHUnlockShared"}
 {"/rva":40032,"/size":0,"/vaddr":6442490976,"@id":"StrChrW"}
-{"/rva":286220,"/size":0,"/vaddr":6442737164,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
+{"/rva":286268,"/size":0,"/vaddr":6442737212,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
 {"/rva":173104,"/size":0,"/vaddr":6442624048,"@id":"__imp_GetModuleHandleW"}
 {"/rva":173520,"/size":0,"/vaddr":6442624464,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":320920,"/size":0,"/vaddr":6442771864,"@id":"__imp_SHCreateMemStream"}

@@ -1,7 +1,7 @@
-{"/rva":137856,"/size":0,"/vaddr":6442588800,"@id":"#ordinal497"}
-{"/rva":274948,"/size":0,"/vaddr":6442725892,"@id":"#ordinal59"}
-{"/rva":231632,"/size":0,"/vaddr":6442682576,"@id":"??_C@_08EEOHOBEO@Settings?$AA@"}
-{"/rva":159696,"/size":148,"/vaddr":6442610640,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
+{"/rva":137872,"/size":0,"/vaddr":6442588816,"@id":"#ordinal497"}
+{"/rva":274996,"/size":0,"/vaddr":6442725940,"@id":"#ordinal59"}
+{"/rva":231680,"/size":0,"/vaddr":6442682624,"@id":"??_C@_08EEOHOBEO@Settings?$AA@"}
+{"/rva":159712,"/size":148,"/vaddr":6442610656,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
 {"/procedure_size":47,"/rva":8936,"/size":47,"/vaddr":6442459880,"@id":"CXMLPropStoreSaxParser::_EnsureTypeFromAttributes"}
 {"/procedure_size":35,"/rva":21356,"/size":35,"/vaddr":6442472300,"@id":"Microsoft::WRL::ComPtr<IXMLDOMSchemaCollection2>::InternalRelease"}
 {"/rva":53376,"/size":16,"/vaddr":6442504320,"@id":"ParseURLWStub"}

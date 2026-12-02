@@ -10,4 +10,4 @@
 {"/rva":172112,"/size":0,"/vaddr":6442623056,"@id":"__imp_SetStretchBltMode"}
 {"/rva":174784,"/size":0,"/vaddr":6442625728,"@id":"__imp_StrCmpNW"}
 {"/rva":175760,"/size":0,"/vaddr":6442626704,"@id":"__imp__get_errno"}
-{"/rva":266592,"/size":0,"/vaddr":6442717536,"@id":"api-ms-win-shcore-comhelpers-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":266640,"/size":0,"/vaddr":6442717584,"@id":"api-ms-win-shcore-comhelpers-l1-1-0_NULL_THUNK_DATA_DLB"}

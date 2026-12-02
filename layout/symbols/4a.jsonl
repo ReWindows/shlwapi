@@ -1,9 +1,9 @@
 {"/rva":48896,"/size":0,"/vaddr":6442499840,"@id":"#ordinal210"}
-{"/rva":280412,"/size":0,"/vaddr":6442731356,"@id":"#ordinal324"}
-{"/rva":280300,"/size":0,"/vaddr":6442731244,"@id":"#ordinal398"}
-{"/rva":275758,"/size":0,"/vaddr":6442726702,"@id":"#ordinal75"}
+{"/rva":280460,"/size":0,"/vaddr":6442731404,"@id":"#ordinal324"}
+{"/rva":280348,"/size":0,"/vaddr":6442731292,"@id":"#ordinal398"}
+{"/rva":275806,"/size":0,"/vaddr":6442726750,"@id":"#ordinal75"}
 {"/rva":18084,"/size":124,"/vaddr":6442469028,"@id":"??0PROPVALUERESULT@@QEAA@XZ"}
-{"/rva":235976,"/size":0,"/vaddr":6442686920,"@id":"??_C@_1DK@OPJLBGAL@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe?$AAB?$AAr?$AAo?$AAw?$AAs?$AAi?$AAn?$AAg?$AAH?$AAi?$AAs?$AAt?$AAo?$AAr?$AAy?$AA?$AA@"}
+{"/rva":236024,"/size":0,"/vaddr":6442686968,"@id":"??_C@_1DK@OPJLBGAL@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe?$AAB?$AAr?$AAo?$AAw?$AAs?$AAi?$AAn?$AAg?$AAH?$AAi?$AAs?$AAt?$AAo?$AAr?$AAy?$AA?$AA@"}
 {"/rva":71120,"/size":16,"/vaddr":6442522064,"@id":"?AddRef@CXMLPropStore@@UEAAKXZ"}
 {"/procedure_size":396,"/rva":9892,"/size":396,"/vaddr":6442460836,"@id":"CXMLPropStoreSaxParser::_AddUniversalSchemaToCollection"}
 {"/rva":32092,"/size":108,"/vaddr":6442483036,"@id":"DPA_DeletePtr"}
@@ -11,9 +11,9 @@
 {"/rva":84928,"/size":16,"/vaddr":6442535872,"@id":"SHRegQueryInfoUSKeyAStub"}
 {"/rva":85344,"/size":16,"/vaddr":6442536288,"@id":"StrCpyNXAStub"}
 {"/rva":85552,"/size":0,"/vaddr":6442536496,"@id":"StrToInt64ExA"}
-{"/rva":231360,"/size":0,"/vaddr":6442682304,"@id":"_GUID_0811aebe_0b87_4c54_9e72_548cf649016b"}
+{"/rva":231408,"/size":0,"/vaddr":6442682352,"@id":"_GUID_0811aebe_0b87_4c54_9e72_548cf649016b"}
 {"/rva":189520,"/size":0,"/vaddr":6442640464,"@id":"_GUID_55272a00_42cb_11ce_8135_00aa004bb851"}
-{"/rva":286300,"/size":0,"/vaddr":6442737244,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/rva":286348,"/size":0,"/vaddr":6442737292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":320408,"/size":0,"/vaddr":6442771352,"@id":"__imp_CoTaskMemRealloc"}
 {"/rva":172920,"/size":0,"/vaddr":6442623864,"@id":"__imp_LocalAlloc"}
 {"/rva":174080,"/size":0,"/vaddr":6442625024,"@id":"__imp_PathCombineW"}

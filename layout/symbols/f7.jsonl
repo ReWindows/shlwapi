@@ -1,9 +1,9 @@
 {"/rva":85056,"/size":0,"/vaddr":6442536000,"@id":"#ordinal162"}
 {"/rva":119984,"/size":0,"/vaddr":6442570928,"@id":"#ordinal201"}
-{"/rva":137520,"/size":0,"/vaddr":6442588464,"@id":"#ordinal534"}
+{"/rva":137536,"/size":0,"/vaddr":6442588480,"@id":"#ordinal534"}
 {"/rva":190688,"/size":0,"/vaddr":6442641632,"@id":"??_C@_0O@DGKNGEJG@?$CFUSERPROFILE?$CF?$AA@"}
 {"/rva":56576,"/size":0,"/vaddr":6442507520,"@id":"??_GCBasePropertyBag@@MEAAPEAXI@Z"}
-{"/rva":138396,"/size":196,"/vaddr":6442589340,"@id":"?Append@CComBSTR@ATL@@QEAAJPEBGH@Z"}
+{"/rva":138412,"/size":196,"/vaddr":6442589356,"@id":"?Append@CComBSTR@ATL@@QEAAJPEBGH@Z"}
 {"/rva":83584,"/size":16,"/vaddr":6442534528,"@id":"ChrCmpIWStub"}
 {"/rva":187120,"/size":0,"/vaddr":6442638064,"@id":"IID_IInternetZoneManager"}
 {"/procedure_size":325,"/rva":19540,"/size":325,"/vaddr":6442470484,"@id":"InitPropVariantFromStringEx"}

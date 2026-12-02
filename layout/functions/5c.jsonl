@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114216,"/size":844,"@id":"?SHAboutInfoWorker@@YAHPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20548,"/size":32,"@id":"?SkipLeadingSpaces@@YAPEBGPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26712,"/size":255,"@id":"?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160860,"/size":220,"@id":"SHWindowsPolicyAllocValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160876,"/size":220,"@id":"SHWindowsPolicyAllocValue"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63840,"/size":32,"@id":"__imp_load_IUnknown_SetSite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65088,"/size":32,"@id":"__imp_load_SHQueryValueExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72241,"/size":27,"@id":"_onexit$fin$0"}
