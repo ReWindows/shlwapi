@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":137808,"/size":16,"@id":"#ordinal499"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53728,"/size":32,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53440,"/size":16,"@id":"PathGetDriveNumberW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84704,"/size":16,"@id":"SHRegCloseUSKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137840,"/size":16,"@id":"#ordinal499"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53760,"/size":32,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53472,"/size":16,"@id":"PathGetDriveNumberW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84736,"/size":16,"@id":"SHRegCloseUSKey"}

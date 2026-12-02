@@ -1,8 +1,8 @@
-{"/rva":274403,"/size":0,"/vaddr":6442725347,"@id":"#ordinal393"}
-{"/rva":100944,"/size":0,"/vaddr":6442551888,"@id":"#ordinal408"}
-{"/rva":188440,"/size":0,"/vaddr":6442639384,"@id":"??_C@_19KGHJPLAF@?$AA?4?$AAg?$AAi?$AAf?$AA?$AA@"}
-{"/rva":86496,"/size":16,"/vaddr":6442537440,"@id":"SHRegGetPathWStub"}
-{"/rva":111592,"/size":128,"/vaddr":6442562536,"@id":"StringCchPrintfW"}
+{"/rva":274467,"/size":0,"/vaddr":6442725411,"@id":"#ordinal393"}
+{"/rva":100976,"/size":0,"/vaddr":6442551920,"@id":"#ordinal408"}
+{"/rva":188632,"/size":0,"/vaddr":6442639576,"@id":"??_C@_19KGHJPLAF@?$AA?4?$AAg?$AAi?$AAf?$AA?$AA@"}
+{"/rva":86528,"/size":16,"/vaddr":6442537472,"@id":"SHRegGetPathWStub"}
+{"/rva":111624,"/size":128,"/vaddr":6442562568,"@id":"StringCchPrintfW"}
 {"/rva":174256,"/size":0,"/vaddr":6442625200,"@id":"__imp_PathRemoveBackslashW"}
 {"/rva":173640,"/size":0,"/vaddr":6442624584,"@id":"__imp_SHRegCreateUSKeyW"}
-{"/rva":187152,"/size":0,"/vaddr":6442638096,"@id":"_load_config_used"}
+{"/rva":187328,"/size":0,"/vaddr":6442638272,"@id":"_load_config_used"}

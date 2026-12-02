@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48176,"/size":112,"@id":"#ordinal165"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137952,"/size":16,"@id":"#ordinal524"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71104,"/size":16,"@id":"?AddRef@CXMLPropStore@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139200,"/size":64,"@id":"?GetCount@CXMLPropStore@@UEAAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65168,"/size":32,"@id":"__imp_load_SHDeleteEmptyKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48208,"/size":112,"@id":"#ordinal165"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137984,"/size":16,"@id":"#ordinal524"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71136,"/size":16,"@id":"?AddRef@CXMLPropStore@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139232,"/size":64,"@id":"?GetCount@CXMLPropStore@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65200,"/size":32,"@id":"__imp_load_SHDeleteEmptyKeyA"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11808,"/size":99,"@id":"?_AddEntryForContent@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109328,"/size":76,"@id":"DelayLoadFailureHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85184,"/size":16,"@id":"StrChrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109872,"/size":16,"@id":"StrFormatByteSizeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69776,"/size":32,"@id":"__imp_load_ResourceManagerQueueGetString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68592,"/size":32,"@id":"__imp_load_SaferiIsExecutableFileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11776,"/size":99,"@id":"?_AddEntryForContent@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109360,"/size":76,"@id":"DelayLoadFailureHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85216,"/size":16,"@id":"StrChrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109904,"/size":16,"@id":"StrFormatByteSizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69808,"/size":32,"@id":"__imp_load_ResourceManagerQueueGetString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68624,"/size":32,"@id":"__imp_load_SaferiIsExecutableFileType"}

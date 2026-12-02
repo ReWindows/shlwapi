@@ -1,15 +1,15 @@
-{"/rva":280758,"/size":0,"/vaddr":6442731702,"@id":"#ordinal566"}
-{"/rva":276911,"/size":0,"/vaddr":6442727855,"@id":"#ordinal611"}
-{"/rva":235424,"/size":0,"/vaddr":6442686368,"@id":"??_C@_1EC@POKOKMC@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAM?$AAa?$AAi?$AAn@"}
-{"/rva":188872,"/size":0,"/vaddr":6442639816,"@id":"??_C@_1M@DKLHOHF@?$AA?4?$AAm?$AAp?$AAe?$AAg?$AA?$AA@"}
-{"/rva":234120,"/size":0,"/vaddr":6442685064,"@id":"??_C@_1M@HLIPEPOG@?$AAi?$AAn?$AAt?$AA6?$AA4?$AA?$AA@"}
-{"/rva":116380,"/size":140,"/vaddr":6442567324,"@id":"?GetMsgBoxCheckRegPath@@YAPEBGXZ"}
+{"/rva":280822,"/size":0,"/vaddr":6442731766,"@id":"#ordinal566"}
+{"/rva":276975,"/size":0,"/vaddr":6442727919,"@id":"#ordinal611"}
+{"/rva":235648,"/size":0,"/vaddr":6442686592,"@id":"??_C@_1EC@POKOKMC@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAM?$AAa?$AAi?$AAn@"}
+{"/rva":189064,"/size":0,"/vaddr":6442640008,"@id":"??_C@_1M@DKLHOHF@?$AA?4?$AAm?$AAp?$AAe?$AAg?$AA?$AA@"}
+{"/rva":234328,"/size":0,"/vaddr":6442685272,"@id":"??_C@_1M@HLIPEPOG@?$AAi?$AAn?$AAt?$AA6?$AA4?$AA?$AA@"}
+{"/rva":116412,"/size":140,"/vaddr":6442567356,"@id":"?GetMsgBoxCheckRegPath@@YAPEBGXZ"}
 {"/rva":305832,"/size":0,"/vaddr":6442756776,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
-{"/procedure_size":129,"/rva":16268,"/size":129,"/vaddr":6442467212,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_e974c21b25106426d4b8b7302ae6bfcd> >"}
-{"/rva":171216,"/size":122,"/vaddr":6442622160,"@id":"IERegGetWz"}
-{"/rva":133536,"/size":0,"/vaddr":6442584480,"@id":"SHFreeShared"}
-{"/rva":84928,"/size":0,"/vaddr":6442535872,"@id":"SHRegOpenUSKeyW"}
-{"/rva":53824,"/size":0,"/vaddr":6442504768,"@id":"UrlIsNoHistoryW"}
+{"/procedure_size":129,"/rva":16236,"/size":129,"/vaddr":6442467180,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_e974c21b25106426d4b8b7302ae6bfcd> >"}
+{"/rva":171248,"/size":122,"/vaddr":6442622192,"@id":"IERegGetWz"}
+{"/rva":133568,"/size":0,"/vaddr":6442584512,"@id":"SHFreeShared"}
+{"/rva":84960,"/size":0,"/vaddr":6442535904,"@id":"SHRegOpenUSKeyW"}
+{"/rva":53856,"/size":0,"/vaddr":6442504800,"@id":"UrlIsNoHistoryW"}
 {"/rva":172824,"/size":0,"/vaddr":6442623768,"@id":"__imp_FindClose"}
 {"/rva":319488,"/size":0,"/vaddr":6442770432,"@id":"__imp_GetCurrentHwProfileW"}
 {"/rva":175480,"/size":0,"/vaddr":6442626424,"@id":"__imp_ParseURLA"}
