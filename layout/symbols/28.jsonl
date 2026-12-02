@@ -1,13 +1,4 @@
-{"/rva":328036,"/size":0,"/vaddr":6442778980,"@id":"#ordinal119"}
-{"/rva":324290,"/size":0,"/vaddr":6442775234,"@id":"#ordinal490"}
-{"/rva":322398,"/size":0,"/vaddr":6442773342,"@id":"#ordinal55"}
-{"/rva":234040,"/size":0,"/vaddr":6442684984,"@id":"??_C@_1BA@JFOAGKIG@?$AAW?$AAo?$AAr?$AAk?$AAe?$AAr?$AAW@"}
-{"/rva":282288,"/size":0,"/vaddr":6442733232,"@id":"??_C@_1CI@PAIDMONL@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr@"}
-{"/rva":277848,"/size":0,"/vaddr":6442728792,"@id":"??_C@_1DC@PGPNGBHK@?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$CF?$AAs?$AA?$HO?$AA?$CF?$AAs?$AA?$HO?$AA?$CF?$AAs?$AA?$HO?$AA?$CF?$AAd@"}
-{"/rva":51808,"/size":176,"/vaddr":6442502752,"@id":"?_AddCachedViewStatePropertyBag@@YAXPEAVCViewStatePropertyBag@@@Z"}
-{"/rva":351356,"/size":0,"/vaddr":6442802300,"@id":"?s_hrErrorLast@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
-{"/rva":95344,"/size":32,"/vaddr":6442546288,"@id":"SHCopyKeyWStub"}
-{"/rva":228000,"/size":0,"/vaddr":6442678944,"@id":"__imp_GetFileVersionInfoSizeExW"}
-{"/rva":227000,"/size":0,"/vaddr":6442677944,"@id":"__imp_StrToIntExA"}
-{"/rva":79684,"/size":18,"/vaddr":6442530628,"@id":"__imp_load_RemovePropW"}
-{"/rva":75792,"/size":0,"/vaddr":6442526736,"@id":"__tailMerge_userenv_dll"}
+{"/rva":52576,"/size":0,"/vaddr":6442503520,"@id":"??_C@_1CA@PHFMAHFH@?$AAS?$AAH?$AAL?$AAo?$AAa?$AAd?$AAM?$AAe?$AAn?$AAu?$AAP?$AAo?$AAp?$AAu?$AAp@"}
+{"/rva":51872,"/size":0,"/vaddr":6442502816,"@id":"??_C@_1CI@GEODKIMH@?$AAS?$AAH?$AAQ?$AAu?$AAe?$AAu?$AAe?$AAU?$AAs?$AAe?$AAr?$AAW?$AAo?$AAr?$AAk@"}
+{"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsSKSetValueWPresent"}
+{"/rva":64180,"/size":0,"/vaddr":6442515124,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell_shlwapi_l1_1_2_dll"}
