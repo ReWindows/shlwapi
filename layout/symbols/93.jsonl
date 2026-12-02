@@ -1,11 +1,11 @@
-{"/rva":204976,"/size":0,"/vaddr":6442655920,"@id":"??_C@_15LMBEHFEA@?$AA?4?$AA?$CK?$AA?$AA@"}
-{"/rva":160028,"/size":160,"/vaddr":6442610972,"@id":"?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z"}
-{"/rva":96032,"/size":240,"/vaddr":6442546976,"@id":"AssocGetUrlAction"}
+{"/rva":205024,"/size":0,"/vaddr":6442655968,"@id":"??_C@_15LMBEHFEA@?$AA?4?$AA?$CK?$AA?$AA@"}
+{"/rva":160284,"/size":160,"/vaddr":6442611228,"@id":"?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z"}
+{"/rva":96288,"/size":240,"/vaddr":6442547232,"@id":"AssocGetUrlAction"}
 {"/rva":21152,"/size":176,"/vaddr":6442472096,"@id":"PathFileExistsDefExtAndAttributesW"}
-{"/rva":81104,"/size":0,"/vaddr":6442532048,"@id":"SHSetValueA"}
+{"/rva":81360,"/size":0,"/vaddr":6442532304,"@id":"SHSetValueA"}
 {"/rva":326280,"/size":0,"/vaddr":6442777224,"@id":"__hmod__ole32_dll"}
 {"/rva":345520,"/size":0,"/vaddr":6442796464,"@id":"__imp_SHCreateStreamOnFileA"}
 {"/rva":344728,"/size":0,"/vaddr":6442795672,"@id":"__imp_SHFreeShared"}
-{"/rva":199584,"/size":0,"/vaddr":6442650528,"@id":"__imp_StrStrNIW"}
+{"/rva":199632,"/size":0,"/vaddr":6442650576,"@id":"__imp_StrStrNIW"}
 {"/rva":44263,"/size":18,"/vaddr":6442495207,"@id":"__imp_load_SHCreateThreadRef"}
-{"/rva":198744,"/size":0,"/vaddr":6442649688,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":198792,"/size":0,"/vaddr":6442649736,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}

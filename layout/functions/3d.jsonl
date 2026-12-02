@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":74396,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150392,"/size":12,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90416,"/size":148,"@id":"ConstructMessageStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85320,"/size":152,"@id":"PathFileExistsDefExtAndAttributesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80864,"/size":16,"@id":"SHOpenRegStream2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74652,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150648,"/size":12,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90672,"/size":148,"@id":"ConstructMessageStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85576,"/size":152,"@id":"PathFileExistsDefExtAndAttributesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81120,"/size":16,"@id":"SHOpenRegStream2W"}

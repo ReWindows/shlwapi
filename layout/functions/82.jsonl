@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":141120,"/size":16,"@id":"#ordinal499"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141376,"/size":16,"@id":"#ordinal499"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38048,"/size":16,"@id":"PathGetDriveNumberW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40069,"/size":12,"@id":"RtlReleaseSRWLockExclusive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69984,"/size":16,"@id":"SHRegCloseUSKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70240,"/size":16,"@id":"SHRegCloseUSKey"}
