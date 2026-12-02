@@ -1,13 +1,13 @@
-{"/rva":301036,"/size":0,"/vaddr":6442751980,"@id":"#ordinal439"}
-{"/rva":72140,"/size":28,"/vaddr":6442523084,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":299820,"/size":0,"/vaddr":6442750764,"@id":"#ordinal439"}
+{"/rva":71452,"/size":28,"/vaddr":6442522396,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
 {"/rva":32368,"/size":32,"/vaddr":6442483312,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":32432,"/size":16,"/vaddr":6442483376,"@id":"?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
-{"/rva":118156,"/size":228,"/vaddr":6442569100,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
-{"/rva":167792,"/size":544,"/vaddr":6442618736,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
-{"/rva":327472,"/size":0,"/vaddr":6442778416,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":257720,"/size":0,"/vaddr":6442708664,"@id":"PKEY_LowKeywords"}
-{"/rva":80912,"/size":16,"/vaddr":6442531856,"@id":"SHDeleteEmptyKeyAStub"}
-{"/rva":179120,"/size":344,"/vaddr":6442630064,"@id":"ZoneConfigureW"}
+{"/rva":117340,"/size":228,"/vaddr":6442568284,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
+{"/rva":166976,"/size":544,"/vaddr":6442617920,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
+{"/rva":323376,"/size":0,"/vaddr":6442774320,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":256632,"/size":0,"/vaddr":6442707576,"@id":"PKEY_LowKeywords"}
+{"/rva":80224,"/size":16,"/vaddr":6442531168,"@id":"SHDeleteEmptyKeyAStub"}
+{"/rva":178304,"/size":344,"/vaddr":6442629248,"@id":"ZoneConfigureW"}
 {"/rva":38726,"/size":18,"/vaddr":6442489670,"@id":"__imp_load_ShellExecuteExW"}
 {"/procedure_size":12,"/rva":4224,"/size":12,"/vaddr":6442455168,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
-{"/rva":345192,"/size":0,"/vaddr":6442796136,"@id":"api-ms-win-shcore-path-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":341096,"/size":0,"/vaddr":6442792040,"@id":"api-ms-win-shcore-path-l1-1-0_NULL_THUNK_DATA_DLA"}

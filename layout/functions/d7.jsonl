@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178688,"/size":432,"@id":"#ordinal382"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77220,"/size":44,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117416,"/size":188,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177872,"/size":432,"@id":"#ordinal382"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76532,"/size":44,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116600,"/size":188,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56676,"/size":128,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21328,"/size":192,"@id":"PathFileExistsAndAttributesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81056,"/size":16,"@id":"SHEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80368,"/size":16,"@id":"SHEnumValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44119,"/size":18,"@id":"__imp_load_IUnknown_Set"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45786,"/size":18,"@id":"__imp_load_SHLockShared"}

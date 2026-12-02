@@ -3,7 +3,7 @@
 What `shlwapi` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-38 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+39 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -81,3 +81,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `1812323148-AF1E46502B7513768ADD774F85FBD798-1` | Windows 10.0.17763.7558 | 3 |
 | `2458733842-705EC405047459F7CD2EEF165DD1C009-1` | Windows 10.0.17763.8027 | 3 |
 | `2838543481-74F69608CD7F47883424A30FE40AD86D-1` | Windows 10.0.17763.8389 | 3 |
+| `1222095046-24A1421B3E7241461BBBD91C8F44D692-1` | Windows 10.0.17763.8644 | 3 |

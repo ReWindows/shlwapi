@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121616,"/size":32,"@id":"#ordinal181"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60700,"/size":40,"@id":"?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120800,"/size":32,"@id":"#ordinal181"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50980,"/size":380,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62112,"/size":16,"@id":"?Release@CXMLPropStore@@WCA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78992,"/size":80,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168912,"/size":1744,"@id":"?endElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61424,"/size":16,"@id":"?Release@CXMLPropStore@@WCA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78304,"/size":80,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168096,"/size":1744,"@id":"?endElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"}
