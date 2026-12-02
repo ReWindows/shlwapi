@@ -1,0 +1,16 @@
+{"/rva":280917,"/size":0,"/vaddr":6442731861,"@id":"#ordinal361"}
+{"/rva":107968,"/size":0,"/vaddr":6442558912,"@id":"#ordinal448"}
+{"/rva":128784,"/size":0,"/vaddr":6442579728,"@id":"#ordinal518"}
+{"/rva":57600,"/size":0,"/vaddr":6442508544,"@id":"PathFindNextComponentW"}
+{"/rva":22640,"/size":64,"/vaddr":6442473584,"@id":"PathIsSystemFolderA"}
+{"/rva":58656,"/size":16,"/vaddr":6442509600,"@id":"PathRemoveExtensionWStub"}
+{"/rva":53760,"/size":16,"/vaddr":6442504704,"@id":"PathRemoveFileSpecWStub"}
+{"/rva":89984,"/size":16,"/vaddr":6442540928,"@id":"SHEnumValueWStub"}
+{"/rva":137344,"/size":16,"/vaddr":6442588288,"@id":"SHGetSizeSharedStub"}
+{"/rva":64464,"/size":80,"/vaddr":6442515408,"@id":"_FindPESection"}
+{"/rva":309876,"/size":0,"/vaddr":6442760820,"@id":"__@@_PchSym_@00@hsvooUhsodzkrUhixUlyquivUznwGEUkireOlyq@shlwlib"}
+{"/rva":291716,"/size":0,"/vaddr":6442742660,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":290936,"/size":0,"/vaddr":6442741880,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":324568,"/size":0,"/vaddr":6442775512,"@id":"__imp_PropVariantClear"}
+{"/rva":72208,"/size":32,"/vaddr":6442523152,"@id":"__imp_load_SetupDiEnumDeviceInterfaces"}
+{"/rva":271968,"/size":0,"/vaddr":6442722912,"@id":"USERENV_NULL_THUNK_DATA_DLB"}

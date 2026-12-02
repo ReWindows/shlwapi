@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":21000,"/size":152,"@id":"BindCtx_SetMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89888,"/size":16,"@id":"SHDeleteEmptyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88480,"/size":16,"@id":"SHRegDeleteEmptyUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68080,"/size":16,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71408,"/size":32,"@id":"__imp_load_ApphelpCheckShellObject"}

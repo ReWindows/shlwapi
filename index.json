@@ -1,0 +1,66 @@
+{
+  "binaries": [
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.0",
+      "key": "1436498394-7B5449E070174AABAFE14F2D841F47D9-1",
+      "sha256": "de9678a5a347d7d63ab1b54ee5ac6db726c7bbc898a050f6523e99a44826ad1a"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18158",
+      "key": "1551855877-D6F3608EDF10485B8F9079C57B9C2F8E-1",
+      "sha256": "e5263a470abc42cf9c4b1bc59a2ee1314bcba82cff474f3c564d217dc906a425"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.18818",
+      "key": "1610069075-D56FA43C9E8C44368C74FF755E6696C1-1",
+      "sha256": "eab04fcd6a6b2c6fbee5721283683ac9005944c333e574579b97167b9c6fad54"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19297",
+      "key": "1651537563-808FE70365524C129AB142C73BE4AA4C-1",
+      "sha256": "3799201585659ff567582e707d1eccfc4a2746bc2923381cca5e0fe6a54b12a5"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.19507",
+      "key": "1664807405-4A51AA2EF57C4736A3CCCDBA59D2C32E-1",
+      "sha256": "1345f5556ee39d894daadfa03a050ceb1ed6692ffc28c51f45c48a4e9d1dacdd"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20710",
+      "key": "1719471484-66EAC400B84547739069D208EC6CB9A1-1",
+      "sha256": "8c3acd0a82f19b1657ca635d0b6e869580e3ed4cc4c1715b6c0cd2671917ec4e"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20751",
+      "key": "1722583757-EF3890A175E04D0ABBACBCFBEE568A59-1",
+      "sha256": "8a29d22b1445b2ef72ac52a9c57cb0e15283ec764d86b4f83f9d7be498396095"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20766",
+      "key": "1723702378-2A19E7495ABE4406AC68ACAECF0426ED-1",
+      "sha256": "f676567c572cb1dad49fab40a35170ed340f5fdedb8fc8523ce21ce10bae755a"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20796",
+      "key": "1726722640-C7563E77EC8C472FB7729EE27F0F17BC-1",
+      "sha256": "185c3bfddc701fa9a633b46bbf43d040b16cdcf7c55b6d833d877f7ee651a373"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10586.0",
+      "key": "1446172118-4968BAA0CD434430A4F204BAE13E0BAC-1",
+      "sha256": "07a271de3c4d4e09ee2e991f80cce745fdeb7c116114c0294c6e26bd2f79132a"
+    }
+  ],
+  "format": 2,
+  "module": "shlwapi"
+}

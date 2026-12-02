@@ -1,0 +1,16 @@
+{"/rva":4756,"/size":56,"/vaddr":6442455700,"@id":"??1?$CComPtr@UIXMLDOMNodeList@@@ATL@@QEAA@XZ"}
+{"/rva":191160,"/size":0,"/vaddr":6442642104,"@id":"PKEY_Null"}
+{"/rva":53424,"/size":0,"/vaddr":6442504368,"@id":"PathIsUNCW"}
+{"/rva":88176,"/size":0,"/vaddr":6442539120,"@id":"PathRemoveBackslashA"}
+{"/rva":88336,"/size":16,"/vaddr":6442539280,"@id":"PathStripPathWStub"}
+{"/rva":36400,"/size":404,"/vaddr":6442487344,"@id":"SHPinDllOfCLSID"}
+{"/procedure_size":240,"/rva":42848,"/size":240,"/vaddr":6442493792,"@id":"_ProcessDetach"}
+{"/procedure_size":93,"/rva":73522,"/size":93,"/vaddr":6442524466,"@id":"__DllMainCRTStartup$filt$3"}
+{"/rva":179384,"/size":0,"/vaddr":6442630328,"@id":"__imp_HashData"}
+{"/rva":325312,"/size":0,"/vaddr":6442776256,"@id":"__imp_MsiGetProductInfoW"}
+{"/rva":323728,"/size":0,"/vaddr":6442774672,"@id":"__imp_PropVariantChangeType"}
+{"/rva":324272,"/size":0,"/vaddr":6442775216,"@id":"__imp_SHGlobalCounterGetValue"}
+{"/rva":179608,"/size":0,"/vaddr":6442630552,"@id":"__imp_UrlFixupW"}
+{"/rva":69344,"/size":32,"/vaddr":6442520288,"@id":"__imp_load_CoTaskMemAlloc"}
+{"/rva":67600,"/size":32,"/vaddr":6442518544,"@id":"__imp_load_SHOpenRegStreamW"}
+{"/rva":180096,"/size":0,"/vaddr":6442631040,"@id":"__imp_memcmp"}

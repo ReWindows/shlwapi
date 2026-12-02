@@ -1,0 +1,13 @@
+{"/rva":280492,"/size":0,"/vaddr":6442731436,"@id":"#ordinal458"}
+{"/rva":140688,"/size":0,"/vaddr":6442591632,"@id":"#ordinal472"}
+{"/rva":240416,"/size":0,"/vaddr":6442691360,"@id":"??_C@_1FM@BOBDAFEK@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAS?$AAe?$AAc?$AAu@"}
+{"/rva":25296,"/size":104,"/vaddr":6442476240,"@id":"IConnectionPoint_InvokeWithCancel"}
+{"/rva":136688,"/size":160,"/vaddr":6442587632,"@id":"MIME_GetExtensionW"}
+{"/rva":89776,"/size":0,"/vaddr":6442540720,"@id":"PathBuildRootW"}
+{"/rva":98000,"/size":160,"/vaddr":6442548944,"@id":"SHExpandEnvironmentStringsForUserA"}
+{"/rva":114704,"/size":144,"/vaddr":6442565648,"@id":"SHGetInverseCMAP"}
+{"/procedure_size":113,"/rva":145620,"/size":113,"/vaddr":6442596564,"@id":"StringCopyWorkerW"}
+{"/rva":324152,"/size":0,"/vaddr":6442775096,"@id":"__imp_PathIsNetworkPathA"}
+{"/rva":177648,"/size":0,"/vaddr":6442628592,"@id":"__imp_SHRegGetUSValueW"}
+{"/rva":69296,"/size":32,"/vaddr":6442520240,"@id":"__imp_load_ExpandEnvironmentStringsForUserW"}
+{"/rva":179712,"/size":0,"/vaddr":6442630656,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

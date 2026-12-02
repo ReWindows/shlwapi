@@ -1,0 +1,16 @@
+{"/rva":48160,"/size":0,"/vaddr":6442499104,"@id":"#ordinal22"}
+{"/rva":279246,"/size":0,"/vaddr":6442730190,"@id":"#ordinal300"}
+{"/rva":239592,"/size":0,"/vaddr":6442690536,"@id":"??_C@_17IHBDLLG@?$AAy?$AAe?$AAs?$AA?$AA@"}
+{"/rva":158592,"/size":1260,"/vaddr":6442609536,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
+{"/rva":42648,"/size":56,"/vaddr":6442493592,"@id":"McGenEventRegister"}
+{"/rva":89296,"/size":16,"/vaddr":6442540240,"@id":"StrStrNIWStub"}
+{"/procedure_size":84,"/rva":73438,"/size":84,"/vaddr":6442524382,"@id":"__DllMainCRTStartup$filt$2"}
+{"/rva":324672,"/size":0,"/vaddr":6442775616,"@id":"__imp_IUnknown_QueryService"}
+{"/rva":323864,"/size":0,"/vaddr":6442774808,"@id":"__imp_PSPropertyBag_WriteStr"}
+{"/rva":178000,"/size":0,"/vaddr":6442628944,"@id":"__imp_PathFileExistsA"}
+{"/rva":176728,"/size":0,"/vaddr":6442627672,"@id":"__imp_PostMessageA"}
+{"/rva":323624,"/size":0,"/vaddr":6442774568,"@id":"__imp_ResourceManagerQueueGetString"}
+{"/rva":61168,"/size":32,"/vaddr":6442512112,"@id":"__imp_load_PSPropertyBag_ReadLONG"}
+{"/rva":67888,"/size":32,"/vaddr":6442518832,"@id":"__imp_load_SHCopyKeyA"}
+{"/rva":72272,"/size":32,"/vaddr":6442523216,"@id":"__imp_load_SetupDiDestroyDeviceInfoList"}
+{"/rva":272176,"/size":0,"/vaddr":6442723120,"@id":"api-ms-win-core-registry-l2-2-0_NULL_THUNK_DATA_DLB"}

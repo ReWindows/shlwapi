@@ -1,0 +1,16 @@
+{"/rva":279913,"/size":0,"/vaddr":6442730857,"@id":"#ordinal370"}
+{"/rva":196784,"/size":0,"/vaddr":6442647728,"@id":"??_C@_19IIFKHNNO@?$AA?4?$AAp?$AAs?$AAt?$AA?$AA@"}
+{"/rva":196848,"/size":0,"/vaddr":6442647792,"@id":"??_C@_19PCBDLANM@?$AA?4?$AAs?$AAh?$AAs?$AA?$AA@"}
+{"/rva":192432,"/size":0,"/vaddr":6442643376,"@id":"??_C@_1BG@NJOGOKOK@?$AA?4?$AAs?$AAe?$AAa?$AAr?$AAc?$AAh?$AA?9?$AAm?$AAs?$AA?$AA@"}
+{"/rva":18416,"/size":0,"/vaddr":6442469360,"@id":"?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEAUHKEY__@@PEBG@Z"}
+{"/rva":58268,"/size":104,"/vaddr":6442509212,"@id":"?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z"}
+{"/rva":46432,"/size":384,"/vaddr":6442497376,"@id":"AssocQueryStringByKeyW"}
+{"/procedure_size":255,"/rva":31144,"/size":255,"/vaddr":6442482088,"@id":"CRegPropertyBag::_WriteStream"}
+{"/rva":72336,"/size":16,"/vaddr":6442523280,"@id":"PostMessageW"}
+{"/rva":89952,"/size":0,"/vaddr":6442540896,"@id":"SHEnumKeyExW"}
+{"/rva":126032,"/size":64,"/vaddr":6442576976,"@id":"SHInvokeCommandsOnContextMenu"}
+{"/rva":189328,"/size":0,"/vaddr":6442640272,"@id":"WPP_ThisDir_CTLGUID_ShellTraceImageValidatorProvider"}
+{"/rva":176368,"/size":0,"/vaddr":6442627312,"@id":"__imp_ChrCmpIA"}
+{"/rva":176632,"/size":0,"/vaddr":6442627576,"@id":"__imp_GetParent"}
+{"/rva":324712,"/size":0,"/vaddr":6442775656,"@id":"__imp_SHRegGetIntW"}
+{"/rva":71728,"/size":32,"/vaddr":6442522672,"@id":"__imp_load_GetCurrentHwProfileW"}

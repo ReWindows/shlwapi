@@ -1,0 +1,18 @@
+{"/rva":280518,"/size":0,"/vaddr":6442731462,"@id":"#ordinal457"}
+{"/rva":281190,"/size":0,"/vaddr":6442732134,"@id":"#ordinal95"}
+{"/rva":193224,"/size":0,"/vaddr":6442644168,"@id":"??_C@_17DKHFIBKG@?$AA?4?$AAv?$AAb?$AA?$AA@"}
+{"/rva":197016,"/size":0,"/vaddr":6442647960,"@id":"??_C@_19FMIANLLH@?$AA?4?$AAv?$AAs?$AAw?$AA?$AA@"}
+{"/rva":193048,"/size":0,"/vaddr":6442643992,"@id":"??_C@_19KLNMNDPL@?$AA?4?$AAm?$AAp?$AAg?$AA?$AA@"}
+{"/rva":185016,"/size":0,"/vaddr":6442635960,"@id":"??_C@_1BI@LOOAADOG@?$AAB?$AAa?$AAg?$AAM?$AAR?$AAU?$AA?5?$AAS?$AAi?$AAz?$AAe?$AA?$AA@"}
+{"/rva":192784,"/size":0,"/vaddr":6442643728,"@id":"??_C@_1M@EEELKBDA@?$AA?4?$AAa?$AAi?$AAf?$AAf?$AA?$AA@"}
+{"/rva":28428,"/size":168,"/vaddr":6442479372,"@id":"?_EnsureFolderDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/rva":12780,"/size":0,"/vaddr":6442463724,"@id":"?_EnsureTypeFromAttributes@CXMLPropStoreSaxParser@@AEAAXPEAUISAXAttributes@@PEAUPROPVALUERESULT@@@Z"}
+{"/procedure_size":132,"/rva":8016,"/size":132,"/vaddr":6442458960,"@id":"Microsoft::WRL::Details::RuntimeClass<Microsoft::WRL::Details::InterfaceList<ISAXContentHandler,Microsoft::WRL::Details::InterfaceList<ISAXErrorHandler,Microsoft::WRL::Details::Nil> >,Microsoft::WRL::RuntimeClassFlags<2>,1,0,0>::Release"}
+{"/rva":88752,"/size":16,"/vaddr":6442539696,"@id":"SHRegSetUSValueAStub"}
+{"/rva":88832,"/size":0,"/vaddr":6442539776,"@id":"StrCSpnA"}
+{"/rva":310608,"/size":0,"/vaddr":6442761552,"@id":"__@@_PchSym_@00@hsvooUhsodzkrUhixzUlyquivUznwGEUkireOlyq@shlwansi"}
+{"/rva":265000,"/size":0,"/vaddr":6442715944,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_obsolete_l1_1_0_dll"}
+{"/rva":290976,"/size":0,"/vaddr":6442741920,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
+{"/rva":324544,"/size":0,"/vaddr":6442775488,"@id":"__imp_CoWaitForMultipleHandles"}
+{"/rva":325296,"/size":0,"/vaddr":6442776240,"@id":"__imp_GetDeviceCaps"}
+{"/rva":323688,"/size":0,"/vaddr":6442774632,"@id":"__imp_SysAllocString"}

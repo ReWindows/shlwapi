@@ -1,0 +1,16 @@
+{"/rva":281754,"/size":0,"/vaddr":6442732698,"@id":"#ordinal28"}
+{"/rva":284538,"/size":0,"/vaddr":6442735482,"@id":"#ordinal402"}
+{"/rva":103488,"/size":0,"/vaddr":6442554432,"@id":"#ordinal409"}
+{"/rva":285656,"/size":0,"/vaddr":6442736600,"@id":"#ordinal421"}
+{"/rva":102992,"/size":32,"/vaddr":6442553936,"@id":"AssocCopyVerbs"}
+{"/rva":87760,"/size":16,"/vaddr":6442538704,"@id":"PathGetCharTypeAStub"}
+{"/rva":48160,"/size":64,"/vaddr":6442499104,"@id":"SHFindDataBlock"}
+{"/rva":127888,"/size":16,"/vaddr":6442578832,"@id":"SHRegisterClassWStub"}
+{"/rva":128096,"/size":48,"/vaddr":6442579040,"@id":"SHSearchMapInt"}
+{"/rva":89264,"/size":16,"/vaddr":6442540208,"@id":"StrSpnWStub"}
+{"/rva":235296,"/size":0,"/vaddr":6442686240,"@id":"_GUID_000214e2_0000_0000_c000_000000000046"}
+{"/rva":324024,"/size":0,"/vaddr":6442774968,"@id":"__imp_PSPropertyBag_ReadStream"}
+{"/rva":178064,"/size":0,"/vaddr":6442629008,"@id":"__imp_PathCommonPrefixA"}
+{"/rva":180056,"/size":0,"/vaddr":6442631000,"@id":"__imp_wcschr"}
+{"/rva":190112,"/size":0,"/vaddr":6442641056,"@id":"__sz_api_ms_win_shcore_obsolete_l1_1_0_dll"}
+{"/rva":72614,"/size":12,"/vaddr":6442523558,"@id":"memcmp"}

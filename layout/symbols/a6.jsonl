@@ -1,0 +1,11 @@
+{"/rva":282039,"/size":0,"/vaddr":6442732983,"@id":"#ordinal309"}
+{"/rva":126032,"/size":0,"/vaddr":6442576976,"@id":"#ordinal541"}
+{"/rva":186288,"/size":0,"/vaddr":6442637232,"@id":"??_7CXMLPropStore@@6BIXMLPropertyStoreInit@@@"}
+{"/rva":145996,"/size":392,"/vaddr":6442596940,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
+{"/procedure_size":139,"/rva":27248,"/size":139,"/vaddr":6442478192,"@id":"CViewStatePropertyBag::Write"}
+{"/procedure_size":498,"/rva":12240,"/size":498,"/vaddr":6442463184,"@id":"CXMLPropStoreSaxParser::characters"}
+{"/rva":136368,"/size":116,"/vaddr":6442587312,"@id":"IStream_WritePidl"}
+{"/rva":110624,"/size":80,"/vaddr":6442561568,"@id":"PathUnmakeSystemFolderW"}
+{"/rva":88512,"/size":16,"/vaddr":6442539456,"@id":"SHRegDeleteUSValueAStub"}
+{"/rva":41872,"/size":160,"/vaddr":6442492816,"@id":"SHWeakQueryInterface"}
+{"/rva":177872,"/size":0,"/vaddr":6442628816,"@id":"api-ms-win-core-rtlsupport-l1-2-0_NULL_THUNK_DATA"}

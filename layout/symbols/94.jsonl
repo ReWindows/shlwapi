@@ -1,0 +1,21 @@
+{"/rva":281847,"/size":0,"/vaddr":6442732791,"@id":"#ordinal26"}
+{"/rva":87408,"/size":0,"/vaddr":6442538352,"@id":"#ordinal30"}
+{"/rva":289012,"/size":0,"/vaddr":6442739956,"@id":"#ordinal338"}
+{"/rva":290619,"/size":0,"/vaddr":6442741563,"@id":"#ordinal391"}
+{"/rva":197136,"/size":0,"/vaddr":6442648080,"@id":"??_C@_1M@IGHNNCBM@?$AAH?$AAK?$AAL?$AAM?$AA?3?$AA?$AA@"}
+{"/rva":137600,"/size":64,"/vaddr":6442588544,"@id":"?ViewState_ReleaseBag@@YAHPEAX0@Z"}
+{"/rva":162544,"/size":364,"/vaddr":6442613488,"@id":"IsTypeInList"}
+{"/rva":87520,"/size":16,"/vaddr":6442538464,"@id":"ParseURLAStub"}
+{"/rva":88048,"/size":0,"/vaddr":6442538992,"@id":"PathMatchSpecA"}
+{"/rva":137088,"/size":48,"/vaddr":6442588032,"@id":"RegOpenKeyWrapW"}
+{"/rva":88656,"/size":0,"/vaddr":6442539600,"@id":"SHRegOpenUSKeyA"}
+{"/rva":88720,"/size":16,"/vaddr":6442539664,"@id":"SHRegQueryUSValueAStub"}
+{"/rva":90320,"/size":0,"/vaddr":6442541264,"@id":"SHUnicodeToUnicode"}
+{"/rva":90320,"/size":16,"/vaddr":6442541264,"@id":"SHUnicodeToUnicodeStub"}
+{"/rva":113440,"/size":0,"/vaddr":6442564384,"@id":"Shlwapi_StrNCatW"}
+{"/rva":57584,"/size":0,"/vaddr":6442508528,"@id":"StrRChrW"}
+{"/rva":193600,"/size":0,"/vaddr":6442644544,"@id":"_GUID_886d8eeb_8cf2_4446_8d02_cdba1dbdcf99"}
+{"/rva":177208,"/size":0,"/vaddr":6442628152,"@id":"__imp_LoadStringA"}
+{"/rva":324080,"/size":0,"/vaddr":6442775024,"@id":"__imp_PSPropertyBag_ReadPropertyKey"}
+{"/rva":178168,"/size":0,"/vaddr":6442629112,"@id":"__imp_PathSearchAndQualifyW"}
+{"/procedure_size":40,"/rva":4192,"/size":40,"/vaddr":6442455136,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

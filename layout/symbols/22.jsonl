@@ -1,0 +1,16 @@
+{"/rva":137424,"/size":0,"/vaddr":6442588368,"@id":"#ordinal265"}
+{"/rva":23040,"/size":0,"/vaddr":6442473984,"@id":"#ordinal287"}
+{"/rva":111776,"/size":0,"/vaddr":6442562720,"@id":"#ordinal413"}
+{"/rva":286146,"/size":0,"/vaddr":6442737090,"@id":"#ordinal606"}
+{"/rva":279759,"/size":0,"/vaddr":6442730703,"@id":"#ordinal63"}
+{"/rva":9096,"/size":0,"/vaddr":6442460040,"@id":"??1CXMLPropStoreSaxParser@@EEAA@XZ"}
+{"/rva":238152,"/size":0,"/vaddr":6442689096,"@id":"??_C@_1BA@GGKLMCAG@?$AAb?$AAo?$AAo?$AAl?$AAe?$AAa?$AAn?$AA?$AA@"}
+{"/rva":13180,"/size":0,"/vaddr":6442464124,"@id":"?_LoadResourceString@CXMLPropStoreSaxParser@@AEAAJPEBG0PEAG_K@Z"}
+{"/procedure_size":293,"/rva":29376,"/size":293,"/vaddr":6442480320,"@id":"CViewStatePropertyBag::_FindNearestInheritBag"}
+{"/rva":50000,"/size":0,"/vaddr":6442500944,"@id":"PathRemoveBackslashW"}
+{"/rva":88384,"/size":16,"/vaddr":6442539328,"@id":"PathUnExpandEnvStringsWStub"}
+{"/rva":54304,"/size":16,"/vaddr":6442505248,"@id":"SHFreeDataBlockList"}
+{"/rva":177288,"/size":0,"/vaddr":6442628232,"@id":"__imp_FormatMessageW"}
+{"/rva":177360,"/size":0,"/vaddr":6442628304,"@id":"__imp_GetUserDefaultUILanguage"}
+{"/rva":178560,"/size":0,"/vaddr":6442629504,"@id":"__imp_PathIsSameRootW"}
+{"/rva":324792,"/size":0,"/vaddr":6442775736,"@id":"__imp_SHRegGetPathA"}

@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":128448,"/size":240,"@id":"#ordinal186"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32320,"/size":208,"@id":"?Release@CBasePropertyBag@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89824,"/size":16,"@id":"SHCopyKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59728,"/size":32,"@id":"SHQueryValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88448,"/size":16,"@id":"SHRegCreateUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89472,"/size":16,"@id":"UrlCompareW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68448,"/size":32,"@id":"__imp_load_StrRetToStrW"}

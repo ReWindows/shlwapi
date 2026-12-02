@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":136896,"/size":16,"@id":"#ordinal347"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87744,"/size":16,"@id":"PathGetArgsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87856,"/size":16,"@id":"PathIsRelativeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72496,"/size":106,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70080,"/size":32,"@id":"__imp_load_CoWaitForMultipleHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68320,"/size":32,"@id":"__imp_load_SHUnicodeToAnsiCP"}

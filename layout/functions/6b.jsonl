@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":117492,"/size":364,"@id":"?GetCipherStrength@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101472,"/size":236,"@id":"?_AssocMakeCommand@@YAJKPEAUHKEY__@@PEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25168,"/size":128,"@id":"DPA_InsertPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90112,"/size":16,"@id":"SHQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37480,"/size":136,"@id":"StringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62768,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68576,"/size":32,"@id":"__imp_load_SHCreateWorkerWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117184,"/size":80,"@id":"wnsprintfA"}
