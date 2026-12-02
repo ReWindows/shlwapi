@@ -1,7 +1,4 @@
-{"/rva":298094,"/size":0,"/vaddr":6442749038,"@id":"#ordinal272"}
-{"/rva":296862,"/size":0,"/vaddr":6442747806,"@id":"#ordinal297"}
-{"/rva":142868,"/size":92,"/vaddr":6442593812,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
-{"/rva":60544,"/size":0,"/vaddr":6442511488,"@id":"PathIsFileSpecW"}
-{"/rva":74992,"/size":32,"/vaddr":6442525936,"@id":"SHRegGetIntWStub"}
-{"/rva":336896,"/size":0,"/vaddr":6442787840,"@id":"__imp_SHEvaluateSystemCommandTemplate"}
-{"/rva":47114,"/size":18,"/vaddr":6442498058,"@id":"__imp_load_SHDeleteKeyW"}
+{"/rva":38716,"/size":84,"/vaddr":6442489660,"@id":"IsStrRetToStrWPresent"}
+{"/rva":25456,"/size":256,"/vaddr":6442476400,"@id":"PathFileExistsDefExtW_Forwarder"}
+{"/rva":71160,"/size":0,"/vaddr":6442522104,"@id":"PathIsFileSpecW"}
+{"/rva":98544,"/size":0,"/vaddr":6442549488,"@id":"__imp_PathFindOnPathW"}
