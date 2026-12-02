@@ -1,21 +1,3 @@
-{"/rva":365750,"/size":0,"/vaddr":6442816694,"@id":"#ordinal252"}
-{"/rva":369868,"/size":0,"/vaddr":6442820812,"@id":"#ordinal427"}
-{"/rva":360699,"/size":0,"/vaddr":6442811643,"@id":"#ordinal90"}
-{"/rva":267952,"/size":0,"/vaddr":6442718896,"@id":"??_C@_19INIEGAMH@?$AA?4?$AAj?$AAs?$AAe@"}
-{"/rva":269016,"/size":0,"/vaddr":6442719960,"@id":"??_C@_1BE@BOMJBEEO@?$AA?4?$AAv?$AAs?$AAm?$AAa?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":321912,"/size":0,"/vaddr":6442772856,"@id":"??_C@_1CI@JBBBDLJG@?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAS?$AAe?$AAt?$AAt@"}
-{"/rva":275200,"/size":0,"/vaddr":6442726144,"@id":"??_C@_1CO@JAAPBGNJ@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
-{"/rva":92968,"/size":380,"/vaddr":6442543912,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/rva":192960,"/size":176,"/vaddr":6442643904,"@id":"?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z"}
-{"/rva":107408,"/size":304,"/vaddr":6442558352,"@id":"PathFileExistsAndAttributesA"}
-{"/rva":87296,"/size":32,"/vaddr":6442538240,"@id":"PathIsPrefixAStub"}
-{"/rva":71056,"/size":0,"/vaddr":6442522000,"@id":"PathIsUNCA"}
-{"/rva":65408,"/size":0,"/vaddr":6442516352,"@id":"SHAnsiToUnicode"}
-{"/rva":88304,"/size":0,"/vaddr":6442539248,"@id":"SHRegDeleteEmptyUSKeyW"}
-{"/rva":49440,"/size":32,"/vaddr":6442500384,"@id":"StrCmpNWStub"}
-{"/rva":258528,"/size":0,"/vaddr":6442709472,"@id":"__imp_ExpandEnvironmentStringsW"}
-{"/rva":260392,"/size":0,"/vaddr":6442711336,"@id":"__imp_LeaveCriticalSection"}
-{"/rva":81664,"/size":18,"/vaddr":6442532608,"@id":"__imp_load_SHUnlockShared"}
-{"/rva":76860,"/size":160,"/vaddr":6442527804,"@id":"__tlregdtor"}
-{"/rva":269712,"/size":0,"/vaddr":6442720656,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}
-{"/procedure_size":50,"/rva":48768,"/size":50,"/vaddr":6442499712,"@id":"`dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}
+{"/rva":45402,"/size":0,"/vaddr":6442496346,"@id":"PathIsUNCA"}
+{"/rva":48576,"/size":0,"/vaddr":6442499520,"@id":"SHAnsiToUnicode"}
+{"/rva":51161,"/size":0,"/vaddr":6442502105,"@id":"SHRegDeleteEmptyUSKeyW"}
