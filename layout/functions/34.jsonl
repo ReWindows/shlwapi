@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34616,"/size":232,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114916,"/size":60,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57312,"/size":64,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204976,"/size":164,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_60747555@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122020,"/size":236,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182912,"/size":64,"@id":"?deserialize@?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84406,"/size":18,"@id":"__imp_load_CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73236,"/size":18,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73308,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74892,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7280,"/size":32,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10128,"/size":96,"@id":"SHUnicodeToAnsiCP"}

@@ -1,13 +1,2 @@
-{"@id":"#ordinal447","symbol_ids":["#ordinal447","FixSlashesAndColonA"]}
-{"@id":"??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z","symbol_ids":["??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"]}
-{"@id":"??1CIniPropertyBag@@EEAA@XZ","symbol_ids":["??1CIniPropertyBag@@EEAA@XZ"]}
-{"@id":"?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
-{"@id":"PathAddBackslashW","symbol_ids":["PathAddBackslashW","PathAddBackslashWStub"]}
-{"@id":"PathIsFileSpecA","symbol_ids":["PathIsFileSpecA","PathIsFileSpecAStub"]}
-{"@id":"SHRegEnumUSKeyW","symbol_ids":["SHRegEnumUSKeyW","SHRegEnumUSKeyWStub"]}
-{"@id":"SHRegQueryInfoUSKeyW","symbol_ids":["SHRegQueryInfoUSKeyW","SHRegQueryInfoUSKeyWStub"]}
-{"@id":"SHSkipJunction","symbol_ids":["SHSkipJunction"]}
-{"@id":"StrCSpnIW","symbol_ids":["StrCSpnIW","StrCSpnIWStub"]}
-{"@id":"__CxxFrameHandler3","symbol_ids":["__CxxFrameHandler3"]}
-{"@id":"__imp_load_CreateFontIndirectW","symbol_ids":["__imp_load_CreateFontIndirectW"]}
-{"@id":"__imp_load_PSPropertyBag_WriteInt","symbol_ids":["__imp_load_PSPropertyBag_WriteInt"]}
+{"@id":"SHSkipJunction","symbol_ids":["SHSkipJunction","SHSkipJunction_Forwarder"]}
+{"@id":"__imp_load_SHStringFromGUIDW","symbol_ids":["__imp_load_SHStringFromGUIDW"]}
