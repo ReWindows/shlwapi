@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":137568,"/size":16,"@id":"#ordinal537"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163312,"/size":12,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86700,"/size":68,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165728,"/size":160,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168544,"/size":112,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91584,"/size":96,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136832,"/size":16,"@id":"#ordinal537"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162576,"/size":12,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86028,"/size":68,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164992,"/size":160,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167808,"/size":112,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90912,"/size":96,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}

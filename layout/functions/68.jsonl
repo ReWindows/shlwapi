@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":152576,"/size":160,"@id":"#ordinal331"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151840,"/size":160,"@id":"#ordinal331"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45020,"/size":40,"@id":"??2@YAPEAX_KAEBUnothrow_t@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144704,"/size":176,"@id":"?Init@CThumbnailMaker@@QEAAJIIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70352,"/size":140,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143968,"/size":176,"@id":"?Init@CThumbnailMaker@@QEAAJIIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70380,"/size":148,"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37248,"/size":208,"@id":"ColorRGBToHLS"}

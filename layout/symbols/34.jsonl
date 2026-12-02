@@ -1,16 +1,16 @@
-{"/rva":317405,"/size":0,"/vaddr":6442768349,"@id":"#ordinal104"}
+{"/rva":316605,"/size":0,"/vaddr":6442767549,"@id":"#ordinal104"}
 {"/rva":40868,"/size":160,"/vaddr":6442491812,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":280768,"/size":0,"/vaddr":6442731712,"@id":"??_C@_1HG@BEMFKIOF@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
+{"/rva":279968,"/size":0,"/vaddr":6442730912,"@id":"??_C@_1HG@BEMFKIOF@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
 {"/rva":57220,"/size":52,"/vaddr":6442508164,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
 {"/rva":37936,"/size":0,"/vaddr":6442488880,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
 {"/rva":62968,"/size":160,"/vaddr":6442513912,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
 {"/rva":342800,"/size":0,"/vaddr":6442793744,"@id":"HotPatchSpareGlobal10"}
-{"/rva":139680,"/size":304,"/vaddr":6442590624,"@id":"SHMessageBoxCheckExA"}
-{"/rva":324166,"/size":0,"/vaddr":6442775110,"@id":"SHUnicodeToAnsiCP"}
-{"/rva":219976,"/size":0,"/vaddr":6442670920,"@id":"__imp_CreateEventExW"}
-{"/rva":219144,"/size":0,"/vaddr":6442670088,"@id":"__imp_PathIsUNCServerA"}
+{"/rva":138944,"/size":304,"/vaddr":6442589888,"@id":"SHMessageBoxCheckExA"}
+{"/rva":323366,"/size":0,"/vaddr":6442774310,"@id":"SHUnicodeToAnsiCP"}
+{"/rva":219160,"/size":0,"/vaddr":6442670104,"@id":"__imp_CreateEventExW"}
+{"/rva":218328,"/size":0,"/vaddr":6442669272,"@id":"__imp_PathIsUNCServerA"}
 {"/rva":51450,"/size":18,"/vaddr":6442502394,"@id":"__imp_load_CreateSolidBrush"}
 {"/rva":42390,"/size":18,"/vaddr":6442493334,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
 {"/rva":42462,"/size":18,"/vaddr":6442493406,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
 {"/procedure_size":25,"/rva":4272,"/size":25,"/vaddr":6442455216,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
-{"/rva":307144,"/size":0,"/vaddr":6442758088,"@id":"MrmCoreR_NULL_THUNK_DATA_DLB"}
+{"/rva":306336,"/size":0,"/vaddr":6442757280,"@id":"MrmCoreR_NULL_THUNK_DATA_DLB"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38608,"/size":112,"@id":"#ordinal269"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161164,"/size":216,"@id":"??$_InitializeHelper@V<lambda_fe718337787c493ce2d833414db25eba>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_fe718337787c493ce2d833414db25eba>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194048,"/size":208,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160428,"/size":216,"@id":"??$_InitializeHelper@V<lambda_fe718337787c493ce2d833414db25eba>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_fe718337787c493ce2d833414db25eba>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193312,"/size":208,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14248,"/size":32,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31024,"/size":160,"@id":"PathIsDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81728,"/size":32,"@id":"PathUnExpandEnvStringsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74448,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81056,"/size":32,"@id":"PathUnExpandEnvStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73776,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

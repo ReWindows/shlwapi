@@ -1,10 +1,10 @@
 {"/rva":14336,"/size":0,"/vaddr":6442465280,"@id":"#ordinal516"}
-{"/rva":232704,"/size":0,"/vaddr":6442683648,"@id":"??_C@_19DGICBEEO@?$AA?4?$AAo?$AAp?$AAs@"}
-{"/rva":279944,"/size":0,"/vaddr":6442730888,"@id":"??_C@_1CC@JNHACJEI@?$AAU?$AAs?$AAe?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAC?$AAo?$AAm?$AAp?$AAl?$AAe?$AAt@"}
+{"/rva":233488,"/size":0,"/vaddr":6442684432,"@id":"??_C@_19DGICBEEO@?$AA?4?$AAo?$AAp?$AAs@"}
+{"/rva":279144,"/size":0,"/vaddr":6442730088,"@id":"??_C@_1CC@JNHACJEI@?$AAU?$AAs?$AAe?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAC?$AAo?$AAm?$AAp?$AAl?$AAe?$AAt@"}
 {"/rva":61352,"/size":496,"/vaddr":6442512296,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/rva":95056,"/size":0,"/vaddr":6442546000,"@id":"SHEnumKeyExA"}
+{"/rva":94384,"/size":0,"/vaddr":6442545328,"@id":"SHEnumKeyExA"}
 {"/rva":38512,"/size":0,"/vaddr":6442489456,"@id":"SHRegGetBoolUSValueW"}
-{"/rva":225568,"/size":0,"/vaddr":6442676512,"@id":"_GUID_68284faa_6a48_11d0_8c78_00c04fd918b4"}
+{"/rva":224752,"/size":0,"/vaddr":6442675696,"@id":"_GUID_68284faa_6a48_11d0_8c78_00c04fd918b4"}
 {"/rva":342600,"/size":0,"/vaddr":6442793544,"@id":"__hmod__apphelp_dll"}
 {"/rva":362176,"/size":0,"/vaddr":6442813120,"@id":"__imp_PathIsNetworkPathW"}
-{"/rva":220840,"/size":0,"/vaddr":6442671784,"@id":"__imp_memmove_s"}
+{"/rva":220024,"/size":0,"/vaddr":6442670968,"@id":"__imp_memmove_s"}

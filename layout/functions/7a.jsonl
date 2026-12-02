@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38048,"/size":208,"@id":"#ordinal167"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195664,"/size":176,"@id":"#ordinal294"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83296,"/size":32,"@id":"#ordinal400"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115712,"/size":144,"@id":"#ordinal468"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73472,"/size":16,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194928,"/size":176,"@id":"#ordinal294"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82624,"/size":32,"@id":"#ordinal400"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114976,"/size":144,"@id":"#ordinal468"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72800,"/size":16,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17728,"/size":176,"@id":"?_IsSystemFolder@CViewStatePropertyBag@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83136,"/size":32,"@id":"StrCmpNCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82464,"/size":32,"@id":"StrCmpNCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42732,"/size":18,"@id":"__imp_load_PSGetPropertyKeyFromName"}

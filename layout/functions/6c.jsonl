@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":169108,"/size":264,"@id":"?ReportFailure_Msg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175928,"/size":372,"@id":"?_CreateRelativeXPath@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGPEAPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168372,"/size":264,"@id":"?ReportFailure_Msg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175192,"/size":372,"@id":"?_CreateRelativeXPath@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGPEAPEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24160,"/size":224,"@id":"AssocQueryKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117272,"/size":74,"@id":"IsOtherDir#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82080,"/size":32,"@id":"SHRegEnumUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116536,"/size":74,"@id":"IsOtherDir#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81408,"/size":32,"@id":"SHRegEnumUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45184,"/size":96,"@id":"_IsNonwritableInCurrentImage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47771,"/size":18,"@id":"__imp_load_IStream_Reset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42264,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadDWORD"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94352,"/size":32,"@id":"IStream_Reset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127340,"/size":160,"@id":"StringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74400,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93680,"/size":32,"@id":"IStream_Reset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126604,"/size":160,"@id":"StringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73728,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42138,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteBSTR"}
