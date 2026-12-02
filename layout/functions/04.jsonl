@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18688,"/size":144,"@id":"#ordinal639"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23022,"/size":18,"@id":"__DllMainCRTStartup$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7670,"/size":18,"@id":"__imp_load_IShellFolder_ParseDisplayName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159536,"/size":64,"@id":"#ordinal639"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204864,"/size":64,"@id":"??_ECXMLPropStore@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117808,"/size":12,"@id":"?Initialize@TraceLoggingProvider@wil@@MEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124976,"/size":156,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214280,"/size":204,"@id":"?_AddEntryAndRetrieveReference@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEAPEAUPROPVALUERESULT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83395,"/size":18,"@id":"__imp_load_SHOpenRegStream2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87968,"/size":18,"@id":"__imp_load_SendMessageW"}

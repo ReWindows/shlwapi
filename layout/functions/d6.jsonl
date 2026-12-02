@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7652,"/size":18,"@id":"__imp_load_CalculateAspectRatio"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7922,"/size":139,"@id":"__imp_load_ColorRGBToHLS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42076,"/size":68,"@id":"??2@YAPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145244,"/size":132,"@id":"?GetDockedState@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192460,"/size":44,"@id":"?on_destroy@?$shared_data@$0A@$0A@$0A@@details@tip2@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88384,"/size":18,"@id":"__imp_load_DefWindowProcA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246736,"/size":31,"@id":"`dynamic atexit destructor for 'CViewStatePropertyBag::s_mruCachedOriginal''"}

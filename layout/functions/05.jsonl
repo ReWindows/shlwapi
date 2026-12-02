@@ -1,3 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22716,"/size":52,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7274,"/size":18,"@id":"__imp_load_SHGetIniStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8151,"/size":18,"@id":"__imp_load_SKSetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89088,"/size":32,"@id":"#ordinal562"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241520,"/size":448,"@id":"?DithScan8to8@@YAXPEAEPEBEPEBUtagRGBQUAD@@21PEAUERRBUF@@3III@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119952,"/size":108,"@id":"?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210224,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125344,"/size":48,"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32288,"/size":64,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91120,"/size":32,"@id":"SHRegQueryUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131792,"/size":96,"@id":"ShellMessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35888,"/size":448,"@id":"VariantChangeTypeForRead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82770,"/size":18,"@id":"__imp_load_SHCopyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81504,"/size":139,"@id":"__imp_load_SHDeleteValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82878,"/size":18,"@id":"__imp_load_SHGetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83431,"/size":18,"@id":"__imp_load_SHUnicodeToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129880,"/size":140,"@id":"wil_details_NtUpdateWnfStateData"}

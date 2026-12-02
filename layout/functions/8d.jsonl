@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9584,"/size":80,"@id":"#ordinal34"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8205,"/size":18,"@id":"__imp_load_PathIsDirectoryEmptyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5849,"/size":18,"@id":"__imp_load_SHSimulateDrop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4696,"/size":16,"@id":"_encoded_null"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89056,"/size":32,"@id":"#ordinal34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200544,"/size":32,"@id":"#ordinal525"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153108,"/size":452,"@id":"?ACGetLists@@YAPEAUIUnknown@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119460,"/size":124,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100904,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74584,"/size":72,"@id":"?_ExpandedEnvironmentStringsCheckForTruncation@@YAKKPEBGPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227088,"/size":52,"@id":"?_TerminateParsing@CXMLPropStoreSaxParser@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243276,"/size":288,"@id":"SHFusionInitializeFromModuleID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104992,"/size":32,"@id":"SHSetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244524,"/size":96,"@id":"_GetProcFromComCtl32"}
