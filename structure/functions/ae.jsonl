@@ -4,3 +4,4 @@
 {"@id":"PathCreateFromUrlAlloc","symbol_ids":["PathCreateFromUrlAlloc","PathCreateFromUrlAllocStub"]}
 {"@id":"StrChrNIW","symbol_ids":["StrChrNIW","StrChrNIWStub"]}
 {"@id":"UrlIsA","symbol_ids":["UrlIsA","UrlIsAStub"]}
+{"@id":"wil_details_NtQueryWnfStateData","symbol_ids":["wil_details_NtQueryWnfStateData"]}

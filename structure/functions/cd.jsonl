@@ -1,3 +1,4 @@
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?Init@CStrInW@@IEAAXPEBDH@Z","symbol_ids":["?Init@CStrInW@@IEAAXPEBDH@Z"]}
 {"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","_PathUnExpandEnvStrings"]}
 {"@id":"PathIsSystemFolderW","symbol_ids":["PathIsSystemFolderW"]}
@@ -5,3 +6,4 @@
 {"@id":"PathStripPathA","symbol_ids":["PathStripPathA","PathStripPathAStub"]}
 {"@id":"PathStripPathW","symbol_ids":["PathStripPathW","PathStripPathWStub"]}
 {"@id":"__imp_load_PSPropertyBag_ReadULONGLONG","symbol_ids":["__imp_load_PSPropertyBag_ReadULONGLONG"]}
+{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"]}

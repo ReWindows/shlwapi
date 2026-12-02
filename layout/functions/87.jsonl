@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":205360,"/size":192,"@id":"#ordinal232"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145280,"/size":304,"@id":"#ordinal291"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63824,"/size":272,"@id":"#ordinal561"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35604,"/size":28,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79464,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6496,"/size":16,"@id":"PathFindOnPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39456,"/size":32,"@id":"PathGetCharTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":248016,"/size":192,"@id":"#ordinal232"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188336,"/size":304,"@id":"#ordinal291"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104736,"/size":272,"@id":"#ordinal561"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36036,"/size":28,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120472,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82784,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6592,"/size":16,"@id":"PathFindOnPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39888,"/size":32,"@id":"PathGetCharTypeW"}

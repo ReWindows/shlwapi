@@ -8,3 +8,4 @@
 {"@id":"PathMakeSystemFolderA","symbol_ids":["PathMakeSystemFolderA"]}
 {"@id":"SHSendMessageBroadcastA","symbol_ids":["SHSendMessageBroadcastA"]}
 {"@id":"__imp_load_PSPropertyBag_Delete","symbol_ids":["__imp_load_PSPropertyBag_Delete"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"]}

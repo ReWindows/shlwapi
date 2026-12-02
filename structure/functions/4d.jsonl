@@ -3,4 +3,6 @@
 {"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z","symbol_ids":["??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z"]}
 {"@id":"?AddRef@CXMLPropStore@@WBA@EAAKXZ","symbol_ids":["?AddRef@CXMLPropStore@@WBA@EAAKXZ"]}
 {"@id":"?GetCount@CXMLPropStore@@UEAAJPEAK@Z","symbol_ids":["?GetCount@CXMLPropStore@@UEAAJPEAK@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"__imp_load_SHDeleteEmptyKeyA","symbol_ids":["__imp_load_SHDeleteEmptyKeyA"]}

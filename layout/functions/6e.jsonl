@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":115200,"/size":32,"@id":"#ordinal381"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99228,"/size":116,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163088,"/size":32,"@id":"#ordinal381"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133420,"/size":116,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96860,"/size":256,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID56287097@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
