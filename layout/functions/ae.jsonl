@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":203472,"/size":80,"@id":"#ordinal366"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204144,"/size":80,"@id":"#ordinal366"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29056,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25188,"/size":254,"@id":"?_ProcessDetach@@YAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115632,"/size":32,"@id":"PathCreateFromUrlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117568,"/size":32,"@id":"StrChrNIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118592,"/size":32,"@id":"UrlIsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116304,"/size":32,"@id":"PathCreateFromUrlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118240,"/size":32,"@id":"StrChrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119264,"/size":32,"@id":"UrlIsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59368,"/size":148,"@id":"wil_details_NtQueryWnfStateData"}
