@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":78696,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172660,"/size":364,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78688,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172580,"/size":364,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6652,"/size":309,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19456,"/size":64,"@id":"PathIsSystemFolderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148504,"/size":200,"@id":"PathIsValidCharA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103456,"/size":32,"@id":"PathStripPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103488,"/size":32,"@id":"PathStripPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148424,"/size":200,"@id":"PathIsValidCharA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103376,"/size":32,"@id":"PathStripPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103408,"/size":32,"@id":"PathStripPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47317,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadULONGLONG"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4544,"/size":16,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''"}

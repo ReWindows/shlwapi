@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":116656,"/size":32,"@id":"#ordinal459"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83232,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116576,"/size":32,"@id":"#ordinal459"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83224,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37568,"/size":32,"@id":"?GetFirstEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16096,"/size":80,"@id":"?_GetViewStateKey@CViewStatePropertyBag@@AEAAPEAUHKEY__@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115616,"/size":32,"@id":"PathAddExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101645,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115536,"/size":32,"@id":"PathAddExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101565,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57434,"/size":18,"@id":"__imp_load_SystemParametersInfoW"}

@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":203088,"/size":48,"@id":"#ordinal124"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138440,"/size":288,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203008,"/size":48,"@id":"#ordinal124"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138360,"/size":288,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14428,"/size":168,"@id":"?_EnsureUserDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200936,"/size":129,"@id":"RtlpGetVerValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104146,"/size":94,"@id":"StringVPrintfWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104128,"/size":18,"@id":"UrlCreateFromPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200856,"/size":129,"@id":"RtlpGetVerValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104066,"/size":94,"@id":"StringVPrintfWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104048,"/size":18,"@id":"UrlCreateFromPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47461,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadRECTL"}

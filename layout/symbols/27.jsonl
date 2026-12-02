@@ -1,11 +1,11 @@
 {"/rva":35024,"/size":0,"/vaddr":6442485968,"@id":"#ordinal231"}
-{"/rva":368969,"/size":0,"/vaddr":6442819913,"@id":"#ordinal644"}
-{"/rva":203776,"/size":0,"/vaddr":6442654720,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
-{"/rva":218168,"/size":920,"/vaddr":6442669112,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
-{"/rva":201728,"/size":32,"/vaddr":6442652672,"@id":"GetFileVersionInfoSizeWrapW"}
+{"/rva":368985,"/size":0,"/vaddr":6442819929,"@id":"#ordinal644"}
+{"/rva":203696,"/size":0,"/vaddr":6442654640,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
+{"/rva":218088,"/size":920,"/vaddr":6442669032,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
+{"/rva":201648,"/size":32,"/vaddr":6442652592,"@id":"GetFileVersionInfoSizeWrapW"}
 {"/rva":31200,"/size":224,"/vaddr":6442482144,"@id":"IStream_ReadPidl"}
 {"/rva":12336,"/size":544,"/vaddr":6442463280,"@id":"SHRestrictionLookup"}
-{"/rva":281144,"/size":0,"/vaddr":6442732088,"@id":"_GUID_22f55882_280b_11d0_a8a9_00a0c90c2004"}
+{"/rva":281128,"/size":0,"/vaddr":6442732072,"@id":"_GUID_22f55882_280b_11d0_a8a9_00a0c90c2004"}
 {"/rva":270256,"/size":0,"/vaddr":6442721200,"@id":"__imp_EtwUnregisterTraceGuids"}
 {"/rva":419528,"/size":0,"/vaddr":6442870472,"@id":"__imp_PathBuildRootW"}
 {"/rva":268184,"/size":0,"/vaddr":6442719128,"@id":"__imp_PathRenameExtensionA"}
