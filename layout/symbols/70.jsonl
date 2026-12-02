@@ -1,4 +1,4 @@
 {"/rva":35936,"/size":0,"/vaddr":6442486880,"@id":"#ordinal179"}
 {"/rva":18016,"/size":0,"/vaddr":6442468960,"@id":"IUnknown_GetWindow"}
-{"/rva":49936,"/size":0,"/vaddr":6442500880,"@id":"__imp_EventRegister"}
-{"/rva":49688,"/size":0,"/vaddr":6442500632,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":49944,"/size":0,"/vaddr":6442500888,"@id":"__imp_EventRegister"}
+{"/rva":49696,"/size":0,"/vaddr":6442500640,"@id":"__imp_UnhandledExceptionFilter"}

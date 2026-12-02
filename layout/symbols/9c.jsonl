@@ -1,5 +1,5 @@
 {"/rva":6108,"/size":0,"/vaddr":6442457052,"@id":"IsPathIsDirectoryEmptyWPresent"}
 {"/rva":84925,"/size":0,"/vaddr":6442535869,"@id":"SHRegWriteUSValueA"}
-{"/rva":49744,"/size":0,"/vaddr":6442500688,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":49752,"/size":0,"/vaddr":6442500696,"@id":"__imp_DisableThreadLibraryCalls"}
 {"/rva":102760,"/size":0,"/vaddr":6442553704,"@id":"__imp_SHSetWindowBits"}
 {"/rva":103376,"/size":0,"/vaddr":6442554320,"@id":"__imp_SHSimulateDrop"}

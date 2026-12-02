@@ -2,5 +2,5 @@
 {"/rva":17712,"/size":304,"/vaddr":6442468656,"@id":"IUnknown_Exec_Forwarder"}
 {"/rva":96360,"/size":0,"/vaddr":6442547304,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_1_2_dll"}
 {"/rva":103024,"/size":0,"/vaddr":6442553968,"@id":"__imp_SHSetIniStringW"}
-{"/rva":49776,"/size":0,"/vaddr":6442500720,"@id":"__imp_TerminateProcess"}
-{"/rva":49600,"/size":0,"/vaddr":6442500544,"@id":"__imp__vsnprintf_s"}
+{"/rva":49784,"/size":0,"/vaddr":6442500728,"@id":"__imp_TerminateProcess"}
+{"/rva":49608,"/size":0,"/vaddr":6442500552,"@id":"__imp__vsnprintf_s"}

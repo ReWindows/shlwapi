@@ -2,5 +2,5 @@
 {"/rva":103152,"/size":0,"/vaddr":6442554096,"@id":"__imp_IShellFolder_GetDisplayNameOf"}
 {"/rva":102472,"/size":0,"/vaddr":6442553416,"@id":"__imp_SHGetInverseCMAP"}
 {"/rva":8494,"/size":18,"/vaddr":6442459438,"@id":"__imp_load_SHCreateShellPalette"}
-{"/rva":49648,"/size":0,"/vaddr":6442500592,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":49656,"/size":0,"/vaddr":6442500600,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}
 {"/rva":102488,"/size":0,"/vaddr":6442553432,"@id":"ext-ms-win-shell-shlwapi-l1-1-1_NULL_THUNK_DATA_DLA"}

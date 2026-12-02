@@ -2,5 +2,5 @@
 {"/rva":34592,"/size":0,"/vaddr":6442485536,"@id":"#ordinal279"}
 {"/rva":6108,"/size":0,"/vaddr":6442457052,"@id":"IsPathIsDirectoryEmptyAPresent"}
 {"/rva":89965,"/size":0,"/vaddr":6442540909,"@id":"UrlFixupW"}
-{"/rva":49888,"/size":0,"/vaddr":6442500832,"@id":"__imp_EncodePointer"}
+{"/rva":49896,"/size":0,"/vaddr":6442500840,"@id":"__imp_EncodePointer"}
 {"/rva":8026,"/size":18,"/vaddr":6442458970,"@id":"__imp_load_SHStripMneumonicW"}

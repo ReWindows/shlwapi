@@ -1,5 +1,5 @@
 {"/rva":30880,"/size":0,"/vaddr":6442481824,"@id":"#ordinal193"}
 {"/rva":73551,"/size":0,"/vaddr":6442524495,"@id":"IsInternetESCEnabled"}
 {"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsSHRestrictionLookupPresent"}
-{"/rva":49864,"/size":0,"/vaddr":6442500808,"@id":"__imp_GetTickCount"}
+{"/rva":49872,"/size":0,"/vaddr":6442500816,"@id":"__imp_GetTickCount"}
 {"/rva":8008,"/size":18,"/vaddr":6442458952,"@id":"__imp_load_IUnknown_GetWindow"}

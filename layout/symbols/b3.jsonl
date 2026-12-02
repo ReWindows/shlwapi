@@ -1,6 +1,6 @@
 {"/rva":44432,"/size":0,"/vaddr":6442495376,"@id":"PathCompactPathA"}
 {"/rva":75320,"/size":0,"/vaddr":6442526264,"@id":"PathFindFileNameW"}
-{"/rva":49720,"/size":0,"/vaddr":6442500664,"@id":"__imp_GetProcessHeap"}
+{"/rva":49728,"/size":0,"/vaddr":6442500672,"@id":"__imp_GetProcessHeap"}
 {"/rva":102672,"/size":0,"/vaddr":6442553616,"@id":"__imp_PathMakePrettyW"}
 {"/rva":102936,"/size":0,"/vaddr":6442553880,"@id":"__imp_SHStripMneumonicW"}
-{"/rva":49752,"/size":0,"/vaddr":6442500696,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":49760,"/size":0,"/vaddr":6442500704,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

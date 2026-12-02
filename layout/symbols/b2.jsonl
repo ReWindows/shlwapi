@@ -2,5 +2,5 @@
 {"/rva":78124,"/size":0,"/vaddr":6442529068,"@id":"PathQuoteSpacesW"}
 {"/rva":28064,"/size":288,"/vaddr":6442479008,"@id":"SHCreatePropertyStoreOnXML_Forwarder"}
 {"/rva":40432,"/size":0,"/vaddr":6442491376,"@id":"SHStripMneumonicW"}
-{"/rva":57028,"/size":0,"/vaddr":6442507972,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":57044,"/size":0,"/vaddr":6442507988,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
 {"/rva":7900,"/size":18,"/vaddr":6442458844,"@id":"__imp_load_AssocCreate"}

@@ -3,4 +3,4 @@
 {"/rva":6848,"/size":18,"/vaddr":6442457792,"@id":"__imp_load_MIME_GetExtensionW"}
 {"/rva":7846,"/size":18,"/vaddr":6442458790,"@id":"__imp_load_QuerySourceCreateFromKey"}
 {"/rva":5016,"/size":223,"/vaddr":6442455960,"@id":"__security_init_cookie"}
-{"/rva":49824,"/size":0,"/vaddr":6442500768,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":49832,"/size":0,"/vaddr":6442500776,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}
