@@ -1,10 +1,10 @@
-{"/rva":115936,"/size":0,"/vaddr":6442566880,"@id":"#ordinal455"}
-{"/rva":177904,"/size":0,"/vaddr":6442628848,"@id":"#ordinal504"}
-{"/rva":64136,"/size":232,"/vaddr":6442515080,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":115872,"/size":0,"/vaddr":6442566816,"@id":"#ordinal455"}
+{"/rva":177840,"/size":0,"/vaddr":6442628784,"@id":"#ordinal504"}
+{"/rva":64072,"/size":232,"/vaddr":6442515016,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":396600,"/size":0,"/vaddr":6442847544,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
-{"/rva":146272,"/size":84,"/vaddr":6442597216,"@id":"PathFileExistsDefExtA"}
+{"/rva":146208,"/size":84,"/vaddr":6442597152,"@id":"PathFileExistsDefExtA"}
 {"/rva":29472,"/size":176,"/vaddr":6442480416,"@id":"SHExpandEnvironmentStringsForUserW"}
-{"/rva":117104,"/size":0,"/vaddr":6442568048,"@id":"SHRegWriteUSValueW"}
+{"/rva":117040,"/size":0,"/vaddr":6442567984,"@id":"SHRegWriteUSValueW"}
 {"/rva":419960,"/size":0,"/vaddr":6442870904,"@id":"__imp_SHCreateThreadRef"}
 {"/rva":418552,"/size":0,"/vaddr":6442869496,"@id":"__imp_SetupDiDestroyDeviceInfoList"}
 {"/rva":267824,"/size":0,"/vaddr":6442718768,"@id":"__imp_StrSpnW"}
