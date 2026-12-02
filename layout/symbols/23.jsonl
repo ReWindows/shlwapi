@@ -1,0 +1,15 @@
+{"/rva":35504,"/size":0,"/vaddr":6442486448,"@id":"#ordinal178"}
+{"/rva":282884,"/size":0,"/vaddr":6442733828,"@id":"#ordinal329"}
+{"/rva":104704,"/size":0,"/vaddr":6442555648,"@id":"#ordinal481"}
+{"/rva":199536,"/size":0,"/vaddr":6442650480,"@id":"??_C@_19LBDCJILD@?$AA?4?$AAc?$AAr?$AAt@"}
+{"/rva":247160,"/size":0,"/vaddr":6442698104,"@id":"??_C@_1BI@PEPNHFIJ@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAs?$AAT?$AAa?$AAb@"}
+{"/rva":200848,"/size":0,"/vaddr":6442651792,"@id":"??_C@_1M@KNNNHAPO@?$AAH?$AAK?$AAC?$AAR?$AA?3@"}
+{"/rva":31152,"/size":0,"/vaddr":6442482096,"@id":"?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z"}
+{"/rva":310504,"/size":0,"/vaddr":6442761448,"@id":"?moduleSingleton@?1??Create@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@SAAEAV?$DefaultModule@$00@Details@34@XZ@4V5634@A"}
+{"/rva":35840,"/size":16,"/vaddr":6442486784,"@id":"PathStripToRootWStub"}
+{"/rva":26144,"/size":176,"/vaddr":6442477088,"@id":"SHRemoveDataBlock"}
+{"/rva":28896,"/size":16,"/vaddr":6442479840,"@id":"UrlEscapeWStub"}
+{"/rva":57616,"/size":16,"/vaddr":6442508560,"@id":"UrlGetLocationAStub"}
+{"/rva":43711,"/size":18,"/vaddr":6442494655,"@id":"__imp_load_SHEnumValueW"}
+{"/rva":45054,"/size":18,"/vaddr":6442495998,"@id":"__imp_load_SHWindowsPolicyGetValue"}
+{"/rva":309952,"/size":0,"/vaddr":6442760896,"@id":"_pRawDllMain"}

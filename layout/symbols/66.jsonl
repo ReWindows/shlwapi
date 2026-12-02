@@ -1,0 +1,18 @@
+{"/rva":239896,"/size":0,"/vaddr":6442690840,"@id":"??_C@_13HOIJIPNN@?$AA?5@"}
+{"/rva":196632,"/size":0,"/vaddr":6442647576,"@id":"??_C@_19NMIELAIB@?$AA?4?$AAw?$AAm?$AAa@"}
+{"/rva":191984,"/size":0,"/vaddr":6442642928,"@id":"??_C@_1BG@HAOCIFPA@?$AAB?$AAa?$AAg?$AAs?$AA?2?$AA?$CF?$AAd?$AA?2?$AA?$CF?$AAs@"}
+{"/rva":199008,"/size":0,"/vaddr":6442649952,"@id":"??_C@_1BK@CECDDAML@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs@"}
+{"/rva":193904,"/size":0,"/vaddr":6442644848,"@id":"??_C@_1EK@JHOMBJFL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":63968,"/size":40,"/vaddr":6442514912,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/rva":143420,"/size":324,"/vaddr":6442594364,"@id":"?_CreateSchemaCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMSchemaCollection@@@Z"}
+{"/rva":55408,"/size":16,"/vaddr":6442506352,"@id":"IsCharCntrlWStub"}
+{"/rva":87280,"/size":240,"/vaddr":6442538224,"@id":"NextPathW"}
+{"/rva":30608,"/size":0,"/vaddr":6442481552,"@id":"PathRemoveBlanksW"}
+{"/rva":66656,"/size":0,"/vaddr":6442517600,"@id":"SHDeleteKeyA"}
+{"/rva":309816,"/size":0,"/vaddr":6442760760,"@id":"__hmod__ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":184280,"/size":0,"/vaddr":6442635224,"@id":"__imp_GetPropA"}
+{"/rva":183888,"/size":0,"/vaddr":6442634832,"@id":"__imp_SetStretchBltMode"}
+{"/rva":186648,"/size":0,"/vaddr":6442637592,"@id":"__imp_StrCmpNW"}
+{"/rva":187608,"/size":0,"/vaddr":6442638552,"@id":"__imp__get_errno"}
+{"/procedure_size":99,"/rva":22000,"/size":99,"/vaddr":6442472944,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"}
+{"/rva":269448,"/size":0,"/vaddr":6442720392,"@id":"api-ms-win-shcore-comhelpers-l1-1-0_NULL_THUNK_DATA_DLB"}

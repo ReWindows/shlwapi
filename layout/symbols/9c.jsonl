@@ -1,0 +1,10 @@
+{"/rva":109920,"/size":0,"/vaddr":6442560864,"@id":"#ordinal198"}
+{"/rva":241560,"/size":0,"/vaddr":6442692504,"@id":"??_C@_1BI@IOJAJGMI@?$AAP?$AAr?$AAo?$AAh?$AAi?$AAb?$AAi?$AAt?$AAD?$AAT?$AAD@"}
+{"/rva":192816,"/size":0,"/vaddr":6442643760,"@id":"POLID_DefaultFileTypeRisk"}
+{"/rva":30704,"/size":16,"/vaddr":6442481648,"@id":"PathGetDriveNumberWStub"}
+{"/rva":27840,"/size":16,"/vaddr":6442478784,"@id":"PathIsURLWStub"}
+{"/rva":56768,"/size":0,"/vaddr":6442507712,"@id":"SHRegWriteUSValueA"}
+{"/rva":184864,"/size":0,"/vaddr":6442635808,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":186120,"/size":0,"/vaddr":6442637064,"@id":"__imp_IsCharXDigitW"}
+{"/rva":187768,"/size":0,"/vaddr":6442638712,"@id":"__imp_NtQueryInformationToken"}
+{"/rva":186624,"/size":0,"/vaddr":6442637568,"@id":"__imp_StrCmpW"}

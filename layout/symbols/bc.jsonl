@@ -1,0 +1,11 @@
+{"/rva":277299,"/size":0,"/vaddr":6442728243,"@id":"#ordinal393"}
+{"/rva":83552,"/size":0,"/vaddr":6442534496,"@id":"#ordinal408"}
+{"/rva":178696,"/size":0,"/vaddr":6442629640,"@id":"??_7CStubSaxParser2@CXMLPropStoreSaxParser@@6B@"}
+{"/rva":198224,"/size":0,"/vaddr":6442649168,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":238288,"/size":0,"/vaddr":6442689232,"@id":"??_C@_1IA@KAGKNGJI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":62632,"/size":356,"/vaddr":6442513576,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/rva":66992,"/size":16,"/vaddr":6442517936,"@id":"SHRegGetPathWStub"}
+{"/rva":97008,"/size":128,"/vaddr":6442547952,"@id":"StringCchPrintfW"}
+{"/rva":185544,"/size":0,"/vaddr":6442636488,"@id":"__imp_PathRemoveBackslashW"}
+{"/rva":185384,"/size":0,"/vaddr":6442636328,"@id":"__imp_SHRegCreateUSKeyW"}
+{"/rva":177024,"/size":0,"/vaddr":6442627968,"@id":"_load_config_used"}

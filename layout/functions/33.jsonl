@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":127520,"/size":16,"@id":"#ordinal497"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78380,"/size":148,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55792,"/size":16,"@id":"PathIsLFNFileSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30128,"/size":16,"@id":"PathParseIconLocationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56208,"/size":16,"@id":"PathRemoveExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27472,"/size":64,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44637,"/size":18,"@id":"__imp_load_SHRegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46844,"/size":18,"@id":"__imp_load_UnregisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39648,"/size":52,"@id":"pre_c_init"}

@@ -1,0 +1,15 @@
+{"/rva":283010,"/size":0,"/vaddr":6442733954,"@id":"#ordinal189"}
+{"/rva":278650,"/size":0,"/vaddr":6442729594,"@id":"#ordinal76"}
+{"/rva":102108,"/size":240,"/vaddr":6442553052,"@id":"?InitializeAndAddACLMRU@@YAJPEAUIObjMgr@@PEBG@Z"}
+{"/rva":147652,"/size":412,"/vaddr":6442598596,"@id":"?_InitPropVariantFromParsedUI1String@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/rva":123280,"/size":252,"/vaddr":6442574224,"@id":"?_NewStreamFromOld@CDesktopUpgradePropertyBag@@AEAAPEAUIStream@@PEAU2@@Z"}
+{"/rva":31296,"/size":0,"/vaddr":6442482240,"@id":"?fatalError@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z"}
+{"/rva":156864,"/size":160,"/vaddr":6442607808,"@id":"?startElement@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0HPEAUISAXAttributes@@@Z"}
+{"/rva":66992,"/size":0,"/vaddr":6442517936,"@id":"SHRegGetPathW"}
+{"/rva":187736,"/size":0,"/vaddr":6442638680,"@id":"__imp_EtwGetTraceEnableLevel"}
+{"/rva":324456,"/size":0,"/vaddr":6442775400,"@id":"__imp_ExpandEnvironmentStringsForUserA"}
+{"/rva":184488,"/size":0,"/vaddr":6442635432,"@id":"__imp_GetLastError"}
+{"/rva":186112,"/size":0,"/vaddr":6442637056,"@id":"__imp_PathFindNextComponentW"}
+{"/rva":186168,"/size":0,"/vaddr":6442637112,"@id":"__imp_PathIsRootW"}
+{"/rva":325200,"/size":0,"/vaddr":6442776144,"@id":"api-ms-win-shcore-unicodeansi-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":265488,"/size":0,"/vaddr":6442716432,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLN"}

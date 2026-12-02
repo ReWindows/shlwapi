@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":117032,"/size":408,"@id":"?GetCacheEntry@Details@WRL@Microsoft@@YAJPEAVModuleBase@123@PEAIAEBU_GUID@@PEBUCreatorMap@123@PEAPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63888,"/size":80,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55984,"/size":16,"@id":"PathIsURLA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170256,"/size":132,"@id":"PropertySheetW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56752,"/size":16,"@id":"SHRegSetUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37616,"/size":16,"@id":"SHSetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36032,"/size":16,"@id":"StrToIntExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98704,"/size":116,"@id":"StringVPrintfWorkerA"}

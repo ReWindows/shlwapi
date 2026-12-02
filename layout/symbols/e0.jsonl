@@ -1,0 +1,16 @@
+{"/rva":284558,"/size":0,"/vaddr":6442735502,"@id":"#ordinal133"}
+{"/rva":278460,"/size":0,"/vaddr":6442729404,"@id":"#ordinal71"}
+{"/rva":240164,"/size":0,"/vaddr":6442691108,"@id":"??_C@_15IJEABFH@?$AA?2?$AA?8@"}
+{"/rva":245392,"/size":0,"/vaddr":6442696336,"@id":"??_C@_1EK@JLPLMFMD@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":66288,"/size":48,"/vaddr":6442517232,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
+{"/rva":55552,"/size":16,"/vaddr":6442506496,"@id":"PathAppendAStub"}
+{"/rva":55792,"/size":16,"/vaddr":6442506736,"@id":"PathIsLFNFileSpecAStub"}
+{"/rva":30112,"/size":16,"/vaddr":6442481056,"@id":"PathIsUNCWStub"}
+{"/rva":89456,"/size":320,"/vaddr":6442540400,"@id":"PathSetDlgItemPathW"}
+{"/rva":56576,"/size":0,"/vaddr":6442507520,"@id":"SHRegEnumUSValueW"}
+{"/rva":56608,"/size":16,"/vaddr":6442507552,"@id":"SHRegGetUSValueAStub"}
+{"/rva":109600,"/size":112,"/vaddr":6442560544,"@id":"SHRegisterClassA"}
+{"/rva":26624,"/size":16,"/vaddr":6442477568,"@id":"UrlIsWStub"}
+{"/rva":187240,"/size":0,"/vaddr":6442638184,"@id":"__imp_PathCreateFromUrlW"}
+{"/rva":187600,"/size":0,"/vaddr":6442638544,"@id":"__imp__XcptFilter"}
+{"/rva":41836,"/size":32,"/vaddr":6442492780,"@id":"atexit"}

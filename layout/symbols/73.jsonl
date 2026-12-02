@@ -1,0 +1,14 @@
+{"/rva":196480,"/size":0,"/vaddr":6442647424,"@id":"??_C@_19OJIEDMOH@?$AA?4?$AAs?$AAn?$AAd@"}
+{"/rva":237496,"/size":0,"/vaddr":6442688440,"@id":"??_C@_1BO@IANPBGFK@?$AAI?$AAE?$AAA?$AAK?$AAH?$AAe?$AAl?$AAp?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg@"}
+{"/rva":37008,"/size":144,"/vaddr":6442487952,"@id":"IShellFolder_ParseDisplayName"}
+{"/rva":56192,"/size":0,"/vaddr":6442507136,"@id":"PathRemoveBlanksA"}
+{"/rva":76336,"/size":32,"/vaddr":6442527280,"@id":"PathSkipLeadingSlashesA"}
+{"/rva":26880,"/size":0,"/vaddr":6442477824,"@id":"StrCmpICW"}
+{"/rva":96448,"/size":128,"/vaddr":6442547392,"@id":"StrFromTimeIntervalA"}
+{"/rva":57584,"/size":0,"/vaddr":6442508528,"@id":"UrlEscapeA"}
+{"/rva":57680,"/size":16,"/vaddr":6442508624,"@id":"UrlHashWStub"}
+{"/rva":238984,"/size":0,"/vaddr":6442689928,"@id":"_GUID_d30c1661_cdaf_11d0_8a3e_00c04fc9e26e"}
+{"/rva":262920,"/size":0,"/vaddr":6442713864,"@id":"__DELAY_IMPORT_DESCRIPTOR_SHELL32_dll"}
+{"/rva":289804,"/size":0,"/vaddr":6442740748,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-stringansi-l1-1-0"}
+{"/rva":324384,"/size":0,"/vaddr":6442775328,"@id":"__imp_SHGetDataFromIDListW"}
+{"/rva":45252,"/size":18,"/vaddr":6442496196,"@id":"__imp_load_SHMapHandle"}
