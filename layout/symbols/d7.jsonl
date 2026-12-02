@@ -1,0 +1,17 @@
+{"/rva":151680,"/size":0,"/vaddr":6442602624,"@id":"#ordinal382"}
+{"/rva":282881,"/size":0,"/vaddr":6442733825,"@id":"#ordinal647"}
+{"/rva":186720,"/size":0,"/vaddr":6442637664,"@id":"??_C@_1EK@FCDKNAOF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo?$AAr?$AAe?$AA?9?$AAg?$AAd?$AAi?$AA?9?$AAd?$AAe?$AAv?$AAc?$AAa?$AAp?$AAs?$AA?9?$AAl?$AA1@"}
+{"/rva":162716,"/size":164,"/vaddr":6442613660,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
+{"/rva":38896,"/size":192,"/vaddr":6442489840,"@id":"PathFileExistsAndAttributesW"}
+{"/rva":86272,"/size":0,"/vaddr":6442537216,"@id":"SHEnumValueW"}
+{"/rva":124208,"/size":64,"/vaddr":6442575152,"@id":"SHRemoveDefaultDialogFont"}
+{"/rva":109616,"/size":64,"/vaddr":6442560560,"@id":"StrNCatA"}
+{"/rva":183664,"/size":0,"/vaddr":6442634608,"@id":"_GUID_0000000c_0000_0000_c000_000000000046"}
+{"/rva":231008,"/size":0,"/vaddr":6442681952,"@id":"_GUID_00bb2761_6a77_11d0_a535_00c04fd7d062"}
+{"/rva":320984,"/size":0,"/vaddr":6442771928,"@id":"__imp_IsOS"}
+{"/rva":320632,"/size":0,"/vaddr":6442771576,"@id":"__imp_SHDeleteValueA"}
+{"/rva":174816,"/size":0,"/vaddr":6442625760,"@id":"__imp_StrCmpNCA"}
+{"/rva":64592,"/size":32,"/vaddr":6442515536,"@id":"__imp_load_IUnknown_Set"}
+{"/rva":66976,"/size":32,"/vaddr":6442517920,"@id":"__imp_load_SHLockShared"}
+{"/rva":186928,"/size":0,"/vaddr":6442637872,"@id":"__sz_SETUPAPI_dll"}
+{"/rva":320376,"/size":0,"/vaddr":6442771320,"@id":"SHELL32_NULL_THUNK_DATA_DLA"}

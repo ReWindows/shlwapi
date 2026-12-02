@@ -1,0 +1,12 @@
+{"/rva":285913,"/size":0,"/vaddr":6442736857,"@id":"#ordinal148"}
+{"/rva":38088,"/size":0,"/vaddr":6442489032,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"}
+{"/rva":131824,"/size":72,"/vaddr":6442582768,"@id":"DllGetClassObject"}
+{"/rva":89120,"/size":832,"/vaddr":6442540064,"@id":"PathCompactPathA"}
+{"/rva":46608,"/size":0,"/vaddr":6442497552,"@id":"PathFindFileNameW"}
+{"/rva":106816,"/size":48,"/vaddr":6442557760,"@id":"PathUnExpandSystemEnvStringsW"}
+{"/rva":167416,"/size":140,"/vaddr":6442618360,"@id":"PropertySheetA"}
+{"/rva":86416,"/size":16,"/vaddr":6442537360,"@id":"SHQueryValueExAStub"}
+{"/rva":172904,"/size":0,"/vaddr":6442623848,"@id":"__imp_GetProcessHeap"}
+{"/rva":174184,"/size":0,"/vaddr":6442625128,"@id":"__imp_PathIsUNCServerShareA"}
+{"/rva":173688,"/size":0,"/vaddr":6442624632,"@id":"__imp_SHRegCreateUSKeyA"}
+{"/rva":173160,"/size":0,"/vaddr":6442624104,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

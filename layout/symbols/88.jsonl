@@ -1,0 +1,13 @@
+{"/rva":84688,"/size":0,"/vaddr":6442535632,"@id":"#ordinal459"}
+{"/rva":182808,"/size":0,"/vaddr":6442633752,"@id":"??_7CViewStatePropertyBag@@6BIPropertyBag2@@@"}
+{"/rva":45280,"/size":16,"/vaddr":6442496224,"@id":"?GetFirstEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/rva":25988,"/size":76,"/vaddr":6442476932,"@id":"?_GetViewStateKey@CViewStatePropertyBag@@AEAAPEAUHKEY__@@KK@Z"}
+{"/rva":118480,"/size":192,"/vaddr":6442569424,"@id":"IUnknown_HandleIRestrict"}
+{"/rva":83824,"/size":0,"/vaddr":6442534768,"@id":"PathAddExtensionA"}
+{"/rva":84016,"/size":16,"/vaddr":6442534960,"@id":"PathGetArgsAStub"}
+{"/rva":86304,"/size":16,"/vaddr":6442537248,"@id":"SHGetValueAStub"}
+{"/procedure_size":35,"/rva":72168,"/size":35,"/vaddr":6442523112,"@id":"__DllMainCRTStartup$fin$8"}
+{"/rva":286808,"/size":0,"/vaddr":6442737752,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":173392,"/size":0,"/vaddr":6442624336,"@id":"__imp_OpenProcessToken"}
+{"/rva":320256,"/size":0,"/vaddr":6442771200,"@id":"__imp_SHRegGetBoolValueFromHKCUHKLM"}
+{"/rva":175696,"/size":0,"/vaddr":6442626640,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA"}

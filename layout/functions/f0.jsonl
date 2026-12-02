@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":137552,"/size":16,"@id":"#ordinal520"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139264,"/size":336,"@id":"?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139600,"/size":224,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98116,"/size":216,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119024,"/size":208,"@id":"IUnknown_QueryStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53696,"/size":16,"@id":"IUnknown_Set"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37440,"/size":208,"@id":"McGenControlCallbackV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52256,"/size":16,"@id":"PathRemoveFileSpecW"}

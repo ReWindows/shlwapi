@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":87860,"/size":128,"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86512,"/size":16,"@id":"SHRegGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70528,"/size":16,"@id":"SendMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53120,"/size":16,"@id":"StrCmpNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53872,"/size":16,"@id":"StrDupW"}

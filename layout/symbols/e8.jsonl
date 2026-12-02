@@ -1,0 +1,18 @@
+{"/rva":275646,"/size":0,"/vaddr":6442726590,"@id":"#ordinal311"}
+{"/rva":274057,"/size":0,"/vaddr":6442725001,"@id":"#ordinal40"}
+{"/rva":274091,"/size":0,"/vaddr":6442725035,"@id":"#ordinal42"}
+{"/rva":281122,"/size":0,"/vaddr":6442732066,"@id":"#ordinal601"}
+{"/rva":185304,"/size":0,"/vaddr":6442636248,"@id":"??_7?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@6B@"}
+{"/rva":180168,"/size":0,"/vaddr":6442631112,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@UISAXErrorHandler@@VNil@Details@23@V6723@V6723@V6723@V6723@V6723@V6723@@WRL@Microsoft@@6B?$ImplementsHelper@U?$RuntimeClassFlags@$01@WRL@Microsoft@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@23@$00$0A@@Details@12@@"}
+{"/rva":230512,"/size":0,"/vaddr":6442681456,"@id":"??_C@_15BPIGNHCD@?$AAn?$AAo?$AA?$AA@"}
+{"/rva":188312,"/size":0,"/vaddr":6442639256,"@id":"??_C@_19FEENMNMN@?$AA?4?$AAt?$AAi?$AAf?$AA?$AA@"}
+{"/rva":21792,"/size":0,"/vaddr":6442472736,"@id":"IStream_Reset"}
+{"/rva":85280,"/size":16,"/vaddr":6442536224,"@id":"StrCmpNAStub"}
+{"/rva":36516,"/size":208,"/vaddr":6442487460,"@id":"StringCchCatW"}
+{"/procedure_size":32,"/rva":72288,"/size":32,"/vaddr":6442523232,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/rva":172656,"/size":0,"/vaddr":6442623600,"@id":"__imp_DefWindowProcA"}
+{"/rva":173944,"/size":0,"/vaddr":6442624888,"@id":"__imp_PathGetDriveNumberW"}
+{"/rva":321176,"/size":0,"/vaddr":6442772120,"@id":"__imp_UnregisterClassA"}
+{"/rva":59216,"/size":32,"/vaddr":6442510160,"@id":"__imp_load_PSPropertyBag_WriteBSTR"}
+{"/procedure_size":12,"/rva":4176,"/size":12,"/vaddr":6442455120,"@id":"`dynamic initializer for 'g_tziCache''"}
+{"/rva":262632,"/size":0,"/vaddr":6442713576,"@id":"ole32_NULL_THUNK_DATA_DLN"}

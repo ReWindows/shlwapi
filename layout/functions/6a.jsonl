@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":70512,"/size":16,"@id":"SendMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48720,"/size":16,"@id":"StrCmpIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85952,"/size":16,"@id":"UrlUnescapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65648,"/size":32,"@id":"__imp_load_SHCreateStreamOnFileA"}

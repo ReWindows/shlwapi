@@ -1,0 +1,10 @@
+{"/rva":240744,"/size":0,"/vaddr":6442691688,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE?$AA?$AA@"}
+{"/rva":86048,"/size":16,"/vaddr":6442536992,"@id":"PathBuildRootWStub"}
+{"/rva":53808,"/size":16,"/vaddr":6442504752,"@id":"PathIsFileSpecWStub"}
+{"/rva":52656,"/size":16,"/vaddr":6442503600,"@id":"PathIsNetworkPathWStub"}
+{"/rva":84576,"/size":0,"/vaddr":6442535520,"@id":"PathSkipRootW"}
+{"/procedure_size":149,"/rva":55448,"/size":149,"/vaddr":6442506392,"@id":"PrettifyFileDescription"}
+{"/rva":85728,"/size":16,"/vaddr":6442536672,"@id":"UrlCompareWStub"}
+{"/rva":185192,"/size":0,"/vaddr":6442636136,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
+{"/rva":186112,"/size":0,"/vaddr":6442637056,"@id":"__sz_USERENV_dll"}
+{"/rva":186128,"/size":0,"/vaddr":6442637072,"@id":"__sz_api_ms_win_core_com_l1_1_1_dll"}

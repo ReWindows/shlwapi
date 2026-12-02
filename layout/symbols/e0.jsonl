@@ -1,0 +1,16 @@
+{"/rva":281662,"/size":0,"/vaddr":6442732606,"@id":"#ordinal133"}
+{"/rva":275564,"/size":0,"/vaddr":6442726508,"@id":"#ordinal71"}
+{"/rva":188800,"/size":0,"/vaddr":6442639744,"@id":"??_C@_19PBJFKIJE@?$AA?4?$AAw?$AAm?$AAx?$AA?$AA@"}
+{"/procedure_size":569,"/rva":7248,"/size":569,"/vaddr":6442458192,"@id":"CXMLPropStore::_InitXPathProps"}
+{"/rva":83856,"/size":16,"/vaddr":6442534800,"@id":"PathAppendAStub"}
+{"/rva":84080,"/size":16,"/vaddr":6442535024,"@id":"PathIsLFNFileSpecAStub"}
+{"/rva":52336,"/size":16,"/vaddr":6442503280,"@id":"PathIsUNCWStub"}
+{"/rva":106496,"/size":320,"/vaddr":6442557440,"@id":"PathSetDlgItemPathW"}
+{"/rva":84864,"/size":0,"/vaddr":6442535808,"@id":"SHRegEnumUSValueW"}
+{"/rva":84896,"/size":16,"/vaddr":6442535840,"@id":"SHRegGetUSValueAStub"}
+{"/rva":124000,"/size":112,"/vaddr":6442574944,"@id":"SHRegisterClassA"}
+{"/rva":46624,"/size":16,"/vaddr":6442497568,"@id":"UrlIsWStub"}
+{"/rva":175416,"/size":0,"/vaddr":6442626360,"@id":"__imp_PathCreateFromUrlW"}
+{"/rva":175792,"/size":0,"/vaddr":6442626736,"@id":"__imp__XcptFilter"}
+{"/rva":62556,"/size":32,"/vaddr":6442513500,"@id":"atexit"}
+{"/rva":172864,"/size":0,"/vaddr":6442623808,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}

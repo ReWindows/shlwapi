@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":71408,"/size":16,"@id":"?InitNew@CXMLPropStore@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141584,"/size":204,"@id":"?SetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6656,"/size":289,"@id":"?_ReadProp@CXMLPropStore@@IEAAJPEBGGAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70668,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58864,"/size":32,"@id":"__imp_load_PSStrFormatByteSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68912,"/size":32,"@id":"__imp_load_SetWindowLongA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58736,"/size":128,"@id":"__tailMerge_PROPSYS_dll"}

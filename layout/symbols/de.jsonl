@@ -1,0 +1,13 @@
+{"/rva":280604,"/size":0,"/vaddr":6442731548,"@id":"#ordinal262"}
+{"/rva":130580,"/size":220,"/vaddr":6442581524,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
+{"/rva":190872,"/size":0,"/vaddr":6442641816,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDes@"}
+{"/rva":152428,"/size":316,"/vaddr":6442603372,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
+{"/procedure_size":222,"/rva":29548,"/size":222,"/vaddr":6442480492,"@id":"CViewStatePropertyBag::s_GetRegKey"}
+{"/rva":46560,"/size":48,"/vaddr":6442497504,"@id":"QuerySourceCreateFromKey"}
+{"/rva":108400,"/size":608,"/vaddr":6442559344,"@id":"ShellMessageBoxW"}
+{"/rva":85696,"/size":0,"/vaddr":6442536640,"@id":"UrlCombineA"}
+{"/rva":62848,"/size":52,"/vaddr":6442513792,"@id":"_ValidateImageBase"}
+{"/rva":319624,"/size":0,"/vaddr":6442770568,"@id":"__imp_PSPropertyKeyFromString"}
+{"/rva":59568,"/size":32,"/vaddr":6442510512,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
+{"/rva":67936,"/size":32,"/vaddr":6442518880,"@id":"__imp_load_PropVariantClear"}
+{"/rva":175720,"/size":0,"/vaddr":6442626664,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

@@ -1,0 +1,15 @@
+{"/rva":277570,"/size":0,"/vaddr":6442728514,"@id":"#ordinal109"}
+{"/rva":124416,"/size":0,"/vaddr":6442575360,"@id":"#ordinal220"}
+{"/rva":117984,"/size":0,"/vaddr":6442568928,"@id":"#ordinal355"}
+{"/rva":280926,"/size":0,"/vaddr":6442731870,"@id":"#ordinal415"}
+{"/rva":135760,"/size":0,"/vaddr":6442586704,"@id":"??_ECIniPropertyBag@@EEAAPEAXI@Z"}
+{"/rva":7904,"/size":0,"/vaddr":6442458848,"@id":"?GetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"}
+{"/rva":50848,"/size":16,"/vaddr":6442501792,"@id":"IUnknown_QueryServiceStub"}
+{"/procedure_size":65,"/rva":5048,"/size":65,"/vaddr":6442455992,"@id":"Microsoft::WRL::ComPtr<CXMLPropStoreSaxParser>::InternalRelease"}
+{"/rva":57824,"/size":16,"/vaddr":6442508768,"@id":"SHCreateThreadWithHandleStub"}
+{"/rva":85712,"/size":16,"/vaddr":6442536656,"@id":"UrlCompareAStub"}
+{"/rva":175360,"/size":0,"/vaddr":6442626304,"@id":"__imp_PathCreateFromUrlA"}
+{"/rva":320320,"/size":0,"/vaddr":6442771264,"@id":"__imp_ShellExecuteExW"}
+{"/rva":68224,"/size":32,"/vaddr":6442519168,"@id":"__imp_load_CoUninitialize"}
+{"/rva":175800,"/size":0,"/vaddr":6442626744,"@id":"__imp_malloc"}
+{"/rva":69328,"/size":128,"/vaddr":6442520272,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}

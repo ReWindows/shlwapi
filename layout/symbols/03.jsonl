@@ -1,0 +1,12 @@
+{"/rva":133280,"/size":0,"/vaddr":6442584224,"@id":"#ordinal125"}
+{"/rva":281374,"/size":0,"/vaddr":6442732318,"@id":"#ordinal248"}
+{"/rva":84048,"/size":0,"/vaddr":6442534992,"@id":"PathGetDriveNumberA"}
+{"/rva":84208,"/size":16,"/vaddr":6442535152,"@id":"PathIsUNCServerAStub"}
+{"/rva":53776,"/size":0,"/vaddr":6442504720,"@id":"StrStrNW"}
+{"/rva":63186,"/size":12,"/vaddr":6442514130,"@id":"__dllonexit"}
+{"/rva":172800,"/size":0,"/vaddr":6442623744,"@id":"__imp_CreateFileA"}
+{"/rva":319960,"/size":0,"/vaddr":6442770904,"@id":"__imp_PSPropertyBag_Delete"}
+{"/rva":173792,"/size":0,"/vaddr":6442624736,"@id":"__imp_PathIsFileSpecW"}
+{"/rva":319552,"/size":0,"/vaddr":6442770496,"@id":"__imp_SysAllocStringLen"}
+{"/rva":67872,"/size":32,"/vaddr":6442518816,"@id":"__imp_load_CoGetMalloc"}
+{"/rva":62136,"/size":256,"/vaddr":6442513080,"@id":"__report_rangecheckfailure"}
