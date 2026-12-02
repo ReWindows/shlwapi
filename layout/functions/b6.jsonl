@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38363,"/size":18,"@id":"__imp_load_SHInvokeCommandWithFlagsAndSite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133912,"/size":24,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120976,"/size":144,"@id":"IConnectionPoint_InvokeParamV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58400,"/size":16,"@id":"UrlIsOpaqueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46253,"/size":18,"@id":"__imp_load_PropVariantCopy"}

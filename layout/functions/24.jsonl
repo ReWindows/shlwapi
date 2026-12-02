@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40032,"/size":18,"@id":"__imp_load_SHLoadFromPropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32240,"/size":16,"@id":"?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147504,"/size":544,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56528,"/size":16,"@id":"PathIsSameRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24464,"/size":108,"@id":"SHActivateContext"}

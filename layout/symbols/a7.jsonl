@@ -1,3 +1,8 @@
-{"/rva":65386,"/size":0,"/vaddr":6442516330,"@id":"PathCombineA"}
-{"/rva":39384,"/size":18,"/vaddr":6442490328,"@id":"__imp_load_SHSkipJunction"}
-{"/rva":41456,"/size":0,"/vaddr":6442492400,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":283694,"/size":0,"/vaddr":6442734638,"@id":"#ordinal13"}
+{"/rva":241984,"/size":0,"/vaddr":6442692928,"@id":"??_C@_1BI@BKOBKEBE@?$AAL?$AAo?$AAa?$AAd?$AAW?$AAi?$AAt?$AAh?$AAS?$AAA?$AAX?$AA?$AA@"}
+{"/rva":245912,"/size":0,"/vaddr":6442696856,"@id":"??_C@_1CO@BOGIBMDK@?$AAU?$AAs?$AAe?$AA?5?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAH?$AAo?$AAv?$AAe?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?$AA@"}
+{"/rva":56224,"/size":0,"/vaddr":6442507168,"@id":"PathCombineA"}
+{"/rva":127856,"/size":16,"/vaddr":6442578800,"@id":"SHPropertyBag_WriteUnknown"}
+{"/rva":192640,"/size":0,"/vaddr":6442643584,"@id":"_GUID_79eac9ee_baf9_11ce_8c82_00aa004ba90b"}
+{"/rva":44242,"/size":18,"/vaddr":6442495186,"@id":"__imp_load_SHGetValueW"}
+{"/rva":184648,"/size":0,"/vaddr":6442635592,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
