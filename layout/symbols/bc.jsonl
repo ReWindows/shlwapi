@@ -1,3 +1,11 @@
-{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsFixSlashesAndColonWPresent"}
-{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsIsCharDigitWPresent"}
-{"/rva":28784,"/size":0,"/vaddr":6442479728,"@id":"_load_config_used"}
+{"/rva":359005,"/size":0,"/vaddr":6442809949,"@id":"#ordinal393"}
+{"/rva":140752,"/size":0,"/vaddr":6442591696,"@id":"#ordinal408"}
+{"/rva":251824,"/size":0,"/vaddr":6442702768,"@id":"??_7CStubSaxParser2@CXMLPropStoreSaxParser@@6B@"}
+{"/rva":271184,"/size":0,"/vaddr":6442722128,"@id":"??_C@_08PHCNGLJD@ReturnNt@"}
+{"/rva":268424,"/size":0,"/vaddr":6442719368,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":313408,"/size":0,"/vaddr":6442764352,"@id":"??_C@_1IA@KAGKNGJI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":102672,"/size":32,"/vaddr":6442553616,"@id":"SHRegGetPathWStub"}
+{"/rva":150868,"/size":152,"/vaddr":6442601812,"@id":"StringCchPrintfW"}
+{"/rva":260200,"/size":0,"/vaddr":6442711144,"@id":"__imp_PathRemoveBackslashW"}
+{"/rva":259720,"/size":0,"/vaddr":6442710664,"@id":"__imp_SHRegCreateUSKeyW"}
+{"/rva":258240,"/size":0,"/vaddr":6442709184,"@id":"_load_config_used"}

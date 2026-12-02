@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9296,"/size":80,"@id":"#ordinal30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86144,"/size":32,"@id":"#ordinal30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184704,"/size":40,"@id":"?ViewState_ReleaseBag@@YAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45776,"/size":384,"@id":"IsTypeInList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87248,"/size":32,"@id":"PathMatchSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88272,"/size":32,"@id":"SHRegOpenUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102960,"/size":32,"@id":"SHUnicodeToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148784,"/size":80,"@id":"Shlwapi_StrNCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49088,"/size":32,"@id":"StrRChrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7280,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

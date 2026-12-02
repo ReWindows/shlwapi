@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":94340,"/size":712,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99332,"/size":252,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217448,"/size":240,"@id":"?_GetAttributeFromNode@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112872,"/size":75,"@id":"StringCopyWorkerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89936,"/size":32,"@id":"UrlGetLocationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78558,"/size":12,"@id":"_o__seh_filter_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243639,"/size":27,"@id":"`operator new[]'::`1'::catch$0"}

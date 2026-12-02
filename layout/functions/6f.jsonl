@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":196436,"/size":220,"@id":"?SHGetCachedPrivateProfile@@YAJPEBGW4CACHEDPRIVATEPROFILEFLAGS@@PEAPEAUICachedPrivateProfile@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112748,"/size":124,"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102704,"/size":32,"@id":"SHRegGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40256,"/size":32,"@id":"StrCmpNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52096,"/size":32,"@id":"StrDupW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84460,"/size":18,"@id":"__imp_load_GetStockObject"}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":53156,"/size":84,"@id":"??0CStrInW@@QEAA@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53240,"/size":308,"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44624,"/size":32,"@id":"SHGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163264,"/size":384,"@id":"SHMessageBoxCheckA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63568,"/size":64,"@id":"Shlwapi_StrCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42256,"/size":32,"@id":"StrToIntW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84568,"/size":18,"@id":"__imp_load_CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72373,"/size":18,"@id":"__imp_load_GUIDFromStringW"}

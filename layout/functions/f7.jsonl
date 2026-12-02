@@ -1,2 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10080,"/size":80,"@id":"#ordinal162"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14176,"/size":144,"@id":"#ordinal201"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88528,"/size":32,"@id":"#ordinal162"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161072,"/size":176,"@id":"#ordinal201"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197904,"/size":32,"@id":"#ordinal534"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202832,"/size":184,"@id":"?Append@CComBSTR@ATL@@QEAAJPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39652,"/size":56,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184020,"/size":72,"@id":"?Release@?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@AEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230128,"/size":528,"@id":"InitPropVariantFromStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76512,"/size":172,"@id":"__dyn_tls_dtor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81290,"/size":18,"@id":"__imp_load_StrRetToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78594,"/size":12,"@id":"_o_memcpy_s"}

@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20464,"/size":144,"@id":"#ordinal266"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7632,"/size":544,"@id":"#ordinal266"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157600,"/size":444,"@id":"?MessageBoxCheckExDlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98400,"/size":20,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112528,"/size":220,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36816,"/size":480,"@id":"?_GetCachedViewStatePropertyBag@@YAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGKAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86112,"/size":32,"@id":"HashData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64832,"/size":32,"@id":"StrRetToBSTR"}

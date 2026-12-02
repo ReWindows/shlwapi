@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16256,"/size":96,"@id":"#ordinal20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14880,"/size":80,"@id":"#ordinal4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15600,"/size":80,"@id":"PathMakePrettyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26848,"/size":288,"@id":"#ordinal20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81120,"/size":12,"@id":"#ordinal344"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15008,"/size":96,"@id":"#ordinal4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95216,"/size":244,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189372,"/size":192,"@id":"?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":96,"@id":"PathMakePrettyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84226,"/size":18,"@id":"__imp_load_GetPaletteEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85500,"/size":18,"@id":"__imp_load_LoadMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73214,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadUnknown"}

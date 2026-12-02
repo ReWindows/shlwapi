@@ -1,5 +1,18 @@
-{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsFDSA_DeleteItemPresent"}
-{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathFileExistsDefExtWPresent"}
-{"/rva":44241,"/size":0,"/vaddr":6442495185,"@id":"PathGetDriveNumberA"}
-{"/rva":57046,"/size":0,"/vaddr":6442507990,"@id":"StrStrNW"}
-{"/rva":70304,"/size":0,"/vaddr":6442521248,"@id":"__imp_SHGetRestriction"}
+{"/rva":177296,"/size":0,"/vaddr":6442628240,"@id":"#ordinal125"}
+{"/rva":365976,"/size":0,"/vaddr":6442816920,"@id":"#ordinal248"}
+{"/rva":312544,"/size":0,"/vaddr":6442763488,"@id":"??_C@_19LKDNPCHH@?$AAb?$AAs?$AAt?$AAr@"}
+{"/rva":276504,"/size":0,"/vaddr":6442727448,"@id":"??_C@_1CA@NLGGCBOO@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr@"}
+{"/rva":314096,"/size":0,"/vaddr":6442765040,"@id":"??_C@_1EC@CCFPCECA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":144132,"/size":208,"/vaddr":6442595076,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_55070915@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":187936,"/size":32,"/vaddr":6442638880,"@id":"?evaluate@?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@EEAAXXZ"}
+{"/rva":86848,"/size":0,"/vaddr":6442537792,"@id":"PathGetDriveNumberA"}
+{"/rva":87136,"/size":32,"/vaddr":6442538080,"@id":"PathIsUNCServerAStub"}
+{"/rva":89456,"/size":0,"/vaddr":6442540400,"@id":"StrStrNW"}
+{"/rva":258792,"/size":0,"/vaddr":6442709736,"@id":"__imp_CreateFileA"}
+{"/rva":410032,"/size":0,"/vaddr":6442860976,"@id":"__imp_PSPropertyBag_Delete"}
+{"/rva":260456,"/size":0,"/vaddr":6442711400,"@id":"__imp_PathIsFileSpecW"}
+{"/rva":409896,"/size":0,"/vaddr":6442860840,"@id":"__imp_SysAllocStringLen"}
+{"/rva":81820,"/size":18,"/vaddr":6442532764,"@id":"__imp_load_CoGetMalloc"}
+{"/rva":75804,"/size":28,"/vaddr":6442526748,"@id":"__report_rangecheckfailure"}
+{"/procedure_size":153,"/rva":156504,"/size":153,"/vaddr":6442607448,"@id":"`anonymous namespace'::GetTextScaleFactor"}
+{"/rva":344296,"/size":0,"/vaddr":6442795240,"@id":"USER32_NULL_THUNK_DATA_DLN"}

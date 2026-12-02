@@ -1,2 +1,9 @@
-{"@id":"#ordinal511","symbol_ids":["#ordinal511","PathFileExistsDefExtAndAttributesW_Forwarder"]}
-{"@id":"__imp_load_SHRestrictionLookup","symbol_ids":["__imp_load_SHRestrictionLookup"]}
+{"@id":"#ordinal494","symbol_ids":["#ordinal494","SHPropertyBag_ReadStr"]}
+{"@id":"#ordinal511","symbol_ids":["#ordinal511","PathFileExistsDefExtAndAttributesW"]}
+{"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ","symbol_ids":["??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MSRC97090_57295446@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MSRC97090_57295446@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?IsBiDiLocalizedSystemEx@@YAHPEAG@Z","symbol_ids":["?IsBiDiLocalizedSystemEx@@YAHPEAG@Z"]}
+{"@id":"?StringCchPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ","symbol_ids":["?StringCchPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ"]}
+{"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ","symbol_ids":["?StringCchPrintfW@@YAJPEAG_KPEBGZZ"]}
+{"@id":"UrlUnescapeW","symbol_ids":["UrlUnescapeW","UrlUnescapeWStub"]}
+{"@id":"__imp_load_CoTaskMemRealloc","symbol_ids":["__imp_load_CoTaskMemRealloc"]}

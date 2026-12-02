@@ -1,3 +1,14 @@
-{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathMakePrettyWPresent"}
-{"/rva":46645,"/size":0,"/vaddr":6442497589,"@id":"PathRelativePathToW"}
-{"/rva":70136,"/size":0,"/vaddr":6442521080,"@id":"__imp_SHStringFromGUIDW"}
+{"/rva":359363,"/size":0,"/vaddr":6442810307,"@id":"#ordinal373"}
+{"/rva":325560,"/size":0,"/vaddr":6442776504,"@id":"??_C@_1DI@GCGOIJFJ@?$AAB?$AAl?$AAo?$AAc?$AAk?$AAN?$AAo?$AAn?$AAA?$AAd?$AAm?$AAi?$AAn?$AAA?$AAc@"}
+{"/rva":274608,"/size":0,"/vaddr":6442725552,"@id":"??_C@_1M@FNEBKBNN@?$AA?4?$AAp?$AAs?$AAm?$AA1@"}
+{"/rva":62608,"/size":56,"/vaddr":6442513552,"@id":"??_GCViewStatePropertyBag@@EEAAPEAXI@Z"}
+{"/rva":166316,"/size":1648,"/vaddr":6442617260,"@id":"?AddDIBSECTION@CThumbnailMaker@@QEAAJPEAUtagBITMAPINFO@@PEAX@Z"}
+{"/rva":109348,"/size":184,"/vaddr":6442560292,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/rva":57888,"/size":288,"/vaddr":6442508832,"@id":"?_ValidateMUICache@@YAXPEAUHKEY__@@@Z"}
+{"/rva":87472,"/size":0,"/vaddr":6442538416,"@id":"PathRelativePathToW"}
+{"/rva":327600,"/size":0,"/vaddr":6442778544,"@id":"_TraceLoggingMetadata"}
+{"/rva":75380,"/size":48,"/vaddr":6442526324,"@id":"__scrt_uninitialize_crt"}
+{"/rva":78438,"/size":12,"/vaddr":6442529382,"@id":"_o__configure_narrow_argv"}
+{"/procedure_size":143,"/rva":76140,"/size":143,"/vaddr":6442527084,"@id":"capture_previous_context"}
+{"/rva":349928,"/size":0,"/vaddr":6442800872,"@id":"SHELL32_NULL_THUNK_DATA_DLB"}
+{"/rva":258640,"/size":0,"/vaddr":6442709584,"@id":"Windows.Storage_NULL_THUNK_DATA"}

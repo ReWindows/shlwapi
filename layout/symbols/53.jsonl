@@ -1,2 +1,11 @@
-{"/rva":14960,"/size":112,"/vaddr":6442465904,"@id":"PathFindOnPathExW_Forwarder"}
-{"/rva":9696,"/size":80,"/vaddr":6442460640,"@id":"PathIsValidCharA_Forwarder"}
+{"/rva":51200,"/size":0,"/vaddr":6442502144,"@id":"#ordinal282"}
+{"/rva":367138,"/size":0,"/vaddr":6442818082,"@id":"#ordinal476"}
+{"/rva":324256,"/size":0,"/vaddr":6442775200,"@id":"??_C@_1GA@DLMGGKOE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":172448,"/size":24,"/vaddr":6442623392,"@id":"?DecrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":158192,"/size":160,"/vaddr":6442609136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ID56287097@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":137000,"/size":256,"/vaddr":6442587944,"@id":"?_AssocCopyVerb@@YAJPEAUHKEY__@@0PEBG@Z"}
+{"/rva":162816,"/size":64,"/vaddr":6442613760,"@id":"SHInvokeCommandsOnContextMenuEx"}
+{"/rva":88560,"/size":32,"/vaddr":6442539504,"@id":"StrCSpnAStub"}
+{"/rva":371056,"/size":0,"/vaddr":6442822000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":410840,"/size":0,"/vaddr":6442861784,"@id":"__imp_SendMessageA"}
+{"/rva":345032,"/size":0,"/vaddr":6442795976,"@id":"api-ms-win-shcore-thread-l1-1-0_NULL_THUNK_DATA_DLN"}

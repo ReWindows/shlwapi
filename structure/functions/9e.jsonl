@@ -1,1 +1,6 @@
-{"@id":"GetMenuPosFromID","symbol_ids":["GetMenuPosFromID","GetMenuPosFromID_Forwarder"]}
+{"@id":"#ordinal352","symbol_ids":["#ordinal352","VerQueryValueWrapW"]}
+{"@id":"GetMenuPosFromID","symbol_ids":["GetMenuPosFromID"]}
+{"@id":"IUnknown_FindConnectionPoint","symbol_ids":["IUnknown_FindConnectionPoint"]}
+{"@id":"__imp_load_IStream_Read","symbol_ids":["__imp_load_IStream_Read"]}
+{"@id":"__imp_load_SHSetValueW","symbol_ids":["__imp_load_SHSetValueW"]}
+{"@id":"capture_current_context","symbol_ids":["capture_current_context"]}
