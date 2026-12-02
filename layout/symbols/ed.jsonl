@@ -1,2 +1,11 @@
-{"/rva":76398,"/size":0,"/vaddr":6442527342,"@id":"PathIsNetworkPathA"}
-{"/rva":32816,"/size":288,"/vaddr":6442483760,"@id":"SHGetShellKeyEx_Forwarder"}
+{"/rva":340671,"/size":0,"/vaddr":6442791615,"@id":"#ordinal372"}
+{"/rva":305320,"/size":0,"/vaddr":6442756264,"@id":"??_C@_1DK@DICFICII@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy@"}
+{"/rva":307792,"/size":0,"/vaddr":6442758736,"@id":"??_C@_1EO@NLFONMJB@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":188568,"/size":0,"/vaddr":6442639512,"@id":"?AppendItem@?$CDSA_Base@UTOKENVALUEPAIR@CXmlPropSimpleXPathParser@@@@QEAAJPEBUTOKENVALUEPAIR@CXmlPropSimpleXPathParser@@PEAH@Z"}
+{"/rva":135340,"/size":184,"/vaddr":6442586284,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1014028600@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":191580,"/size":88,"/vaddr":6442642524,"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
+{"/rva":97248,"/size":0,"/vaddr":6442548192,"@id":"PathIsNetworkPathA"}
+{"/rva":63360,"/size":32,"/vaddr":6442514304,"@id":"StrPBrkWStub"}
+{"/rva":390184,"/size":0,"/vaddr":6442841128,"@id":"__imp_SHChangeNotify"}
+{"/rva":243168,"/size":0,"/vaddr":6442694112,"@id":"__imp_SHRegQueryUSValueA"}
+{"/rva":76921,"/size":18,"/vaddr":6442527865,"@id":"__imp_load_SHAnsiToUnicode"}

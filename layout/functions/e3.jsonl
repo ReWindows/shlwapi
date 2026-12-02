@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27776,"/size":288,"@id":"#ordinal471"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8476,"/size":18,"@id":"__imp_load_PathSetDlgItemPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24320,"/size":388,"@id":"#ordinal471"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168880,"/size":368,"@id":"?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142064,"/size":344,"@id":"AssocQueryStringByKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68064,"/size":32,"@id":"IUnknown_GetSite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67216,"/size":32,"@id":"SHCreateStreamOnFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67968,"/size":32,"@id":"StrStrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63488,"/size":32,"@id":"UrlCombineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81512,"/size":18,"@id":"__imp_load_GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74494,"/size":12,"@id":"__std_type_info_destroy_list"}

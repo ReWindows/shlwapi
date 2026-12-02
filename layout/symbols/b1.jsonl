@@ -1,4 +1,10 @@
-{"/rva":56888,"/size":0,"/vaddr":6442507832,"@id":"??_C@_1BO@MGIBDAI@?$AAS?$AAH?$AAA?$AAu?$AAt?$AAo?$AAC?$AAo?$AAm?$AAp?$AAl?$AAe?$AAt?$AAe@"}
-{"/rva":53568,"/size":0,"/vaddr":6442504512,"@id":"??_C@_1CA@OEKFDGP@?$AAA?$AAs?$AAs?$AAo?$AAc?$AAM?$AAa?$AAk?$AAe?$AAP?$AAr?$AAo?$AAg?$AAi?$AAd@"}
-{"/rva":77814,"/size":0,"/vaddr":6442528758,"@id":"PathMatchSpecW"}
-{"/rva":33104,"/size":288,"/vaddr":6442484048,"@id":"SHGetViewStatePropertyBag_Forwarder"}
+{"/rva":346160,"/size":0,"/vaddr":6442797104,"@id":"#ordinal405"}
+{"/rva":258928,"/size":0,"/vaddr":6442709872,"@id":"??_C@_19DELFNHLM@?$AA?4?$AAz?$AAi?$AAp@"}
+{"/rva":258464,"/size":0,"/vaddr":6442709408,"@id":"??_C@_19OPLDELAO@?$AA?4?$AAm?$AAp?$AA3@"}
+{"/rva":60272,"/size":112,"/vaddr":6442511216,"@id":"FDSA_DeleteItem"}
+{"/rva":53040,"/size":0,"/vaddr":6442503984,"@id":"PathMatchSpecW"}
+{"/rva":97952,"/size":32,"/vaddr":6442548896,"@id":"SHQueryInfoKeyWStub"}
+{"/rva":40112,"/size":32,"/vaddr":6442491056,"@id":"StrCmpICWStub"}
+{"/rva":389664,"/size":0,"/vaddr":6442840608,"@id":"__imp_PSPropertyBag_WriteULONGLONG"}
+{"/rva":243320,"/size":0,"/vaddr":6442694264,"@id":"__imp_PathMatchSpecExA"}
+{"/rva":245352,"/size":0,"/vaddr":6442696296,"@id":"__imp__invalid_parameter_noinfo"}

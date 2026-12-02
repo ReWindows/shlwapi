@@ -1,4 +1,10 @@
-{"/rva":6108,"/size":84,"/vaddr":6442457052,"@id":"IsStrRetToStrWPresent"}
-{"/rva":22720,"/size":272,"/vaddr":6442473664,"@id":"PathFileExistsDefExtW_Forwarder"}
-{"/rva":76173,"/size":0,"/vaddr":6442527117,"@id":"PathIsFileSpecW"}
-{"/rva":102640,"/size":0,"/vaddr":6442553584,"@id":"__imp_PathFindOnPathW"}
+{"/rva":347112,"/size":0,"/vaddr":6442798056,"@id":"#ordinal272"}
+{"/rva":345880,"/size":0,"/vaddr":6442796824,"@id":"#ordinal297"}
+{"/rva":99648,"/size":48,"/vaddr":6442550592,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
+{"/rva":188672,"/size":92,"/vaddr":6442639616,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
+{"/rva":41632,"/size":112,"/vaddr":6442492576,"@id":"?_GetStreamSize@CRegPropertyBag@@AEAAJPEAUIStream@@PEAK@Z"}
+{"/rva":54848,"/size":0,"/vaddr":6442505792,"@id":"PathIsFileSpecW"}
+{"/rva":98048,"/size":32,"/vaddr":6442548992,"@id":"SHRegGetIntWStub"}
+{"/rva":390144,"/size":0,"/vaddr":6442841088,"@id":"__imp_SHEvaluateSystemCommandTemplate"}
+{"/rva":76620,"/size":18,"/vaddr":6442527564,"@id":"__imp_load_SHDeleteKeyW"}
+{"/rva":74412,"/size":12,"/vaddr":6442525356,"@id":"_get_startup_argv_mode"}
