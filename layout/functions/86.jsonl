@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":129164,"/size":60,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55648,"/size":16,"@id":"PathCreateFromUrlA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73728,"/size":304,"@id":"PathSetDlgItemPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56704,"/size":16,"@id":"SHRegQueryUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44336,"/size":18,"@id":"__imp_load_SHQueryValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38273,"/size":18,"@id":"__imp_load_SHGetPerScreenResName"}

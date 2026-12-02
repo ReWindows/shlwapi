@@ -1,4 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25480,"/size":148,"@id":"??1?$DefaultModule@$00@Details@WRL@Microsoft@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125920,"/size":232,"@id":"?Write@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126152,"/size":184,"@id":"?_GetSectionAndName@CIniPropertyBag@@AEAAJPEBGPEAGI1I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37760,"/size":16,"@id":"SHCreateThreadWithHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38147,"/size":18,"@id":"__imp_load_SHSetWindowBits"}
