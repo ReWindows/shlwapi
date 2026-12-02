@@ -1,7 +1,4 @@
-{"/rva":200512,"/size":0,"/vaddr":6442651456,"@id":"??_C@_19BLGIJNNO@?$AA?4?$AAv?$AAb?$AAs?$AA?$AA@"}
-{"/rva":26304,"/size":240,"/vaddr":6442477248,"@id":"AssocQueryStringW"}
-{"/rva":194464,"/size":0,"/vaddr":6442645408,"@id":"BHID_SFObject"}
-{"/rva":18400,"/size":304,"/vaddr":6442469344,"@id":"SHReadDataBlockList"}
-{"/rva":57280,"/size":0,"/vaddr":6442508224,"@id":"SHRegQueryInfoUSKeyA"}
-{"/rva":290176,"/size":0,"/vaddr":6442741120,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
-{"/rva":324280,"/size":0,"/vaddr":6442775224,"@id":"__imp_SHLockSharedEx"}
+{"/rva":4640,"/size":0,"/vaddr":6442455584,"@id":"AssocQueryStringW"}
+{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsColorHLSToRGBPresent"}
+{"/rva":75608,"/size":0,"/vaddr":6442526552,"@id":"SHRegQueryInfoUSKeyA"}
+{"/rva":39258,"/size":18,"/vaddr":6442490202,"@id":"__imp_load_SHSetIniStringW"}

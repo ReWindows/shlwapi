@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121904,"/size":48,"@id":"#ordinal124"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119868,"/size":128,"@id":"RtlpGetVerValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65716,"/size":87,"@id":"StringVPrintfWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58192,"/size":16,"@id":"UrlCreateFromPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39251,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadRECTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38309,"/size":18,"@id":"__imp_load_PathFindOnPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40014,"/size":18,"@id":"__imp_load_PathIsDirectoryA"}
