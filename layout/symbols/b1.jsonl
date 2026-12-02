@@ -1,10 +1,2 @@
-{"/rva":368768,"/size":0,"/vaddr":6442819712,"@id":"#ordinal405"}
-{"/rva":279128,"/size":0,"/vaddr":6442730072,"@id":"??_C@_19DELFNHLM@?$AA?4?$AAz?$AAi?$AAp@"}
-{"/rva":278664,"/size":0,"/vaddr":6442729608,"@id":"??_C@_19OPLDELAO@?$AA?4?$AAm?$AAp?$AA3@"}
-{"/rva":60064,"/size":112,"/vaddr":6442511008,"@id":"FDSA_DeleteItem"}
-{"/rva":52640,"/size":0,"/vaddr":6442503584,"@id":"PathMatchSpecW"}
-{"/rva":104672,"/size":32,"/vaddr":6442555616,"@id":"SHQueryInfoKeyWStub"}
-{"/rva":39712,"/size":32,"/vaddr":6442490656,"@id":"StrCmpICWStub"}
-{"/rva":414088,"/size":0,"/vaddr":6442865032,"@id":"__imp_PSPropertyBag_WriteULONGLONG"}
-{"/rva":263216,"/size":0,"/vaddr":6442714160,"@id":"__imp_PathMatchSpecExA"}
-{"/rva":265256,"/size":0,"/vaddr":6442716200,"@id":"__imp__invalid_parameter_noinfo"}
+{"/rva":46182,"/size":0,"/vaddr":6442497126,"@id":"PathMatchSpecW"}
+{"/rva":18576,"/size":112,"/vaddr":6442469520,"@id":"SHGetViewStatePropertyBag_Forwarder"}

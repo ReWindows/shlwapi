@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":199504,"/size":208,"@id":"#ordinal626"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93476,"/size":100,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40212,"/size":124,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79196,"/size":20,"@id":"??_U@YAPEAX_KAEBUnothrow_t@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239004,"/size":264,"@id":"?Dith15to8@@YAXPEAEPEBGHHPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4IIIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225492,"/size":208,"@id":"?_LoadDOMFromStream@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMDocument2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53224,"/size":288,"@id":"IsSystemSpecialCase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47408,"/size":32,"@id":"PathFileExistsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83094,"/size":18,"@id":"__imp_load_SHOpenRegStream2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142892,"/size":164,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8169,"/size":18,"@id":"__imp_load_DoesStringRoundTripW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7868,"/size":18,"@id":"__imp_load_SHSendMessageBroadcastW"}

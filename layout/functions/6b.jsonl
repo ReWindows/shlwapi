@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":150840,"/size":360,"@id":"?GetCipherStrength@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135684,"/size":244,"@id":"?_AssocMakeCommand@@YAJKPEAUHKEY__@@PEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63540,"/size":108,"@id":"DPA_InsertPtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104672,"/size":32,"@id":"SHQueryInfoKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147976,"/size":120,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77328,"/size":80,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83920,"/size":18,"@id":"__imp_load_SHCreateWorkerWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6912,"/size":124,"@id":"_tlgEnableCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76512,"/size":80,"@id":"dllmain_crt_dispatch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55008,"/size":104,"@id":"wnsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6914,"/size":18,"@id":"__imp_load_SHCreateWorkerWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8349,"/size":18,"@id":"__imp_load_SHRemoveDataBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8944,"/size":80,"@id":"wnsprintfA"}

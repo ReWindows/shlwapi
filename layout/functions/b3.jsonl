@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":180224,"/size":180,"@id":"??0output_archive@tson@@QEAA@AEAVwrite_buffer@1@E@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14204,"/size":256,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174160,"/size":80,"@id":"DllGetClassObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107728,"/size":960,"@id":"PathCompactPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39648,"/size":32,"@id":"PathFindFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88288,"/size":32,"@id":"__imp_load_PostMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87266,"/size":18,"@id":"__imp_load_StretchDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22768,"/size":16,"@id":"PathCompactPathA"}

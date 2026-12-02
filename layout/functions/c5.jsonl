@@ -1,7 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":179544,"/size":16,"@id":"??0?$com_ptr_t@VCViewStatePropertyBag@@Uerr_returncode_policy@wil@@@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223564,"/size":504,"@id":"?_InitializeFromRegistry@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEAUHKEY__@@PEBG_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200116,"/size":140,"@id":"?_ReadULONGLONG@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136804,"/size":140,"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167688,"/size":104,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_1981708603@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91920,"/size":32,"@id":"StrRChrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83740,"/size":18,"@id":"__imp_load_SHRegSetValue"}

@@ -1,15 +1,2 @@
-{"/rva":271000,"/size":0,"/vaddr":6442721944,"@id":"??_C@_1M@DPKCEAKN@?$AAa?$AAu?$AAd?$AAi?$AAo@"}
-{"/rva":181812,"/size":272,"/vaddr":6442632756,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":184400,"/size":160,"/vaddr":6442635344,"@id":"?NormalizePidlForViewState@@YAJPEBU_ITEMIDLIST_ABSOLUTE@@PEAPEAU1@@Z"}
-{"/rva":392408,"/size":0,"/vaddr":6442843352,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
-{"/rva":195740,"/size":56,"/vaddr":6442646684,"@id":"?set_position@write_buffer@tson@@QEAAX_K@Z"}
-{"/rva":107424,"/size":64,"/vaddr":6442558368,"@id":"FixSlashesAndColonA"}
-{"/rva":74128,"/size":20,"/vaddr":6442525072,"@id":"PathFindExtensionAStub"}
-{"/rva":42656,"/size":32,"/vaddr":6442493600,"@id":"PathIsPrefixWStub"}
-{"/rva":63520,"/size":0,"/vaddr":6442514464,"@id":"StrPBrkW"}
-{"/rva":262448,"/size":0,"/vaddr":6442713392,"@id":"__imp_FreeLibrary"}
-{"/rva":262368,"/size":0,"/vaddr":6442713312,"@id":"__imp_LoadLibraryExA"}
-{"/rva":263824,"/size":0,"/vaddr":6442714768,"@id":"__imp_PathCanonicalizeA"}
-{"/rva":262824,"/size":0,"/vaddr":6442713768,"@id":"__imp_RegCreateKeyExW"}
-{"/rva":86888,"/size":18,"/vaddr":6442537832,"@id":"__imp_load_GetTextExtentPointW"}
-{"/procedure_size":41,"/rva":7440,"/size":41,"/vaddr":6442458384,"@id":"`dynamic initializer for 'CViewStatePropertyBag::s_mruCachedOriginal''"}
+{"/rva":56262,"/size":0,"/vaddr":6442507206,"@id":"StrPBrkW"}
+{"/rva":69976,"/size":0,"/vaddr":6442520920,"@id":"__imp_PathFileExistsAndAttributesA"}
