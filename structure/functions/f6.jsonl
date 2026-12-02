@@ -1,1 +1,5 @@
-{"@id":"#ordinal448","symbol_ids":["#ordinal448","FixSlashesAndColonW_Forwarder"]}
+{"@id":"#ordinal448","symbol_ids":["#ordinal448","FixSlashesAndColonW"]}
+{"@id":"#ordinal518","symbol_ids":["#ordinal518","SKDeleteValueW"]}
+{"@id":"PathFindNextComponentW","symbol_ids":["PathFindNextComponentW","PathFindNextComponentWStub"]}
+{"@id":"PathIsSystemFolderA","symbol_ids":["PathIsSystemFolderA"]}
+{"@id":"__imp_load_SetupDiEnumDeviceInterfaces","symbol_ids":["__imp_load_SetupDiEnumDeviceInterfaces"]}

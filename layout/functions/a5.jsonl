@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9155,"/size":18,"@id":"__imp_load_IUnknown_QueryServicePropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39508,"/size":44,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnregisterWilFeatureConfigurationChange@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135076,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1014028600@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193572,"/size":268,"@id":"?RuntimeClassInitialize@CXMLPropStoreSaxParser@@QEAAJPEAUHKEY__@@W4SAXPARSER_READ_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25232,"/size":156,"@id":"?_EnsureInheritBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79056,"/size":18,"@id":"__imp_load_GetClassInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69131,"/size":18,"@id":"__imp_load_SHChangeNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75923,"/size":18,"@id":"__imp_load_SHRegSetPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74566,"/size":12,"@id":"_initialize_narrow_environment"}

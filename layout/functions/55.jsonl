@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":177888,"/size":32,"@id":"#ordinal120"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160080,"/size":32,"@id":"#ordinal436"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99784,"/size":56,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76584,"/size":18,"@id":"__imp_load_IStream_WriteStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76476,"/size":18,"@id":"__imp_load_SHRegGetIntW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78091,"/size":18,"@id":"__imp_load_SysFreeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73400,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96760,"/size":150,"@id":"memcpy_s"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54944,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

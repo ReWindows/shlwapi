@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28928,"/size":272,"@id":"#ordinal572"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42624,"/size":296,"@id":"#ordinal572"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188128,"/size":56,"@id":"??_ECXMLPropStoreSaxParser@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83328,"/size":32,"@id":"PathMatchSpecExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46336,"/size":32,"@id":"SHCreateStreamOnFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75995,"/size":18,"@id":"__imp_load_SHEnumKeyExW"}

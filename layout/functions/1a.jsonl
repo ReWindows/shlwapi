@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30320,"/size":304,"@id":"#ordinal545"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26976,"/size":256,"@id":"SHAutoComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5239,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62272,"/size":304,"@id":"#ordinal545"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178844,"/size":60,"@id":"??0CDesktopUpgradePropertyBag@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63024,"/size":16,"@id":"?GetObjectCount@ModuleBase@Details@WRL@Microsoft@@UEBAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190444,"/size":104,"@id":"?InitVariantFromString@@YAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226276,"/size":100,"@id":"DSA_InsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96960,"/size":32,"@id":"IStream_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162208,"/size":448,"@id":"SHAutoComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74482,"/size":12,"@id":"_initterm_e"}

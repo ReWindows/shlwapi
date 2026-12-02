@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33712,"/size":288,"@id":"#ordinal540"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6192,"/size":84,"@id":"IsAssocQueryKeyWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163184,"/size":64,"@id":"#ordinal540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96616,"/size":100,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68212,"/size":347,"@id":"IERegInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83872,"/size":32,"@id":"PathUnquoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176228,"/size":160,"@id":"RtlpGetFirstVerChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85792,"/size":32,"@id":"UrlCompareA"}
