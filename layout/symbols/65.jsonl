@@ -1,0 +1,16 @@
+{"/rva":289738,"/size":0,"/vaddr":6442740682,"@id":"#ordinal379"}
+{"/rva":152240,"/size":0,"/vaddr":6442603184,"@id":"#ordinal532"}
+{"/rva":201560,"/size":0,"/vaddr":6442652504,"@id":"??_C@_1BC@GJMKOOKB@?$AA?4?$AAm?$AAs?$AAh?$AA1?$AAx?$AAm?$AAl?$AA?$AA@"}
+{"/rva":240680,"/size":0,"/vaddr":6442691624,"@id":"??_C@_1BE@FIPPBIOH@?$AAV?$AAi?$AAe?$AAw?$AAV?$AAi?$AAe?$AAw?$AA2?$AA?$AA@"}
+{"/rva":98812,"/size":88,"/vaddr":6442549756,"@id":"?IsTrailByte@@YAHPEBD0@Z"}
+{"/rva":72880,"/size":0,"/vaddr":6442523824,"@id":"?startDocument@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/procedure_size":229,"/rva":27468,"/size":229,"/vaddr":6442478412,"@id":"CXMLPropStoreSaxParser::~CXMLPropStoreSaxParser"}
+{"/rva":58640,"/size":0,"/vaddr":6442509584,"@id":"PathIsRelativeW"}
+{"/rva":38588,"/size":32,"/vaddr":6442489532,"@id":"SHDeactivateContext"}
+{"/rva":133344,"/size":32,"/vaddr":6442584288,"@id":"SHGetShellKey"}
+{"/rva":152080,"/size":16,"/vaddr":6442603024,"@id":"SHPropertyBag_WriteDWORD"}
+{"/rva":197248,"/size":0,"/vaddr":6442648192,"@id":"_GUID_8a87781b_39a7_4a1f_aab3_a39b9c34a7d9"}
+{"/rva":324416,"/size":0,"/vaddr":6442775360,"@id":"__imp_ILFree"}
+{"/rva":184448,"/size":0,"/vaddr":6442635392,"@id":"__imp_SetFileTime"}
+{"/rva":186224,"/size":0,"/vaddr":6442637168,"@id":"__imp_StrChrW"}
+{"/rva":70672,"/size":32,"/vaddr":6442521616,"@id":"__imp_load_SetWindowLongPtrW"}

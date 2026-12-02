@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":72752,"/size":16,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32020,"/size":120,"@id":"?_Concat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57008,"/size":208,"@id":"PathCompactPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71616,"/size":32,"@id":"__imp_load_CreateBindCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65920,"/size":32,"@id":"__imp_load_SHGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68528,"/size":32,"@id":"__imp_load_SHLockSharedEx"}

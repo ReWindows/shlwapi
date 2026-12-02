@@ -1,0 +1,13 @@
+{"/rva":286684,"/size":0,"/vaddr":6442737628,"@id":"#ordinal322"}
+{"/rva":285704,"/size":0,"/vaddr":6442736648,"@id":"#ordinal375"}
+{"/rva":133504,"/size":0,"/vaddr":6442584448,"@id":"#ordinal639"}
+{"/rva":240920,"/size":0,"/vaddr":6442691864,"@id":"??_C@_19BIEPDBPA@?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
+{"/rva":245192,"/size":0,"/vaddr":6442696136,"@id":"??_C@_1CE@FGNMFKCO@?$AAU?$AAs?$AAe?$AA_?$AAD?$AAl?$AAg?$AAB?$AAo?$AAx?$AA_?$AAC?$AAo?$AAl?$AAo?$AAr?$AAs?$AA?$AA@"}
+{"/rva":21872,"/size":0,"/vaddr":6442472816,"@id":"??_ECXMLPropStore@@MEAAPEAXI@Z"}
+{"/rva":27216,"/size":0,"/vaddr":6442478160,"@id":"?_AddEntryAndRetrieveReference@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEAPEAUPROPVALUERESULT@@@Z"}
+{"/rva":49104,"/size":16,"/vaddr":6442500048,"@id":"StrCmpICAStub"}
+{"/rva":198832,"/size":0,"/vaddr":6442649776,"@id":"_GUID_b824b49d_22ac_4161_ac8a_9916e8fa3f7f"}
+{"/procedure_size":84,"/rva":73002,"/size":84,"/vaddr":6442523946,"@id":"__DllMainCRTStartup$filt$1"}
+{"/rva":309768,"/size":0,"/vaddr":6442760712,"@id":"__hmod__api_ms_win_core_registry_l2_2_0_dll"}
+{"/rva":184008,"/size":0,"/vaddr":6442634952,"@id":"__imp_EnumChildWindows"}
+{"/rva":67488,"/size":32,"/vaddr":6442518432,"@id":"__imp_load_SHOpenRegStream2A"}

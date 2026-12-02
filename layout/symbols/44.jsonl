@@ -1,0 +1,12 @@
+{"/rva":152288,"/size":312,"/vaddr":6442603232,"@id":"??$_ExecuteForAllSubkeys@V<lambda_0cc3b98b8705d0bb9bf0e95b5e816a0a>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_0cc3b98b8705d0bb9bf0e95b5e816a0a>@@@Z"}
+{"/rva":249112,"/size":0,"/vaddr":6442700056,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE?$AA?$AA@"}
+{"/rva":93316,"/size":676,"/vaddr":6442544260,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/rva":58672,"/size":16,"/vaddr":6442509616,"@id":"PathBuildRootWStub"}
+{"/rva":58592,"/size":16,"/vaddr":6442509536,"@id":"PathIsFileSpecWStub"}
+{"/rva":51264,"/size":16,"/vaddr":6442502208,"@id":"PathIsNetworkPathWStub"}
+{"/rva":51856,"/size":0,"/vaddr":6442502800,"@id":"PathSkipRootW"}
+{"/procedure_size":149,"/rva":53816,"/size":149,"/vaddr":6442504760,"@id":"PrettifyFileDescription"}
+{"/rva":89248,"/size":16,"/vaddr":6442540192,"@id":"UrlCompareWStub"}
+{"/rva":194952,"/size":0,"/vaddr":6442645896,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
+{"/rva":196016,"/size":0,"/vaddr":6442646960,"@id":"__sz_USERENV_dll"}
+{"/rva":196032,"/size":0,"/vaddr":6442646976,"@id":"__sz_api_ms_win_core_com_l1_1_1_dll"}

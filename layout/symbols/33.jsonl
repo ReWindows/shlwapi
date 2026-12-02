@@ -1,0 +1,14 @@
+{"/rva":152112,"/size":0,"/vaddr":6442603056,"@id":"#ordinal497"}
+{"/rva":280100,"/size":0,"/vaddr":6442731044,"@id":"#ordinal59"}
+{"/rva":108624,"/size":148,"/vaddr":6442559568,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
+{"/procedure_size":66,"/rva":23940,"/size":66,"/vaddr":6442474884,"@id":"CXMLPropStoreSaxParser::_EnsureTypeFromAttributes"}
+{"/rva":51600,"/size":16,"/vaddr":6442502544,"@id":"ParseURLWStub"}
+{"/rva":87600,"/size":0,"/vaddr":6442538544,"@id":"PathIsLFNFileSpecA"}
+{"/rva":49760,"/size":0,"/vaddr":6442500704,"@id":"PathParseIconLocationW"}
+{"/rva":87984,"/size":0,"/vaddr":6442538928,"@id":"PathRemoveExtensionA"}
+{"/rva":97344,"/size":16,"/vaddr":6442548288,"@id":"SHGetThreadRefStub"}
+{"/rva":47872,"/size":64,"/vaddr":6442498816,"@id":"__delayLoadHelper2"}
+{"/rva":324344,"/size":0,"/vaddr":6442775288,"@id":"__imp_SHRegisterClassW"}
+{"/rva":67424,"/size":32,"/vaddr":6442518368,"@id":"__imp_load_SHRegGetValueW"}
+{"/rva":70608,"/size":32,"/vaddr":6442521552,"@id":"__imp_load_UnregisterClassA"}
+{"/procedure_size":52,"/rva":61920,"/size":52,"/vaddr":6442512864,"@id":"pre_c_init"}

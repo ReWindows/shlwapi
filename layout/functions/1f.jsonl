@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":151936,"/size":16,"@id":"#ordinal527"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130400,"/size":16,"@id":"#ordinal542"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44944,"/size":288,"@id":"#ordinal581"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91328,"/size":112,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17664,"/size":32,"@id":"?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51104,"/size":160,"@id":"ColorHLSToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58624,"/size":16,"@id":"PathCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87424,"/size":16,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11668,"/size":180,"@id":"SHIsCurrentAppElevated"}

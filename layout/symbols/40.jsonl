@@ -1,0 +1,13 @@
+{"/rva":290688,"/size":0,"/vaddr":6442741632,"@id":"#ordinal146"}
+{"/rva":286628,"/size":0,"/vaddr":6442737572,"@id":"#ordinal604"}
+{"/rva":21628,"/size":0,"/vaddr":6442472572,"@id":"??1CXMLPropStore@@MEAA@XZ"}
+{"/rva":245864,"/size":0,"/vaddr":6442696808,"@id":"??_C@_1BG@CMCNAGEI@?$AAA?$AAu?$AAt?$AAo?$AAC?$AAo?$AAn?$AAf?$AAi?$AAg?$AA?$AA@"}
+{"/rva":194840,"/size":0,"/vaddr":6442645784,"@id":"??_C@_1BK@JKBHGHPP@?$AAc?$AAo?$AAm?$AAc?$AAt?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":97296,"/size":16,"/vaddr":6442548240,"@id":"SHEnumKeyExWStub"}
+{"/rva":46160,"/size":16,"/vaddr":6442497104,"@id":"SHRegGetValueWStub"}
+{"/rva":265360,"/size":0,"/vaddr":6442716304,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_registry_l1_1_1_dll"}
+{"/procedure_size":93,"/rva":73338,"/size":93,"/vaddr":6442524282,"@id":"__DllMainCRTStartup$filt$5"}
+{"/rva":185552,"/size":0,"/vaddr":6442636496,"@id":"__imp_PathGetCharTypeA"}
+{"/rva":184048,"/size":0,"/vaddr":6442634992,"@id":"__imp_SystemParametersInfoW"}
+{"/rva":70976,"/size":32,"/vaddr":6442521920,"@id":"__imp_load_MsiGetProductInfoW"}
+{"/rva":65952,"/size":32,"/vaddr":6442516896,"@id":"__imp_load_SHOpenRegStreamA"}

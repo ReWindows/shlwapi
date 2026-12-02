@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":107596,"/size":160,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113952,"/size":256,"@id":"AssocQueryKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87632,"/size":16,"@id":"PathIsPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104800,"/size":68,"@id":"PathUnmakeSystemFolderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61600,"/size":32,"@id":"__imp_load_PSPropertyBag_ReadPropertyKey"}
