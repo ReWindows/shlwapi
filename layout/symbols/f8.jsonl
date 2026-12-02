@@ -1,1 +1,15 @@
-{"/rva":19872,"/size":80,"/vaddr":6442470816,"@id":"SHPinDllOfCLSID_Forwarder"}
+{"/rva":365446,"/size":0,"/vaddr":6442816390,"@id":"#ordinal242"}
+{"/rva":365698,"/size":0,"/vaddr":6442816642,"@id":"#ordinal480"}
+{"/rva":195264,"/size":0,"/vaddr":6442646208,"@id":"#ordinal523"}
+{"/rva":156496,"/size":0,"/vaddr":6442607440,"@id":"#ordinal546"}
+{"/rva":250352,"/size":0,"/vaddr":6442701296,"@id":"??_7CViewStatePropertyBag@@6BIDataProvider@@@"}
+{"/rva":311872,"/size":0,"/vaddr":6442762816,"@id":"??_C@_1EC@DDEAKGCO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":120244,"/size":360,"/vaddr":6442571188,"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/rva":9248,"/size":80,"/vaddr":6442460192,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/rva":24384,"/size":112,"/vaddr":6442475328,"@id":"?_ResetTryAgainFlag@CViewStatePropertyBag@@AEAAXXZ"}
+{"/rva":388688,"/size":0,"/vaddr":6442839632,"@id":"Feature_60747555__private_cppFeatureState"}
+{"/rva":69580,"/size":216,"/vaddr":6442520524,"@id":"ResourceCStrToStrW"}
+{"/rva":89040,"/size":32,"/vaddr":6442539984,"@id":"StrCpyNXWStub"}
+{"/rva":89936,"/size":32,"/vaddr":6442540880,"@id":"UrlGetLocationWStub"}
+{"/rva":371044,"/size":0,"/vaddr":6442821988,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registryuserspecific-l1-1-0"}
+{"/rva":258112,"/size":0,"/vaddr":6442709056,"@id":"__imp_LocalFree"}

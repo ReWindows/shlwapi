@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7634,"/size":18,"@id":"__imp_load_SHSkipJunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39820,"/size":288,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128048,"/size":272,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID47274802@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86528,"/size":32,"@id":"PathCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192664,"/size":132,"@id":"TestUnlockData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80036,"/size":18,"@id":"__imp_load_SHGetValueW"}
