@@ -1,19 +1,4 @@
-{"/rva":363830,"/size":0,"/vaddr":6442814774,"@id":"#ordinal188"}
-{"/rva":359217,"/size":0,"/vaddr":6442810161,"@id":"#ordinal70"}
-{"/rva":272944,"/size":0,"/vaddr":6442723888,"@id":"??_C@_13COJANIEC@?$AA0@"}
-{"/rva":314128,"/size":0,"/vaddr":6442765072,"@id":"??_C@_1BI@HCCAONKE@?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
-{"/rva":324080,"/size":0,"/vaddr":6442775024,"@id":"??_C@_1GO@CNDLDCGB@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
-{"/rva":267312,"/size":0,"/vaddr":6442718256,"@id":"??_C@_1IG@IMIHJMPD@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":25664,"/size":224,"/vaddr":6442476608,"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/procedure_size":774,"/rva":10616,"/size":774,"/vaddr":6442461560,"@id":"ApplyDefaultExts"}
-{"/rva":65008,"/size":32,"/vaddr":6442515952,"@id":"PathParseIconLocationWStub"}
-{"/rva":69040,"/size":32,"/vaddr":6442519984,"@id":"SHCreateStreamOnFileWStub"}
-{"/rva":85936,"/size":0,"/vaddr":6442536880,"@id":"SHRegDeleteUSValueA"}
-{"/procedure_size":94,"/rva":63364,"/size":94,"/vaddr":6442514308,"@id":"StringVPrintfWorkerW#1"}
-{"/rva":261304,"/size":0,"/vaddr":6442712248,"@id":"__imp_GetWindowsDirectoryW"}
-{"/rva":409928,"/size":0,"/vaddr":6442860872,"@id":"__imp_VariantChangeType"}
-{"/rva":261936,"/size":0,"/vaddr":6442712880,"@id":"__imp__o__cexit"}
-{"/rva":73616,"/size":56,"/vaddr":6442524560,"@id":"__scrt_dllmain_uninitialize_c"}
-{"/rva":388552,"/size":0,"/vaddr":6442839496,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
-{"/procedure_size":59,"/rva":242992,"/size":59,"/vaddr":6442693936,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":19,"/rva":55776,"/size":19,"/vaddr":6442506720,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":52056,"/size":0,"/vaddr":6442503000,"@id":"??_C@_1CM@EKNEGJDC@?$AAP?$AAa?$AAt?$AAh?$AAI?$AAs?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr?$AAy@"}
+{"/rva":23264,"/size":272,"/vaddr":6442474208,"@id":"PathFindOnPathW_Forwarder"}
+{"/rva":82880,"/size":0,"/vaddr":6442533824,"@id":"SHRegDeleteUSValueA"}
+{"/rva":102952,"/size":0,"/vaddr":6442553896,"@id":"__imp_MIME_GetExtensionW"}

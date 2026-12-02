@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197680,"/size":32,"@id":"#ordinal496"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39548,"/size":56,"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189364,"/size":116,"@id":"?finish@output_archive@tson@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54064,"/size":32,"@id":"SHLoadIndirectString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148160,"/size":80,"@id":"Shlwapi_StrNCatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69216,"/size":136,"@id":"StringCchVPrintfExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6720,"/size":192,"@id":"TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88080,"/size":32,"@id":"UrlIsOpaqueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79013,"/size":27,"@id":"__imp_load_SHRegGetBoolValueFromHKCUHKLM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76498,"/size":12,"@id":"_o__set_errno"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9460,"/size":204,"@id":"StringCchVPrintfExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8777,"/size":18,"@id":"__imp_load_AssocQueryKeyW"}

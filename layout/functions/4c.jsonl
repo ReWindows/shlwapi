@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177728,"/size":32,"@id":"#ordinal127"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116144,"/size":688,"@id":"#ordinal5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69072,"/size":32,"@id":"PathUnquoteSpacesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87504,"/size":32,"@id":"StrToIntExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74320,"/size":216,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44992,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5344,"/size":432,"@id":"__report_gsfailure"}
