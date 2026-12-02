@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":112672,"/size":16,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67796,"/size":76,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102448,"/size":192,"@id":"PathIsContentTypeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65440,"/size":32,"@id":"StrCmpNA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84144,"/size":32,"@id":"StrToInt64ExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237584,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6758,"/size":18,"@id":"__imp_load_SHWriteDataBlockList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45072,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}

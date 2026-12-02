@@ -1,9 +1,6 @@
-{"/rva":17776,"/size":0,"/vaddr":6442468720,"@id":"#ordinal348"}
-{"/rva":190812,"/size":20,"/vaddr":6442641756,"@id":"??0?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@IEAA@XZ"}
-{"/rva":259496,"/size":0,"/vaddr":6442710440,"@id":"??_C@_19MOLOCKB@?$AA?4?$AAm?$AAa?$AAm@"}
-{"/rva":77716,"/size":0,"/vaddr":6442528660,"@id":"IsUnregisterClassAPresent"}
-{"/rva":81056,"/size":32,"/vaddr":6442532000,"@id":"PathAddBackslashAStub"}
-{"/rva":64896,"/size":0,"/vaddr":6442515840,"@id":"PathIsUNCServerW"}
-{"/rva":222976,"/size":288,"/vaddr":6442673920,"@id":"SHRegisterValidateTemplate"}
-{"/rva":156464,"/size":80,"/vaddr":6442607408,"@id":"StrNCatW"}
-{"/rva":250360,"/size":0,"/vaddr":6442701304,"@id":"__imp_SHRegQueryInfoUSKeyW"}
+{"/rva":31136,"/size":0,"/vaddr":6442482080,"@id":"#ordinal348"}
+{"/rva":55176,"/size":0,"/vaddr":6442506120,"@id":"??_C@_1DO@KIKFEFBC@?$AAS?$AAH?$AAI?$AAn?$AAv?$AAo?$AAk?$AAe?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd@"}
+{"/rva":77336,"/size":0,"/vaddr":6442528280,"@id":"PathIsUNCServerW"}
+{"/rva":103168,"/size":0,"/vaddr":6442554112,"@id":"__imp_IUnknown_UIActivateIO"}
+{"/rva":102592,"/size":0,"/vaddr":6442553536,"@id":"__imp_PathUndecorateW"}
+{"/rva":8975,"/size":18,"/vaddr":6442459919,"@id":"__imp_load_SHCreatePropertyStoreOnXML"}
