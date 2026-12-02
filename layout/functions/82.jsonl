@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":127632,"/size":16,"@id":"#ordinal499"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37952,"/size":16,"@id":"PathGetDriveNumberW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39761,"/size":12,"@id":"RtlReleaseSRWLockExclusive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57056,"/size":16,"@id":"SHRegCloseUSKey"}
