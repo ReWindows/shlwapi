@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55440,"/size":192,"@id":"#ordinal178"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43232,"/size":144,"@id":"#ordinal481"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127856,"/size":20,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180352,"/size":16,"@id":"?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170216,"/size":56,"@id":"?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AVSyncLockExclusive@Details@234@PEAU_RTL_SRWLOCK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85158,"/size":18,"@id":"__imp_load_GetWindowThreadProcessId"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79681,"/size":18,"@id":"__imp_load_SHEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81024,"/size":18,"@id":"__imp_load_SHWindowsPolicyGetValue"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73684,"/size":28,"@id":"__local_stdio_scanf_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13152,"/size":64,"@id":"#ordinal481"}
