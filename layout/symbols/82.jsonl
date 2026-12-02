@@ -1,2 +1,15 @@
-{"/rva":44319,"/size":0,"/vaddr":6442495263,"@id":"PathGetDriveNumberW"}
-{"/rva":50828,"/size":0,"/vaddr":6442501772,"@id":"SHRegCloseUSKey"}
+{"/rva":361403,"/size":0,"/vaddr":6442812347,"@id":"#ordinal308"}
+{"/rva":196912,"/size":0,"/vaddr":6442647856,"@id":"#ordinal499"}
+{"/rva":47152,"/size":48,"/vaddr":6442498096,"@id":"?<lambda_invoker_cdecl>@<lambda_5f1dd388c03885d19ee806198d2ac5ef>@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/rva":271600,"/size":0,"/vaddr":6442722544,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
+{"/rva":114256,"/size":1112,"/vaddr":6442565200,"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"}
+{"/rva":56160,"/size":0,"/vaddr":6442507104,"@id":"PathGetDriveNumberW"}
+{"/rva":65408,"/size":32,"/vaddr":6442516352,"@id":"SHAnsiToUnicodeStub"}
+{"/rva":70352,"/size":0,"/vaddr":6442521296,"@id":"SHRegCloseUSKey"}
+{"/rva":88464,"/size":32,"/vaddr":6442539408,"@id":"SHRegEnumUSValueAStub"}
+{"/rva":86304,"/size":0,"/vaddr":6442537248,"@id":"__acrt_thread_attach"}
+{"/rva":410024,"/size":0,"/vaddr":6442860968,"@id":"__imp_PSPropertyBag_WriteUnknown"}
+{"/rva":258944,"/size":0,"/vaddr":6442709888,"@id":"__imp_SHRegDeleteUSValueW"}
+{"/rva":79690,"/size":0,"/vaddr":6442530634,"@id":"__tailMerge_api_ms_win_shcore_path_l1_1_0_dll"}
+{"/rva":127784,"/size":136,"/vaddr":6442578728,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
+{"/rva":344560,"/size":0,"/vaddr":6442795504,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLN"}

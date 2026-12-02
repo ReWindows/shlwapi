@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13776,"/size":80,"@id":"#ordinal478"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196304,"/size":32,"@id":"#ordinal477"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28208,"/size":160,"@id":"#ordinal478"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207680,"/size":16,"@id":"?Release@CXMLPropStore@@WCI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226160,"/size":32,"@id":"?endDocument@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111008,"/size":224,"@id":"PathUndecorateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84902,"/size":139,"@id":"__imp_load_GetTextExtentPoint32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72495,"/size":18,"@id":"__imp_load_SHCoCreateInstance"}

@@ -1,2 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8744,"/size":200,"@id":"StringCchVPrintfExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8061,"/size":18,"@id":"__imp_load_AssocQueryKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196496,"/size":32,"@id":"#ordinal496"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40084,"/size":60,"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188108,"/size":108,"@id":"?finish@output_archive@tson@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54352,"/size":32,"@id":"SHLoadIndirectString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148272,"/size":80,"@id":"Shlwapi_StrNCatA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70592,"/size":136,"@id":"StringCchVPrintfExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6704,"/size":208,"@id":"TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90480,"/size":32,"@id":"UrlIsOpaqueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81269,"/size":27,"@id":"__imp_load_SHRegGetBoolValueFromHKCUHKLM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78746,"/size":12,"@id":"_o__set_errno"}
