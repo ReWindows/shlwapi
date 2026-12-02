@@ -1,6 +1,5 @@
-{"@id":"#ordinal18","symbol_ids":["#ordinal18","SHReadDataBlockList"]}
-{"@id":"#ordinal538","symbol_ids":["#ordinal538","IUnknown_QueryServiceForWebBrowserApp"]}
-{"@id":"IConnectionPoint_InvokeIndirect","symbol_ids":["IConnectionPoint_InvokeIndirect"]}
-{"@id":"PathRemoveArgsW","symbol_ids":["PathRemoveArgsW"]}
-{"@id":"__imp_load_SHGetSizeShared","symbol_ids":["__imp_load_SHGetSizeShared"]}
+{"@id":"#ordinal18","symbol_ids":["#ordinal18","SHReadDataBlockList_Forwarder"]}
+{"@id":"#ordinal538","symbol_ids":["#ordinal538","IUnknown_QueryServiceForWebBrowserApp_Forwarder"]}
+{"@id":"PathRemoveArgsW","symbol_ids":["PathRemoveArgsW","PathRemoveArgsW_Forwarder"]}
+{"@id":"__imp_load_SHInvokeCommandOnContextMenu","symbol_ids":["__imp_load_SHInvokeCommandOnContextMenu"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

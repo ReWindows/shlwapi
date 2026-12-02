@@ -1,4 +1,2 @@
-{"@id":"RtlSleepConditionVariableSRW","symbol_ids":["RtlSleepConditionVariableSRW"]}
-{"@id":"StrToIntA","symbol_ids":["StrToIntA","StrToIntAStub"]}
-{"@id":"UrlEscapeW","symbol_ids":["UrlEscapeW","UrlEscapeWStub"]}
-{"@id":"wvnsprintfW","symbol_ids":["wvnsprintfW"]}
+{"@id":"__imp_load_PathCompactPathExW","symbol_ids":["__imp_load_PathCompactPathExW"]}
+{"@id":"__imp_load_SHGetRestriction","symbol_ids":["__imp_load_SHGetRestriction"]}

@@ -1,21 +1,5 @@
-{"/rva":27968,"/size":0,"/vaddr":6442478912,"@id":"#ordinal187"}
-{"/rva":277739,"/size":0,"/vaddr":6442728683,"@id":"#ordinal543"}
-{"/rva":176448,"/size":0,"/vaddr":6442627392,"@id":"??_7CDesktopUpgradePropertyBag@@6BIDataProvider@@@"}
-{"/rva":178656,"/size":0,"/vaddr":6442629600,"@id":"??_7CXMLPropStore@@6BIInitializeWithStream@@@"}
-{"/rva":245424,"/size":0,"/vaddr":6442696368,"@id":"??_C@_1EK@JLPLMFMD@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAW?$AAi@"}
-{"/rva":201616,"/size":0,"/vaddr":6442652560,"@id":"??_C@_1FC@JHBGJMIH@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AA0?$AA4?$AA0?$AA9?$AA0?$AA4?$AAB?$AA0?$AA?2?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs@"}
-{"/rva":201712,"/size":0,"/vaddr":6442652656,"@id":"??_C@_1FC@LJBODJDM@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AA0?$AA4?$AA0?$AA9?$AA0?$AA4?$AAE?$AA4?$AA?2?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs@"}
-{"/rva":100552,"/size":912,"/vaddr":6442551496,"@id":"?SHAboutInfoWorker@@YAHPEAGK@Z"}
-{"/rva":29540,"/size":0,"/vaddr":6442480484,"@id":"?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z"}
-{"/rva":194416,"/size":0,"/vaddr":6442645360,"@id":"CLSID_ACLCustomMRU"}
-{"/rva":94392,"/size":140,"/vaddr":6442545336,"@id":"ConstructMessageStringW"}
-{"/rva":122272,"/size":32,"/vaddr":6442573216,"@id":"SHCancelTimerQueueTimer"}
-{"/rva":160064,"/size":240,"/vaddr":6442611008,"@id":"SHCreatePropertyStoreOnXML"}
-{"/rva":108624,"/size":240,"/vaddr":6442559568,"@id":"SHInvokeCommandWithFlagsAndSite"}
-{"/rva":127360,"/size":16,"/vaddr":6442578304,"@id":"SHPropertyBag_ReadBOOL"}
-{"/rva":127680,"/size":16,"/vaddr":6442578624,"@id":"SHPropertyBag_WriteGUID"}
-{"/rva":186112,"/size":0,"/vaddr":6442637056,"@id":"__imp_PathRemoveBlanksA"}
-{"/rva":43115,"/size":139,"/vaddr":6442494059,"@id":"__imp_load_IUnknown_SetSite"}
-{"/rva":44013,"/size":18,"/vaddr":6442494957,"@id":"__imp_load_SHQueryValueExA"}
-{"/procedure_size":27,"/rva":49734,"/size":27,"/vaddr":6442500678,"@id":"_onexit$fin$0"}
-{"/procedure_size":10,"/rva":4272,"/size":10,"/vaddr":6442455216,"@id":"`dynamic initializer for 'g_csrwlockRestrictions''"}
+{"/rva":9424,"/size":0,"/vaddr":6442460368,"@id":"#ordinal187"}
+{"/rva":45744,"/size":0,"/vaddr":6442496688,"@id":"??_C@_1CA@MMPBINFA@?$AAP?$AAa?$AAt?$AAh?$AAF?$AAi?$AAn?$AAd?$AAO?$AAn?$AAP?$AAa?$AAt?$AAh?$AAW?$AA?$AA@"}
+{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsPathSetDlgItemPathWPresent"}
+{"/rva":13472,"/size":240,"/vaddr":6442464416,"@id":"SHInvokeDefaultCommand_Forwarder"}
+{"/rva":94264,"/size":0,"/vaddr":6442545208,"@id":"ext-ms-win-shell-shlwapi-l1-1-0_NULL_THUNK_DATA_DLA"}
