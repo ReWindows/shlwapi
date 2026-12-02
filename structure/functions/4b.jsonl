@@ -1,2 +1,11 @@
-{"@id":"SHSkipJunction","symbol_ids":["SHSkipJunction","SHSkipJunction_Forwarder"]}
-{"@id":"__imp_load_SHStringFromGUIDW","symbol_ids":["__imp_load_SHStringFromGUIDW"]}
+{"@id":"#ordinal447","symbol_ids":["#ordinal447","FixSlashesAndColonA"]}
+{"@id":"??1CIniPropertyBag@@EEAA@XZ","symbol_ids":["??1CIniPropertyBag@@EEAA@XZ"]}
+{"@id":"DisplayNameOfA","symbol_ids":["DisplayNameOfA"]}
+{"@id":"PathAddBackslashW","symbol_ids":["PathAddBackslashW","PathAddBackslashWStub"]}
+{"@id":"PathIsFileSpecA","symbol_ids":["PathIsFileSpecA","PathIsFileSpecAStub"]}
+{"@id":"SHRegEnumUSKeyW","symbol_ids":["SHRegEnumUSKeyW","SHRegEnumUSKeyWStub"]}
+{"@id":"SHRegQueryInfoUSKeyW","symbol_ids":["SHRegQueryInfoUSKeyW","SHRegQueryInfoUSKeyWStub"]}
+{"@id":"SHSkipJunction","symbol_ids":["SHSkipJunction"]}
+{"@id":"StrCSpnIW","symbol_ids":["StrCSpnIW","StrCSpnIWStub"]}
+{"@id":"__CxxFrameHandler3","symbol_ids":["__CxxFrameHandler3"]}
+{"@id":"__imp_load_PSPropertyBag_WriteInt","symbol_ids":["__imp_load_PSPropertyBag_WriteInt"]}
