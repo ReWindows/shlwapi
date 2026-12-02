@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8304,"/size":256,"@id":"StrRetToStrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40670,"/size":18,"@id":"__imp_load_SHRemoveDefaultDialogFont"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41637,"/size":18,"@id":"__imp_load_ZoneCheckUrlExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184092,"/size":820,"@id":"?IERegGetValueInternal@@YAJIPEAKPEAX00PEBG2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16208,"/size":112,"@id":"?_LookupKnownTypeByType@@YAPEBUKNOWNTYPE@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73936,"/size":32,"@id":"IUnknown_AtomicRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105504,"/size":20,"@id":"StrRetToStrW"}

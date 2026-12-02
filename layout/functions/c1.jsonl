@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29936,"/size":288,"@id":"#ordinal348"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41565,"/size":18,"@id":"__imp_load_SHCreatePropertyStoreOnXML"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99856,"/size":1072,"@id":"#ordinal348"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49588,"/size":84,"@id":"IsUnregisterClassAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60928,"/size":32,"@id":"PathIsUNCServerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176592,"/size":288,"@id":"SHRegisterValidateTemplate"}
