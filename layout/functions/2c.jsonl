@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7418,"/size":18,"@id":"__imp_load_AssocQueryStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6060,"/size":18,"@id":"__imp_load_IUnknown_UIActivateIO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122412,"/size":76,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100172,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191100,"/size":44,"@id":"?startNode@input_archive@tson@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50108,"/size":132,"@id":"HueToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88016,"/size":32,"@id":"SHRegDeleteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72948,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadStrAlloc"}

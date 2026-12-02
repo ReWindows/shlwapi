@@ -1,2 +1,21 @@
-{"/rva":20576,"/size":0,"/vaddr":6442471520,"@id":"SHSendMessageBroadcastW"}
-{"/rva":29448,"/size":0,"/vaddr":6442480392,"@id":"__guard_check_icall_fptr"}
+{"/rva":62288,"/size":0,"/vaddr":6442513232,"@id":"#ordinal209"}
+{"/rva":359755,"/size":0,"/vaddr":6442810699,"@id":"#ordinal72"}
+{"/rva":90228,"/size":16,"/vaddr":6442541172,"@id":"??$?8XUprocess_heap_deleter@wil@@@wistd@@YA_NAEBV?$unique_ptr@XUprocess_heap_deleter@wil@@@0@$$T@Z"}
+{"/rva":272920,"/size":0,"/vaddr":6442723864,"@id":"??_C@_0O@CFGPNODG@?$CFSystemDrive?$CF@"}
+{"/rva":128592,"/size":272,"/vaddr":6442579536,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":154756,"/size":0,"/vaddr":6442605700,"@id":"?InternalRelease@?$ComPtr@UIPersistStreamInit@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":154756,"/size":0,"/vaddr":6442605700,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMElement@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":206076,"/size":28,"/vaddr":6442657020,"@id":"?ResultFromWin32Bool@@YAJH@Z"}
+{"/rva":121844,"/size":176,"/vaddr":6442572788,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/rva":185472,"/size":236,"/vaddr":6442636416,"@id":"?evaluate@_tip_MruLookupTest@@QEAAXXZ"}
+{"/rva":141496,"/size":136,"/vaddr":6442592440,"@id":"InDelimitedList"}
+{"/rva":162448,"/size":48,"/vaddr":6442613392,"@id":"SHSendMessageBroadcastW"}
+{"/rva":313408,"/size":0,"/vaddr":6442764352,"@id":"_GUID_00000116_0000_0000_c000_000000000046"}
+{"/rva":341752,"/size":0,"/vaddr":6442792696,"@id":"__DELAY_IMPORT_DESCRIPTOR_windows_storage_dll"}
+{"/rva":261472,"/size":0,"/vaddr":6442712416,"@id":"__guard_check_icall_fptr"}
+{"/rva":411176,"/size":0,"/vaddr":6442862120,"@id":"__imp_CoInitializeEx"}
+{"/rva":259296,"/size":0,"/vaddr":6442710240,"@id":"__imp_PathIsUNCServerShareW"}
+{"/rva":82670,"/size":0,"/vaddr":6442533614,"@id":"__tailMerge_ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":78250,"/size":0,"/vaddr":6442529194,"@id":"_cexit"}
+{"/rva":78346,"/size":12,"/vaddr":6442529290,"@id":"_o__invalid_parameter_noinfo"}
+{"/procedure_size":185,"/rva":155780,"/size":185,"/vaddr":6442606724,"@id":"`anonymous namespace'::ScaleDialogTemplate"}
