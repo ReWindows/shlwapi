@@ -1,11 +1,2 @@
-{"/rva":299188,"/size":0,"/vaddr":6442750132,"@id":"#ordinal258"}
-{"/rva":298880,"/size":0,"/vaddr":6442749824,"@id":"#ordinal598"}
-{"/rva":293750,"/size":0,"/vaddr":6442744694,"@id":"#ordinal74"}
-{"/rva":261480,"/size":0,"/vaddr":6442712424,"@id":"??_C@_1M@OAJFFPML@?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
-{"/rva":163564,"/size":464,"/vaddr":6442614508,"@id":"?_InitializeFromRegistry@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEAUHKEY__@@PEBG_N@Z"}
-{"/rva":140680,"/size":120,"/vaddr":6442591624,"@id":"?_ReadULONGLONG@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@@Z"}
-{"/rva":70784,"/size":0,"/vaddr":6442521728,"@id":"StrRChrA"}
-{"/rva":197280,"/size":0,"/vaddr":6442648224,"@id":"__imp_CreatePopupMenu"}
-{"/rva":200344,"/size":0,"/vaddr":6442651288,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
-{"/rva":45484,"/size":20,"/vaddr":6442496428,"@id":"__imp_load_SHRegSetValue"}
-{"/rva":285440,"/size":0,"/vaddr":6442736384,"@id":"OLEAUT32_NULL_THUNK_DATA_DLB"}
+{"/rva":79513,"/size":0,"/vaddr":6442530457,"@id":"StrRChrA"}
+{"/rva":94912,"/size":0,"/vaddr":6442545856,"@id":"__imp_SHAddDataBlock"}

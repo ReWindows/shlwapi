@@ -1,13 +1,4 @@
-{"/rva":295121,"/size":0,"/vaddr":6442746065,"@id":"#ordinal308"}
-{"/rva":141120,"/size":0,"/vaddr":6442592064,"@id":"#ordinal499"}
-{"/rva":253736,"/size":0,"/vaddr":6442704680,"@id":"??_C@_1CG@KKHIJFLG@?$AAB?$AAa?$AAg?$AAs?$AA?2?$AA?$CF?$AAd?$AA?2?$AA?$CF?$AAs?$AA?2?$AAI?$AAn?$AAh?$AAe?$AAr?$AAi?$AAt?$AA?$AA@"}
-{"/rva":208752,"/size":0,"/vaddr":6442659696,"@id":"??_C@_1JA@DIAHECEI@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe@"}
-{"/rva":38048,"/size":0,"/vaddr":6442488992,"@id":"PathGetDriveNumberW"}
-{"/rva":40069,"/size":12,"/vaddr":6442491013,"@id":"RtlReleaseSRWLockExclusive"}
-{"/rva":80544,"/size":16,"/vaddr":6442531488,"@id":"SHAnsiToUnicodeStub"}
-{"/rva":69984,"/size":0,"/vaddr":6442520928,"@id":"SHRegCloseUSKey"}
-{"/rva":70128,"/size":16,"/vaddr":6442521072,"@id":"SHRegEnumUSValueAStub"}
-{"/rva":344488,"/size":0,"/vaddr":6442795432,"@id":"__imp_PSPropertyBag_WriteUnknown"}
-{"/rva":198512,"/size":0,"/vaddr":6442649456,"@id":"__imp_SHRegDeleteUSValueW"}
-{"/rva":43866,"/size":0,"/vaddr":6442494810,"@id":"__tailMerge_api_ms_win_shcore_path_l1_1_0_dll"}
-{"/rva":280312,"/size":0,"/vaddr":6442731256,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":42920,"/size":0,"/vaddr":6442493864,"@id":"??_C@_1CE@IAHFKEPA@?$AAS?$AAH?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAT?$AAo?$AAA?$AAn?$AAs?$AAi?$AAC?$AAP?$AA?$AA@"}
+{"/rva":48176,"/size":0,"/vaddr":6442499120,"@id":"??_C@_1CM@NLEFMBAK@?$AAI?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA_?$AAU?$AAI?$AAA?$AAc?$AAt?$AAi?$AAv?$AAa?$AAt?$AAe?$AAI?$AAO?$AA?$AA@"}
+{"/rva":66903,"/size":0,"/vaddr":6442517847,"@id":"PathGetDriveNumberW"}
+{"/rva":73757,"/size":0,"/vaddr":6442524701,"@id":"SHRegCloseUSKey"}

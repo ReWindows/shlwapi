@@ -1,7 +1,2 @@
-{"@id":"<lambda_b626e44a9f7c27fdfec6a5960c6d1b34>::operator()","symbol_ids":["<lambda_b626e44a9f7c27fdfec6a5960c6d1b34>::operator()"]}
-{"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z","symbol_ids":["?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"]}
-{"@id":"?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z","symbol_ids":["?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z"]}
-{"@id":"?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ","symbol_ids":["?_Tidy@?$_Func_class@_NPEAX_KPEAX_KIU_Nil@wistd@@U12@@wistd@@IEAAXXZ"]}
-{"@id":"AssocQueryStringByKeyW","symbol_ids":["AssocQueryStringByKeyW"]}
-{"@id":"SHEnumKeyExW","symbol_ids":["SHEnumKeyExW","SHEnumKeyExWStub"]}
-{"@id":"__imp_load_GetCurrentHwProfileW","symbol_ids":["__imp_load_GetCurrentHwProfileW"]}
+{"@id":"AssocQueryStringByKeyW","symbol_ids":["AssocQueryStringByKeyW","AssocQueryStringByKeyW_Forwarder"]}
+{"@id":"__imp_load_PathUnExpandEnvStringsForUserW","symbol_ids":["__imp_load_PathUnExpandEnvStringsForUserW"]}

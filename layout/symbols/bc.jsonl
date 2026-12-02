@@ -1,9 +1,2 @@
-{"/rva":292483,"/size":0,"/vaddr":6442743427,"@id":"#ordinal393"}
-{"/rva":97648,"/size":0,"/vaddr":6442548592,"@id":"#ordinal408"}
-{"/rva":192744,"/size":0,"/vaddr":6442643688,"@id":"??_7CStubSaxParser2@CXMLPropStoreSaxParser@@6B@"}
-{"/rva":210272,"/size":0,"/vaddr":6442661216,"@id":"??_C@_19KGHJPLAF@?$AA?4?$AAg?$AAi?$AAf?$AA?$AA@"}
-{"/rva":81024,"/size":16,"/vaddr":6442531968,"@id":"SHRegGetPathWStub"}
-{"/rva":111344,"/size":128,"/vaddr":6442562288,"@id":"StringCchPrintfW"}
-{"/rva":198784,"/size":0,"/vaddr":6442649728,"@id":"__imp_PathRemoveBackslashW"}
-{"/rva":198624,"/size":0,"/vaddr":6442649568,"@id":"__imp_SHRegCreateUSKeyW"}
-{"/rva":191072,"/size":0,"/vaddr":6442642016,"@id":"_load_config_used"}
+{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsFixSlashesAndColonWPresent"}
+{"/rva":41056,"/size":0,"/vaddr":6442492000,"@id":"_load_config_used"}
