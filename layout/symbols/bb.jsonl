@@ -1,10 +1,10 @@
-{"/rva":247776,"/size":0,"/vaddr":6442698720,"@id":"#ordinal230"}
-{"/rva":211452,"/size":0,"/vaddr":6442662396,"@id":"??1?$CComPtr@UIObjectWithRegistryKey@@@ATL@@QEAA@XZ"}
-{"/rva":215568,"/size":48,"/vaddr":6442666512,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
-{"/rva":126520,"/size":120,"/vaddr":6442577464,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/rva":249024,"/size":0,"/vaddr":6442699968,"@id":"#ordinal230"}
+{"/rva":212700,"/size":0,"/vaddr":6442663644,"@id":"??1?$CComPtr@UIObjectWithRegistryKey@@@ATL@@QEAA@XZ"}
+{"/rva":216816,"/size":48,"/vaddr":6442667760,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
+{"/rva":127160,"/size":120,"/vaddr":6442578104,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
 {"/rva":89448,"/size":148,"/vaddr":6442540392,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":256016,"/size":533,"/vaddr":6442706960,"@id":"IERegGetBool"}
-{"/rva":114992,"/size":32,"/vaddr":6442565936,"@id":"PathCreateFromUrlAllocStub"}
+{"/rva":257264,"/size":533,"/vaddr":6442708208,"@id":"IERegGetBool"}
+{"/rva":115632,"/size":32,"/vaddr":6442566576,"@id":"PathCreateFromUrlAllocStub"}
 {"/rva":18544,"/size":400,"/vaddr":6442469488,"@id":"SHCreatePropertyBagOnRegKey"}
 {"/rva":36736,"/size":0,"/vaddr":6442487680,"@id":"SHCreateWorkerWindowW"}
 {"/rva":419400,"/size":0,"/vaddr":6442870344,"@id":"__imp_CLSIDFromString"}

@@ -1,9 +1,9 @@
 {"/rva":33104,"/size":0,"/vaddr":6442484048,"@id":"#ordinal17"}
-{"/rva":372404,"/size":0,"/vaddr":6442823348,"@id":"#ordinal222"}
-{"/rva":114608,"/size":0,"/vaddr":6442565552,"@id":"#ordinal32"}
-{"/rva":201008,"/size":0,"/vaddr":6442651952,"@id":"#ordinal351"}
-{"/rva":371592,"/size":0,"/vaddr":6442822536,"@id":"#ordinal550"}
-{"/rva":371662,"/size":0,"/vaddr":6442822606,"@id":"#ordinal573"}
+{"/rva":372420,"/size":0,"/vaddr":6442823364,"@id":"#ordinal222"}
+{"/rva":115248,"/size":0,"/vaddr":6442566192,"@id":"#ordinal32"}
+{"/rva":202256,"/size":0,"/vaddr":6442653200,"@id":"#ordinal351"}
+{"/rva":371608,"/size":0,"/vaddr":6442822552,"@id":"#ordinal550"}
+{"/rva":371678,"/size":0,"/vaddr":6442822622,"@id":"#ordinal573"}
 {"/rva":285888,"/size":0,"/vaddr":6442736832,"@id":"??_C@_19GLHMFPNP@?$AA?4?$AAi?$AAt?$AAs@"}
 {"/rva":286120,"/size":0,"/vaddr":6442737064,"@id":"??_C@_19JGCCMEKL@?$AA?4?$AAm?$AAc?$AAf@"}
 {"/rva":25500,"/size":0,"/vaddr":6442476444,"@id":"?FreeViewStatePropertyBagCache@@YAXXZ"}
@@ -11,9 +11,9 @@
 {"/rva":14908,"/size":0,"/vaddr":6442465852,"@id":"?_EnsureGlobalDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
 {"/rva":38464,"/size":16,"/vaddr":6442489408,"@id":"?putDocumentLocator@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@@Z"}
 {"/rva":37248,"/size":224,"/vaddr":6442488192,"@id":"IUnknown_Exec"}
-{"/rva":169584,"/size":256,"/vaddr":6442620528,"@id":"PathIsDirectoryEmptyW"}
-{"/procedure_size":88,"/rva":200088,"/size":88,"/vaddr":6442651032,"@id":"RtlpGetNextVerSibling"}
-{"/rva":373839,"/size":0,"/vaddr":6442824783,"@id":"SHDeleteOrphanKeyW"}
+{"/rva":170224,"/size":256,"/vaddr":6442621168,"@id":"PathIsDirectoryEmptyW"}
+{"/procedure_size":88,"/rva":201336,"/size":88,"/vaddr":6442652280,"@id":"RtlpGetNextVerSibling"}
+{"/rva":373855,"/size":0,"/vaddr":6442824799,"@id":"SHDeleteOrphanKeyW"}
 {"/rva":266104,"/size":0,"/vaddr":6442717048,"@id":"__imp_CreateFileW"}
 {"/rva":267112,"/size":0,"/vaddr":6442718056,"@id":"__imp_PathStripToRootA"}
 {"/rva":50638,"/size":12,"/vaddr":6442501582,"@id":"_initterm"}

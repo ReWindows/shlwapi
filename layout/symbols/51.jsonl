@@ -1,12 +1,12 @@
 {"/rva":42464,"/size":0,"/vaddr":6442493408,"@id":"#ordinal209"}
-{"/rva":367147,"/size":0,"/vaddr":6442818091,"@id":"#ordinal72"}
-{"/rva":131180,"/size":36,"/vaddr":6442582124,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
+{"/rva":367163,"/size":0,"/vaddr":6442818107,"@id":"#ordinal72"}
+{"/rva":131820,"/size":36,"/vaddr":6442582764,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/rva":284712,"/size":0,"/vaddr":6442735656,"@id":"??_C@_0O@CFGPNODG@?$CFSystemDrive?$CF@"}
 {"/rva":61056,"/size":232,"/vaddr":6442512000,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":83672,"/size":224,"/vaddr":6442534616,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":181316,"/size":0,"/vaddr":6442632260,"@id":"?InternalRelease@?$ComPtr@UIPersistStreamInit@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":181316,"/size":0,"/vaddr":6442632260,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMElement@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":139960,"/size":172,"/vaddr":6442590904,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/rva":181956,"/size":0,"/vaddr":6442632900,"@id":"?InternalRelease@?$ComPtr@UIPersistStreamInit@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":181956,"/size":0,"/vaddr":6442632900,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMElement@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":140600,"/size":172,"/vaddr":6442591544,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
 {"/rva":5024,"/size":44,"/vaddr":6442455968,"@id":"SHSendMessageBroadcastW"}
 {"/rva":325016,"/size":0,"/vaddr":6442775960,"@id":"_GUID_00000116_0000_0000_c000_000000000046"}
 {"/rva":269488,"/size":0,"/vaddr":6442720432,"@id":"__guard_check_icall_fptr"}

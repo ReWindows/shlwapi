@@ -1,12 +1,12 @@
 {"/rva":325208,"/size":0,"/vaddr":6442776152,"@id":"??_C@_1BO@PBBNDBNF@?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
-{"/rva":124040,"/size":256,"/vaddr":6442574984,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/rva":124680,"/size":256,"/vaddr":6442575624,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/rva":397048,"/size":0,"/vaddr":6442847992,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@3@XZ@4V453@A"}
-{"/rva":175136,"/size":288,"/vaddr":6442626080,"@id":"GetStringType3ExW"}
+{"/rva":175776,"/size":288,"/vaddr":6442626720,"@id":"GetStringType3ExW"}
 {"/rva":36800,"/size":32,"/vaddr":6442487744,"@id":"SHExpandEnvironmentStringsWStub"}
-{"/rva":208576,"/size":32,"/vaddr":6442659520,"@id":"SHPropertyBag_WriteSHORT"}
-{"/rva":130656,"/size":32,"/vaddr":6442581600,"@id":"SHReleaseThreadRefStub"}
+{"/rva":209824,"/size":32,"/vaddr":6442660768,"@id":"SHPropertyBag_WriteSHORT"}
+{"/rva":131296,"/size":32,"/vaddr":6442582240,"@id":"SHReleaseThreadRefStub"}
 {"/rva":5952,"/size":32,"/vaddr":6442456896,"@id":"SHUnicodeToAnsiStub"}
-{"/rva":117184,"/size":0,"/vaddr":6442568128,"@id":"StrDupA"}
+{"/rva":117824,"/size":0,"/vaddr":6442568768,"@id":"StrDupA"}
 {"/rva":267208,"/size":0,"/vaddr":6442718152,"@id":"__imp_PathAddBackslashW"}
 {"/rva":267464,"/size":0,"/vaddr":6442718408,"@id":"__imp_PathAppendW"}
 {"/rva":267224,"/size":0,"/vaddr":6442718168,"@id":"__imp_PathIsFileSpecA"}
@@ -14,6 +14,6 @@
 {"/rva":419648,"/size":0,"/vaddr":6442870592,"@id":"__imp_SHEnumValueW"}
 {"/rva":57380,"/size":18,"/vaddr":6442508324,"@id":"__imp_load_GetSystemMetrics"}
 {"/rva":55122,"/size":18,"/vaddr":6442506066,"@id":"__imp_load_RegisterClassA"}
-{"/rva":351448,"/size":0,"/vaddr":6442802392,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":351520,"/size":0,"/vaddr":6442802464,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":351464,"/size":0,"/vaddr":6442802408,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":351536,"/size":0,"/vaddr":6442802480,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":420152,"/size":0,"/vaddr":6442871096,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLA"}

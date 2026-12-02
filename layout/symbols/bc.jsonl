@@ -1,11 +1,11 @@
-{"/rva":365965,"/size":0,"/vaddr":6442816909,"@id":"#ordinal393"}
-{"/rva":164528,"/size":0,"/vaddr":6442615472,"@id":"#ordinal408"}
+{"/rva":365981,"/size":0,"/vaddr":6442816925,"@id":"#ordinal393"}
+{"/rva":165168,"/size":0,"/vaddr":6442616112,"@id":"#ordinal408"}
 {"/rva":260856,"/size":0,"/vaddr":6442711800,"@id":"??_7CStubSaxParser2@CXMLPropStoreSaxParser@@6B@"}
 {"/rva":277032,"/size":0,"/vaddr":6442727976,"@id":"??_C@_08PHCNGLJD@ReturnNt@"}
 {"/rva":274928,"/size":0,"/vaddr":6442725872,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":324240,"/size":0,"/vaddr":6442775184,"@id":"??_C@_1IA@KAGKNGJI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":58668,"/size":88,"/vaddr":6442509612,"@id":"?RecordFeatureUsage@UsageIndexes@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/rva":130528,"/size":32,"/vaddr":6442581472,"@id":"SHRegGetPathWStub"}
+{"/rva":131168,"/size":32,"/vaddr":6442582112,"@id":"SHRegGetPathWStub"}
 {"/procedure_size":111,"/rva":18240,"/size":111,"/vaddr":6442469184,"@id":"StringCchPrintfW"}
 {"/rva":267712,"/size":0,"/vaddr":6442718656,"@id":"__imp_PathRemoveBackslashW"}
 {"/rva":266944,"/size":0,"/vaddr":6442717888,"@id":"__imp_SHRegCreateUSKeyW"}

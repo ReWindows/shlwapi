@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":107664,"/size":18,"@id":"#ordinal237"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145472,"/size":304,"@id":"#ordinal445"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108304,"/size":18,"@id":"#ordinal237"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146112,"/size":304,"@id":"#ordinal445"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25680,"/size":176,"@id":"#ordinal479"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120540,"/size":36,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215616,"/size":40,"@id":"?InitializeFormat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219536,"/size":1504,"@id":"?SetNamedValue@CXMLPropStore@@UEAAJPEBGAEBUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160892,"/size":364,"@id":"?_AssocCreateAppKey@@YAJPEBGHKPEAPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121180,"/size":36,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216864,"/size":40,"@id":"?InitializeFormat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220784,"/size":1504,"@id":"?SetNamedValue@CXMLPropStore@@UEAAJPEBGAEBUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161532,"/size":364,"@id":"?_AssocCreateAppKey@@YAJPEBGHKPEAPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17320,"/size":244,"@id":"?s_GetRegKey@CViewStatePropertyBag@@SAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGKKPEAUHKEY__@@PEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143096,"/size":504,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143736,"/size":504,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47047,"/size":18,"@id":"__imp_load_PSCreateMemoryPropertyStore"}

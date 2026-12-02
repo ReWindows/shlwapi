@@ -1,12 +1,12 @@
-{"/rva":372824,"/size":0,"/vaddr":6442823768,"@id":"#ordinal254"}
-{"/rva":201072,"/size":0,"/vaddr":6442652016,"@id":"#ordinal352"}
+{"/rva":372840,"/size":0,"/vaddr":6442823784,"@id":"#ordinal254"}
+{"/rva":202320,"/size":0,"/vaddr":6442653264,"@id":"#ordinal352"}
 {"/rva":95024,"/size":60,"/vaddr":6442545968,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_GB18030_DelFolderDialog@@@details@wil@@QEAA_NXZ"}
 {"/procedure_size":163,"/rva":14908,"/size":163,"/vaddr":6442465852,"@id":"CViewStatePropertyBag::_EnsureGlobalDefaultsBag"}
 {"/rva":31520,"/size":208,"/vaddr":6442482464,"@id":"GetMenuPosFromID"}
 {"/rva":40312,"/size":200,"/vaddr":6442491256,"@id":"IUnknown_FindConnectionPoint"}
 {"/rva":274304,"/size":0,"/vaddr":6442725248,"@id":"_GUID_9d264146_a94f_4195_9f9f_3bb12ce0c955"}
-{"/rva":349408,"/size":0,"/vaddr":6442800352,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_safer_l1_1_0_dll"}
-{"/rva":349696,"/size":0,"/vaddr":6442800640,"@id":"__DELAY_IMPORT_DESCRIPTOR_setupapi_dll"}
+{"/rva":349424,"/size":0,"/vaddr":6442800368,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":349712,"/size":0,"/vaddr":6442800656,"@id":"__DELAY_IMPORT_DESCRIPTOR_setupapi_dll"}
 {"/rva":267168,"/size":0,"/vaddr":6442718112,"@id":"__imp_PathIsLFNFileSpecW"}
 {"/rva":267392,"/size":0,"/vaddr":6442718336,"@id":"__imp_PathStripPathA"}
 {"/rva":268280,"/size":0,"/vaddr":6442719224,"@id":"__imp_ReleaseActCtx"}
