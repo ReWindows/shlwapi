@@ -1,5 +1,5 @@
-{"/rva":333332,"/size":0,"/vaddr":6442784276,"@id":"#ordinal142"}
-{"/rva":329682,"/size":0,"/vaddr":6442780626,"@id":"#ordinal642"}
+{"/rva":333316,"/size":0,"/vaddr":6442784260,"@id":"#ordinal142"}
+{"/rva":329666,"/size":0,"/vaddr":6442780610,"@id":"#ordinal642"}
 {"/rva":167144,"/size":332,"/vaddr":6442618088,"@id":"??$_ExecuteForAllSubkeys@V<lambda_1c34188375db90f340125b75aaaf55b8>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_1c34188375db90f340125b75aaaf55b8>@@@Z"}
 {"/rva":218160,"/size":0,"/vaddr":6442669104,"@id":"??_7FeatureLogging@details@wil@@6B@"}
 {"/rva":238696,"/size":0,"/vaddr":6442689640,"@id":"??_C@_1M@JENNPKLO@?$AA?4?$AAj?$AAf?$AAi?$AAf@"}
@@ -10,10 +10,10 @@
 {"/procedure_size":28,"/rva":43440,"/size":28,"/vaddr":6442494384,"@id":"InvokeWithCancelProc"}
 {"/rva":234096,"/size":0,"/vaddr":6442685040,"@id":"POLID_LowRiskFileTypes"}
 {"/rva":135140,"/size":136,"/vaddr":6442586084,"@id":"StringCchVPrintfExA"}
-{"/rva":335064,"/size":0,"/vaddr":6442786008,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":335964,"/size":0,"/vaddr":6442786908,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":335048,"/size":0,"/vaddr":6442785992,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":335948,"/size":0,"/vaddr":6442786892,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":225440,"/size":0,"/vaddr":6442676384,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":54638,"/size":18,"/vaddr":6442505582,"@id":"__imp_load_SetWindowLongW"}
 {"/rva":235536,"/size":0,"/vaddr":6442686480,"@id":"__sz_GDI32_dll"}
-{"/rva":355440,"/size":0,"/vaddr":6442806384,"@id":"g_hinst"}
+{"/rva":355432,"/size":0,"/vaddr":6442806376,"@id":"g_hinst"}
 {"/rva":225560,"/size":0,"/vaddr":6442676504,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

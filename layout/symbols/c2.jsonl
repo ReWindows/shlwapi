@@ -1,8 +1,8 @@
-{"/rva":328720,"/size":0,"/vaddr":6442779664,"@id":"#ordinal118"}
+{"/rva":328704,"/size":0,"/vaddr":6442779648,"@id":"#ordinal118"}
 {"/rva":130048,"/size":0,"/vaddr":6442580992,"@id":"#ordinal438"}
 {"/rva":80216,"/size":36,"/vaddr":6442531160,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
 {"/rva":243704,"/size":0,"/vaddr":6442694648,"@id":"??_C@_19CBPKPKLE@?$AA?4?$AAm?$AAa?$AAt@"}
-{"/rva":290912,"/size":0,"/vaddr":6442741856,"@id":"??_C@_1BI@KEKGEAJC@?$AAA?$AAd?$AAv?$AAa?$AAn?$AAc?$AAe?$AAd?$AAT?$AAa?$AAb@"}
+{"/rva":290896,"/size":0,"/vaddr":6442741840,"@id":"??_C@_1BI@KEKGEAJC@?$AAA?$AAd?$AAv?$AAa?$AAn?$AAc?$AAe?$AAd?$AAT?$AAa?$AAb@"}
 {"/rva":54276,"/size":84,"/vaddr":6442505220,"@id":"IsSaferiIsExecutableFileTypePresent"}
 {"/rva":74736,"/size":0,"/vaddr":6442525680,"@id":"PathGetCharTypeA"}
 {"/rva":145472,"/size":128,"/vaddr":6442596416,"@id":"SHLoadMenuPopup"}

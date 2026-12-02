@@ -1,7 +1,7 @@
-{"/rva":334863,"/size":0,"/vaddr":6442785807,"@id":"#ordinal149"}
+{"/rva":334847,"/size":0,"/vaddr":6442785791,"@id":"#ordinal149"}
 {"/rva":121840,"/size":0,"/vaddr":6442572784,"@id":"#ordinal407"}
 {"/rva":100804,"/size":112,"/vaddr":6442551748,"@id":"??0?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@2@$$QEAVSemaphoreValue@12@@Z"}
-{"/rva":288944,"/size":0,"/vaddr":6442739888,"@id":"??_C@_1CE@PAICIEMF@?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AA_?$AAC?$AAh?$AAe?$AAc?$AAk?$AA_?$AAP?$AAa@"}
+{"/rva":288928,"/size":0,"/vaddr":6442739872,"@id":"??_C@_1CE@PAICIEMF@?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AA_?$AAC?$AAh?$AAe?$AAc?$AAk?$AA_?$AAP?$AAa@"}
 {"/rva":356200,"/size":0,"/vaddr":6442807144,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/rva":158080,"/size":0,"/vaddr":6442609024,"@id":"CCDllGetVersion"}
 {"/rva":36704,"/size":32,"/vaddr":6442487648,"@id":"SHCreateThreadStub"}

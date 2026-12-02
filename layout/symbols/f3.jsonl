@@ -13,6 +13,6 @@
 {"/rva":165680,"/size":32,"/vaddr":6442616624,"@id":"SHPropertyBag_ReadStream"}
 {"/rva":90288,"/size":32,"/vaddr":6442541232,"@id":"SHRegSetPathWStub"}
 {"/rva":134748,"/size":356,"/vaddr":6442585692,"@id":"_StrOutW"}
-{"/rva":306696,"/size":0,"/vaddr":6442757640,"@id":"__DELAY_IMPORT_DESCRIPTOR_oleaut32_dll"}
+{"/rva":306680,"/size":0,"/vaddr":6442757624,"@id":"__DELAY_IMPORT_DESCRIPTOR_oleaut32_dll"}
 {"/rva":225536,"/size":0,"/vaddr":6442676480,"@id":"__imp_GetLocaleInfoW"}
 {"/rva":47319,"/size":18,"/vaddr":6442498263,"@id":"__imp_load_PSGetPropertyDescription"}

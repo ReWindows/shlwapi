@@ -1,6 +1,6 @@
 {"/rva":141664,"/size":0,"/vaddr":6442592608,"@id":"#ordinal190"}
 {"/rva":162832,"/size":0,"/vaddr":6442613776,"@id":"#ordinal549"}
-{"/rva":293808,"/size":0,"/vaddr":6442744752,"@id":"??_C@_1JK@LIADLGPF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
+{"/rva":293792,"/size":0,"/vaddr":6442744736,"@id":"??_C@_1JK@LIADLGPF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
 {"/rva":170708,"/size":60,"/vaddr":6442621652,"@id":"?AppendPtr@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAAJPEAUPROPVALUERESULT@@PEAH@Z"}
 {"/rva":184512,"/size":204,"/vaddr":6442635456,"@id":"?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z"}
 {"/rva":355584,"/size":0,"/vaddr":6442806528,"@id":"?objectCount_@ModuleBase@Details@WRL@Microsoft@@1KC"}
@@ -16,5 +16,5 @@
 {"/rva":228184,"/size":0,"/vaddr":6442679128,"@id":"__imp__lock"}
 {"/rva":51894,"/size":18,"/vaddr":6442502838,"@id":"__imp_load_PathIsNetworkPathW"}
 {"/rva":46226,"/size":18,"/vaddr":6442497170,"@id":"__imp_load_SHEvaluateSystemCommandTemplate"}
-{"/rva":315968,"/size":0,"/vaddr":6442766912,"@id":"GDI32_NULL_THUNK_DATA_DLB"}
-{"/rva":315360,"/size":0,"/vaddr":6442766304,"@id":"SHCORE_NULL_THUNK_DATA_DLB"}
+{"/rva":315952,"/size":0,"/vaddr":6442766896,"@id":"GDI32_NULL_THUNK_DATA_DLB"}
+{"/rva":315344,"/size":0,"/vaddr":6442766288,"@id":"SHCORE_NULL_THUNK_DATA_DLB"}

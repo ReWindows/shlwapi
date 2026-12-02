@@ -1,12 +1,12 @@
-{"/rva":324834,"/size":0,"/vaddr":6442775778,"@id":"#ordinal80"}
+{"/rva":324818,"/size":0,"/vaddr":6442775762,"@id":"#ordinal80"}
 {"/rva":79652,"/size":124,"/vaddr":6442530596,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
 {"/rva":202420,"/size":272,"/vaddr":6442653364,"@id":"?SetUnicode@CStrUTF7@@QEAAXPEBG@Z"}
 {"/procedure_size":246,"/rva":29328,"/size":246,"/vaddr":6442480272,"@id":"CalcAspectScaledRect"}
 {"/rva":235872,"/size":0,"/vaddr":6442686816,"@id":"IID_IConnectionPointContainer"}
-{"/rva":287392,"/size":0,"/vaddr":6442738336,"@id":"PKEY_MediumKeywords"}
+{"/rva":287424,"/size":0,"/vaddr":6442738368,"@id":"PKEY_MediumKeywords"}
 {"/rva":62208,"/size":0,"/vaddr":6442513152,"@id":"PathIsUNCServerShareW"}
 {"/rva":5584,"/size":176,"/vaddr":6442456528,"@id":"SHExpandEnvironmentStringsAlloc"}
 {"/rva":77152,"/size":32,"/vaddr":6442528096,"@id":"StrToInt64ExAStub"}
-{"/rva":335464,"/size":0,"/vaddr":6442786408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-path-l1-1-0"}
+{"/rva":335448,"/size":0,"/vaddr":6442786392,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-path-l1-1-0"}
 {"/rva":354968,"/size":0,"/vaddr":6442805912,"@id":"__hmod__api_ms_win_core_winrt_error_l1_1_0_dll"}
 {"/rva":373104,"/size":0,"/vaddr":6442824048,"@id":"__imp_PSPropertyBag_WritePOINTS"}

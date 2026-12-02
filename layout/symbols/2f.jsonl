@@ -4,7 +4,7 @@
 {"/rva":107968,"/size":512,"/vaddr":6442558912,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
 {"/rva":176924,"/size":64,"/vaddr":6442627868,"@id":"?SHSysAllocString@@YAJPEBGPEAPEAG@Z"}
 {"/rva":145200,"/size":48,"/vaddr":6442596144,"@id":"SHInvokeDefaultCommand"}
-{"/rva":286040,"/size":0,"/vaddr":6442736984,"@id":"_GUID_52958b02_bcca_41cf_a447_d24f460b24e9"}
-{"/rva":281448,"/size":0,"/vaddr":6442732392,"@id":"_GUID_6d5140c1_7436_11ce_8034_00aa006009fa"}
-{"/rva":306824,"/size":0,"/vaddr":6442757768,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
+{"/rva":286024,"/size":0,"/vaddr":6442736968,"@id":"_GUID_52958b02_bcca_41cf_a447_d24f460b24e9"}
+{"/rva":282680,"/size":0,"/vaddr":6442733624,"@id":"_GUID_6d5140c1_7436_11ce_8034_00aa006009fa"}
+{"/rva":306808,"/size":0,"/vaddr":6442757752,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
 {"/rva":373032,"/size":0,"/vaddr":6442823976,"@id":"__imp_VariantInit"}

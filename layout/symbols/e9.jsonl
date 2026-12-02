@@ -2,7 +2,7 @@
 {"/rva":244880,"/size":0,"/vaddr":6442695824,"@id":"??_C@_17LGKOMLJ@?$AA?4?$AA?4?$AA?4@"}
 {"/rva":244624,"/size":0,"/vaddr":6442695568,"@id":"??_C@_19OMINDAOH@?$AA?4?$AAx?$AAn?$AAk@"}
 {"/rva":243392,"/size":0,"/vaddr":6442694336,"@id":"??_C@_1BA@MAFIJIHI@?$AA?4?$AAg?$AAa?$AAd?$AAg?$AAe?$AAt@"}
-{"/rva":290760,"/size":0,"/vaddr":6442741704,"@id":"??_C@_1BG@LBPHFEOI@?$AAG?$AAe?$AAn?$AAe?$AAr?$AAa?$AAl?$AAT?$AAa?$AAb@"}
+{"/rva":290744,"/size":0,"/vaddr":6442741688,"@id":"??_C@_1BG@LBPHFEOI@?$AAG?$AAe?$AAn?$AAe?$AAr?$AAa?$AAl?$AAT?$AAa?$AAb@"}
 {"/rva":76192,"/size":32,"/vaddr":6442527136,"@id":"SHRegQueryUSValueWStub"}
 {"/rva":160432,"/size":144,"/vaddr":6442611376,"@id":"SHSetTimerQueueTimer"}
 {"/rva":205760,"/size":512,"/vaddr":6442656704,"@id":"ZoneComputePaneSize"}
@@ -12,4 +12,4 @@
 {"/rva":373792,"/size":0,"/vaddr":6442824736,"@id":"__imp_SHParseDisplayName"}
 {"/rva":226024,"/size":0,"/vaddr":6442676968,"@id":"__imp_SHRegDeleteEmptyUSKeyW"}
 {"/rva":227824,"/size":0,"/vaddr":6442678768,"@id":"__imp_UrlCompareW"}
-{"/rva":308936,"/size":0,"/vaddr":6442759880,"@id":"api-ms-win-shcore-path-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":308920,"/size":0,"/vaddr":6442759864,"@id":"api-ms-win-shcore-path-l1-1-0_NULL_THUNK_DATA_DLN"}

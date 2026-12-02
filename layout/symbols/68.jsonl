@@ -1,10 +1,10 @@
 {"/rva":159440,"/size":0,"/vaddr":6442610384,"@id":"#ordinal331"}
-{"/rva":331406,"/size":0,"/vaddr":6442782350,"@id":"#ordinal357"}
+{"/rva":331390,"/size":0,"/vaddr":6442782334,"@id":"#ordinal357"}
 {"/rva":49656,"/size":40,"/vaddr":6442500600,"@id":"??2@YAPEAX_KAEBUnothrow_t@std@@@Z"}
-{"/rva":283432,"/size":0,"/vaddr":6442734376,"@id":"??_C@_1BE@FIPPBIOH@?$AAV?$AAi?$AAe?$AAw?$AAV?$AAi?$AAe?$AAw?$AA2@"}
+{"/rva":283416,"/size":0,"/vaddr":6442734360,"@id":"??_C@_1BE@FIPPBIOH@?$AAV?$AAi?$AAe?$AAw?$AAV?$AAi?$AAe?$AAw?$AA2@"}
 {"/rva":233208,"/size":0,"/vaddr":6442684152,"@id":"??_C@_1BI@LOOAADOG@?$AAB?$AAa?$AAg?$AAM?$AAR?$AAU?$AA?5?$AAS?$AAi?$AAz?$AAe@"}
 {"/rva":233688,"/size":0,"/vaddr":6442684632,"@id":"??_C@_1CG@JIEHKHEF@?$AAS?$AAk?$AAi?$AAp?$AA?5?$AAB?$AAi?$AAn?$AAd?$AAi?$AAn?$AAg?$AA?5?$AAC?$AAL@"}
-{"/rva":292768,"/size":0,"/vaddr":6442743712,"@id":"??_C@_1DM@PNDEDMLL@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
+{"/rva":292752,"/size":0,"/vaddr":6442743696,"@id":"??_C@_1DM@PNDEDMLL@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
 {"/rva":238744,"/size":0,"/vaddr":6442689688,"@id":"??_C@_1M@ELNMPAOD@?$AA?4?$AAm?$AAi?$AAd?$AAi@"}
 {"/rva":244640,"/size":0,"/vaddr":6442695584,"@id":"??_C@_1M@LANIEAEG@?$AAH?$AAK?$AAC?$AAU?$AA?3@"}
 {"/rva":151144,"/size":172,"/vaddr":6442602088,"@id":"?Init@CThumbnailMaker@@QEAAJIIII@Z"}
@@ -12,7 +12,7 @@
 {"/rva":42592,"/size":208,"/vaddr":6442493536,"@id":"ColorRGBToHLS"}
 {"/rva":34544,"/size":32,"/vaddr":6442485488,"@id":"UrlUnescapeWStub"}
 {"/rva":356496,"/size":0,"/vaddr":6442807440,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuhsvooUhsodzkrUhixzUlyquivUznwGEUkireOlyq@shlwansi"}
-{"/rva":306216,"/size":0,"/vaddr":6442757160,"@id":"__DELAY_IMPORT_DESCRIPTOR_mpr_dll"}
+{"/rva":306200,"/size":0,"/vaddr":6442757144,"@id":"__DELAY_IMPORT_DESCRIPTOR_mpr_dll"}
 {"/rva":228408,"/size":0,"/vaddr":6442679352,"@id":"__imp_EtwEventWriteTransfer"}
 {"/rva":228352,"/size":0,"/vaddr":6442679296,"@id":"__imp_EtwGetTraceLoggerHandle"}
 {"/rva":225136,"/size":0,"/vaddr":6442676080,"@id":"__imp_FindFirstFileW"}

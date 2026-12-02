@@ -1,4 +1,4 @@
-{"/rva":329906,"/size":0,"/vaddr":6442780850,"@id":"#ordinal483"}
+{"/rva":329890,"/size":0,"/vaddr":6442780834,"@id":"#ordinal483"}
 {"/rva":68836,"/size":5324,"/vaddr":6442519780,"@id":"?ConfigureDialogWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
 {"/rva":139012,"/size":0,"/vaddr":6442589956,"@id":"?InternalRelease@?$ComPtr@UIAutoComplete2@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":181176,"/size":252,"/vaddr":6442632120,"@id":"?_AddSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIXMLDOMDocument2@@PEBGPEAUIXMLDOMSchemaCollection2@@@Z"}
@@ -9,7 +9,7 @@
 {"/rva":165552,"/size":32,"/vaddr":6442616496,"@id":"SHPropertyBag_ReadRECTL"}
 {"/rva":165712,"/size":32,"/vaddr":6442616656,"@id":"SHPropertyBag_ReadType"}
 {"/rva":32144,"/size":0,"/vaddr":6442483088,"@id":"UrlGetPartW"}
-{"/rva":306568,"/size":0,"/vaddr":6442757512,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_sysinfo_l1_1_0_dll"}
+{"/rva":306552,"/size":0,"/vaddr":6442757496,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_sysinfo_l1_1_0_dll"}
 {"/rva":372792,"/size":0,"/vaddr":6442823736,"@id":"__imp_GetTextExtentPoint32W"}
 {"/rva":373192,"/size":0,"/vaddr":6442824136,"@id":"__imp_PSPropertyBag_WritePropertyKey"}
 {"/rva":374520,"/size":0,"/vaddr":6442825464,"@id":"__imp_SHSetValueA"}

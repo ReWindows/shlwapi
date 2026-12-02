@@ -7,7 +7,7 @@
 {"/rva":36288,"/size":32,"/vaddr":6442487232,"@id":"SHCreateWorkerWindowWStub"}
 {"/rva":160368,"/size":0,"/vaddr":6442611312,"@id":"SHUnlockShared"}
 {"/rva":26448,"/size":0,"/vaddr":6442477392,"@id":"StrChrW"}
-{"/rva":335084,"/size":0,"/vaddr":6442786028,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
+{"/rva":335068,"/size":0,"/vaddr":6442786012,"@id":"__IMPORT_DESCRIPTOR_msvcrt"}
 {"/rva":225392,"/size":0,"/vaddr":6442676336,"@id":"__imp_GetModuleHandleW"}
 {"/rva":225768,"/size":0,"/vaddr":6442676712,"@id":"__imp_RegDeleteKeyExW"}
 {"/rva":374832,"/size":0,"/vaddr":6442825776,"@id":"__imp_SHCreateMemStream"}

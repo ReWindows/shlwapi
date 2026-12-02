@@ -1,11 +1,11 @@
 {"/rva":42016,"/size":0,"/vaddr":6442492960,"@id":"#ordinal209"}
-{"/rva":324481,"/size":0,"/vaddr":6442775425,"@id":"#ordinal72"}
+{"/rva":324465,"/size":0,"/vaddr":6442775409,"@id":"#ordinal72"}
 {"/rva":101264,"/size":36,"/vaddr":6442552208,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/rva":242328,"/size":0,"/vaddr":6442693272,"@id":"??_C@_0O@CFGPNODG@?$CFSystemDrive?$CF@"}
 {"/rva":139012,"/size":0,"/vaddr":6442589956,"@id":"?InternalRelease@?$ComPtr@UIPersistStreamInit@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":139012,"/size":0,"/vaddr":6442589956,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMElement@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":4928,"/size":44,"/vaddr":6442455872,"@id":"SHSendMessageBroadcastW"}
-{"/rva":281496,"/size":0,"/vaddr":6442732440,"@id":"_GUID_00000116_0000_0000_c000_000000000046"}
+{"/rva":282728,"/size":0,"/vaddr":6442733672,"@id":"_GUID_00000116_0000_0000_c000_000000000046"}
 {"/rva":228504,"/size":0,"/vaddr":6442679448,"@id":"__guard_check_icall_fptr"}
 {"/rva":374240,"/size":0,"/vaddr":6442825184,"@id":"__imp_CoInitializeEx"}
 {"/rva":226120,"/size":0,"/vaddr":6442677064,"@id":"__imp_PathIsUNCServerShareW"}

@@ -1,11 +1,11 @@
-{"/rva":326247,"/size":0,"/vaddr":6442777191,"@id":"#ordinal309"}
+{"/rva":326231,"/size":0,"/vaddr":6442777175,"@id":"#ordinal309"}
 {"/rva":145040,"/size":0,"/vaddr":6442595984,"@id":"#ordinal541"}
 {"/rva":219768,"/size":0,"/vaddr":6442670712,"@id":"??_7CXMLPropStore@@6BIXMLPropertyStoreInit@@@"}
 {"/rva":244352,"/size":0,"/vaddr":6442695296,"@id":"??_C@_19BKLGIACG@?$AA?4?$AAs?$AAh?$AAb@"}
-{"/rva":281832,"/size":0,"/vaddr":6442732776,"@id":"??_C@_19FAEBCJLC@?$AAg?$AAu?$AAi?$AAd@"}
+{"/rva":281504,"/size":0,"/vaddr":6442732448,"@id":"??_C@_19FAEBCJLC@?$AAg?$AAu?$AAi?$AAd@"}
 {"/rva":233448,"/size":0,"/vaddr":6442684392,"@id":"??_C@_1BK@JKBHGHPP@?$AAc?$AAo?$AAm?$AAc?$AAt?$AAl?$AA3?$AA2?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":283168,"/size":0,"/vaddr":6442734112,"@id":"??_C@_1DG@EEMPCDPL@?$AAM?$AAI?$AAM?$AAE?$AA?2?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AA?2?$AAC@"}
-{"/rva":281672,"/size":0,"/vaddr":6442732616,"@id":"??_C@_1M@MMIDLHNF@?$AAi?$AAn?$AAt?$AA1?$AA6@"}
+{"/rva":283152,"/size":0,"/vaddr":6442734096,"@id":"??_C@_1DG@EEMPCDPL@?$AAM?$AAI?$AAM?$AAE?$AA?2?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AA?2?$AAC@"}
+{"/rva":281344,"/size":0,"/vaddr":6442732288,"@id":"??_C@_1M@MMIDLHNF@?$AAi?$AAn?$AAt?$AA1?$AA6@"}
 {"/rva":176868,"/size":56,"/vaddr":6442627812,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
 {"/rva":182280,"/size":424,"/vaddr":6442633224,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
 {"/rva":355336,"/size":0,"/vaddr":6442806280,"@id":"?s_pfnFailureNotifyWatchers@?1??WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z@4P6AXI01@_EEA"}
@@ -14,4 +14,4 @@
 {"/rva":75776,"/size":32,"/vaddr":6442526720,"@id":"SHRegDeleteUSValueAStub"}
 {"/rva":12896,"/size":144,"/vaddr":6442463840,"@id":"SHWeakQueryInterface"}
 {"/rva":227536,"/size":0,"/vaddr":6442678480,"@id":"__imp_EnterCriticalSection"}
-{"/rva":307416,"/size":0,"/vaddr":6442758360,"@id":"GDI32_NULL_THUNK_DATA_DLN"}
+{"/rva":307400,"/size":0,"/vaddr":6442758344,"@id":"GDI32_NULL_THUNK_DATA_DLN"}

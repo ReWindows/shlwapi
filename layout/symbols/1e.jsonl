@@ -1,4 +1,4 @@
-{"/rva":333093,"/size":0,"/vaddr":6442784037,"@id":"#ordinal135"}
+{"/rva":333077,"/size":0,"/vaddr":6442784021,"@id":"#ordinal135"}
 {"/rva":144592,"/size":0,"/vaddr":6442595536,"@id":"#ordinal363"}
 {"/rva":166032,"/size":0,"/vaddr":6442616976,"@id":"#ordinal526"}
 {"/rva":58080,"/size":48,"/vaddr":6442509024,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
@@ -16,4 +16,4 @@
 {"/rva":56144,"/size":18,"/vaddr":6442507088,"@id":"__imp_load_RealizePalette"}
 {"/rva":49464,"/size":160,"/vaddr":6442500408,"@id":"_onexit"}
 {"/rva":225280,"/size":0,"/vaddr":6442676224,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}
-{"/rva":309328,"/size":0,"/vaddr":6442760272,"@id":"api-ms-win-shcore-sysinfo-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":309312,"/size":0,"/vaddr":6442760256,"@id":"api-ms-win-shcore-sysinfo-l1-1-0_NULL_THUNK_DATA_DLN"}

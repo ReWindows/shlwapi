@@ -1,9 +1,9 @@
 {"/rva":41856,"/size":0,"/vaddr":6442492800,"@id":"#ordinal211"}
 {"/rva":74352,"/size":0,"/vaddr":6442525296,"@id":"#ordinal31"}
 {"/rva":24848,"/size":0,"/vaddr":6442475792,"@id":"#ordinal316"}
-{"/rva":331444,"/size":0,"/vaddr":6442782388,"@id":"#ordinal334"}
+{"/rva":331428,"/size":0,"/vaddr":6442782372,"@id":"#ordinal334"}
 {"/rva":36352,"/size":0,"/vaddr":6442487296,"@id":"#ordinal460"}
-{"/rva":286080,"/size":0,"/vaddr":6442737024,"@id":"??_C@_1BI@DKKNLMLJ@?$AAi?$AAn?$AAe?$AAt?$AAc?$AAp?$AAl?$AA?4?$AAc?$AAp?$AAl@"}
+{"/rva":286064,"/size":0,"/vaddr":6442737008,"@id":"??_C@_1BI@DKKNLMLJ@?$AAi?$AAn?$AAe?$AAt?$AAc?$AAp?$AAl?$AA?4?$AAc?$AAp?$AAl@"}
 {"/rva":128432,"/size":824,"/vaddr":6442579376,"@id":"?GetBatteryState@@YAKXZ"}
 {"/rva":59680,"/size":32,"/vaddr":6442510624,"@id":"?QueryInterface@CXMLPropStore@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/procedure_size":32,"/rva":15164,"/size":32,"/vaddr":6442466108,"@id":"CViewStatePropertyBag::_CanAccessFolderDefaultsBag"}
