@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":233952,"/size":192,"@id":"#ordinal230"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182188,"/size":36,"@id":"??1?$CComPtr@UIObjectWithRegistryKey@@@ATL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205232,"/size":48,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98184,"/size":176,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242532,"/size":548,"@id":"IERegGetBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70288,"/size":32,"@id":"SHCreateWorkerWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77128,"/size":20,"@id":"__crt_debugger_hook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80410,"/size":18,"@id":"__imp_load_SHQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16944,"/size":144,"@id":"SHCreateWorkerWindowW"}

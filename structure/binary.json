@@ -1,14 +1,9 @@
 {
-  "dependencies": [
-    "KERNELBASE.dll",
-    "Windows.Storage.dll",
-    "ntdll.dll"
-  ],
   "file": "shlwapi.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "01990940099F6888A8679BA30A539E49",
+  "pdb_guid": "F798855A947707DEB09551CECE417EAB",
   "pdb_name": "shlwapi.pdb",
-  "sha256": "5e2d2fdb15770129aef68bc758f4590e4d7aa4352ffffb47d23582d22eca7138",
-  "timestamp": "2309559799"
+  "sha256": "c4a3b5417afed8b517449850ec7a04d071fe6d004fd022874b7da7002056bfe1",
+  "timestamp": "1036299831"
 }

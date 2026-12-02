@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177104,"/size":32,"@id":"#ordinal347"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90428,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@W4FailureFlags@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":732,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U1@U?$_tlgWrapSz@D@@U2@U3@U3@U3@U2@U3@U3@U3@U3@U1@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@3AEBU?$_tlgWrapSz@D@@455545555353@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207836,"/size":200,"@id":"?RetrieveRootNodeAndNamespace@CStubSaxParser2@CXMLPropStoreSaxParser@@QEAAJPEAPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86752,"/size":32,"@id":"PathGetArgsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87008,"/size":32,"@id":"PathIsRelativeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243184,"/size":102,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82416,"/size":18,"@id":"__imp_load_CoWaitForMultipleHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85320,"/size":18,"@id":"__imp_load_GetPropW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83182,"/size":18,"@id":"__imp_load_GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81182,"/size":18,"@id":"__imp_load_SHUnicodeToAnsiCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5289,"/size":19,"@id":"__imp_load_SHUnicodeToAnsiCP"}

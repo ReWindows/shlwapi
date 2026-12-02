@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202816,"/size":16,"@id":"?AddRef@CXMLPropStore@@WCI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93568,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106112,"/size":144,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187072,"/size":160,"@id":"?deserialize@?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80320,"/size":18,"@id":"__imp_load_SHRegGetValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85914,"/size":18,"@id":"__imp_load_SendNotifyMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6968,"/size":18,"@id":"__imp_load_SHLoadMenuPopup"}

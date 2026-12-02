@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39708,"/size":296,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128560,"/size":252,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID47274802@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86560,"/size":32,"@id":"PathCombineA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195532,"/size":132,"@id":"TestUnlockData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80212,"/size":18,"@id":"__imp_load_SHGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7634,"/size":18,"@id":"__imp_load_SHSkipJunction"}
