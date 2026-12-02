@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8903,"/size":18,"@id":"__imp_load_StrFromTimeIntervalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62260,"/size":508,"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174832,"/size":16,"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142704,"/size":32,"@id":"MLLoadLibraryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81344,"/size":32,"@id":"PathIsUNCServerA"}

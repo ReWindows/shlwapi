@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27776,"/size":288,"@id":"#ordinal471"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8476,"/size":18,"@id":"__imp_load_PathSetDlgItemPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25216,"/size":388,"@id":"#ordinal471"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149616,"/size":368,"@id":"?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127536,"/size":344,"@id":"AssocQueryStringByKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67808,"/size":32,"@id":"IUnknown_GetSite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66960,"/size":32,"@id":"SHCreateStreamOnFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67712,"/size":32,"@id":"StrStrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65488,"/size":32,"@id":"UrlCombineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210001,"/size":102,"@id":"__DllMainCRTStartup$filt$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79720,"/size":18,"@id":"__imp_load_GetParent"}
