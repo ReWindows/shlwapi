@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":103456,"/size":32,"@id":"#ordinal30"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191840,"/size":52,"@id":"?ViewState_ReleaseBag@@YAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93858,"/size":380,"@id":"IsTypeInList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91440,"/size":32,"@id":"PathMatchSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105232,"/size":32,"@id":"SHRegOpenUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92720,"/size":18,"@id":"SHUnicodeToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162992,"/size":80,"@id":"Shlwapi_StrNCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115072,"/size":32,"@id":"#ordinal30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89932,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203600,"/size":52,"@id":"?ViewState_ReleaseBag@@YAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105474,"/size":380,"@id":"IsTypeInList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103056,"/size":32,"@id":"PathMatchSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116848,"/size":32,"@id":"SHRegOpenUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104336,"/size":18,"@id":"SHUnicodeToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174656,"/size":80,"@id":"Shlwapi_StrNCatW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43696,"/size":32,"@id":"StrRChrW"}

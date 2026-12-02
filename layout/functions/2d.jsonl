@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109516,"/size":40,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95374,"/size":66,"@id":"?Free@CConvertStrW@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242908,"/size":80,"@id":"?IERegGetValue@@YAJIPEAKPEAX00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207280,"/size":112,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192004,"/size":304,"@id":"?_GetOldDesktopViewStream@CDesktopUpgradePropertyBag@@AEAAPEAUIStream@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121136,"/size":40,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106990,"/size":66,"@id":"?Free@CConvertStrW@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254668,"/size":80,"@id":"?IERegGetValue@@YAJIPEAKPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219040,"/size":112,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203764,"/size":304,"@id":"?_GetOldDesktopViewStream@CDesktopUpgradePropertyBag@@AEAAPEAUIStream@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36960,"/size":32,"@id":"PathGetArgsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36992,"/size":32,"@id":"PathIsRootW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44320,"/size":32,"@id":"PathStripToRootW"}

@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":172800,"/size":208,"@id":"#ordinal190"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194016,"/size":144,"@id":"#ordinal549"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201892,"/size":60,"@id":"?AppendPtr@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAAJPEAUPROPVALUERESULT@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215696,"/size":204,"@id":"?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136760,"/size":200,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118560,"/size":32,"@id":"IStream_WriteStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242780,"/size":128,"@id":"TaskDialogIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184464,"/size":208,"@id":"#ordinal190"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205776,"/size":144,"@id":"#ordinal549"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213652,"/size":60,"@id":"?AppendPtr@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAAJPEAUPROPVALUERESULT@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80072,"/size":212,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_09_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227456,"/size":204,"@id":"?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143392,"/size":200,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130192,"/size":32,"@id":"IStream_WriteStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254540,"/size":128,"@id":"TaskDialogIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52342,"/size":18,"@id":"__imp_load_PathIsNetworkPathW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46674,"/size":18,"@id":"__imp_load_SHEvaluateSystemCommandTemplate"}
