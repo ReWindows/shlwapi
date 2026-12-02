@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":101616,"/size":48,"@id":"#ordinal448"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125088,"/size":112,"@id":"#ordinal518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101696,"/size":48,"@id":"#ordinal448"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125184,"/size":112,"@id":"#ordinal518"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38276,"/size":64,"@id":"?Destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53460,"/size":176,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36256,"/size":16,"@id":"PathFindNextComponentW"}

@@ -1,10 +1,10 @@
-{"/rva":262648,"/size":0,"/vaddr":6442713592,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE?$AA?$AA@"}
+{"/rva":263496,"/size":0,"/vaddr":6442714440,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE?$AA?$AA@"}
 {"/rva":75580,"/size":684,"/vaddr":6442526524,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
 {"/rva":80496,"/size":16,"/vaddr":6442531440,"@id":"PathBuildRootWStub"}
 {"/rva":69344,"/size":16,"/vaddr":6442520288,"@id":"PathIsFileSpecWStub"}
 {"/rva":31104,"/size":16,"/vaddr":6442482048,"@id":"PathIsNetworkPathWStub"}
 {"/rva":36384,"/size":0,"/vaddr":6442487328,"@id":"PathSkipRootW"}
 {"/rva":71120,"/size":16,"/vaddr":6442522064,"@id":"UrlCompareWStub"}
-{"/rva":204824,"/size":0,"/vaddr":6442655768,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
-{"/rva":206048,"/size":0,"/vaddr":6442656992,"@id":"__sz_USERENV_dll"}
+{"/rva":205656,"/size":0,"/vaddr":6442656600,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
+{"/rva":206880,"/size":0,"/vaddr":6442657824,"@id":"__sz_USERENV_dll"}
 {"/rva":46250,"/size":0,"/vaddr":6442497194,"@id":"__tailMerge_oleaut32_dll"}

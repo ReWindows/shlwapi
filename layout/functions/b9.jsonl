@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96224,"/size":192,"@id":"#ordinal410"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181376,"/size":492,"@id":"?DithScan16to8@@YAXPEAEPEBGPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4III@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96304,"/size":192,"@id":"#ordinal410"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181472,"/size":492,"@id":"?DithScan16to8@@YAXPEAEPEBGPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4III@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51824,"/size":220,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79696,"/size":96,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159588,"/size":64,"@id":"?_EnsureXPathProps@CXMLPropStore@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159684,"/size":64,"@id":"?_EnsureXPathProps@CXMLPropStore@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58072,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6720,"/size":16,"@id":"IsCharSpaceW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87328,"/size":384,"@id":"PathMakeSystemFolderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124320,"/size":48,"@id":"SHSendMessageBroadcastA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124416,"/size":48,"@id":"SHSendMessageBroadcastA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39603,"/size":18,"@id":"__imp_load_PSPropertyBag_Delete"}

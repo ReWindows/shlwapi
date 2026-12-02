@@ -1,7 +1,7 @@
-{"/rva":297296,"/size":0,"/vaddr":6442748240,"@id":"#ordinal470"}
-{"/rva":210120,"/size":0,"/vaddr":6442661064,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
+{"/rva":298208,"/size":0,"/vaddr":6442749152,"@id":"#ordinal470"}
+{"/rva":210952,"/size":0,"/vaddr":6442661896,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":32336,"/size":16,"/vaddr":6442483280,"@id":"?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
-{"/rva":160896,"/size":544,"/vaddr":6442611840,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/rva":160992,"/size":544,"/vaddr":6442611936,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
 {"/rva":27760,"/size":16,"/vaddr":6442478704,"@id":"PathFindExtensionWStub"}
 {"/rva":69424,"/size":16,"/vaddr":6442520368,"@id":"PathIsRootAStub"}
 {"/rva":69440,"/size":16,"/vaddr":6442520384,"@id":"PathIsSameRootAStub"}
@@ -9,7 +9,7 @@
 {"/rva":24560,"/size":108,"/vaddr":6442475504,"@id":"SHActivateContext"}
 {"/rva":70096,"/size":16,"/vaddr":6442521040,"@id":"SHRegEnumUSKeyAStub"}
 {"/rva":70784,"/size":16,"/vaddr":6442521728,"@id":"StrRChrAStub"}
-{"/rva":196928,"/size":0,"/vaddr":6442647872,"@id":"__imp_FindNextFileW"}
-{"/rva":196432,"/size":0,"/vaddr":6442647376,"@id":"__imp_GetSubMenu"}
-{"/rva":197168,"/size":0,"/vaddr":6442648112,"@id":"__imp_MulDiv"}
-{"/rva":196704,"/size":0,"/vaddr":6442647648,"@id":"__imp_SetWindowTextA"}
+{"/rva":197768,"/size":0,"/vaddr":6442648712,"@id":"__imp_FindNextFileW"}
+{"/rva":197264,"/size":0,"/vaddr":6442648208,"@id":"__imp_GetSubMenu"}
+{"/rva":198000,"/size":0,"/vaddr":6442648944,"@id":"__imp_MulDiv"}
+{"/rva":197536,"/size":0,"/vaddr":6442648480,"@id":"__imp_SetWindowTextA"}

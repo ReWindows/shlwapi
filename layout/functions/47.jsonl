@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174776,"/size":352,"@id":"?Init@CStrIn@@IEAAXPEBGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146648,"/size":188,"@id":"?InitPropVariantFromString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174872,"/size":352,"@id":"?Init@CStrIn@@IEAAXPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146744,"/size":188,"@id":"?InitPropVariantFromString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83012,"/size":236,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167984,"/size":544,"@id":"?characters@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135616,"/size":16,"@id":"SHLockShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168080,"/size":544,"@id":"?characters@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135712,"/size":16,"@id":"SHLockShared"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44924,"/size":18,"@id":"__imp_load_IUnknown_GetSite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32560,"/size":16,"@id":"_purecall"}
