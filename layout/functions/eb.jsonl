@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31792,"/size":144,"@id":"#ordinal478"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91200,"/size":16,"@id":"?Release@CXMLPropStore@@WCI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68160,"/size":48,"@id":"?endDocument@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124976,"/size":32,"@id":"#ordinal477"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12224,"/size":144,"@id":"#ordinal478"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49184,"/size":16,"@id":"?Release@CXMLPropStore@@WCI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151920,"/size":16,"@id":"?endDocument@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73728,"/size":224,"@id":"PathUndecorateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39194,"/size":12,"@id":"__imp_load_SHCoCreateInstance"}

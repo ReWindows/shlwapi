@@ -1,3 +1,7 @@
-{"/rva":179056,"/size":0,"/vaddr":6442630000,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
-{"/rva":105152,"/size":0,"/vaddr":6442556096,"@id":"__tailMerge_ext_ms_win_shell_shell32_l1_2_2_dll"}
-{"/rva":116320,"/size":0,"/vaddr":6442567264,"@id":"ntdll_NULL_THUNK_DATA"}
+{"/rva":55712,"/size":0,"/vaddr":6442506656,"@id":"#ordinal33"}
+{"/rva":280534,"/size":0,"/vaddr":6442731478,"@id":"#ordinal565"}
+{"/rva":305992,"/size":0,"/vaddr":6442756936,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
+{"/rva":56064,"/size":16,"/vaddr":6442507008,"@id":"PathIsFileSpecAStub"}
+{"/rva":46803,"/size":12,"/vaddr":6442497747,"@id":"__imp_load_CoInitializeEx"}
+{"/rva":260864,"/size":0,"/vaddr":6442711808,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
+{"/rva":183744,"/size":0,"/vaddr":6442634688,"@id":"ntdll_NULL_THUNK_DATA"}

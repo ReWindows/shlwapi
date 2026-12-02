@@ -1,3 +1,6 @@
-{"@id":"??1ThreadLocalData@details_abi@wil@@QEAA@XZ","symbol_ids":["??1ThreadLocalData@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
+{"@id":"SHDeleteEmptyKeyW","symbol_ids":["SHDeleteEmptyKeyW","SHDeleteEmptyKeyWStub"]}
+{"@id":"SHRegDeleteEmptyUSKeyA","symbol_ids":["SHRegDeleteEmptyUSKeyA","SHRegDeleteEmptyUSKeyAStub"]}
 {"@id":"SHRegGetBoolValueFromHKCUHKLM","symbol_ids":["SHRegGetBoolValueFromHKCUHKLM"]}
+{"@id":"__imp_load_ApphelpCheckShellObject","symbol_ids":["__imp_load_ApphelpCheckShellObject"]}
+{"@id":"__scrt_uninitialize_thread_safe_statics","symbol_ids":["__scrt_uninitialize_thread_safe_statics"]}

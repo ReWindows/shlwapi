@@ -8,6 +8,78 @@
 
 namespace windissect_vcalls {
 
+// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* Microsoft__WRL__Details__DefaultModule_1_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t Microsoft__WRL__Details__DefaultModule_1_vslot_1_IncrementObjectCount(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t Microsoft__WRL__Details__DefaultModule_1_vslot_2_DecrementObjectCount(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t Microsoft__WRL__Details__DefaultModule_1_vslot_3_GetObjectCount(const void* self) {
+    using Fn = std::uint32_t (*)(const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* Microsoft__WRL__Details__DefaultModule_1_vslot_4_GetFirstEntryPointer(const void* self) {
+    using Fn = const void* (*)(const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* Microsoft__WRL__Details__DefaultModule_1_vslot_5_GetMidEntryPointer(const void* self) {
+    using Fn = const void* (*)(const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* Microsoft__WRL__Details__DefaultModule_1_vslot_6_GetLastEntryPointer(const void* self) {
+    using Fn = const void* (*)(const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* Microsoft__WRL__Details__DefaultModule_1_vslot_7_GetLock(const void* self) {
+    using Fn = void* (*)(const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self);
+}
+
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDataProvider_vslot_3_ReadData(void* self, std::int32_t p0, std::uint32_t p1, const void* p2, const void* p3) {
+    using Fn = std::int32_t (*)(void*, std::int32_t, std::uint32_t, const void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IPropertyBag_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
@@ -30,22 +102,6 @@ namespace windissect_vcalls {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
     return function_ptr(self);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IPropertyBag_vslot_3_Read(void* self, const void* p0, void* p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IPropertyBag_vslot_4_Write(void* self, const void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, const void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self, p0, p1);
 }
 
 // Slot 5; identity_ambiguous=true; ABI-equivalent=true.
@@ -72,16 +128,8 @@ namespace windissect_vcalls {
     return function_ptr(self);
 }
 
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IPropertyBag_vslot_2_Release_2(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self);
-}
-
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IPropertyBag_vslot_3_Read_2(void* self, const void* p0, void* p1, void* p2) {
+[[nodiscard]] inline std::int32_t IPropertyBag_vslot_3_Read(void* self, const void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, const void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -89,7 +137,7 @@ namespace windissect_vcalls {
 }
 
 // Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IPropertyBag_vslot_4_Write_2(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t IPropertyBag_vslot_4_Write(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
@@ -102,14 +150,6 @@ namespace windissect_vcalls {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
     return function_ptr(self, p0);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t IDataProvider_vslot_3_ReadData(void* self, std::int32_t p0, std::uint32_t p1, const void* p2, const void* p3) {
-    using Fn = std::int32_t (*)(void*, std::int32_t, std::uint32_t, const void*, const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self, p0, p1, p2, p3);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
@@ -128,12 +168,20 @@ namespace windissect_vcalls {
     return function_ptr(self);
 }
 
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IPropertyBag_vslot_2_Release_3(void* self) {
-    using Fn = std::uint32_t (*)(void*);
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IPropertyBag_vslot_3_Read_2(void* self, const void* p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, const void*, void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IPropertyBag_vslot_4_Write_2(void* self, const void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, const void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
+    return function_ptr(self, p0, p1);
 }
 
 // Slot 5; identity_ambiguous=true; ABI-equivalent=true.
@@ -157,14 +205,6 @@ namespace windissect_vcalls {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IPropertyBag_vslot_2_Release_4(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
     return function_ptr(self);
 }
 
@@ -192,6 +232,14 @@ namespace windissect_vcalls {
     return function_ptr(self, p0);
 }
 
+// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t IDataProvider_vslot_3_ReadData_2(void* self, std::int32_t p0, std::uint32_t p1, const void* p2, const void* p3) {
+    using Fn = std::int32_t (*)(void*, std::int32_t, std::uint32_t, const void*, const void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t IPropertyBag_vslot_0_QueryInterface_5(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
@@ -205,14 +253,6 @@ namespace windissect_vcalls {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t IPropertyBag_vslot_2_Release_5(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
     return function_ptr(self);
 }
 
@@ -273,7 +313,7 @@ namespace windissect_vcalls {
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struc_4bf1d01898b2664b_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
+[[nodiscard]] inline std::int32_t Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struc_964318dc925d13bb_vslot_0_QueryInterface(void* self, const void* p0, void* p1) {
     using Fn = std::int32_t (*)(void*, const void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -281,7 +321,7 @@ namespace windissect_vcalls {
 }
 
 // Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struc_4bf1d01898b2664b_vslot_1_AddRef(void* self) {
+[[nodiscard]] inline std::uint32_t Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struc_964318dc925d13bb_vslot_1_AddRef(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
@@ -289,7 +329,7 @@ namespace windissect_vcalls {
 }
 
 // Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struc_4bf1d01898b2664b_vslot_2_Release(void* self) {
+[[nodiscard]] inline std::uint32_t Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struc_964318dc925d13bb_vslot_2_Release(void* self) {
     using Fn = std::uint32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
@@ -297,7 +337,7 @@ namespace windissect_vcalls {
 }
 
 // Slot 14; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struc_4bf1d01898b2664b_vslot_14_abi_equivalent(void* self, std::uint32_t p0) {
+[[nodiscard]] inline void* Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struc_964318dc925d13bb_vslot_14_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
@@ -505,7 +545,7 @@ namespace windissect_vcalls {
 }
 
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_92595e4ed8aca702_vslot_3_error(void* self, void* p0, const void* p1, std::int32_t p2) {
+[[nodiscard]] inline std::int32_t Microsoft__WRL__Details__ImplementsHelper_struct_Microsoft__WRL__RuntimeClassFl_ec7804b98e3a689d_vslot_3_error(void* self, void* p0, const void* p1, std::int32_t p2) {
     using Fn = std::int32_t (*)(void*, void*, const void*, std::int32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
@@ -582,70 +622,6 @@ namespace windissect_vcalls {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
     return function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* Microsoft__WRL__Details__DefaultModule_1_vslot_0_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self, p0);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t Microsoft__WRL__Details__DefaultModule_1_vslot_1_IncrementObjectCount(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t Microsoft__WRL__Details__DefaultModule_1_vslot_2_DecrementObjectCount(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self);
-}
-
-// Slot 3; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t Microsoft__WRL__Details__DefaultModule_1_vslot_3_GetObjectCount(const void* self) {
-    using Fn = std::uint32_t (*)(const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[3]));
-    return function_ptr(self);
-}
-
-// Slot 4; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline const void* Microsoft__WRL__Details__DefaultModule_1_vslot_4_GetFirstEntryPointer(const void* self) {
-    using Fn = const void* (*)(const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
-    return function_ptr(self);
-}
-
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline const void* Microsoft__WRL__Details__DefaultModule_1_vslot_5_GetMidEntryPointer(const void* self) {
-    using Fn = const void* (*)(const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
-    return function_ptr(self);
-}
-
-// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline const void* Microsoft__WRL__Details__DefaultModule_1_vslot_6_GetLastEntryPointer(const void* self) {
-    using Fn = const void* (*)(const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
-    return function_ptr(self);
-}
-
-// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* Microsoft__WRL__Details__DefaultModule_1_vslot_7_GetLock(const void* self) {
-    using Fn = void* (*)(const void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
-    return function_ptr(self);
 }
 
 } // namespace windissect_vcalls

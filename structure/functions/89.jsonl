@@ -1,2 +1,4 @@
 {"@id":"#ordinal621","symbol_ids":["#ordinal621","SHCreatePropertyStoreOnXML"]}
+{"@id":"ApplyDefaultExts#1","symbol_ids":["ApplyDefaultExts"]}
 {"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_0cc3b98b8705d0bb9bf0e95b5e816a0a> >","symbol_ids":["CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_0cc3b98b8705d0bb9bf0e95b5e816a0a> >"]}
+{"@id":"IsCharSpaceA","symbol_ids":["IsCharSpaceA","IsCharSpaceAStub"]}

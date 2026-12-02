@@ -1,2 +1,3 @@
-{"@id":"IntlStrEqWorkerW","symbol_ids":["IntlStrEqWorkerW","StrIsIntlEqualWStub"]}
-{"@id":"__imp_load_GetMenuDefaultItem","symbol_ids":["__imp_load_GetMenuDefaultItem"]}
+{"@id":"IntlStrEqWorkerW","symbol_ids":["IntlStrEqWorkerW","StrIsIntlEqualW","StrIsIntlEqualWStub"]}
+{"@id":"StrStrNIW","symbol_ids":["StrStrNIW","StrStrNIWStub"]}
+{"@id":"__crtInitCritSecAndSpinCountEx","symbol_ids":["__crtInitCritSecAndSpinCountEx"]}

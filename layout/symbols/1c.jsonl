@@ -1,2 +1,13 @@
-{"/rva":129336,"/size":0,"/vaddr":6442580280,"@id":"_GUID_6f79d558_3e96_4549_a1d1_7d75d2288814"}
-{"/rva":114888,"/size":0,"/vaddr":6442565832,"@id":"__imp_GlobalAlloc"}
+{"/rva":14624,"/size":0,"/vaddr":6442465568,"@id":"#ordinal240"}
+{"/rva":125344,"/size":0,"/vaddr":6442576288,"@id":"#ordinal506"}
+{"/rva":164096,"/size":480,"/vaddr":6442615040,"@id":"?DithScan15to8@@YAXPEAEPEBGPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4III@Z"}
+{"/rva":30016,"/size":52,"/vaddr":6442480960,"@id":"DelayLoadCC"}
+{"/rva":36784,"/size":96,"/vaddr":6442487728,"@id":"GUIDFromStringA"}
+{"/rva":119728,"/size":16,"/vaddr":6442570672,"@id":"SHAllocSharedStub"}
+{"/rva":89712,"/size":128,"/vaddr":6442540656,"@id":"SHFormatDateTimeA"}
+{"/rva":90688,"/size":96,"/vaddr":6442541632,"@id":"SHGetMachineInfo"}
+{"/rva":125216,"/size":16,"/vaddr":6442576160,"@id":"SHPropertyBag_ReadStrAlloc"}
+{"/rva":57904,"/size":16,"/vaddr":6442508848,"@id":"UrlHashAStub"}
+{"/rva":238024,"/size":0,"/vaddr":6442688968,"@id":"_GUID_6f79d558_3e96_4549_a1d1_7d75d2288814"}
+{"/rva":287048,"/size":0,"/vaddr":6442737992,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":180560,"/size":0,"/vaddr":6442631504,"@id":"__imp_GlobalAlloc"}

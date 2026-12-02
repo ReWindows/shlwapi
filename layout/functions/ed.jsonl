@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59236,"/size":56,"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128880,"/size":36,"@id":"?AppendItem@?$CDSA_Base@UTOKENVALUEPAIR@CXmlPropSimpleXPathParser@@@@QEAAJPEBUTOKENVALUEPAIR@CXmlPropSimpleXPathParser@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123216,"/size":96,"@id":"?Init@CIniPropertyBag@@QEAAJPEAUICachedPrivateProfile@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132224,"/size":56,"@id":"?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66272,"/size":16,"@id":"PathIsNetworkPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45667,"/size":12,"@id":"__imp_load_SHAnsiToUnicode"}

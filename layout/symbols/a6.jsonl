@@ -1,5 +1,11 @@
-{"/rva":111464,"/size":0,"/vaddr":6442562408,"@id":"??_7CXMLPropStore@@6BIXMLPropertyStoreInit@@@"}
-{"/rva":81896,"/size":440,"/vaddr":6442532840,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
-{"/rva":45104,"/size":112,"/vaddr":6442496048,"@id":"IStream_WritePidl"}
-{"/rva":34112,"/size":112,"/vaddr":6442485056,"@id":"SHWeakQueryInterface"}
-{"/rva":115400,"/size":0,"/vaddr":6442566344,"@id":"api-ms-win-core-rtlsupport-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":277351,"/size":0,"/vaddr":6442728295,"@id":"#ordinal309"}
+{"/rva":105968,"/size":0,"/vaddr":6442556912,"@id":"#ordinal541"}
+{"/rva":174456,"/size":0,"/vaddr":6442625400,"@id":"??_7CXMLPropStore@@6BIXMLPropertyStoreInit@@@"}
+{"/rva":189592,"/size":0,"/vaddr":6442640536,"@id":"??_C@_0BM@HLJJNPAH@InitializeConditionVariable?$AA@"}
+{"/rva":135224,"/size":44,"/vaddr":6442586168,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
+{"/rva":139964,"/size":380,"/vaddr":6442590908,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
+{"/rva":118800,"/size":112,"/vaddr":6442569744,"@id":"IStream_WritePidl"}
+{"/rva":89552,"/size":64,"/vaddr":6442540496,"@id":"PathUnmakeSystemFolderW"}
+{"/rva":56784,"/size":16,"/vaddr":6442507728,"@id":"SHRegDeleteUSValueAStub"}
+{"/rva":10928,"/size":112,"/vaddr":6442461872,"@id":"SHWeakQueryInterface"}
+{"/rva":182784,"/size":0,"/vaddr":6442633728,"@id":"__imp_EnterCriticalSection"}

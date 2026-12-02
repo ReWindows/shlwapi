@@ -1,4 +1,6 @@
+{"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z","symbol_ids":["?_SetStr@ShStrW@@AEAAJPEBDK@Z"]}
 {"@id":"AssocCreate","symbol_ids":["AssocCreate"]}
 {"@id":"DPA_DestroyCallback","symbol_ids":["DPA_DestroyCallback"]}
 {"@id":"PathIsDirectoryA","symbol_ids":["PathIsDirectoryA"]}
-{"@id":"StrRetToBufW","symbol_ids":["StrRetToBufW"]}
+{"@id":"PathSkipRootA","symbol_ids":["PathSkipRootA","PathSkipRootAStub"]}
+{"@id":"StrRetToBufW","symbol_ids":["StrRetToBufW","StrRetToBufWStub"]}

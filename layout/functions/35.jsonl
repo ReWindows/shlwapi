@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":59980,"/size":424,"@id":"?_InitPropVariantFromParsedUI1String@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47788,"/size":248,"@id":"?_NewStreamFromOld@CDesktopUpgradePropertyBag@@AEAAPEAUIStream@@PEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70624,"/size":176,"@id":"?startElement@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0HPEAUISAXAttributes@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106372,"/size":133,"@id":"__imp_load_GetDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106082,"/size":133,"@id":"__imp_load_GetGlyphIndicesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100172,"/size":244,"@id":"?InitializeAndAddACLMRU@@YAJPEAUIObjMgr@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145408,"/size":404,"@id":"?_InitPropVariantFromParsedUI1String@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120932,"/size":248,"@id":"?_NewStreamFromOld@CDesktopUpgradePropertyBag@@AEAAPEAUIStream@@PEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154032,"/size":160,"@id":"?startElement@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0HPEAUISAXAttributes@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66720,"/size":16,"@id":"SHRegGetPathW"}

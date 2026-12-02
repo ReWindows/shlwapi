@@ -1,9 +1,23 @@
-{"/rva":49040,"/size":32,"/vaddr":6442499984,"@id":"?ViewState_ReleaseBag@@YAHPEAX0@Z"}
-{"/rva":6348,"/size":348,"/vaddr":6442457292,"@id":"IsTypeInList"}
-{"/rva":152213,"/size":0,"/vaddr":6442603157,"@id":"PathMatchSpecA"}
-{"/rva":158908,"/size":0,"/vaddr":6442609852,"@id":"SHRegOpenUSKeyA"}
-{"/rva":160439,"/size":0,"/vaddr":6442611383,"@id":"SHUnicodeToUnicode"}
-{"/rva":163068,"/size":0,"/vaddr":6442614012,"@id":"StrRChrW"}
-{"/rva":129288,"/size":0,"/vaddr":6442580232,"@id":"_GUID_886d8eeb_8cf2_4446_8d02_cdba1dbdcf99"}
-{"/rva":129664,"/size":0,"/vaddr":6442580608,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/procedure_size":38,"/rva":4144,"/size":38,"/vaddr":6442455088,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
+{"/rva":277159,"/size":0,"/vaddr":6442728103,"@id":"#ordinal26"}
+{"/rva":55680,"/size":0,"/vaddr":6442506624,"@id":"#ordinal30"}
+{"/rva":284324,"/size":0,"/vaddr":6442735268,"@id":"#ordinal338"}
+{"/rva":285931,"/size":0,"/vaddr":6442736875,"@id":"#ordinal391"}
+{"/rva":197184,"/size":0,"/vaddr":6442648128,"@id":"??_C@_1M@IGHNNCBM@?$AAH?$AAK?$AAL?$AAM?$AA?3?$AA?$AA@"}
+{"/rva":120400,"/size":32,"/vaddr":6442571344,"@id":"?ViewState_ReleaseBag@@YAHPEAX0@Z"}
+{"/rva":84392,"/size":376,"/vaddr":6442535336,"@id":"IsTypeInList"}
+{"/rva":55792,"/size":16,"/vaddr":6442506736,"@id":"ParseURLAStub"}
+{"/rva":56320,"/size":0,"/vaddr":6442507264,"@id":"PathMatchSpecA"}
+{"/rva":119504,"/size":48,"/vaddr":6442570448,"@id":"RegOpenKeyWrapW"}
+{"/rva":56928,"/size":0,"/vaddr":6442507872,"@id":"SHRegOpenUSKeyA"}
+{"/rva":56992,"/size":16,"/vaddr":6442507936,"@id":"SHRegQueryUSValueAStub"}
+{"/rva":66848,"/size":0,"/vaddr":6442517792,"@id":"SHUnicodeToUnicode"}
+{"/rva":66848,"/size":8,"/vaddr":6442517792,"@id":"SHUnicodeToUnicodeStub"}
+{"/rva":93200,"/size":0,"/vaddr":6442544144,"@id":"Shlwapi_StrNCatW"}
+{"/rva":36528,"/size":0,"/vaddr":6442487472,"@id":"StrRChrW"}
+{"/rva":237984,"/size":0,"/vaddr":6442688928,"@id":"_GUID_886d8eeb_8cf2_4446_8d02_cdba1dbdcf99"}
+{"/rva":239664,"/size":0,"/vaddr":6442690608,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/rva":180712,"/size":0,"/vaddr":6442631656,"@id":"__imp_LoadStringA"}
+{"/rva":319936,"/size":0,"/vaddr":6442770880,"@id":"__imp_PSPropertyBag_ReadPropertyKey"}
+{"/rva":181640,"/size":0,"/vaddr":6442632584,"@id":"__imp_PathSearchAndQualifyW"}
+{"/procedure_size":38,"/rva":4208,"/size":38,"/vaddr":6442455152,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
+{"/rva":182904,"/size":0,"/vaddr":6442633848,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

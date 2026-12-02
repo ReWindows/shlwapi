@@ -1,5 +1,8 @@
 {"@id":"#ordinal187","symbol_ids":["#ordinal187","SHLoadFromPropertyBag"]}
-{"@id":"?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z","symbol_ids":["?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z"]}
+{"@id":"?SHAboutInfoWorker@@YAHPEAGK@Z","symbol_ids":["?SHAboutInfoWorker@@YAHPEAGK@Z"]}
+{"@id":"?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z","symbol_ids":["?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z","CRegPropertyBag::_WriteStream"]}
+{"@id":"ConstructMessageStringW","symbol_ids":["ConstructMessageStringW"]}
 {"@id":"__imp_load_IUnknown_SetSite","symbol_ids":["__imp_load_IUnknown_SetSite"]}
+{"@id":"__imp_load_SHQueryValueExA","symbol_ids":["__imp_load_SHQueryValueExA"]}
 {"@id":"_onexit$fin$0","symbol_ids":["_onexit$fin$0"]}
 {"@id":"`dynamic initializer for 'g_csrwlockRestrictions''","symbol_ids":["`dynamic initializer for 'g_csrwlockRestrictions''"]}

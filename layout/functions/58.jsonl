@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":98532,"/size":164,"@id":"DSA_Preallocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119504,"/size":48,"@id":"#ordinal124"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22844,"/size":148,"@id":"?_EnsureUserDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117660,"/size":128,"@id":"RtlpGetVerValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65100,"/size":87,"@id":"StringVPrintfWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57808,"/size":16,"@id":"UrlCreateFromPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39771,"/size":12,"@id":"__imp_load_PSPropertyBag_ReadRECTL"}

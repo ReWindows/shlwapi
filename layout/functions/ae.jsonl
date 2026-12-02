@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96436,"/size":164,"@id":"?_ProcessDetach@@YAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119408,"/size":80,"@id":"#ordinal366"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13984,"/size":263,"@id":"?_ProcessDetach@@YAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55936,"/size":16,"@id":"PathCreateFromUrlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57232,"/size":16,"@id":"StrChrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57936,"/size":16,"@id":"UrlIsA"}

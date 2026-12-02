@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39984,"/size":176,"@id":"GetMenuPosFromID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44176,"/size":144,"@id":"IUnknown_FindConnectionPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102826,"/size":12,"@id":"__imp_load_IStream_Read"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102874,"/size":12,"@id":"__imp_load_SHSetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118416,"/size":16,"@id":"#ordinal352"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17520,"/size":192,"@id":"GetMenuPosFromID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34460,"/size":148,"@id":"IUnknown_FindConnectionPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45005,"/size":12,"@id":"__imp_load_IStream_Read"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45306,"/size":12,"@id":"__imp_load_SHSetValueW"}

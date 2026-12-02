@@ -1,5 +1,7 @@
 {"@id":"#ordinal20","symbol_ids":["#ordinal20","SHAddDataBlock"]}
+{"@id":"#ordinal344","symbol_ids":["#ordinal344","SHRegGetCLSIDKey"]}
 {"@id":"#ordinal4","symbol_ids":["#ordinal4","PathFileExistsDefExtW"]}
+{"@id":"??0CXMLPropStore@@QEAA@XZ","symbol_ids":["??0CXMLPropStore@@QEAA@XZ"]}
 {"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
 {"@id":"PathMakePrettyW","symbol_ids":["PathMakePrettyW"]}
-{"@id":"__imp_load_LoadMenuW","symbol_ids":["__imp_load_LoadMenuW"]}
+{"@id":"__imp_load_PSPropertyBag_ReadUnknown","symbol_ids":["__imp_load_PSPropertyBag_ReadUnknown"]}

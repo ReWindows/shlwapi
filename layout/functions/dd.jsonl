@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":108000,"/size":12,"@id":"??__FmoduleSingleton@?1??Create@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@SAAEAV?$DefaultModule@$00@Details@23@XZ@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103523,"/size":133,"@id":"__imp_load_CoTaskMemFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102922,"/size":12,"@id":"__imp_load_SHDeleteValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162048,"/size":340,"@id":"#ordinal383"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50080,"/size":5520,"@id":"??__FmoduleSingleton@?1??Create@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@SAAEAV?$DefaultModule@$00@Details@23@XZ@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66592,"/size":16,"@id":"SHOpenRegStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57184,"/size":16,"@id":"StrCatChainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46315,"/size":133,"@id":"__imp_load_CoTaskMemFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45583,"/size":12,"@id":"__imp_load_SHDeleteValueW"}

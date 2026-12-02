@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8912,"/size":580,"@id":"#ordinal407"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82400,"/size":512,"@id":"#ordinal407"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117936,"/size":192,"@id":"CCDllGetVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11120,"/size":16,"@id":"StrCmpW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95588,"/size":256,"@id":"_StrFromTimeIntervalW"}

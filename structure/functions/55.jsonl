@@ -1,2 +1,6 @@
+{"@id":"#ordinal120","symbol_ids":["#ordinal120","RegCreateKeyExWrapW"]}
+{"@id":"#ordinal436","symbol_ids":["#ordinal436","CLSIDFromStringWrap"]}
+{"@id":"__imp_load_IStream_WriteStr","symbol_ids":["__imp_load_IStream_WriteStr"]}
+{"@id":"__imp_load_SHRegGetIntW","symbol_ids":["__imp_load_SHRegGetIntW"]}
 {"@id":"__imp_load_SysFreeString","symbol_ids":["__imp_load_SysFreeString"]}
 {"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"]}

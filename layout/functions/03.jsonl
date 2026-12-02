@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":102054,"/size":10,"@id":"__dllonexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103656,"/size":12,"@id":"__imp_load_CoGetMalloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101156,"/size":248,"@id":"__report_rangecheckfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119488,"/size":16,"@id":"#ordinal125"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56048,"/size":16,"@id":"PathGetDriveNumberA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20352,"/size":16,"@id":"StrStrNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43455,"/size":6,"@id":"__dllonexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46448,"/size":12,"@id":"__imp_load_CoGetMalloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41764,"/size":248,"@id":"__report_rangecheckfailure"}

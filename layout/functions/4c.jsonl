@@ -1,3 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100784,"/size":372,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102042,"/size":6,"@id":"_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4192,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119696,"/size":16,"@id":"#ordinal127"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71088,"/size":608,"@id":"#ordinal5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20224,"/size":16,"@id":"PathUnquoteSpacesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57664,"/size":16,"@id":"StrToIntExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41392,"/size":372,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43443,"/size":6,"@id":"_lock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":43264,"/size":352,"@id":"?EnumConnectionPointSinks@@YAJPEAUIConnectionPoint@@PEBU_GUID@@1P6AJPEAUIUnknown@@_J@Z3@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91232,"/size":16,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104874,"/size":133,"@id":"__imp_load_GetDeviceCaps"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105937,"/size":133,"@id":"__imp_load_GetTextExtentExPointI"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102838,"/size":12,"@id":"__imp_load_SHCreateThreadWithHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104528,"/size":32,"@id":"#ordinal182"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34000,"/size":264,"@id":"?EnumConnectionPointSinks@@YAJPEAUIConnectionPoint@@PEBU_GUID@@1P6AJPEAUIUnknown@@_J@Z3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74016,"/size":168,"@id":"?PrettifyFileDescription@@YAXPEADPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14448,"/size":16,"@id":"StrCmpNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47558,"/size":133,"@id":"__imp_load_GetDeviceCaps"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45017,"/size":12,"@id":"__imp_load_SHCreateThreadWithHandle"}

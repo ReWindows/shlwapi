@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95920,"/size":16,"@id":"?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59444,"/size":536,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31616,"/size":16,"@id":"?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144872,"/size":536,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56176,"/size":16,"@id":"PathIsSameRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30156,"/size":100,"@id":"SHActivateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42864,"/size":127,"@id":"_Init_thread_wait"}

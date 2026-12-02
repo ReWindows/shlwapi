@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28440,"/size":8,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51436,"/size":204,"@id":"?_ReadUserDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21828,"/size":124,"@id":"HueToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65852,"/size":8,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22728,"/size":116,"@id":"?_ReadUserDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92700,"/size":132,"@id":"HueToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56800,"/size":16,"@id":"SHRegDeleteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39543,"/size":12,"@id":"__imp_load_PSPropertyBag_ReadStrAlloc"}

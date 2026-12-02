@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68208,"/size":16,"@id":"?InitNew@CXMLPropStore@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76128,"/size":200,"@id":"?SetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85040,"/size":636,"@id":"?_ReadProp@CXMLPropStore@@IEAAJPEBGGAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106664,"/size":32,"@id":"__GSHandlerCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99196,"/size":12,"@id":"__imp_load_PSStrFormatByteSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31472,"/size":16,"@id":"?InitNew@CXMLPropStore@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136576,"/size":200,"@id":"?SetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149436,"/size":584,"@id":"?_ReadProp@CXMLPropStore@@IEAAJPEBGGAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48636,"/size":32,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39435,"/size":12,"@id":"__imp_load_PSStrFormatByteSizeW"}

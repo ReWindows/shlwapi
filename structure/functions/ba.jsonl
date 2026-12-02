@@ -1,2 +1,4 @@
+{"@id":"?IERegGetValueInternal@@YAJIPEAKPEAX00PEBG2@Z","symbol_ids":["?IERegGetValueInternal@@YAJIPEAKPEAX00PEBG2@Z"]}
 {"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_b626e44a9f7c27fdfec6a5960c6d1b34> >","symbol_ids":["CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_b626e44a9f7c27fdfec6a5960c6d1b34> >"]}
-{"@id":"StrRetToStrW","symbol_ids":["StrRetToStrW"]}
+{"@id":"IUnknown_AtomicRelease","symbol_ids":["IUnknown_AtomicRelease","IUnknown_AtomicReleaseStub"]}
+{"@id":"StrRetToStrW","symbol_ids":["StrRetToStrW","StrRetToStrWStub"]}

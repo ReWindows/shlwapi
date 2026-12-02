@@ -1,1 +1,4 @@
 {"@id":"#ordinal407","symbol_ids":["#ordinal407","AssocMakeProgid"]}
+{"@id":"CCDllGetVersion","symbol_ids":["CCDllGetVersion","DllGetVersion"]}
+{"@id":"StrCmpW","symbol_ids":["StrCmpW","StrCmpWStub"]}
+{"@id":"_StrFromTimeIntervalW","symbol_ids":["_StrFromTimeIntervalW"]}

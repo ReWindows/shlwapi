@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36064,"/size":112,"@id":"#ordinal197"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101578,"/size":6,"@id":"_XcptFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11712,"/size":112,"@id":"#ordinal197"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103248,"/size":144,"@id":"#ordinal638"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128244,"/size":51,"@id":"<lambda_0cc3b98b8705d0bb9bf0e95b5e816a0a>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59900,"/size":244,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159952,"/size":32,"@id":"?_ZoneAddPropSheetPage@@YAHPEAU_PSP@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42991,"/size":6,"@id":"_XcptFilter"}

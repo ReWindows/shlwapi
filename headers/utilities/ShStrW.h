@@ -13,10 +13,11 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetSize@ShStrW@@QEAAJK@Z
     long SetSize(unsigned long);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetStr@ShStrW@@QEAAJPEBG@Z
-    long SetStr(unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Trim@ShStrW@@QEAAXXZ
     void Trim();
+private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_SetStr@ShStrW@@AEAAJPEBDK@Z
+    long _SetStr(char const *, unsigned long);
 };

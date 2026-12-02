@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":81644,"/size":252,"@id":"?_CreateAttribute@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEBGPEAPEAUIXMLDOMAttribute@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139744,"/size":220,"@id":"?_CreateAttribute@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEBGPEAPEAUIXMLDOMAttribute@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55616,"/size":16,"@id":"ChrCmpIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55648,"/size":16,"@id":"GetAcceptLanguagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57376,"/size":16,"@id":"StrCpyNW"}

@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95600,"/size":60,"@id":"#ordinal231"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47728,"/size":60,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61140,"/size":940,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91340,"/size":300,"@id":"?TextToBlob@@YAJPEBGPEAUtagBLOB@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44832,"/size":272,"@id":"IStream_ReadPidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36784,"/size":288,"@id":"SHRestrictionLookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18560,"/size":80,"@id":"#ordinal231"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120288,"/size":64,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133124,"/size":876,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":200,"@id":"IStream_ReadPidl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45342,"/size":12,"@id":"__imp_load_SHCreateStreamOnFileW"}

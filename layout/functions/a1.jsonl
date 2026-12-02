@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":70800,"/size":852,"@id":"?_AddUniversalSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAUIXMLDOMSchemaCollection2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51256,"/size":180,"@id":"?_ReadInheritBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103254,"/size":26,"@id":"__imp_load_StrRetToBufW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139196,"/size":436,"@id":"?_AddUniversalSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAUIXMLDOMSchemaCollection2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20192,"/size":16,"@id":"PathRemoveExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95844,"/size":276,"@id":"_StrOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39459,"/size":12,"@id":"__imp_load_PSStrFormatKBSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44945,"/size":12,"@id":"__imp_load_SHDeleteEmptyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45978,"/size":12,"@id":"__imp_load_StrRetToBufW"}

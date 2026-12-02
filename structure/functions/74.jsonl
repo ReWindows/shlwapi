@@ -1,3 +1,8 @@
 {"@id":"#ordinal22","symbol_ids":["#ordinal22","SHFindDataBlock"]}
+{"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z","symbol_ids":["?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"]}
+{"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"]}
 {"@id":"McGenEventRegister","symbol_ids":["McGenEventRegister"]}
 {"@id":"__DllMainCRTStartup$filt$2","symbol_ids":["__DllMainCRTStartup$filt$2"]}
+{"@id":"__imp_load_PSPropertyBag_ReadLONG","symbol_ids":["__imp_load_PSPropertyBag_ReadLONG"]}
+{"@id":"__imp_load_SHCopyKeyA","symbol_ids":["__imp_load_SHCopyKeyA"]}
+{"@id":"__imp_load_SetupDiDestroyDeviceInfoList","symbol_ids":["__imp_load_SetupDiDestroyDeviceInfoList"]}

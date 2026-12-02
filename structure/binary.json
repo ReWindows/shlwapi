@@ -1,15 +1,16 @@
 {
   "dependencies": [
-    "MrmCoreR.dll",
-    "Windows.Storage.dll",
+    "GDI32.dll",
+    "KERNELBASE.dll",
+    "USER32.dll",
     "msvcrt.dll",
     "ntdll.dll"
   ],
   "file": "shlwapi.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "007463D3FA59E43F461B63F5E469408B",
+  "pdb_guid": "ACE0801733325E081AD73DF47C09DCD1",
   "pdb_name": "shlwapi.pdb",
-  "sha256": "89b0186bfe06fb378b4084376fb9c96dc9fb8fa94045736b193f9794f3c23d93",
-  "timestamp": "396553118"
+  "sha256": "b6e4fe05086392511b9cd6f38deb886f54835328d68975c527b874a8abb6d8b1",
+  "timestamp": "587463526"
 }

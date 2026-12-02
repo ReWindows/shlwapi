@@ -1,3 +1,4 @@
-{"@id":"??$MakeAndInitialize@VCXMLPropStoreSaxParser@@V1@AEAPEAUHKEY__@@W4SAXPARSER_READ_MODE@@@Details@WRL@Microsoft@@YAJV?$ComPtrRef@V?$ComPtr@VCXMLPropStoreSaxParser@@@WRL@Microsoft@@@012@AEAPEAUHKEY__@@$$QEAW4SAXPARSER_READ_MODE@@@Z","symbol_ids":["??$MakeAndInitialize@VCXMLPropStoreSaxParser@@V1@AEAPEAUHKEY__@@W4SAXPARSER_READ_MODE@@@Details@WRL@Microsoft@@YAJV?$ComPtrRef@V?$ComPtr@VCXMLPropStoreSaxParser@@@WRL@Microsoft@@@012@AEAPEAUHKEY__@@$$QEAW4SAXPARSER_READ_MODE@@@Z"]}
 {"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z","symbol_ids":["?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"]}
 {"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z","symbol_ids":["?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"]}
+{"@id":"MLLoadLibraryW","symbol_ids":["MLLoadLibraryW"]}
+{"@id":"PathIsUNCServerA","symbol_ids":["PathIsUNCServerA","PathIsUNCServerAStub"]}

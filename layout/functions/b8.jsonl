@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46736,"/size":336,"@id":"#ordinal20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14880,"/size":68,"@id":"#ordinal4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26252,"/size":308,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14272,"/size":96,"@id":"PathMakePrettyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104352,"/size":12,"@id":"__imp_load_LoadMenuW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12672,"/size":284,"@id":"#ordinal20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45904,"/size":6,"@id":"#ordinal344"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9536,"/size":176,"@id":"#ordinal4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127168,"/size":140,"@id":"??0CXMLPropStore@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61020,"/size":220,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88528,"/size":96,"@id":"PathMakePrettyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39819,"/size":12,"@id":"__imp_load_PSPropertyBag_ReadUnknown"}

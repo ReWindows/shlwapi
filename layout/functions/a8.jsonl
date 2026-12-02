@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48704,"/size":48,"@id":"??_ECViewStatePropertyBag@@EEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56992,"/size":304,"@id":"?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99268,"/size":12,"@id":"__imp_load_PropVariantToBSTR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103190,"/size":26,"@id":"__imp_load_SHRegGetCLSIDKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4256,"/size":75,"@id":"`dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68880,"/size":48,"@id":"#ordinal453"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120352,"/size":48,"@id":"??_ECViewStatePropertyBag@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143624,"/size":44,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38116,"/size":290,"@id":"?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39987,"/size":13,"@id":"__imp_load_PropVariantToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45871,"/size":33,"@id":"__imp_load_SHRegGetCLSIDKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":20,"@id":"`dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''"}

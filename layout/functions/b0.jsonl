@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":93096,"/size":164,"@id":"??0CStrSectionX@@QEAA@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157016,"/size":360,"@id":"??0CStrSectionX@@QEAA@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92512,"/size":188,"@id":"ColorAdjustLuma"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55792,"/size":16,"@id":"ParseURLA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56576,"/size":16,"@id":"PathSearchAndQualifyW"}

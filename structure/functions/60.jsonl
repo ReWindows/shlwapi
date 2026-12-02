@@ -1,3 +1,5 @@
-{"@id":"??1?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAA@XZ","symbol_ids":["??1?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAA@XZ"]}
 {"@id":"?Load@CXMLPropStore@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z","symbol_ids":["?Load@CXMLPropStore@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z"]}
-{"@id":"DoesStringRoundTripA","symbol_ids":["DoesStringRoundTripA"]}
+{"@id":"SHCreateShellPalette","symbol_ids":["SHCreateShellPalette"]}
+{"@id":"SHExpandEnvironmentStringsForSystemW","symbol_ids":["SHExpandEnvironmentStringsForSystemW"]}
+{"@id":"StrCSpnW","symbol_ids":["StrCSpnW","StrCSpnWStub"]}
+{"@id":"StrRChrIW","symbol_ids":["StrRChrIW","StrRChrIWStub"]}

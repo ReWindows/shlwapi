@@ -1,1 +1,0 @@
-{"@id":"CRegPropertyBag","confidence":"certain","evidence_symbol":"SHCreatePropertyBagOnRegKey","identity":"vftable","kind":"allocation-size-evidence","name":"CRegPropertyBag","size":40,"source":"pe-allocation-vftable-dataflow"}

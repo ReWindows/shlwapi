@@ -1,5 +1,7 @@
-{"/rva":121736,"/size":0,"/vaddr":6442572680,"@id":"??_C@_19BLGIJNNO@?$AA?4?$AAv?$AAb?$AAs?$AA?$AA@"}
-{"/rva":6928,"/size":240,"/vaddr":6442457872,"@id":"AssocQueryStringW"}
-{"/rva":129776,"/size":0,"/vaddr":6442580720,"@id":"BHID_SFObject"}
-{"/rva":46208,"/size":512,"/vaddr":6442497152,"@id":"SHReadDataBlockList"}
-{"/rva":159065,"/size":0,"/vaddr":6442610009,"@id":"SHRegQueryInfoUSKeyA"}
+{"/rva":196992,"/size":0,"/vaddr":6442647936,"@id":"??_C@_19BLGIJNNO@?$AA?4?$AAv?$AAb?$AAs?$AA?$AA@"}
+{"/rva":38416,"/size":240,"/vaddr":6442489360,"@id":"AssocQueryStringW"}
+{"/rva":188608,"/size":0,"/vaddr":6442639552,"@id":"BHID_SFObject"}
+{"/rva":12368,"/size":304,"/vaddr":6442463312,"@id":"SHReadDataBlockList"}
+{"/rva":56960,"/size":0,"/vaddr":6442507904,"@id":"SHRegQueryInfoUSKeyA"}
+{"/rva":286868,"/size":0,"/vaddr":6442737812,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":320120,"/size":0,"/vaddr":6442771064,"@id":"__imp_SHLockSharedEx"}
