@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6458,"/size":34,"@id":"__DllMainCRTStartup$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133968,"/size":64,"@id":"#ordinal639"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20688,"/size":56,"@id":"??_ECXMLPropStore@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26032,"/size":244,"@id":"?_AddEntryAndRetrieveReference@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEAPEAUPROPVALUERESULT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73018,"/size":84,"@id":"__DllMainCRTStartup$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67520,"/size":32,"@id":"__imp_load_SHOpenRegStream2A"}

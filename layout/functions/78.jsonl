@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5524,"/size":214,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152464,"/size":16,"@id":"#ordinal493"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149216,"/size":560,"@id":"#ordinal616"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148064,"/size":16,"@id":"SHUnlockShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38464,"/size":16,"@id":"StrChrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67984,"/size":32,"@id":"__imp_load_PathIsNetworkPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64484,"/size":214,"@id":"__security_init_cookie"}

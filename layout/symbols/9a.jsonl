@@ -1,2 +1,14 @@
-{"/rva":4768,"/size":48,"/vaddr":6442455712,"@id":"PathIsDirectoryA"}
-{"/rva":20602,"/size":0,"/vaddr":6442471546,"@id":"PathSkipRootA"}
+{"/rva":287718,"/size":0,"/vaddr":6442738662,"@id":"#ordinal603"}
+{"/rva":111552,"/size":172,"/vaddr":6442562496,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
+{"/rva":44528,"/size":88,"/vaddr":6442495472,"@id":"AssocCreate"}
+{"/rva":36400,"/size":92,"/vaddr":6442487344,"@id":"DPA_DestroyCallback"}
+{"/rva":56240,"/size":128,"/vaddr":6442507184,"@id":"IUnknown_HasFocusIO"}
+{"/rva":102800,"/size":256,"/vaddr":6442553744,"@id":"PathIsDirectoryA"}
+{"/rva":88048,"/size":0,"/vaddr":6442538992,"@id":"PathSkipRootA"}
+{"/rva":104384,"/size":48,"/vaddr":6442555328,"@id":"PathUnExpandEnvStringsForUserA"}
+{"/rva":46912,"/size":0,"/vaddr":6442497856,"@id":"StrRetToBufW"}
+{"/rva":241176,"/size":0,"/vaddr":6442692120,"@id":"_GUID_eac04bc0_3791_11d2_bb95_0060977b464c"}
+{"/rva":313840,"/size":0,"/vaddr":6442764784,"@id":"__hmod__USERENV_dll"}
+{"/rva":328232,"/size":0,"/vaddr":6442779176,"@id":"SETUPAPI_NULL_THUNK_DATA_DLA"}
+{"/rva":186984,"/size":0,"/vaddr":6442637928,"@id":"api-ms-win-core-shlwapi-legacy-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":187576,"/size":0,"/vaddr":6442638520,"@id":"api-ms-win-core-string-l2-1-1_NULL_THUNK_DATA"}

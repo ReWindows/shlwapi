@@ -1,0 +1,16 @@
+{"/rva":147920,"/size":0,"/vaddr":6442598864,"@id":"#ordinal128"}
+{"/rva":132864,"/size":0,"/vaddr":6442583808,"@id":"#ordinal200"}
+{"/rva":282323,"/size":0,"/vaddr":6442733267,"@id":"#ordinal403"}
+{"/rva":199568,"/size":0,"/vaddr":6442650512,"@id":"??_C@_19BPJLJBCH@?$AA?4?$AAI?$AAV?$AAF?$AA?$AA@"}
+{"/rva":200560,"/size":0,"/vaddr":6442651504,"@id":"??_C@_19NHCLCCOG@?$AA?4?$AAf?$AAx?$AAp?$AA?$AA@"}
+{"/rva":314784,"/size":0,"/vaddr":6442765728,"@id":"?s_hmod@?1??GetNTDLLModuleHandle@details@wil@@YAPEAUHINSTANCE__@@XZ@4PEAU4@EA"}
+{"/rva":101776,"/size":16,"/vaddr":6442552720,"@id":"PathFindOnPathA"}
+{"/rva":104016,"/size":64,"/vaddr":6442554960,"@id":"PathRemoveArgsA"}
+{"/rva":136416,"/size":96,"/vaddr":6442587360,"@id":"SHStripMneumonicA"}
+{"/rva":329288,"/size":0,"/vaddr":6442780232,"@id":"__imp_ApphelpCheckShellObject"}
+{"/rva":185080,"/size":0,"/vaddr":6442636024,"@id":"__imp_GetClientRect"}
+{"/rva":185048,"/size":0,"/vaddr":6442635992,"@id":"__imp_GetDC"}
+{"/rva":184936,"/size":0,"/vaddr":6442635880,"@id":"__imp_LoadCursorW"}
+{"/rva":328264,"/size":0,"/vaddr":6442779208,"@id":"__imp_SHRegSetValue"}
+{"/rva":185264,"/size":0,"/vaddr":6442636208,"@id":"__imp_SetErrorMode"}
+{"/rva":69712,"/size":32,"/vaddr":6442520656,"@id":"__imp_load_SysStringLen"}

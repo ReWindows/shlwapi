@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":36152,"/size":240,"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30620,"/size":207,"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56856,"/size":167,"@id":"CaseConvertPathExceptDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58592,"/size":16,"@id":"SHCreateMemStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51472,"/size":16,"@id":"StrCmpCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68752,"/size":32,"@id":"__imp_load_ExpandEnvironmentStringsForUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65568,"/size":128,"@id":"__tailMerge_api_ms_win_shcore_unicodeansi_l1_1_0_dll"}

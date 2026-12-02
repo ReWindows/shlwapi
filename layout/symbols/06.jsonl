@@ -1,0 +1,13 @@
+{"/rva":287858,"/size":0,"/vaddr":6442738802,"@id":"#ordinal227"}
+{"/rva":286710,"/size":0,"/vaddr":6442737654,"@id":"#ordinal274"}
+{"/rva":287382,"/size":0,"/vaddr":6442738326,"@id":"#ordinal343"}
+{"/rva":283962,"/size":0,"/vaddr":6442734906,"@id":"#ordinal401"}
+{"/rva":280864,"/size":0,"/vaddr":6442731808,"@id":"#ordinal54"}
+{"/rva":90644,"/size":284,"/vaddr":6442541588,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
+{"/rva":72528,"/size":0,"/vaddr":6442523472,"@id":"?LoadObject@CBasePropertyBag@@UEAAJPEBGKPEAUIUnknown@@PEAUIErrorLog@@@Z"}
+{"/procedure_size":250,"/rva":4284,"/size":250,"/vaddr":6442455228,"@id":"CXMLPropStoreSaxParser::_LoadResourceString"}
+{"/rva":52032,"/size":16,"/vaddr":6442502976,"@id":"SHRegGetBoolUSValueWStub"}
+{"/rva":116128,"/size":484,"/vaddr":6442567072,"@id":"SHRunIndirectRegClientCommand"}
+{"/procedure_size":65,"/rva":34120,"/size":65,"/vaddr":6442485064,"@id":"StringCchVPrintfW"}
+{"/rva":185128,"/size":0,"/vaddr":6442636072,"@id":"__imp_RemoveMenu"}
+{"/rva":66368,"/size":32,"/vaddr":6442517312,"@id":"__imp_load_SHStrDupW"}
