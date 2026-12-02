@@ -1,7 +1,7 @@
-{"/rva":347112,"/size":0,"/vaddr":6442798056,"@id":"#ordinal272"}
-{"/rva":345880,"/size":0,"/vaddr":6442796824,"@id":"#ordinal297"}
+{"/rva":347208,"/size":0,"/vaddr":6442798152,"@id":"#ordinal272"}
+{"/rva":345976,"/size":0,"/vaddr":6442796920,"@id":"#ordinal297"}
 {"/rva":99648,"/size":48,"/vaddr":6442550592,"@id":"??1FeatureStateData@details_abi@wil@@QEAA@XZ"}
-{"/rva":188672,"/size":92,"/vaddr":6442639616,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
+{"/rva":187376,"/size":92,"/vaddr":6442638320,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
 {"/rva":41632,"/size":112,"/vaddr":6442492576,"@id":"?_GetStreamSize@CRegPropertyBag@@AEAAJPEAUIStream@@PEAK@Z"}
 {"/rva":54848,"/size":0,"/vaddr":6442505792,"@id":"PathIsFileSpecW"}
 {"/rva":98048,"/size":32,"/vaddr":6442548992,"@id":"SHRegGetIntWStub"}

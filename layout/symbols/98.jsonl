@@ -1,6 +1,6 @@
-{"/rva":351415,"/size":0,"/vaddr":6442802359,"@id":"#ordinal145"}
-{"/rva":162672,"/size":0,"/vaddr":6442613616,"@id":"#ordinal182"}
-{"/rva":342486,"/size":0,"/vaddr":6442793430,"@id":"#ordinal97"}
+{"/rva":351511,"/size":0,"/vaddr":6442802455,"@id":"#ordinal145"}
+{"/rva":161376,"/size":0,"/vaddr":6442612320,"@id":"#ordinal182"}
+{"/rva":342582,"/size":0,"/vaddr":6442793526,"@id":"#ordinal97"}
 {"/rva":233856,"/size":0,"/vaddr":6442684800,"@id":"??_7CRegPropertyBag@@6BIPropertyBag@@@"}
 {"/rva":255472,"/size":0,"/vaddr":6442706416,"@id":"??_C@_0O@DGKNGEJG@?$CFUSERPROFILE?$CF@"}
 {"/rva":256960,"/size":0,"/vaddr":6442707904,"@id":"??_C@_19KOPGNJIP@?$AA?4?$AAi?$AAn?$AAf@"}
@@ -12,7 +12,7 @@
 {"/rva":84256,"/size":32,"/vaddr":6442535200,"@id":"SHRegGetBoolUSValueAStub"}
 {"/rva":84992,"/size":32,"/vaddr":6442535936,"@id":"StrCmpNCWStub"}
 {"/rva":48128,"/size":0,"/vaddr":6442499072,"@id":"StrCmpNW"}
-{"/rva":353096,"/size":0,"/vaddr":6442804040,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":353192,"/size":0,"/vaddr":6442804136,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":242280,"/size":0,"/vaddr":6442693224,"@id":"__imp_FindNextFileA"}
 {"/rva":391240,"/size":0,"/vaddr":6442842184,"@id":"__imp_SHOpenRegStreamA"}
 {"/rva":243096,"/size":0,"/vaddr":6442694040,"@id":"__imp_SHRegSetUSValueA"}
@@ -22,6 +22,6 @@
 {"/rva":76067,"/size":139,"/vaddr":6442527011,"@id":"__imp_load_SHCreateThreadWithHandle"}
 {"/rva":71828,"/size":64,"/vaddr":6442522772,"@id":"__scrt_initialize_crt"}
 {"/rva":74710,"/size":0,"/vaddr":6442525654,"@id":"__tailMerge_api_ms_win_shcore_registry_l1_1_1_dll"}
-{"/procedure_size":154,"/rva":156680,"/size":154,"/vaddr":6442607624,"@id":"`anonymous namespace'::details::GetDialogFont"}
-{"/rva":333304,"/size":0,"/vaddr":6442784248,"@id":"USER32_NULL_THUNK_DATA_DLB"}
-{"/rva":332616,"/size":0,"/vaddr":6442783560,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/procedure_size":154,"/rva":155384,"/size":154,"/vaddr":6442606328,"@id":"`anonymous namespace'::details::GetDialogFont"}
+{"/rva":333408,"/size":0,"/vaddr":6442784352,"@id":"USER32_NULL_THUNK_DATA_DLB"}
+{"/rva":332720,"/size":0,"/vaddr":6442783664,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLB"}

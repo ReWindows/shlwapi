@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":162672,"/size":32,"@id":"#ordinal182"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161376,"/size":32,"@id":"#ordinal182"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37440,"/size":432,"@id":"?EnumConnectionPointSinks@@YAJPEAUIConnectionPoint@@PEBU_GUID@@1P6AJPEAUIUnknown@@_J@Z3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120444,"/size":208,"@id":"?PrettifyFileDescription@@YAXPEADPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48128,"/size":32,"@id":"StrCmpNW"}
@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":80184,"/size":18,"@id":"__imp_load_GetTextExtentExPointI"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76067,"/size":139,"@id":"__imp_load_SHCreateThreadWithHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71828,"/size":64,"@id":"__scrt_initialize_crt"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156680,"/size":154,"@id":"`anonymous namespace'::details::GetDialogFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155384,"/size":154,"@id":"`anonymous namespace'::details::GetDialogFont"}

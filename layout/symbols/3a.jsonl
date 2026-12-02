@@ -1,9 +1,9 @@
 {"/rva":255440,"/size":0,"/vaddr":6442706384,"@id":"??_C@_0M@NNNKMEPA@desktop?4ini@"}
-{"/rva":300720,"/size":0,"/vaddr":6442751664,"@id":"??_C@_15FADDAFEC@?$AA?4?$AAA@"}
+{"/rva":300748,"/size":0,"/vaddr":6442751692,"@id":"??_C@_15FADDAFEC@?$AA?4?$AAA@"}
 {"/rva":258400,"/size":0,"/vaddr":6442709344,"@id":"??_C@_19NAFKPKBH@?$AA?4?$AAr?$AAl?$AAe@"}
-{"/rva":191212,"/size":368,"/vaddr":6442642156,"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"}
+{"/rva":189916,"/size":368,"/vaddr":6442640860,"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"}
 {"/rva":120652,"/size":32,"/vaddr":6442571596,"@id":"?Provider@FeatureLogging@details@wil@@SAPEBU_tlgProvider_t@@XZ"}
-{"/rva":205920,"/size":172,"/vaddr":6442656864,"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
+{"/rva":204624,"/size":172,"/vaddr":6442655568,"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
 {"/rva":255648,"/size":0,"/vaddr":6442706592,"@id":"?__WIL_WNF_WIL_FEATURE_HEALTH_TRACKING_4@@3U__WIL__WNF_STATE_NAME@@B"}
 {"/procedure_size":183,"/rva":44488,"/size":183,"/vaddr":6442495432,"@id":"CaseConvertPathExceptDBCS"}
 {"/rva":50272,"/size":144,"/vaddr":6442501216,"@id":"IUnknown_SetOwner"}

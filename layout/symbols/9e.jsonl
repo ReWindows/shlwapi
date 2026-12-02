@@ -1,10 +1,10 @@
-{"/rva":347224,"/size":0,"/vaddr":6442798168,"@id":"#ordinal254"}
-{"/rva":177120,"/size":0,"/vaddr":6442628064,"@id":"#ordinal352"}
+{"/rva":347320,"/size":0,"/vaddr":6442798264,"@id":"#ordinal254"}
+{"/rva":175824,"/size":0,"/vaddr":6442626768,"@id":"#ordinal352"}
 {"/rva":45312,"/size":192,"/vaddr":6442496256,"@id":"GetMenuPosFromID"}
 {"/rva":40456,"/size":156,"/vaddr":6442491400,"@id":"IUnknown_FindConnectionPoint"}
 {"/rva":251432,"/size":0,"/vaddr":6442702376,"@id":"_GUID_9d264146_a94f_4195_9f9f_3bb12ce0c955"}
-{"/rva":323800,"/size":0,"/vaddr":6442774744,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_safer_l1_1_0_dll"}
-{"/rva":324088,"/size":0,"/vaddr":6442775032,"@id":"__DELAY_IMPORT_DESCRIPTOR_setupapi_dll"}
+{"/rva":323904,"/size":0,"/vaddr":6442774848,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":324192,"/size":0,"/vaddr":6442775136,"@id":"__DELAY_IMPORT_DESCRIPTOR_setupapi_dll"}
 {"/rva":243880,"/size":0,"/vaddr":6442694824,"@id":"__imp_PathIsLFNFileSpecW"}
 {"/rva":243776,"/size":0,"/vaddr":6442694720,"@id":"__imp_PathStripPathA"}
 {"/rva":244432,"/size":0,"/vaddr":6442695376,"@id":"__imp_ReleaseActCtx"}

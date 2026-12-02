@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24320,"/size":388,"@id":"#ordinal471"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168880,"/size":368,"@id":"?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142064,"/size":344,"@id":"AssocQueryStringByKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167584,"/size":368,"@id":"?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140768,"/size":344,"@id":"AssocQueryStringByKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68064,"/size":32,"@id":"IUnknown_GetSite"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67216,"/size":32,"@id":"SHCreateStreamOnFileW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67968,"/size":32,"@id":"StrStrW"}

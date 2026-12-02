@@ -1,9 +1,9 @@
 {"/rva":46560,"/size":0,"/vaddr":6442497504,"@id":"#ordinal231"}
-{"/rva":342633,"/size":0,"/vaddr":6442793577,"@id":"#ordinal644"}
-{"/rva":154740,"/size":32,"/vaddr":6442605684,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnlockAndFreeResource@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":179024,"/size":0,"/vaddr":6442629968,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
+{"/rva":342729,"/size":0,"/vaddr":6442793673,"@id":"#ordinal644"}
+{"/rva":153444,"/size":32,"/vaddr":6442604388,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnlockAndFreeResource@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/rva":177728,"/size":0,"/vaddr":6442628672,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
 {"/rva":59312,"/size":960,"/vaddr":6442510256,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
-{"/rva":177040,"/size":32,"/vaddr":6442627984,"@id":"GetFileVersionInfoSizeWrapW"}
+{"/rva":175744,"/size":32,"/vaddr":6442626688,"@id":"GetFileVersionInfoSizeWrapW"}
 {"/rva":43024,"/size":256,"/vaddr":6442493968,"@id":"IStream_ReadPidl"}
 {"/rva":14672,"/size":544,"/vaddr":6442465616,"@id":"SHRestrictionLookup"}
 {"/rva":251664,"/size":0,"/vaddr":6442702608,"@id":"_GUID_22f55882_280b_11d0_a8a9_00a0c90c2004"}

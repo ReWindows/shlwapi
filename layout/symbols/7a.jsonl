@@ -1,10 +1,10 @@
 {"/rva":47616,"/size":0,"/vaddr":6442498560,"@id":"#ordinal167"}
-{"/rva":217008,"/size":0,"/vaddr":6442667952,"@id":"#ordinal294"}
+{"/rva":215712,"/size":0,"/vaddr":6442666656,"@id":"#ordinal294"}
 {"/rva":85120,"/size":0,"/vaddr":6442536064,"@id":"#ordinal400"}
-{"/rva":142544,"/size":0,"/vaddr":6442593488,"@id":"#ordinal468"}
+{"/rva":141248,"/size":0,"/vaddr":6442592192,"@id":"#ordinal468"}
 {"/rva":255536,"/size":0,"/vaddr":6442706480,"@id":"??_C@_0P@FJPAPOPH@?$CFProgramFiles?$CF@"}
 {"/rva":258896,"/size":0,"/vaddr":6442709840,"@id":"??_C@_19JIIEFKMM@?$AA?4?$AAw?$AAv?$AAx@"}
-{"/rva":193184,"/size":16,"/vaddr":6442644128,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":191888,"/size":16,"/vaddr":6442642832,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":26160,"/size":204,"/vaddr":6442477104,"@id":"?_IsSystemFolder@CViewStatePropertyBag@@AEAAHXZ"}
 {"/rva":16816,"/size":1548,"/vaddr":6442467760,"@id":"SHGetFileDescriptionW"}
 {"/rva":32272,"/size":96,"/vaddr":6442483216,"@id":"SHUnregisterClassesW"}

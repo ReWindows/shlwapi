@@ -1,12 +1,12 @@
 {"/rva":15216,"/size":0,"/vaddr":6442466160,"@id":"#ordinal18"}
-{"/rva":160880,"/size":0,"/vaddr":6442611824,"@id":"#ordinal538"}
-{"/rva":340999,"/size":0,"/vaddr":6442791943,"@id":"#ordinal61"}
+{"/rva":159584,"/size":0,"/vaddr":6442610528,"@id":"#ordinal538"}
+{"/rva":341095,"/size":0,"/vaddr":6442792039,"@id":"#ordinal61"}
 {"/rva":254384,"/size":0,"/vaddr":6442705328,"@id":"??_C@_09FBNMMHMJ@Exception@"}
 {"/rva":249864,"/size":0,"/vaddr":6442700808,"@id":"??_C@_1BM@LFINAEKG@?$AA?$CF?$AAU?$AAS?$AAE?$AAR?$AAP?$AAR?$AAO?$AAF?$AAI?$AAL?$AAE?$AA?$CF@"}
 {"/rva":256448,"/size":0,"/vaddr":6442707392,"@id":"??_C@_1EC@MLNLNCBI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
 {"/rva":295232,"/size":0,"/vaddr":6442746176,"@id":"??_C@_1GE@MLJNFDNJ@?$AAS?$AAO?$AAF?$AAT?$AAW?$AAA?$AAR?$AAE?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":123704,"/size":136,"/vaddr":6442574648,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
-{"/rva":155752,"/size":264,"/vaddr":6442606696,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":154456,"/size":264,"/vaddr":6442605400,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/rva":104500,"/size":84,"/vaddr":6442555444,"@id":"?OnTimer@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/rva":29724,"/size":484,"/vaddr":6442480668,"@id":"IConnectionPoint_InvokeIndirect"}
 {"/rva":60736,"/size":80,"/vaddr":6442511680,"@id":"PathRemoveArgsW"}
@@ -16,6 +16,6 @@
 {"/rva":245328,"/size":0,"/vaddr":6442696272,"@id":"__imp__o_memcpy_s"}
 {"/rva":81926,"/size":18,"/vaddr":6442532870,"@id":"__imp_load_LoadCursorW"}
 {"/rva":77518,"/size":18,"/vaddr":6442528462,"@id":"__imp_load_SHGetSizeShared"}
-{"/rva":309240,"/size":0,"/vaddr":6442760184,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":309272,"/size":0,"/vaddr":6442760216,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":71376,"/size":36,"/vaddr":6442522320,"@id":"__security_check_cookie"}
 {"/rva":117588,"/size":280,"/vaddr":6442568532,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

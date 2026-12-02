@@ -1,11 +1,11 @@
 {"/rva":50112,"/size":0,"/vaddr":6442501056,"@id":"#ordinal192"}
 {"/rva":32272,"/size":0,"/vaddr":6442483216,"@id":"#ordinal239"}
 {"/rva":117184,"/size":0,"/vaddr":6442568128,"@id":"#ordinal465"}
-{"/rva":129520,"/size":156,"/vaddr":6442580464,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ID53375151@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":209552,"/size":48,"/vaddr":6442660496,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
+{"/rva":128596,"/size":156,"/vaddr":6442579540,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ID53375151@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":208256,"/size":48,"/vaddr":6442659200,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
 {"/rva":82064,"/size":0,"/vaddr":6442533008,"@id":"ChrCmpIA"}
 {"/rva":67088,"/size":0,"/vaddr":6442518032,"@id":"PathRemoveFileSpecA"}
-{"/rva":183664,"/size":32,"/vaddr":6442634608,"@id":"SHPropertyBag_ReadPOINTL"}
+{"/rva":182368,"/size":32,"/vaddr":6442633312,"@id":"SHPropertyBag_ReadPOINTL"}
 {"/rva":84576,"/size":32,"/vaddr":6442535520,"@id":"SHTruncateStringStub"}
 {"/rva":16448,"/size":80,"/vaddr":6442467392,"@id":"SHWeakReleaseInterface"}
 {"/rva":86016,"/size":0,"/vaddr":6442536960,"@id":"UrlGetLocationW"}
