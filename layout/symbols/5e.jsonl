@@ -1,12 +1,2 @@
-{"/rva":361060,"/size":0,"/vaddr":6442812004,"@id":"#ordinal323"}
-{"/rva":195536,"/size":0,"/vaddr":6442646480,"@id":"#ordinal507"}
-{"/rva":313808,"/size":0,"/vaddr":6442764752,"@id":"??_C@_0BM@LLCDJPFG@AddInternetPropertySheetsEx@"}
-{"/rva":315792,"/size":0,"/vaddr":6442766736,"@id":"??_C@_0P@GAKABMOO@PropertySheetW@"}
-{"/rva":319840,"/size":0,"/vaddr":6442770784,"@id":"??_C@_1BK@CAHMBLAA@?$AAN?$AAo?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AAB?$AAa?$AAr@"}
-{"/rva":154576,"/size":164,"/vaddr":6442605520,"@id":"?IContextMenu_SetInvokeVerbs@@YAJPEAUIContextMenu@@QEBQEBGI@Z"}
-{"/rva":104360,"/size":236,"/vaddr":6442555304,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
-{"/rva":406648,"/size":0,"/vaddr":6442857592,"@id":"__imp_EnableMenuItem"}
-{"/rva":407872,"/size":0,"/vaddr":6442858816,"@id":"__imp_GetClassInfoA"}
-{"/rva":257448,"/size":0,"/vaddr":6442708392,"@id":"__imp_UrlGetPartA"}
-{"/rva":75848,"/size":436,"/vaddr":6442526792,"@id":"__isa_available_init"}
-{"/rva":346536,"/size":0,"/vaddr":6442797480,"@id":"msiltcfg_NULL_THUNK_DATA_DLB"}
+{"/rva":70224,"/size":0,"/vaddr":6442521168,"@id":"__imp_IUnknown_HasFocusIO"}
+{"/rva":70600,"/size":0,"/vaddr":6442521544,"@id":"__imp_PathUnExpandEnvStringsForUserW"}

@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16816,"/size":1548,"@id":"#ordinal348"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198400,"/size":20,"@id":"??0?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80964,"/size":84,"@id":"IsUnregisterClassAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64496,"/size":32,"@id":"PathIsUNCServerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230560,"/size":288,"@id":"SHRegisterValidateTemplate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17840,"/size":128,"@id":"#ordinal348"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8259,"/size":18,"@id":"__imp_load_SHCreatePropertyStoreOnXML"}

@@ -1,19 +1,2 @@
-{"/rva":113648,"/size":0,"/vaddr":6442564592,"@id":"#ordinal453"}
-{"/rva":88852,"/size":172,"/vaddr":6442539796,"@id":"??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/rva":310952,"/size":0,"/vaddr":6442761896,"@id":"??_C@_03MGHMBJCF@log@"}
-{"/rva":313296,"/size":0,"/vaddr":6442764240,"@id":"??_C@_1CG@LHJOHABE@?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt?$AAy?$AAS?$AAe?$AAt?$AAS?$AAt?$AAo?$AAr@"}
-{"/rva":271560,"/size":0,"/vaddr":6442722504,"@id":"??_C@_1CI@IEPCHCDP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
-{"/rva":48192,"/size":0,"/vaddr":6442499136,"@id":"??_ECViewStatePropertyBag@@EEAAPEAXI@Z"}
-{"/rva":153312,"/size":228,"/vaddr":6442604256,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":214832,"/size":56,"/vaddr":6442665776,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
-{"/rva":56012,"/size":324,"/vaddr":6442506956,"@id":"?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z"}
-{"/rva":384632,"/size":0,"/vaddr":6442835576,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_TestGateImp@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@3@XZ@4V453@A"}
-{"/rva":159920,"/size":16,"/vaddr":6442610864,"@id":"SHBoolSystemParametersInfo"}
-{"/rva":337000,"/size":0,"/vaddr":6442787944,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_stream_l1_1_0_dll"}
-{"/rva":383848,"/size":0,"/vaddr":6442834792,"@id":"__hmod__api_ms_win_shcore_path_l1_1_0_dll"}
-{"/rva":405568,"/size":0,"/vaddr":6442856512,"@id":"__imp_CreateDIBSection"}
-{"/rva":255600,"/size":0,"/vaddr":6442706544,"@id":"__imp_SHRegEnumUSValueA"}
-{"/rva":407760,"/size":0,"/vaddr":6442858704,"@id":"__imp_SHUnicodeToUnicode"}
-{"/rva":72192,"/size":32,"/vaddr":6442523136,"@id":"__imp_load_PropVariantToBSTR"}
-{"/rva":79052,"/size":20,"/vaddr":6442529996,"@id":"__imp_load_SHRegGetCLSIDKey"}
-{"/procedure_size":22,"/rva":34864,"/size":22,"/vaddr":6442485808,"@id":"`dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''"}
+{"/rva":70232,"/size":0,"/vaddr":6442521176,"@id":"__imp_SHExpandEnvironmentStringsAlloc"}
+{"/rva":7220,"/size":18,"/vaddr":6442458164,"@id":"__imp_load_PathRemoveArgsW"}
