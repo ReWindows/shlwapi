@@ -1,5 +1,5 @@
-{"/rva":71806,"/size":0,"/vaddr":6442522750,"@id":"PathIsSameRootA"}
-{"/rva":76511,"/size":0,"/vaddr":6442527455,"@id":"SHGetThreadRef"}
-{"/rva":78489,"/size":0,"/vaddr":6442529433,"@id":"SHRegGetIntW"}
-{"/rva":81997,"/size":0,"/vaddr":6442532941,"@id":"StrCmpNIA"}
+{"/rva":71886,"/size":0,"/vaddr":6442522830,"@id":"PathIsSameRootA"}
+{"/rva":76591,"/size":0,"/vaddr":6442527535,"@id":"SHGetThreadRef"}
+{"/rva":78569,"/size":0,"/vaddr":6442529513,"@id":"SHRegGetIntW"}
+{"/rva":82077,"/size":0,"/vaddr":6442533021,"@id":"StrCmpNIA"}
 {"/rva":41601,"/size":18,"/vaddr":6442492545,"@id":"__imp_load_IUnknown_QueryServiceForWebBrowserApp"}

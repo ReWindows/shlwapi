@@ -1,6 +1,6 @@
 {"/rva":16560,"/size":0,"/vaddr":6442467504,"@id":"AssocQueryStringByKeyW"}
 {"/rva":19200,"/size":256,"/vaddr":6442470144,"@id":"IUnknown_QueryServicePropertyBag_Forwarder"}
-{"/rva":76294,"/size":0,"/vaddr":6442527238,"@id":"SHEnumKeyExW"}
+{"/rva":76374,"/size":0,"/vaddr":6442527318,"@id":"SHEnumKeyExW"}
 {"/rva":8560,"/size":256,"/vaddr":6442459504,"@id":"StrRetToBufW_Forwarder"}
 {"/rva":98960,"/size":0,"/vaddr":6442549904,"@id":"__imp_SHSetDefaultDialogFont"}
 {"/rva":39191,"/size":18,"/vaddr":6442490135,"@id":"__imp_load_PathUnExpandEnvStringsForUserW"}

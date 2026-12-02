@@ -1,6 +1,6 @@
-{"/rva":50736,"/size":0,"/vaddr":6442501680,"@id":"??_C@_1EA@NJOODHOM@?$AAI?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA_?$AAT?$AAr?$AAa?$AAn?$AAs?$AAl@"}
+{"/rva":50768,"/size":0,"/vaddr":6442501712,"@id":"??_C@_1EA@NJOODHOM@?$AAI?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA_?$AAT?$AAr?$AAa?$AAn?$AAs?$AAl@"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsFDSA_DeleteItemPresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsPathFileExistsDefExtWPresent"}
-{"/rva":70780,"/size":0,"/vaddr":6442521724,"@id":"PathGetDriveNumberA"}
-{"/rva":83570,"/size":0,"/vaddr":6442534514,"@id":"StrStrNW"}
+{"/rva":70860,"/size":0,"/vaddr":6442521804,"@id":"PathGetDriveNumberA"}
+{"/rva":83650,"/size":0,"/vaddr":6442534594,"@id":"StrStrNW"}
 {"/rva":98968,"/size":0,"/vaddr":6442549912,"@id":"__imp_SHGetRestriction"}

@@ -1,9 +1,9 @@
 {"/rva":9056,"/size":0,"/vaddr":6442460000,"@id":"#ordinal268"}
-{"/rva":52280,"/size":0,"/vaddr":6442503224,"@id":"??_C@_1CA@GFEMJNFM@?$AAS?$AAH?$AAI?$AAn?$AAv?$AAo?$AAk?$AAe?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd@"}
-{"/rva":73106,"/size":0,"/vaddr":6442524050,"@id":"PathRelativePathToA"}
-{"/rva":76046,"/size":0,"/vaddr":6442526990,"@id":"SHDeleteKeyW"}
+{"/rva":52312,"/size":0,"/vaddr":6442503256,"@id":"??_C@_1CA@GFEMJNFM@?$AAS?$AAH?$AAI?$AAn?$AAv?$AAo?$AAk?$AAe?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd@"}
+{"/rva":73186,"/size":0,"/vaddr":6442524130,"@id":"PathRelativePathToA"}
+{"/rva":76126,"/size":0,"/vaddr":6442527070,"@id":"SHDeleteKeyW"}
 {"/rva":20752,"/size":256,"/vaddr":6442471696,"@id":"SHStripMneumonicW_Forwarder"}
-{"/rva":83337,"/size":0,"/vaddr":6442534281,"@id":"StrStrA"}
-{"/rva":85168,"/size":0,"/vaddr":6442536112,"@id":"UrlHashW"}
+{"/rva":83417,"/size":0,"/vaddr":6442534361,"@id":"StrStrA"}
+{"/rva":85248,"/size":0,"/vaddr":6442536192,"@id":"UrlHashW"}
 {"/rva":98464,"/size":0,"/vaddr":6442549408,"@id":"__imp_PathIsDirectoryA"}
 {"/rva":45792,"/size":0,"/vaddr":6442496736,"@id":"api-ms-win-eventing-provider-l1-1-0_NULL_THUNK_DATA"}

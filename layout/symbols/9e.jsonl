@@ -1,4 +1,4 @@
 {"/rva":20224,"/size":0,"/vaddr":6442471168,"@id":"GetMenuPosFromID"}
 {"/rva":92232,"/size":0,"/vaddr":6442543176,"@id":"HotPatchSpareGlobal4"}
 {"/rva":14864,"/size":256,"/vaddr":6442465808,"@id":"IUnknown_EnableModeless_Forwarder"}
-{"/rva":61624,"/size":0,"/vaddr":6442512568,"@id":"ext-ms-win-shell-shlwapi-l1-2-0_NULL_THUNK_DATA_DLB"}
+{"/rva":61704,"/size":0,"/vaddr":6442512648,"@id":"ext-ms-win-shell-shlwapi-l1-2-0_NULL_THUNK_DATA_DLB"}

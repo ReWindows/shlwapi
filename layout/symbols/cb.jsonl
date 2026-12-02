@@ -2,6 +2,6 @@
 {"/rva":92264,"/size":0,"/vaddr":6442543208,"@id":"HotPatchSpareGlobal3"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsPathCompactPathExWPresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHSetWindowBitsPresent"}
-{"/rva":69145,"/size":0,"/vaddr":6442520089,"@id":"PathBuildRootW"}
+{"/rva":69225,"/size":0,"/vaddr":6442520169,"@id":"PathBuildRootW"}
 {"/rva":6272,"/size":0,"/vaddr":6442457216,"@id":"SHGetInverseCMAP"}
 {"/rva":45752,"/size":0,"/vaddr":6442496696,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

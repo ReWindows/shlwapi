@@ -1,5 +1,5 @@
 {"/rva":14320,"/size":272,"/vaddr":6442465264,"@id":"IntlStrEqWorkerW_Forwarder"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsPathMakeSystemFolderWPresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHStripMneumonicWPresent"}
-{"/rva":82411,"/size":0,"/vaddr":6442533355,"@id":"StrDupA"}
-{"/rva":61960,"/size":0,"/vaddr":6442512904,"@id":"ext-ms-win-shell-shlwapi-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":82491,"/size":0,"/vaddr":6442533435,"@id":"StrDupA"}
+{"/rva":62040,"/size":0,"/vaddr":6442512984,"@id":"ext-ms-win-shell-shlwapi-l1-1-0_NULL_THUNK_DATA_DLB"}

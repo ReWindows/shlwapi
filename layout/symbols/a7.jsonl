@@ -1,4 +1,5 @@
 {"/rva":92240,"/size":0,"/vaddr":6442543184,"@id":"HotPatchSpareGlobal14"}
-{"/rva":69341,"/size":0,"/vaddr":6442520285,"@id":"PathCombineA"}
+{"/rva":69421,"/size":0,"/vaddr":6442520365,"@id":"PathCombineA"}
+{"/rva":45848,"/size":0,"/vaddr":6442496792,"@id":"__guard_eh_cont_table"}
 {"/rva":40940,"/size":18,"/vaddr":6442491884,"@id":"__imp_load_SHSkipJunction"}
 {"/rva":45584,"/size":0,"/vaddr":6442496528,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

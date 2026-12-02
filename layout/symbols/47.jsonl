@@ -1,4 +1,4 @@
-{"/rva":48176,"/size":0,"/vaddr":6442499120,"@id":"??_C@_1EG@JDHHLDEE@?$AAI?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA_?$AAC?$AAP?$AAC?$AAo?$AAn?$AAt@"}
+{"/rva":48208,"/size":0,"/vaddr":6442499152,"@id":"??_C@_1EG@JDHHLDEE@?$AAI?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA_?$AAC?$AAP?$AAC?$AAo?$AAn?$AAt@"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsIShellFolder_ParseDisplayNamePresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsIUnknown_EnableModelessPresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsIUnknown_HasFocusIOPresent"}
@@ -6,4 +6,4 @@
 {"/rva":98432,"/size":0,"/vaddr":6442549376,"@id":"__imp_AssocCreate"}
 {"/rva":98592,"/size":0,"/vaddr":6442549536,"@id":"__imp_IUnknown_EnableModeless"}
 {"/rva":41673,"/size":18,"/vaddr":6442492617,"@id":"__imp_load_SHInvokeCommand"}
-{"/rva":59680,"/size":0,"/vaddr":6442510624,"@id":"ext-ms-onecore-shlwapi-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":59760,"/size":0,"/vaddr":6442510704,"@id":"ext-ms-onecore-shlwapi-l1-1-0_NULL_THUNK_DATA_DLN"}

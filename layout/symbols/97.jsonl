@@ -3,7 +3,7 @@
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHGetRestrictionPresent"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsStrFormatByteSizeWPresent"}
 {"/rva":30736,"/size":240,"/vaddr":6442481680,"@id":"PathMakePrettyW_Forwarder"}
-{"/rva":72959,"/size":0,"/vaddr":6442523903,"@id":"PathQuoteSpacesA"}
+{"/rva":73039,"/size":0,"/vaddr":6442523983,"@id":"PathQuoteSpacesA"}
 {"/rva":19968,"/size":256,"/vaddr":6442470912,"@id":"SHGetMenuFromID_Forwarder"}
 {"/rva":98480,"/size":0,"/vaddr":6442549424,"@id":"__imp_PathIsDirectoryEmptyW"}
 {"/rva":98928,"/size":0,"/vaddr":6442549872,"@id":"__imp_SHFreeDataBlockList"}

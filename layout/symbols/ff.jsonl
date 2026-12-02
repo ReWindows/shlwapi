@@ -1,4 +1,4 @@
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHGetMenuFromIDPresent"}
-{"/rva":76354,"/size":0,"/vaddr":6442527298,"@id":"SHEnumValueA"}
+{"/rva":76434,"/size":0,"/vaddr":6442527378,"@id":"SHEnumValueA"}
 {"/rva":18624,"/size":256,"/vaddr":6442469568,"@id":"SHExpandEnvironmentStringsAlloc_Forwarder"}
 {"/rva":99080,"/size":0,"/vaddr":6442550024,"@id":"__imp_SHSendMessageBroadcastW"}

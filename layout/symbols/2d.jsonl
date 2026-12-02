@@ -1,6 +1,6 @@
 {"/rva":92336,"/size":0,"/vaddr":6442543280,"@id":"HotPatchSpareGlobal11"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsPathUnExpandEnvStringsForUserWPresent"}
-{"/rva":70565,"/size":0,"/vaddr":6442521509,"@id":"PathGetArgsW"}
-{"/rva":71740,"/size":0,"/vaddr":6442522684,"@id":"PathIsRootW"}
-{"/rva":74583,"/size":0,"/vaddr":6442525527,"@id":"PathStripToRootW"}
+{"/rva":70645,"/size":0,"/vaddr":6442521589,"@id":"PathGetArgsW"}
+{"/rva":71820,"/size":0,"/vaddr":6442522764,"@id":"PathIsRootW"}
+{"/rva":74663,"/size":0,"/vaddr":6442525607,"@id":"PathStripToRootW"}
 {"/rva":41691,"/size":18,"/vaddr":6442492635,"@id":"__imp_load_PathIsDirectoryW"}

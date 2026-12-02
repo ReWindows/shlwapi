@@ -1,5 +1,5 @@
 {"/rva":7824,"/size":0,"/vaddr":6442458768,"@id":"PathIsDirectoryEmptyA"}
-{"/rva":75851,"/size":0,"/vaddr":6442526795,"@id":"SHDeleteEmptyKeyA"}
-{"/rva":76806,"/size":0,"/vaddr":6442527750,"@id":"SHOpenRegStream2A"}
-{"/rva":83452,"/size":0,"/vaddr":6442534396,"@id":"StrStrIW"}
+{"/rva":75931,"/size":0,"/vaddr":6442526875,"@id":"SHDeleteEmptyKeyA"}
+{"/rva":76886,"/size":0,"/vaddr":6442527830,"@id":"SHOpenRegStream2A"}
+{"/rva":83532,"/size":0,"/vaddr":6442534476,"@id":"StrStrIW"}
 {"/rva":98600,"/size":0,"/vaddr":6442549544,"@id":"__imp_SHIsExpandableFolder"}

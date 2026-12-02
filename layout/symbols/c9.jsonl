@@ -1,6 +1,6 @@
-{"/rva":48992,"/size":0,"/vaddr":6442499936,"@id":"??_C@_1CA@KPHJCCND@?$AAS?$AAH?$AAS?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAB?$AAi?$AAt?$AAs@"}
+{"/rva":49024,"/size":0,"/vaddr":6442499968,"@id":"??_C@_1CA@KPHJCCND@?$AAS?$AAH?$AAS?$AAe?$AAt?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAB?$AAi?$AAt?$AAs@"}
 {"/rva":9312,"/size":272,"/vaddr":6442460256,"@id":"AssocCreate_Forwarder"}
 {"/rva":30496,"/size":240,"/vaddr":6442481440,"@id":"CharUpperNoDBCSW_Forwarder"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsPathFindOnPathWPresent"}
 {"/rva":4944,"/size":0,"/vaddr":6442455888,"@id":"PathIsDirectoryW"}
-{"/rva":74662,"/size":0,"/vaddr":6442525606,"@id":"PathUnExpandEnvStringsA"}
+{"/rva":74742,"/size":0,"/vaddr":6442525686,"@id":"PathUnExpandEnvStringsA"}

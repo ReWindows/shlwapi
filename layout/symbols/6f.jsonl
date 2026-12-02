@@ -1,4 +1,4 @@
-{"/rva":78831,"/size":0,"/vaddr":6442529775,"@id":"SHRegGetValueA"}
-{"/rva":82181,"/size":0,"/vaddr":6442533125,"@id":"StrCmpNIW"}
-{"/rva":82467,"/size":0,"/vaddr":6442533411,"@id":"StrDupW"}
+{"/rva":78911,"/size":0,"/vaddr":6442529855,"@id":"SHRegGetValueA"}
+{"/rva":82261,"/size":0,"/vaddr":6442533205,"@id":"StrCmpNIW"}
+{"/rva":82547,"/size":0,"/vaddr":6442533491,"@id":"StrDupW"}
 {"/rva":98336,"/size":0,"/vaddr":6442549280,"@id":"__imp_PathIsDirectoryW"}

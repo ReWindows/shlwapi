@@ -1,5 +1,5 @@
 {"/rva":23648,"/size":0,"/vaddr":6442474592,"@id":"#ordinal516"}
 {"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHSetIniStringWPresent"}
-{"/rva":76234,"/size":0,"/vaddr":6442527178,"@id":"SHEnumKeyExA"}
-{"/rva":78411,"/size":0,"/vaddr":6442529355,"@id":"SHRegGetBoolUSValueW"}
+{"/rva":76314,"/size":0,"/vaddr":6442527258,"@id":"SHEnumKeyExA"}
+{"/rva":78491,"/size":0,"/vaddr":6442529435,"@id":"SHRegGetBoolUSValueW"}
 {"/rva":98560,"/size":0,"/vaddr":6442549504,"@id":"__imp_SHFindDataBlock"}
