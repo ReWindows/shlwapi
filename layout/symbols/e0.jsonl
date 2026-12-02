@@ -3,5 +3,5 @@
 {"/rva":17760,"/size":304,"/vaddr":6442468704,"@id":"PathSetDlgItemPathW"}
 {"/rva":158122,"/size":0,"/vaddr":6442609066,"@id":"SHRegEnumUSValueW"}
 {"/rva":116112,"/size":0,"/vaddr":6442567056,"@id":"__imp__XcptFilter"}
-{"/rva":101388,"/size":24,"/vaddr":6442552332,"@id":"atexit"}
+{"/rva":101548,"/size":24,"/vaddr":6442552492,"@id":"atexit"}
 {"/rva":114824,"/size":0,"/vaddr":6442565768,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}

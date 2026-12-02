@@ -5,5 +5,5 @@
 {"/rva":83824,"/size":208,"/vaddr":6442534768,"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"}
 {"/rva":154753,"/size":0,"/vaddr":6442605697,"@id":"SHAnsiToAnsi"}
 {"/rva":162774,"/size":0,"/vaddr":6442613718,"@id":"StrPBrkA"}
-{"/rva":101862,"/size":10,"/vaddr":6442552806,"@id":"__C_specific_handler"}
+{"/rva":102022,"/size":10,"/vaddr":6442552966,"@id":"__C_specific_handler"}
 {"/rva":116104,"/size":0,"/vaddr":6442567048,"@id":"__imp__set_errno"}

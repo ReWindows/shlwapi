@@ -3,7 +3,7 @@
 {"/rva":125176,"/size":0,"/vaddr":6442576120,"@id":"??_C@_19DJCNLLCE@?$AAn?$AAu?$AAl?$AAl?$AA?$AA@"}
 {"/rva":126432,"/size":0,"/vaddr":6442577376,"@id":"??_C@_1BC@GLFPOBHK@?$AAV?$AAi?$AAe?$AAw?$AAV?$AAi?$AAe?$AAw?$AA?$AA@"}
 {"/rva":122720,"/size":0,"/vaddr":6442573664,"@id":"??_C@_1BC@OFMIOBLB@?$AAd?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt?$AA?$AA@"}
-{"/rva":89120,"/size":32,"/vaddr":6442540064,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
+{"/rva":89280,"/size":32,"/vaddr":6442540224,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
 {"/rva":153450,"/size":0,"/vaddr":6442604394,"@id":"PathRemoveFileSpecA"}
 {"/rva":34224,"/size":60,"/vaddr":6442485168,"@id":"SHWeakReleaseInterface"}
 {"/rva":165015,"/size":0,"/vaddr":6442615959,"@id":"UrlGetLocationW"}
@@ -13,4 +13,4 @@
 {"/rva":137360,"/size":0,"/vaddr":6442588304,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_ntuser_sysparams_l1_1_0_dll"}
 {"/rva":166244,"/size":0,"/vaddr":6442617188,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
 {"/rva":189224,"/size":0,"/vaddr":6442640168,"@id":"__imp_DestroyMenu"}
-{"/rva":99120,"/size":12,"/vaddr":6442550064,"@id":"__imp_load_PropVariantChangeType"}
+{"/rva":99280,"/size":12,"/vaddr":6442550224,"@id":"__imp_load_PropVariantChangeType"}

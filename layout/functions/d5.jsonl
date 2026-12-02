@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":39680,"/size":304,"@id":"#ordinal519"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7624,"/size":384,"@id":"?_TryEnvSubst@@YAHAEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102128,"/size":490,"@id":"SHStrDupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99888,"/size":588,"@id":"__DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106345,"/size":12,"@id":"__imp_load_ReleaseDC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102288,"/size":490,"@id":"SHStrDupW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100048,"/size":588,"@id":"__DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106505,"/size":12,"@id":"__imp_load_ReleaseDC"}

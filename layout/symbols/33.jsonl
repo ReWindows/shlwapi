@@ -2,9 +2,9 @@
 {"/rva":150685,"/size":0,"/vaddr":6442601629,"@id":"PathIsLFNFileSpecA"}
 {"/rva":152585,"/size":0,"/vaddr":6442603529,"@id":"PathParseIconLocationW"}
 {"/rva":153291,"/size":0,"/vaddr":6442604235,"@id":"PathRemoveExtensionA"}
-{"/rva":97200,"/size":56,"/vaddr":6442548144,"@id":"__delayLoadHelper2"}
+{"/rva":97360,"/size":56,"/vaddr":6442548304,"@id":"__delayLoadHelper2"}
 {"/rva":188704,"/size":0,"/vaddr":6442639648,"@id":"__imp_SHRegisterClassW"}
-{"/rva":102786,"/size":12,"/vaddr":6442553730,"@id":"__imp_load_SHRegGetValueW"}
-{"/rva":104478,"/size":12,"/vaddr":6442555422,"@id":"__imp_load_UnregisterClassA"}
+{"/rva":102946,"/size":12,"/vaddr":6442553890,"@id":"__imp_load_SHRegGetValueW"}
+{"/rva":104638,"/size":12,"/vaddr":6442555582,"@id":"__imp_load_UnregisterClassA"}
 {"/rva":119152,"/size":0,"/vaddr":6442570096,"@id":"__sz_ext_ms_win_rtcore_ntuser_dc_access_l1_1_0_dll"}
-{"/procedure_size":52,"/rva":99200,"/size":52,"/vaddr":6442550144,"@id":"pre_c_init"}
+{"/procedure_size":52,"/rva":99360,"/size":52,"/vaddr":6442550304,"@id":"pre_c_init"}

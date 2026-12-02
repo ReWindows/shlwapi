@@ -6,6 +6,6 @@
 {"/rva":148909,"/size":0,"/vaddr":6442599853,"@id":"PathCombineW"}
 {"/rva":189328,"/size":0,"/vaddr":6442640272,"@id":"__imp_DeleteObject"}
 {"/rva":115472,"/size":0,"/vaddr":6442566416,"@id":"__imp_PathIsRelativeW"}
-{"/rva":105294,"/size":12,"/vaddr":6442556238,"@id":"__imp_load_SetParent"}
-{"/rva":101888,"/size":6,"/vaddr":6442552832,"@id":"_unlock"}
+{"/rva":105454,"/size":12,"/vaddr":6442556398,"@id":"__imp_load_SetParent"}
+{"/rva":102048,"/size":6,"/vaddr":6442552992,"@id":"_unlock"}
 {"/rva":138688,"/size":0,"/vaddr":6442589632,"@id":"ext-ms-win-rtcore-ntuser-dc-access-l1-1-0_NULL_THUNK_DATA_DLN"}

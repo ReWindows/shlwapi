@@ -1,5 +1,5 @@
 {"/rva":74384,"/size":288,"/vaddr":6442525328,"@id":"??1CXMLPropStore@@MEAA@XZ"}
 {"/rva":136944,"/size":0,"/vaddr":6442587888,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_registry_l1_1_1_dll"}
-{"/procedure_size":93,"/rva":107284,"/size":93,"/vaddr":6442558228,"@id":"__DllMainCRTStartup$filt$5"}
+{"/procedure_size":93,"/rva":107444,"/size":93,"/vaddr":6442558388,"@id":"__DllMainCRTStartup$filt$5"}
 {"/rva":189376,"/size":0,"/vaddr":6442640320,"@id":"__imp_SystemParametersInfoW"}
-{"/rva":105366,"/size":133,"/vaddr":6442556310,"@id":"__imp_load_MsiGetProductInfoW"}
+{"/rva":105526,"/size":133,"/vaddr":6442556470,"@id":"__imp_load_MsiGetProductInfoW"}

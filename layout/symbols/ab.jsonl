@@ -3,5 +3,5 @@
 {"/rva":63076,"/size":892,"/vaddr":6442514020,"@id":"?Parse@CXMLPropStoreSaxParser@@QEAAJPEAUIStream@@@Z"}
 {"/rva":178616,"/size":0,"/vaddr":6442629560,"@id":"?g_bDllTerminating@@3HA"}
 {"/rva":137040,"/size":0,"/vaddr":6442587984,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_unicodeansi_l1_1_0_dll"}
-{"/rva":99096,"/size":12,"/vaddr":6442550040,"@id":"__imp_load_PropVariantToStringAlloc"}
-{"/rva":101916,"/size":0,"/vaddr":6442552860,"@id":"__tailMerge_api_ms_win_shcore_comhelpers_l1_1_0_dll"}
+{"/rva":99256,"/size":12,"/vaddr":6442550200,"@id":"__imp_load_PropVariantToStringAlloc"}
+{"/rva":102076,"/size":0,"/vaddr":6442553020,"@id":"__tailMerge_api_ms_win_shcore_comhelpers_l1_1_0_dll"}

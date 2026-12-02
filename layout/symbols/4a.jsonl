@@ -1,6 +1,6 @@
 {"/rva":22672,"/size":0,"/vaddr":6442473616,"@id":"#ordinal210"}
 {"/rva":74704,"/size":16,"/vaddr":6442525648,"@id":"?AddRef@CXMLPropStore@@UEAAKXZ"}
-{"/rva":97720,"/size":176,"/vaddr":6442548664,"@id":"DPA_DeletePtr"}
+{"/rva":97880,"/size":176,"/vaddr":6442548824,"@id":"DPA_DeletePtr"}
 {"/rva":163735,"/size":0,"/vaddr":6442614679,"@id":"StrToInt64ExA"}
 {"/rva":126800,"/size":0,"/vaddr":6442577744,"@id":"_GUID_55272a00_42cb_11ce_8135_00aa004bb851"}
 {"/rva":165804,"/size":0,"/vaddr":6442616748,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}

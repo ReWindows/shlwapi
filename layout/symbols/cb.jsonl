@@ -3,6 +3,6 @@
 {"/rva":45408,"/size":160,"/vaddr":6442496352,"@id":"MIME_GetExtensionW"}
 {"/rva":148639,"/size":0,"/vaddr":6442599583,"@id":"PathBuildRootW"}
 {"/rva":115896,"/size":0,"/vaddr":6442566840,"@id":"__imp_ReleaseMutex"}
-{"/rva":103520,"/size":12,"/vaddr":6442554464,"@id":"__imp_load_ExpandEnvironmentStringsForUserW"}
+{"/rva":103680,"/size":12,"/vaddr":6442554624,"@id":"__imp_load_ExpandEnvironmentStringsForUserW"}
 {"/rva":115960,"/size":0,"/vaddr":6442566904,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":138504,"/size":0,"/vaddr":6442589448,"@id":"ext-ms-win-ntuser-dialogbox-l1-1-1_NULL_THUNK_DATA_DLN"}

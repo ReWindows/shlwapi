@@ -5,4 +5,4 @@
 {"/rva":157652,"/size":0,"/vaddr":6442608596,"@id":"SHRegDeleteUSValueA"}
 {"/rva":115928,"/size":0,"/vaddr":6442566872,"@id":"__imp_GetWindowsDirectoryW"}
 {"/rva":188456,"/size":0,"/vaddr":6442639400,"@id":"__imp_VariantChangeType"}
-{"/procedure_size":26,"/rva":107712,"/size":26,"/vaddr":6442558656,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/procedure_size":26,"/rva":107872,"/size":26,"/vaddr":6442558816,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

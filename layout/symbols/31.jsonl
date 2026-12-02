@@ -1,4 +1,4 @@
-{"/rva":87584,"/size":180,"/vaddr":6442538528,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":87744,"/size":180,"/vaddr":6442538688,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":44464,"/size":224,"/vaddr":6442495408,"@id":"IShellFolder_GetDisplayNameOf"}
 {"/rva":155762,"/size":0,"/vaddr":6442606706,"@id":"SHDeleteValueA"}
 {"/rva":114944,"/size":0,"/vaddr":6442565888,"@id":"__imp_GlobalUnlock"}

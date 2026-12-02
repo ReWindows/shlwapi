@@ -4,5 +4,5 @@
 {"/rva":156068,"/size":0,"/vaddr":6442607012,"@id":"SHEnumValueW"}
 {"/rva":36720,"/size":64,"/vaddr":6442487664,"@id":"SHRemoveDefaultDialogFont"}
 {"/rva":126864,"/size":0,"/vaddr":6442577808,"@id":"_GUID_0000000c_0000_0000_c000_000000000046"}
-{"/rva":102054,"/size":26,"/vaddr":6442552998,"@id":"__imp_load_IUnknown_Set"}
+{"/rva":102214,"/size":26,"/vaddr":6442553158,"@id":"__imp_load_IUnknown_Set"}
 {"/rva":176613,"/size":0,"/vaddr":6442627557,"@id":"g_header_init_InitializeResultHeader"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":90992,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96440,"/size":56,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91152,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96600,"/size":56,"@id":"DllMain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47292,"/size":324,"@id":"VariantChangeTypeForRead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102690,"/size":12,"@id":"__imp_load_SHCopyKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102798,"/size":12,"@id":"__imp_load_SHUnicodeToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102850,"/size":12,"@id":"__imp_load_SHCopyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102958,"/size":12,"@id":"__imp_load_SHUnicodeToUnicode"}

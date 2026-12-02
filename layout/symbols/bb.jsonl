@@ -3,4 +3,4 @@
 {"/rva":84928,"/size":112,"/vaddr":6442535872,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
 {"/rva":178560,"/size":0,"/vaddr":6442629504,"@id":"?g_pfnShouldOutputDebugString@wil@@3P6A_NXZEA"}
 {"/rva":58640,"/size":324,"/vaddr":6442509584,"@id":"SHCreatePropertyBagOnRegKey"}
-{"/rva":102960,"/size":6,"/vaddr":6442553904,"@id":"SHCreateWorkerWindowW"}
+{"/rva":103120,"/size":6,"/vaddr":6442554064,"@id":"SHCreateWorkerWindowW"}

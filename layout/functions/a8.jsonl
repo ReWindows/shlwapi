@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":48704,"/size":48,"@id":"??_ECViewStatePropertyBag@@EEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56992,"/size":304,"@id":"?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99108,"/size":12,"@id":"__imp_load_PropVariantToBSTR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103030,"/size":26,"@id":"__imp_load_SHRegGetCLSIDKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99268,"/size":12,"@id":"__imp_load_PropVariantToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103190,"/size":26,"@id":"__imp_load_SHRegGetCLSIDKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4256,"/size":75,"@id":"`dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''"}

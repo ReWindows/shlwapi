@@ -1,9 +1,9 @@
 {"/rva":22512,"/size":0,"/vaddr":6442473456,"@id":"#ordinal208"}
 {"/rva":32080,"/size":0,"/vaddr":6442483024,"@id":"#ordinal509"}
 {"/rva":125032,"/size":0,"/vaddr":6442575976,"@id":"??_C@_1O@MKILODAJ@?$AAu?$AAi?$AAn?$AAt?$AA3?$AA2?$AA?$AA@"}
-{"/rva":90960,"/size":16,"/vaddr":6442541904,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/rva":91120,"/size":16,"/vaddr":6442542064,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/rva":153768,"/size":0,"/vaddr":6442604712,"@id":"PathSearchAndQualifyA"}
 {"/rva":115112,"/size":0,"/vaddr":6442566056,"@id":"__imp_GetThreadPreferredUILanguages"}
 {"/rva":188944,"/size":0,"/vaddr":6442639888,"@id":"__imp_IStream_Write"}
-{"/rva":104490,"/size":12,"/vaddr":6442555434,"@id":"__imp_load_UnregisterClassW"}
+{"/rva":104650,"/size":12,"/vaddr":6442555594,"@id":"__imp_load_UnregisterClassW"}
 {"/rva":115352,"/size":0,"/vaddr":6442566296,"@id":"api-ms-win-core-registry-l2-2-0_NULL_THUNK_DATA"}

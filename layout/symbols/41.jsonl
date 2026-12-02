@@ -1,8 +1,8 @@
 {"/rva":110912,"/size":0,"/vaddr":6442561856,"@id":"??_7CDesktopUpgradePropertyBag@@6BIPropertyBag2@@@"}
 {"/rva":56848,"/size":0,"/vaddr":6442507792,"@id":"??_ECRegPropertyBag@@EEAAPEAXI@Z"}
 {"/rva":163127,"/size":0,"/vaddr":6442614071,"@id":"StrRStrIA"}
-{"/rva":103194,"/size":12,"/vaddr":6442554138,"@id":"__imp_load_IUnknown_GetClassID"}
-{"/rva":98758,"/size":133,"/vaddr":6442549702,"@id":"__imp_load_WNetGetResourceInformationA"}
+{"/rva":103354,"/size":12,"/vaddr":6442554298,"@id":"__imp_load_IUnknown_GetClassID"}
+{"/rva":98918,"/size":133,"/vaddr":6442549862,"@id":"__imp_load_WNetGetResourceInformationA"}
 {"/rva":176592,"/size":0,"/vaddr":6442627536,"@id":"__security_cookie_complement"}
 {"/rva":137832,"/size":0,"/vaddr":6442588776,"@id":"OLEAUT32_NULL_THUNK_DATA_DLN"}
 {"/rva":138376,"/size":0,"/vaddr":6442589320,"@id":"ext-ms-win-advapi32-safer-l1-1-0_NULL_THUNK_DATA_DLN"}

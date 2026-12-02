@@ -1,8 +1,8 @@
 {"/rva":34464,"/size":0,"/vaddr":6442485408,"@id":"#ordinal200"}
 {"/rva":122400,"/size":0,"/vaddr":6442573344,"@id":"??_C@_19BPJLJBCH@?$AA?4?$AAI?$AAV?$AAF?$AA?$AA@"}
 {"/rva":120576,"/size":0,"/vaddr":6442571520,"@id":"??_C@_19NHCLCCOG@?$AA?4?$AAf?$AAx?$AAp?$AA?$AA@"}
-{"/rva":106720,"/size":0,"/vaddr":6442557664,"@id":"__guard_ss_verify_failure_rdx"}
+{"/rva":106880,"/size":0,"/vaddr":6442557824,"@id":"__guard_ss_verify_failure_rdx"}
 {"/rva":189464,"/size":0,"/vaddr":6442640408,"@id":"__imp_GetClientRect"}
 {"/rva":189352,"/size":0,"/vaddr":6442640296,"@id":"__imp_GetDC"}
 {"/rva":114744,"/size":0,"/vaddr":6442565688,"@id":"__imp_SetErrorMode"}
-{"/rva":103785,"/size":12,"/vaddr":6442554729,"@id":"__imp_load_SysStringLen"}
+{"/rva":103945,"/size":12,"/vaddr":6442554889,"@id":"__imp_load_SysStringLen"}

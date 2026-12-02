@@ -1,5 +1,5 @@
 {"/rva":32464,"/size":0,"/vaddr":6442483408,"@id":"#ordinal167"}
-{"/rva":94896,"/size":0,"/vaddr":6442545840,"@id":"#ordinal294"}
+{"/rva":95056,"/size":0,"/vaddr":6442546000,"@id":"#ordinal294"}
 {"/rva":121616,"/size":0,"/vaddr":6442572560,"@id":"??_C@_19BKLGIACG@?$AA?4?$AAs?$AAh?$AAb?$AA?$AA@"}
 {"/rva":125096,"/size":0,"/vaddr":6442576040,"@id":"??_C@_1BC@CIAIJBHD@?$AAd?$AAa?$AAt?$AAe?$AAt?$AAi?$AAm?$AAe?$AA?$AA@"}
 {"/rva":120104,"/size":0,"/vaddr":6442571048,"@id":"??_C@_1BC@DDMHDCBN@?$AAs?$AAh?$AAe?$AAl?$AAl?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
@@ -9,6 +9,6 @@
 {"/rva":161863,"/size":0,"/vaddr":6442612807,"@id":"StrCmpNCW"}
 {"/rva":189344,"/size":0,"/vaddr":6442640288,"@id":"__imp_ReleaseDC"}
 {"/rva":188696,"/size":0,"/vaddr":6442639640,"@id":"__imp_StrRetToBufW"}
-{"/rva":99168,"/size":12,"/vaddr":6442550112,"@id":"__imp_load_PSGetPropertyKeyFromName"}
+{"/rva":99328,"/size":12,"/vaddr":6442550272,"@id":"__imp_load_PSGetPropertyKeyFromName"}
 {"/rva":179072,"/size":0,"/vaddr":6442630016,"@id":"__native_startup_state"}
 {"/rva":116440,"/size":0,"/vaddr":6442567384,"@id":"__xi_z"}

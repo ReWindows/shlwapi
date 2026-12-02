@@ -1,8 +1,8 @@
-{"/rva":101412,"/size":6,"/vaddr":6442552356,"@id":"??_U@YAPEAX_KAEBUnothrow_t@std@@@Z"}
+{"/rva":101572,"/size":6,"/vaddr":6442552516,"@id":"??_U@YAPEAX_KAEBUnothrow_t@std@@@Z"}
 {"/rva":69672,"/size":204,"/vaddr":6442520616,"@id":"?_LoadDOMFromStream@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMDocument2@@@Z"}
 {"/procedure_size":251,"/rva":18064,"/size":251,"/vaddr":6442469008,"@id":"IsSystemSpecialCase"}
 {"/rva":149462,"/size":0,"/vaddr":6442600406,"@id":"PathFileExistsW"}
 {"/rva":35792,"/size":96,"/vaddr":6442486736,"@id":"SHGetCurColorRes"}
 {"/rva":137584,"/size":0,"/vaddr":6442588528,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_1_dll"}
 {"/rva":115488,"/size":0,"/vaddr":6442566432,"@id":"__imp_PathFileExistsW"}
-{"/rva":102738,"/size":12,"/vaddr":6442553682,"@id":"__imp_load_SHOpenRegStream2W"}
+{"/rva":102898,"/size":12,"/vaddr":6442553842,"@id":"__imp_load_SHOpenRegStream2W"}

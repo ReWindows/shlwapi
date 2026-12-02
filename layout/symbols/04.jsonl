@@ -3,5 +3,5 @@
 {"/rva":74336,"/size":0,"/vaddr":6442525280,"@id":"??_ECXMLPropStore@@MEAAPEAXI@Z"}
 {"/rva":68460,"/size":316,"/vaddr":6442519404,"@id":"?_AddEntryAndRetrieveReference@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEAPEAUPROPVALUERESULT@@@Z"}
 {"/rva":129272,"/size":0,"/vaddr":6442580216,"@id":"_GUID_b824b49d_22ac_4161_ac8a_9916e8fa3f7f"}
-{"/procedure_size":84,"/rva":106948,"/size":84,"/vaddr":6442557892,"@id":"__DllMainCRTStartup$filt$1"}
-{"/rva":105258,"/size":12,"/vaddr":6442556202,"@id":"__imp_load_SendMessageW"}
+{"/procedure_size":84,"/rva":107108,"/size":84,"/vaddr":6442558052,"@id":"__DllMainCRTStartup$filt$1"}
+{"/rva":105418,"/size":12,"/vaddr":6442556362,"@id":"__imp_load_SendMessageW"}

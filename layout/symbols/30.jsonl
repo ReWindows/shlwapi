@@ -1,7 +1,7 @@
 {"/rva":15168,"/size":0,"/vaddr":6442466112,"@id":"#ordinal6"}
 {"/rva":121752,"/size":0,"/vaddr":6442572696,"@id":"??_C@_19HHDNNBJO@?$AA?4?$AAv?$AAh?$AAd?$AA?$AA@"}
 {"/rva":52272,"/size":328,"/vaddr":6442503216,"@id":"?Read@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/rva":98196,"/size":176,"/vaddr":6442549140,"@id":"DSA_Destroy"}
+{"/rva":98356,"/size":176,"/vaddr":6442549300,"@id":"DSA_Destroy"}
 {"/rva":18336,"/size":400,"/vaddr":6442469280,"@id":"PathMakeSystemFolderW"}
 {"/rva":36064,"/size":112,"/vaddr":6442487008,"@id":"SHFillRectClr"}
 {"/rva":159456,"/size":0,"/vaddr":6442610400,"@id":"SHRegSetPathW"}
@@ -9,6 +9,6 @@
 {"/rva":125712,"/size":0,"/vaddr":6442576656,"@id":"_GUID_bcfce0a0_ec17_11d0_8d10_00a0c90f2719"}
 {"/rva":136912,"/size":0,"/vaddr":6442587856,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_comhelpers_l1_1_0_dll"}
 {"/rva":115592,"/size":0,"/vaddr":6442566536,"@id":"__imp_StrStrIW"}
-{"/rva":103797,"/size":12,"/vaddr":6442554741,"@id":"__imp_load_CreateStreamOnHGlobal"}
-{"/rva":103170,"/size":12,"/vaddr":6442554114,"@id":"__imp_load_SHWindowsPolicy"}
+{"/rva":103957,"/size":12,"/vaddr":6442554901,"@id":"__imp_load_CreateStreamOnHGlobal"}
+{"/rva":103330,"/size":12,"/vaddr":6442554274,"@id":"__imp_load_SHWindowsPolicy"}
 {"/rva":136832,"/size":0,"/vaddr":6442587776,"@id":"__pobjectentrymid"}

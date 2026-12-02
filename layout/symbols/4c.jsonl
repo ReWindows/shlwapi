@@ -5,8 +5,8 @@
 {"/rva":154625,"/size":0,"/vaddr":6442605569,"@id":"PathUnquoteSpacesW"}
 {"/rva":163929,"/size":0,"/vaddr":6442614873,"@id":"StrToIntExA"}
 {"/rva":115584,"/size":0,"/vaddr":6442566528,"@id":"__imp_StrTrimW"}
-{"/rva":100624,"/size":372,"/vaddr":6442551568,"@id":"__report_gsfailure"}
-{"/rva":103375,"/size":0,"/vaddr":6442554319,"@id":"__tailMerge_api_ms_win_core_com_l1_1_1_dll"}
+{"/rva":100784,"/size":372,"/vaddr":6442551728,"@id":"__report_gsfailure"}
+{"/rva":103535,"/size":0,"/vaddr":6442554479,"@id":"__tailMerge_api_ms_win_core_com_l1_1_1_dll"}
 {"/rva":116416,"/size":0,"/vaddr":6442567360,"@id":"__xc_z"}
-{"/rva":101882,"/size":6,"/vaddr":6442552826,"@id":"_lock"}
+{"/rva":102042,"/size":6,"/vaddr":6442552986,"@id":"_lock"}
 {"/procedure_size":43,"/rva":4192,"/size":43,"/vaddr":6442455136,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

@@ -4,4 +4,4 @@
 {"/rva":158042,"/size":0,"/vaddr":6442608986,"@id":"SHRegEnumUSValueA"}
 {"/rva":125880,"/size":0,"/vaddr":6442576824,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
 {"/rva":115152,"/size":0,"/vaddr":6442566096,"@id":"__imp_WritePrivateProfileStringW"}
-{"/procedure_size":32,"/rva":107616,"/size":32,"/vaddr":6442558560,"@id":"`operator new'::`1'::catch$0"}
+{"/procedure_size":32,"/rva":107776,"/size":32,"/vaddr":6442558720,"@id":"`operator new'::`1'::catch$0"}

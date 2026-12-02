@@ -2,4 +2,4 @@
 {"/rva":162832,"/size":0,"/vaddr":6442613776,"@id":"StrPBrkW"}
 {"/rva":115024,"/size":0,"/vaddr":6442565968,"@id":"__imp_FreeLibrary"}
 {"/rva":115280,"/size":0,"/vaddr":6442566224,"@id":"__imp_RegCreateKeyExW"}
-{"/rva":105910,"/size":12,"/vaddr":6442556854,"@id":"__imp_load_GetTextExtentPointW"}
+{"/rva":106070,"/size":12,"/vaddr":6442557014,"@id":"__imp_load_GetTextExtentPointW"}

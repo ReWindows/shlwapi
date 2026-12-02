@@ -5,6 +5,6 @@
 {"/rva":68208,"/size":0,"/vaddr":6442519152,"@id":"?characters@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"}
 {"/rva":165622,"/size":0,"/vaddr":6442616566,"@id":"UrlUnescapeW"}
 {"/rva":126832,"/size":0,"/vaddr":6442577776,"@id":"_GUID_75847177_f077_4171_bd2c_a6bb2164fbd0"}
-{"/rva":103508,"/size":12,"/vaddr":6442554452,"@id":"__imp_load_CoTaskMemRealloc"}
-{"/rva":103242,"/size":0,"/vaddr":6442554186,"@id":"__tailMerge_USERENV_dll"}
+{"/rva":103668,"/size":12,"/vaddr":6442554612,"@id":"__imp_load_CoTaskMemRealloc"}
+{"/rva":103402,"/size":0,"/vaddr":6442554346,"@id":"__tailMerge_USERENV_dll"}
 {"/rva":115904,"/size":0,"/vaddr":6442566848,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

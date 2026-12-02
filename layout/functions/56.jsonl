@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95792,"/size":8,"@id":"?GetLock@ModuleBase@Details@WRL@Microsoft@@UEBAPEAU_RTL_SRWLOCK@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95952,"/size":8,"@id":"?GetLock@ModuleBase@Details@WRL@Microsoft@@UEBAPEAU_RTL_SRWLOCK@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12484,"/size":208,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18736,"/size":148,"@id":"PathUndecorateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106672,"/size":32,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106832,"/size":32,"@id":"_guard_dispatch_icall_nop"}

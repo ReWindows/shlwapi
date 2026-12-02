@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35648,"/size":144,"@id":"#ordinal187"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57824,"/size":288,"@id":"?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102086,"/size":26,"@id":"__imp_load_IUnknown_SetSite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107648,"/size":27,"@id":"_onexit$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102246,"/size":26,"@id":"__imp_load_IUnknown_SetSite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107808,"/size":27,"@id":"_onexit$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4240,"/size":10,"@id":"`dynamic initializer for 'g_csrwlockRestrictions''"}

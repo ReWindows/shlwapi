@@ -7,9 +7,9 @@
 {"/rva":159151,"/size":0,"/vaddr":6442610095,"@id":"SHRegQueryInfoUSKeyW"}
 {"/rva":32704,"/size":368,"/vaddr":6442483648,"@id":"SHSkipJunction"}
 {"/rva":160723,"/size":0,"/vaddr":6442611667,"@id":"StrCSpnIW"}
-{"/rva":101876,"/size":6,"/vaddr":6442552820,"@id":"__CxxFrameHandler3"}
-{"/rva":106832,"/size":16,"/vaddr":6442557776,"@id":"__guard_ss_verify_sp"}
+{"/rva":102036,"/size":6,"/vaddr":6442552980,"@id":"__CxxFrameHandler3"}
+{"/rva":106992,"/size":16,"/vaddr":6442557936,"@id":"__guard_ss_verify_sp"}
 {"/rva":178072,"/size":0,"/vaddr":6442629016,"@id":"__hmod__api_ms_win_shcore_registry_l1_1_1_dll"}
 {"/rva":189456,"/size":0,"/vaddr":6442640400,"@id":"__imp_SetPropW"}
-{"/rva":106067,"/size":12,"/vaddr":6442557011,"@id":"__imp_load_CreateFontIndirectW"}
+{"/rva":106227,"/size":12,"/vaddr":6442557171,"@id":"__imp_load_CreateFontIndirectW"}
 {"/rva":140640,"/size":0,"/vaddr":6442591584,"@id":"api-ms-win-shcore-unicodeansi-l1-1-0_NULL_THUNK_DATA_DLB"}

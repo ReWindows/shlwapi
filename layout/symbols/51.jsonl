@@ -3,4 +3,4 @@
 {"/rva":125864,"/size":0,"/vaddr":6442576808,"@id":"_GUID_00000116_0000_0000_c000_000000000046"}
 {"/rva":116328,"/size":0,"/vaddr":6442567272,"@id":"__guard_check_icall_fptr"}
 {"/rva":115424,"/size":0,"/vaddr":6442566368,"@id":"__imp_PathIsUNCServerShareW"}
-{"/rva":103914,"/size":0,"/vaddr":6442554858,"@id":"__tailMerge_ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":104074,"/size":0,"/vaddr":6442555018,"@id":"__tailMerge_ext_ms_win_advapi32_safer_l1_1_0_dll"}

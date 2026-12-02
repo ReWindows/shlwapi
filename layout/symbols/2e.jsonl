@@ -6,4 +6,4 @@
 {"/rva":125848,"/size":0,"/vaddr":6442576792,"@id":"_GUID_000214e2_0000_0000_c000_000000000046"}
 {"/rva":116224,"/size":0,"/vaddr":6442567168,"@id":"__imp_wcschr"}
 {"/rva":119008,"/size":0,"/vaddr":6442569952,"@id":"__sz_ext_ms_win_gdi_draw_l1_1_1_dll"}
-{"/rva":106632,"/size":6,"/vaddr":6442557576,"@id":"memcmp"}
+{"/rva":106792,"/size":6,"/vaddr":6442557736,"@id":"memcmp"}

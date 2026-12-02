@@ -1,10 +1,10 @@
 {"/rva":119976,"/size":0,"/vaddr":6442570920,"@id":"??_C@_1O@GBFPGFCD@?$AAw?$AAi?$AAn?$AAd?$AAi?$AAr?$AA?$AA@"}
 {"/rva":8008,"/size":432,"/vaddr":6442458952,"@id":"?_AssocMakeCommand@@YAJKPEAUHKEY__@@PEBG1@Z"}
-{"/rva":97580,"/size":140,"/vaddr":6442548524,"@id":"DPA_InsertPtr"}
+{"/rva":97740,"/size":140,"/vaddr":6442548684,"@id":"DPA_InsertPtr"}
 {"/rva":157014,"/size":0,"/vaddr":6442607958,"@id":"SHQueryInfoKeyW"}
-{"/rva":99824,"/size":64,"/vaddr":6442550768,"@id":"_DllMainCRTStartup"}
+{"/rva":99984,"/size":64,"/vaddr":6442550928,"@id":"_DllMainCRTStartup"}
 {"/rva":165944,"/size":0,"/vaddr":6442616888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
-{"/rva":106732,"/size":0,"/vaddr":6442557676,"@id":"__guard_ss_verify_failure_r9"}
-{"/rva":102810,"/size":150,"/vaddr":6442553754,"@id":"__imp_load_SHCreateWorkerWindowW"}
+{"/rva":106892,"/size":0,"/vaddr":6442557836,"@id":"__guard_ss_verify_failure_r9"}
+{"/rva":102970,"/size":150,"/vaddr":6442553914,"@id":"__imp_load_SHCreateWorkerWindowW"}
 {"/rva":140472,"/size":0,"/vaddr":6442591416,"@id":"PROPSYS_NULL_THUNK_DATA_DLB"}
 {"/rva":114976,"/size":0,"/vaddr":6442565920,"@id":"api-ms-win-core-kernel32-legacy-l1-1-1_NULL_THUNK_DATA"}

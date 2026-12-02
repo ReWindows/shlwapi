@@ -4,6 +4,6 @@
 {"/rva":178104,"/size":0,"/vaddr":6442629048,"@id":"__hmod__SHCORE_dll"}
 {"/rva":188784,"/size":0,"/vaddr":6442639728,"@id":"__imp_CreateStreamOnHGlobal"}
 {"/rva":114640,"/size":0,"/vaddr":6442565584,"@id":"__imp_ILGetSize"}
-{"/rva":102255,"/size":0,"/vaddr":6442553199,"@id":"__tailMerge_api_ms_win_shcore_thread_l1_1_0_dll"}
-{"/rva":105934,"/size":0,"/vaddr":6442556878,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_1_dll"}
+{"/rva":102415,"/size":0,"/vaddr":6442553359,"@id":"__tailMerge_api_ms_win_shcore_thread_l1_1_0_dll"}
+{"/rva":106094,"/size":0,"/vaddr":6442557038,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_1_dll"}
 {"/rva":137952,"/size":0,"/vaddr":6442588896,"@id":"PROPSYS_NULL_THUNK_DATA_DLN"}

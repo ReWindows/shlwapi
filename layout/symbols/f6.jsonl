@@ -1,6 +1,6 @@
 {"/rva":15968,"/size":0,"/vaddr":6442466912,"@id":"#ordinal448"}
 {"/rva":149923,"/size":0,"/vaddr":6442600867,"@id":"PathFindNextComponentW"}
-{"/rva":101440,"/size":80,"/vaddr":6442552384,"@id":"_FindPESection"}
+{"/rva":101600,"/size":80,"/vaddr":6442552544,"@id":"_FindPESection"}
 {"/rva":166404,"/size":0,"/vaddr":6442617348,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
 {"/rva":165764,"/size":0,"/vaddr":6442616708,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
 {"/rva":188832,"/size":0,"/vaddr":6442639776,"@id":"__imp_PropVariantClear"}

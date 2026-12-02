@@ -2,6 +2,6 @@
 {"/rva":56992,"/size":304,"/vaddr":6442507936,"@id":"?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z"}
 {"/rva":137008,"/size":0,"/vaddr":6442587952,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_stream_l1_1_0_dll"}
 {"/rva":189024,"/size":0,"/vaddr":6442639968,"@id":"__imp_SHUnicodeToUnicode"}
-{"/rva":99108,"/size":12,"/vaddr":6442550052,"@id":"__imp_load_PropVariantToBSTR"}
-{"/rva":103030,"/size":26,"/vaddr":6442553974,"@id":"__imp_load_SHRegGetCLSIDKey"}
+{"/rva":99268,"/size":12,"/vaddr":6442550212,"@id":"__imp_load_PropVariantToBSTR"}
+{"/rva":103190,"/size":26,"/vaddr":6442554134,"@id":"__imp_load_SHRegGetCLSIDKey"}
 {"/procedure_size":75,"/rva":4256,"/size":75,"/vaddr":6442455200,"@id":"`dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''"}

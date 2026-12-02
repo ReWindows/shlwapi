@@ -5,5 +5,5 @@
 {"/rva":148579,"/size":0,"/vaddr":6442599523,"@id":"PathBuildRootA"}
 {"/rva":165070,"/size":0,"/vaddr":6442616014,"@id":"UrlGetPartA"}
 {"/rva":114936,"/size":0,"/vaddr":6442565880,"@id":"__imp_LocalSize"}
-{"/rva":99144,"/size":12,"/vaddr":6442550088,"@id":"__imp_load_PSCoerceToCanonicalValue"}
+{"/rva":99304,"/size":12,"/vaddr":6442550248,"@id":"__imp_load_PSCoerceToCanonicalValue"}
 {"/rva":189120,"/size":0,"/vaddr":6442640064,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLA"}

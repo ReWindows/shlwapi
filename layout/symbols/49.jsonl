@@ -6,5 +6,5 @@
 {"/rva":115304,"/size":0,"/vaddr":6442566248,"@id":"__imp_RegOpenKeyExW"}
 {"/rva":188968,"/size":0,"/vaddr":6442639912,"@id":"__imp_SHOpenRegStream2W"}
 {"/rva":116096,"/size":0,"/vaddr":6442567040,"@id":"__imp__unlock"}
-{"/rva":103206,"/size":12,"/vaddr":6442554150,"@id":"__imp_load_SHGlobalCounterGetValue"}
-{"/rva":105270,"/size":12,"/vaddr":6442556214,"@id":"__imp_load_SetWindowTextW"}
+{"/rva":103366,"/size":12,"/vaddr":6442554310,"@id":"__imp_load_SHGlobalCounterGetValue"}
+{"/rva":105430,"/size":12,"/vaddr":6442556374,"@id":"__imp_load_SetWindowTextW"}

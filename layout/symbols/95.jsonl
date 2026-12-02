@@ -1,8 +1,8 @@
 {"/rva":35888,"/size":0,"/vaddr":6442486832,"@id":"#ordinal195"}
-{"/rva":96768,"/size":0,"/vaddr":6442547712,"@id":"??_E?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":96928,"/size":0,"/vaddr":6442547872,"@id":"??_E?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":56432,"/size":224,"/vaddr":6442507376,"@id":"SHCreatePropertyBagOnProfileSection"}
 {"/rva":156446,"/size":0,"/vaddr":6442607390,"@id":"SHGetValueA"}
 {"/rva":157390,"/size":0,"/vaddr":6442608334,"@id":"SHRegCreateUSKeyW"}
 {"/rva":35424,"/size":224,"/vaddr":6442486368,"@id":"SHSimulateDrop"}
 {"/rva":115504,"/size":0,"/vaddr":6442566448,"@id":"__imp_PathFindFileNameW"}
-{"/rva":106357,"/size":139,"/vaddr":6442557301,"@id":"__imp_load_GetDlgItem"}
+{"/rva":106517,"/size":139,"/vaddr":6442557461,"@id":"__imp_load_GetDlgItem"}

@@ -3,5 +3,5 @@
 {"/rva":155325,"/size":0,"/vaddr":6442606269,"@id":"SHCreateThread"}
 {"/rva":37616,"/size":64,"/vaddr":6442488560,"@id":"SHInvokeCommandOnContextMenu"}
 {"/rva":24092,"/size":324,"/vaddr":6442475036,"@id":"_StrOutW"}
-{"/rva":99180,"/size":20,"/vaddr":6442550124,"@id":"__imp_load_PSGetPropertyDescription"}
-{"/rva":102966,"/size":26,"/vaddr":6442553910,"@id":"__imp_load_SHQueueUserWorkItem"}
+{"/rva":99340,"/size":20,"/vaddr":6442550284,"@id":"__imp_load_PSGetPropertyDescription"}
+{"/rva":103126,"/size":26,"/vaddr":6442554070,"@id":"__imp_load_SHQueueUserWorkItem"}

@@ -3,6 +3,6 @@
 {"/rva":126720,"/size":0,"/vaddr":6442577664,"@id":"_GUID_9d264146_a94f_4195_9f9f_3bb12ce0c955"}
 {"/rva":137200,"/size":0,"/vaddr":6442588144,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_safer_l1_1_0_dll"}
 {"/rva":115432,"/size":0,"/vaddr":6442566376,"@id":"__imp_PathIsLFNFileSpecW"}
-{"/rva":102666,"/size":12,"/vaddr":6442553610,"@id":"__imp_load_IStream_Read"}
-{"/rva":102714,"/size":12,"/vaddr":6442553658,"@id":"__imp_load_SHSetValueW"}
+{"/rva":102826,"/size":12,"/vaddr":6442553770,"@id":"__imp_load_IStream_Read"}
+{"/rva":102874,"/size":12,"/vaddr":6442553818,"@id":"__imp_load_SHSetValueW"}
 {"/rva":178488,"/size":0,"/vaddr":6442629432,"@id":"g_pfnThrowPlatformException"}
