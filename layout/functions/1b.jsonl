@@ -1,11 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":160720,"/size":32,"@id":"#ordinal237"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106496,"/size":304,"@id":"#ordinal445"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47312,"/size":160,"@id":"#ordinal479"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197032,"/size":36,"@id":"??1?$CAutoMemPtr@UPROPVALUERESULT@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202448,"/size":68,"@id":"?InitializeFormat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206192,"/size":1392,"@id":"?SetNamedValue@CXMLPropStore@@UEAAJPEBGAEBUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135192,"/size":268,"@id":"?_AssocCreateAppKey@@YAJPEBGHKPEAPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183136,"/size":168,"@id":"?deserialize@?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20008,"/size":264,"@id":"?s_GetRegKey@CViewStatePropertyBag@@SAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGKKPEAUHKEY__@@PEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124636,"/size":484,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72876,"/size":18,"@id":"__imp_load_PSCreateMemoryPropertyStore"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20192,"/size":80,"@id":"#ordinal237"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14656,"/size":96,"@id":"#ordinal445"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13824,"/size":96,"@id":"#ordinal479"}

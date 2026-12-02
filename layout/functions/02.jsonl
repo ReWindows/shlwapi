@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128576,"/size":216,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID53375151@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71120,"/size":32,"@id":"PathUnExpandEnvStringsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62448,"/size":32,"@id":"SHRegGetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88656,"/size":32,"@id":"StrCatBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71184,"/size":32,"@id":"StrTrimA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79501,"/size":18,"@id":"__imp_load_SHEnumKeyExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72611,"/size":18,"@id":"__imp_load_SHGetDesktopFolder"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78192,"/size":22,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5644,"/size":205,"@id":"IsAssocQueryStringWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4976,"/size":24,"@id":"_guard_check_icall_nop"}
