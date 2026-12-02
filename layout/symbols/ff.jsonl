@@ -1,14 +1,1 @@
-{"/rva":152080,"/size":0,"/vaddr":6442603024,"@id":"#ordinal530"}
-{"/rva":196960,"/size":0,"/vaddr":6442647904,"@id":"??_C@_00CNPNBAHC@?$AA@"}
-{"/rva":132144,"/size":208,"/vaddr":6442583088,"@id":"MayExecForward"}
-{"/rva":147056,"/size":80,"/vaddr":6442598000,"@id":"RegEnumKeyExWrapW"}
-{"/rva":97280,"/size":0,"/vaddr":6442548224,"@id":"SHEnumValueA"}
-{"/rva":185848,"/size":0,"/vaddr":6442636792,"@id":"__imp_IsCharCntrlW"}
-{"/rva":184744,"/size":0,"/vaddr":6442635688,"@id":"__imp_LockResource"}
-{"/rva":323832,"/size":0,"/vaddr":6442774776,"@id":"__imp_PSPropertyBag_ReadInt"}
-{"/rva":323864,"/size":0,"/vaddr":6442774808,"@id":"__imp_PSPropertyBag_ReadLONG"}
-{"/rva":325136,"/size":0,"/vaddr":6442776080,"@id":"__imp_SHCreateThread"}
-{"/rva":324856,"/size":0,"/vaddr":6442775800,"@id":"__imp_SHGetValueA"}
-{"/rva":186200,"/size":0,"/vaddr":6442637144,"@id":"__imp_StrCSpnW"}
-{"/rva":71360,"/size":128,"/vaddr":6442522304,"@id":"__tailMerge_MrmCoreR_dll"}
-{"/rva":187568,"/size":0,"/vaddr":6442638512,"@id":"msvcrt_NULL_THUNK_DATA"}
+{"/rva":22657,"/size":0,"/vaddr":6442473601,"@id":"SHEnumValueA"}

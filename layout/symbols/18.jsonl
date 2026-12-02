@@ -1,16 +1,1 @@
-{"/rva":147056,"/size":0,"/vaddr":6442598000,"@id":"#ordinal123"}
-{"/rva":286550,"/size":0,"/vaddr":6442737494,"@id":"#ordinal246"}
-{"/rva":200024,"/size":0,"/vaddr":6442650968,"@id":"??_C@_0DD@JMLEBMOJ@Software?2Microsoft?2Windows?2Curre@"}
-{"/rva":202728,"/size":0,"/vaddr":6442653672,"@id":"??_C@_1BM@FOPDEAND@?$AA?$CF?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAD?$AAr?$AAi?$AAv?$AAe?$AA?$CF?$AA?$AA@"}
-{"/rva":308200,"/size":0,"/vaddr":6442759144,"@id":"?s_tbBiDi@?1??IsBiDiLocalizedSystemEx@@YAHPEAG@Z@4JA"}
-{"/rva":88896,"/size":0,"/vaddr":6442539840,"@id":"IntlStrEqWorkerA"}
-{"/rva":87536,"/size":16,"/vaddr":6442538480,"@id":"PathGetDriveNumberAStub"}
-{"/rva":89344,"/size":0,"/vaddr":6442540288,"@id":"UrlHashA"}
-{"/rva":292240,"/size":0,"/vaddr":6442743184,"@id":"__IMPORT_DESCRIPTOR_GDI32"}
-{"/rva":291440,"/size":0,"/vaddr":6442742384,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-1"}
-{"/rva":186656,"/size":0,"/vaddr":6442637600,"@id":"__imp_ActivateActCtx"}
-{"/rva":324280,"/size":0,"/vaddr":6442775224,"@id":"__imp_SHGetSizeShared"}
-{"/rva":187040,"/size":0,"/vaddr":6442637984,"@id":"__imp_UrlApplySchemeA"}
-{"/rva":187064,"/size":0,"/vaddr":6442638008,"@id":"__imp_UrlCanonicalizeW"}
-{"/rva":187400,"/size":0,"/vaddr":6442638344,"@id":"__imp_VerQueryValueA"}
-{"/rva":196080,"/size":0,"/vaddr":6442647024,"@id":"__sz_ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":30954,"/size":0,"/vaddr":6442481898,"@id":"UrlHashA"}

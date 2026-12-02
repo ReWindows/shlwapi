@@ -1,7 +1,0 @@
-{"/rva":87200,"/size":0,"/vaddr":6442538144,"@id":"#ordinal33"}
-{"/rva":285766,"/size":0,"/vaddr":6442736710,"@id":"#ordinal565"}
-{"/rva":310008,"/size":0,"/vaddr":6442760952,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
-{"/rva":87552,"/size":16,"/vaddr":6442538496,"@id":"PathIsFileSpecAStub"}
-{"/rva":69808,"/size":32,"/vaddr":6442520752,"@id":"__imp_load_CoInitializeEx"}
-{"/rva":266128,"/size":0,"/vaddr":6442717072,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
-{"/rva":187760,"/size":0,"/vaddr":6442638704,"@id":"ntdll_NULL_THUNK_DATA"}
