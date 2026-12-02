@@ -1,11 +1,3 @@
-{"@id":"#ordinal34","symbol_ids":["#ordinal34","IsCharXDigitWStub"]}
-{"@id":"#ordinal525","symbol_ids":["#ordinal525","SHPropertyBag_ReadPOINTS"]}
-{"@id":"?ACGetLists@@YAPEAUIUnknown@@KK@Z","symbol_ids":["?ACGetLists@@YAPEAUIUnknown@@KK@Z"]}
-{"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"]}
-{"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z","symbol_ids":["?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"]}
-{"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z","symbol_ids":["?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"]}
-{"@id":"?_ExpandedEnvironmentStringsCheckForTruncation@@YAKKPEBGPEAGK@Z","symbol_ids":["?_ExpandedEnvironmentStringsCheckForTruncation@@YAKKPEBGPEAGK@Z"]}
-{"@id":"?_TerminateParsing@CXMLPropStoreSaxParser@@AEAAXXZ","symbol_ids":["?_TerminateParsing@CXMLPropStoreSaxParser@@AEAAXXZ"]}
-{"@id":"SHFusionInitializeFromModuleID","symbol_ids":["SHFusionInitializeFromModuleID"]}
-{"@id":"SHSetThreadRef","symbol_ids":["SHSetThreadRef","SHSetThreadRefStub"]}
-{"@id":"_GetProcFromComCtl32","symbol_ids":["_GetProcFromComCtl32"]}
+{"@id":"__imp_load_PathIsDirectoryEmptyW","symbol_ids":["__imp_load_PathIsDirectoryEmptyW"]}
+{"@id":"__imp_load_SHSimulateDrop","symbol_ids":["__imp_load_SHSimulateDrop"]}
+{"@id":"_encoded_null","symbol_ids":["_encoded_null"]}

@@ -1,10 +1,6 @@
-{"/rva":6496,"/size":0,"/vaddr":6442457440,"@id":"#ordinal572"}
-{"/rva":232304,"/size":0,"/vaddr":6442683248,"@id":"??_C@_19CDFGJLOL@?$AA?$CC?$AA?$CF?$AA1?$AA?$CC@"}
-{"/rva":162384,"/size":0,"/vaddr":6442613328,"@id":"??_ECXMLPropStoreSaxParser@@EEAAPEAXI@Z"}
-{"/rva":343216,"/size":0,"/vaddr":6442794160,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
-{"/rva":80448,"/size":0,"/vaddr":6442531392,"@id":"PathMatchSpecExA"}
-{"/rva":152176,"/size":80,"/vaddr":6442603120,"@id":"RegEnumValueWrapW"}
-{"/rva":94096,"/size":0,"/vaddr":6442545040,"@id":"SHCreateStreamOnFileEx"}
-{"/rva":225176,"/size":0,"/vaddr":6442676120,"@id":"_GUID_b722bccb_4e68_101b_a2bc_00aa00404770"}
-{"/rva":46953,"/size":18,"/vaddr":6442497897,"@id":"__imp_load_SHEnumKeyExW"}
-{"/rva":344296,"/size":0,"/vaddr":6442795240,"@id":"g_wil_details_pfnFeatureLoggingHook"}
+{"/rva":18624,"/size":0,"/vaddr":6442469568,"@id":"#ordinal572"}
+{"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsDoesStringRoundTripWPresent"}
+{"/rva":72659,"/size":0,"/vaddr":6442523603,"@id":"PathMatchSpecExA"}
+{"/rva":75548,"/size":0,"/vaddr":6442526492,"@id":"SHCreateStreamOnFileEx"}
+{"/rva":14592,"/size":272,"/vaddr":6442465536,"@id":"SHSetWindowBits_Forwarder"}
+{"/rva":47008,"/size":0,"/vaddr":6442497952,"@id":"__sz_ext_ms_win_shell_shlwapi_l1_1_1_dll"}
