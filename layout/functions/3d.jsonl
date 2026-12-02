@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":61356,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136776,"/size":12,"@id":"?ReportFailure_HrMsg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77104,"/size":148,"@id":"ConstructMessageStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72008,"/size":152,"@id":"PathFileExistsDefExtAndAttributesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67552,"/size":16,"@id":"SHOpenRegStream2W"}

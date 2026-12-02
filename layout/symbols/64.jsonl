@@ -1,0 +1,15 @@
+{"/rva":10784,"/size":0,"/vaddr":6442461728,"@id":"#ordinal266"}
+{"/rva":249024,"/size":0,"/vaddr":6442699968,"@id":"??_C@_1DM@PNDEDMLL@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAA?$AAx?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?$AA@"}
+{"/rva":103216,"/size":424,"/vaddr":6442554160,"@id":"?MessageBoxCheckExDlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":32128,"/size":32,"/vaddr":6442483072,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
+{"/rva":23024,"/size":0,"/vaddr":6442473968,"@id":"?_GetCachedViewStatePropertyBag@@YAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGKAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":310616,"/size":0,"/vaddr":6442761560,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
+{"/rva":310432,"/size":0,"/vaddr":6442761376,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
+{"/rva":55936,"/size":0,"/vaddr":6442506880,"@id":"HashData"}
+{"/rva":127392,"/size":16,"/vaddr":6442578336,"@id":"SHPropertyBag_ReadInt"}
+{"/rva":96272,"/size":0,"/vaddr":6442547216,"@id":"StrRetToBSTR"}
+{"/rva":184128,"/size":0,"/vaddr":6442635072,"@id":"__imp_CheckMenuItem"}
+{"/rva":184736,"/size":0,"/vaddr":6442635680,"@id":"__imp_DeviceIoControl"}
+{"/rva":187448,"/size":0,"/vaddr":6442638392,"@id":"__imp_GetFileVersionInfoSizeExA"}
+{"/rva":325248,"/size":0,"/vaddr":6442776192,"@id":"__imp_GetWindowLongW"}
+{"/rva":187824,"/size":0,"/vaddr":6442638768,"@id":"__imp_memcpy"}

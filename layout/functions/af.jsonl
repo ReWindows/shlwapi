@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":90448,"/size":48,"@id":"#ordinal466"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48560,"/size":16,"@id":"?AddRef@CBasePropertyBag@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24928,"/size":144,"@id":"?Create@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@SAAEAV?$DefaultModule@$00@Details@23@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65516,"/size":120,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144600,"/size":148,"@id":"?_DupWideToAnsi@@YAJPEBGPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39596,"/size":108,"@id":"_Init_thread_footer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43987,"/size":18,"@id":"__imp_load_IStream_Size"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38855,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadType"}

@@ -1,0 +1,15 @@
+{"/rva":34656,"/size":0,"/vaddr":6442485600,"@id":"#ordinal179"}
+{"/rva":96768,"/size":0,"/vaddr":6442547712,"@id":"#ordinal23"}
+{"/rva":176480,"/size":0,"/vaddr":6442627424,"@id":"??_7CBasePropertyBag@@6BIPropertyBag2@@@"}
+{"/rva":60672,"/size":68,"/vaddr":6442511616,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":152272,"/size":192,"/vaddr":6442603216,"@id":"?_NodeFromXPath@CXMLPropStore@@IEAAJPEBGAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":21424,"/size":272,"/vaddr":6442472368,"@id":"IUnknown_GetWindow"}
+{"/rva":86256,"/size":288,"/vaddr":6442537200,"@id":"RunRegCommand"}
+{"/rva":183752,"/size":0,"/vaddr":6442634696,"@id":"__imp_DeleteDC"}
+{"/rva":323952,"/size":0,"/vaddr":6442774896,"@id":"__imp_PSPropertyBag_ReadPOINTS"}
+{"/rva":325032,"/size":0,"/vaddr":6442775976,"@id":"__imp_SHCreateStreamOnFileW"}
+{"/rva":186456,"/size":0,"/vaddr":6442637400,"@id":"__imp_StrCmpNCW"}
+{"/rva":184456,"/size":0,"/vaddr":6442635400,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":46173,"/size":18,"/vaddr":6442497117,"@id":"__imp_load_CLSIDFromProgID"}
+{"/rva":46191,"/size":18,"/vaddr":6442497135,"@id":"__imp_load_CLSIDFromString"}
+{"/rva":43789,"/size":18,"/vaddr":6442494733,"@id":"__imp_load_SHUnicodeToAnsi"}

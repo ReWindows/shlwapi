@@ -1,0 +1,11 @@
+{"/rva":278598,"/size":0,"/vaddr":6442729542,"@id":"#ordinal341"}
+{"/rva":280737,"/size":0,"/vaddr":6442731681,"@id":"#ordinal376"}
+{"/rva":196880,"/size":0,"/vaddr":6442647824,"@id":"??_C@_19IHHNDKMI@?$AA?4?$AAm?$AA1?$AAv?$AA?$AA@"}
+{"/rva":201472,"/size":0,"/vaddr":6442652416,"@id":"??_C@_1FC@IDHFAMPE@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AA?$CF?$AA0?$AA4?$AAX?$AA?$CF?$AA0?$AA4?$AAX?$AA?2?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs@"}
+{"/rva":201248,"/size":0,"/vaddr":6442652192,"@id":"??_C@_1M@DFKENGJN@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
+{"/rva":34352,"/size":160,"/vaddr":6442485296,"@id":"SHGetMenuFromID"}
+{"/rva":67568,"/size":16,"/vaddr":6442518512,"@id":"SHOpenRegStreamAStub"}
+{"/procedure_size":58,"/rva":9428,"/size":58,"/vaddr":6442460372,"@id":"StringCchCopyW#1"}
+{"/rva":310368,"/size":0,"/vaddr":6442761312,"@id":"WPP_REGISTRATION_GUIDS"}
+{"/rva":323968,"/size":0,"/vaddr":6442774912,"@id":"__imp_PSPropertyBag_ReadRECTL"}
+{"/rva":38927,"/size":18,"/vaddr":6442489871,"@id":"__imp_load_PSPropertyBag_WriteStr"}

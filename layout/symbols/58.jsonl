@@ -1,0 +1,10 @@
+{"/rva":121904,"/size":0,"/vaddr":6442572848,"@id":"#ordinal124"}
+{"/rva":277860,"/size":0,"/vaddr":6442728804,"@id":"#ordinal53"}
+{"/rva":129972,"/size":0,"/vaddr":6442580916,"@id":"??1?$CComPtr@UIXMLDOMElement@@@ATL@@QEAA@XZ"}
+{"/procedure_size":128,"/rva":119868,"/size":128,"/vaddr":6442570812,"@id":"RtlpGetVerValue"}
+{"/rva":28896,"/size":144,"/vaddr":6442479840,"@id":"SHWriteDataBlockList"}
+{"/procedure_size":87,"/rva":65716,"/size":87,"/vaddr":6442516660,"@id":"StringVPrintfWorkerW"}
+{"/rva":58192,"/size":0,"/vaddr":6442509136,"@id":"UrlCreateFromPathW"}
+{"/rva":187648,"/size":0,"/vaddr":6442638592,"@id":"__imp_RtlAcquireSRWLockExclusive"}
+{"/rva":187168,"/size":0,"/vaddr":6442638112,"@id":"__imp_UrlGetLocationW"}
+{"/rva":39251,"/size":18,"/vaddr":6442490195,"@id":"__imp_load_PSPropertyBag_ReadRECTL"}

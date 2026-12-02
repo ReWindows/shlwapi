@@ -1,0 +1,14 @@
+{"/rva":37360,"/size":0,"/vaddr":6442488304,"@id":"#ordinal173"}
+{"/rva":249504,"/size":0,"/vaddr":6442700448,"@id":"??_C@_17FGJJPDOI@?$AAY?$AAE?$AAS?$AA?$AA@"}
+{"/rva":200056,"/size":0,"/vaddr":6442651000,"@id":"??_C@_19OAIGMOHD@?$AA?4?$AAm?$AAs?$AAp?$AA?$AA@"}
+{"/rva":194272,"/size":0,"/vaddr":6442645216,"@id":"CLSID_SAXXMLReader60"}
+{"/procedure_size":595,"/rva":17040,"/size":595,"/vaddr":6442467984,"@id":"CRegPropertyBag::Read"}
+{"/rva":121088,"/size":48,"/vaddr":6442572032,"@id":"IConnectionPoint_OnChanged"}
+{"/procedure_size":216,"/rva":18984,"/size":216,"/vaddr":6442469928,"@id":"IsValidDataBlock"}
+{"/rva":56080,"/size":0,"/vaddr":6442507024,"@id":"PathAddBackslashA"}
+{"/rva":121680,"/size":32,"/vaddr":6442572624,"@id":"RegDeleteKeyWrapW"}
+{"/rva":289916,"/size":0,"/vaddr":6442740860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":184832,"/size":0,"/vaddr":6442635776,"@id":"__imp_GetModuleHandleExW"}
+{"/rva":323888,"/size":0,"/vaddr":6442774832,"@id":"__imp_PSPropertyBag_ReadDWORD"}
+{"/rva":43807,"/size":18,"/vaddr":6442494751,"@id":"__imp_load_IStream_Write"}
+{"/rva":46281,"/size":18,"/vaddr":6442497225,"@id":"__imp_load_SysAllocStringByteLen"}
