@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":100320,"/size":32,"@id":"?AddRef@CXMLPropStore@@WCI@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122448,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133472,"/size":200,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100256,"/size":32,"@id":"?AddRef@CXMLPropStore@@WCI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122384,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133408,"/size":200,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52414,"/size":18,"@id":"__imp_load_SHRegGetValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58010,"/size":18,"@id":"__imp_load_SendNotifyMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101632,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101568,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}

@@ -443,6 +443,12 @@
       "first_windows": "10.0.22621.5413",
       "key": "936221301-80B0F625EFB21628CEC540ABD58C132F-1",
       "sha256": "7444fcf55ecbb8c6325b75927cec9a7ba41e0533cb25c13741901bbc17fbc74f"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22621.5415",
+      "key": "2653814040-F0DE981602C3D4AAC0A5FC02501FD98D-1",
+      "sha256": "94d6e96236541f23e91943c2113b5022a4741cd6789108cc684e5357811c97c9"
     }
   ],
   "format": 2,

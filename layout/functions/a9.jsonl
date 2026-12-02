@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212808,"/size":48,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159296,"/size":168,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91120,"/size":152,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212744,"/size":48,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159232,"/size":168,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91056,"/size":152,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14040,"/size":164,"@id":"?_EnsurePidlBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165536,"/size":256,"@id":"AssocQueryKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115712,"/size":32,"@id":"PathIsPrefixA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149728,"/size":80,"@id":"PathUnmakeSystemFolderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165472,"/size":256,"@id":"AssocQueryKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115648,"/size":32,"@id":"PathIsPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149664,"/size":80,"@id":"PathUnmakeSystemFolderA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47623,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadPropertyKey"}
