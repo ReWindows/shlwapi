@@ -1,3 +1,15 @@
-{"/rva":47672,"/size":0,"/vaddr":6442498616,"@id":"??_C@_1CO@GMMPKNDJ@?$AAS?$AAH?$AAS?$AAe?$AAt?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt?$AAD?$AAi?$AAa?$AAl?$AAo?$AAg?$AAF?$AAo?$AAn?$AAt?$AA?$AA@"}
-{"/rva":45472,"/size":0,"/vaddr":6442496416,"@id":"??_C@_1EC@MCLEKPFP@?$AAI?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA_?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt?$AAy?$AAB?$AAa?$AAg@"}
-{"/rva":81579,"/size":0,"/vaddr":6442532523,"@id":"UrlGetLocationA"}
+{"/rva":73348,"/size":616,"/vaddr":6442524292,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
+{"/rva":77896,"/size":288,"/vaddr":6442528840,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
+{"/rva":159240,"/size":228,"/vaddr":6442610184,"@id":"?_GetAttributeFromNode@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGGPEAUtagVARIANT@@@Z"}
+{"/rva":128528,"/size":1072,"/vaddr":6442579472,"@id":"FactorAspectRatio"}
+{"/rva":34928,"/size":16,"/vaddr":6442485872,"@id":"StrRChrIWStub"}
+{"/rva":70464,"/size":16,"/vaddr":6442521408,"@id":"StrStrIAStub"}
+{"/procedure_size":74,"/rva":82116,"/size":74,"/vaddr":6442533060,"@id":"StringCopyWorkerA"}
+{"/rva":70768,"/size":0,"/vaddr":6442521712,"@id":"UrlGetLocationA"}
+{"/rva":197384,"/size":0,"/vaddr":6442648328,"@id":"__imp_CompareStringA"}
+{"/rva":200168,"/size":0,"/vaddr":6442651112,"@id":"__imp_EtwEventRegister"}
+{"/rva":197432,"/size":0,"/vaddr":6442648376,"@id":"__imp_GetPrivateProfileStringW"}
+{"/rva":198136,"/size":0,"/vaddr":6442649080,"@id":"__imp_PathIsUNCW"}
+{"/rva":341168,"/size":0,"/vaddr":6442792112,"@id":"__imp_SHQueryInfoKeyW"}
+{"/procedure_size":40,"/rva":57664,"/size":40,"/vaddr":6442508608,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Delete_this"}
+{"/rva":199240,"/size":0,"/vaddr":6442650184,"@id":"api-ms-win-core-string-obsolete-l1-1-0_NULL_THUNK_DATA"}

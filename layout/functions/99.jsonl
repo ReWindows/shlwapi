@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":288,"@id":"#ordinal200"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37160,"/size":84,"@id":"IsAssocCopyVerbsPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135040,"/size":16,"@id":"#ordinal128"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119856,"/size":144,"@id":"#ordinal200"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85040,"/size":16,"@id":"PathFindOnPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87280,"/size":64,"@id":"PathRemoveArgsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124432,"/size":96,"@id":"SHStripMneumonicA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46575,"/size":18,"@id":"__imp_load_SysStringLen"}

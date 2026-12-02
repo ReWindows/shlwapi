@@ -1,3 +1,10 @@
-{"/rva":42608,"/size":0,"/vaddr":6442493552,"@id":"??_C@_1EA@LCIHNBLN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl?$AAl?$AA?9?$AAs?$AAh?$AAl?$AAw?$AAa?$AAp?$AAi?$AA?9?$AAl?$AA1?$AA?9?$AA1?$AA?9?$AA2?$AA?$AA@"}
-{"/rva":79455,"/size":0,"/vaddr":6442530399,"@id":"StrPBrkW"}
-{"/rva":94552,"/size":0,"/vaddr":6442545496,"@id":"__imp_PathFileExistsAndAttributesA"}
+{"/rva":212528,"/size":0,"/vaddr":6442663472,"@id":"??_C@_19GEMMMAIJ@?$AA?4?$AAi?$AAs?$AAp?$AA?$AA@"}
+{"/rva":82912,"/size":48,"/vaddr":6442533856,"@id":"FixSlashesAndColonA"}
+{"/rva":68800,"/size":16,"/vaddr":6442519744,"@id":"PathFindExtensionAStub"}
+{"/rva":31792,"/size":16,"/vaddr":6442482736,"@id":"PathIsPrefixWStub"}
+{"/rva":36416,"/size":0,"/vaddr":6442487360,"@id":"StrPBrkW"}
+{"/rva":303624,"/size":0,"/vaddr":6442754568,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-winrt-error-l1-1-0"}
+{"/rva":197232,"/size":0,"/vaddr":6442648176,"@id":"__imp_FreeLibrary"}
+{"/rva":197184,"/size":0,"/vaddr":6442648128,"@id":"__imp_LoadLibraryExA"}
+{"/rva":198320,"/size":0,"/vaddr":6442649264,"@id":"__imp_PathCanonicalizeA"}
+{"/rva":197600,"/size":0,"/vaddr":6442648544,"@id":"__imp_RegCreateKeyExW"}

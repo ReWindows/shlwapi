@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38970,"/size":18,"@id":"__imp_load_PathRemoveArgsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82816,"/size":48,"@id":"#ordinal453"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135728,"/size":64,"@id":"??_ECViewStatePropertyBag@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159188,"/size":52,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37088,"/size":283,"@id":"?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39819,"/size":21,"@id":"__imp_load_PropVariantToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45445,"/size":27,"@id":"__imp_load_SHRegGetCLSIDKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4384,"/size":20,"@id":"`dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''"}

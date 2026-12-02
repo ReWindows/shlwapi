@@ -1,7 +1,19 @@
-{"/rva":10208,"/size":0,"/vaddr":6442461152,"@id":"#ordinal288"}
-{"/rva":43904,"/size":0,"/vaddr":6442494848,"@id":"??_C@_1BM@LPMJIFOL@?$AAI?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA_?$AAE?$AAx?$AAe?$AAc?$AA?$AA@"}
-{"/rva":69248,"/size":0,"/vaddr":6442520192,"@id":"PathQuoteSpacesW"}
-{"/rva":34672,"/size":272,"/vaddr":6442485616,"@id":"SHCreatePropertyStoreOnXML_Forwarder"}
-{"/rva":20112,"/size":0,"/vaddr":6442471056,"@id":"SHStripMneumonicW"}
-{"/rva":48484,"/size":0,"/vaddr":6442499428,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
-{"/rva":38934,"/size":18,"/vaddr":6442489878,"@id":"__imp_load_AssocCreate"}
+{"/rva":301328,"/size":0,"/vaddr":6442752272,"@id":"#ordinal139"}
+{"/rva":32832,"/size":0,"/vaddr":6442483776,"@id":"#ordinal288"}
+{"/rva":297650,"/size":0,"/vaddr":6442748594,"@id":"#ordinal461"}
+{"/rva":190400,"/size":0,"/vaddr":6442641344,"@id":"??_7CIniPropertyBag@@6BIPropertyBag2@@@"}
+{"/rva":60752,"/size":40,"/vaddr":6442511696,"@id":"?SafeUnknownDecrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
+{"/rva":158112,"/size":836,"/vaddr":6442609056,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
+{"/rva":323328,"/size":0,"/vaddr":6442774272,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
+{"/rva":95792,"/size":192,"/vaddr":6442546736,"@id":"AssocMakeApplicationByKeyA"}
+{"/procedure_size":328,"/rva":141740,"/size":328,"/vaddr":6442592684,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"}
+{"/rva":69264,"/size":0,"/vaddr":6442520208,"@id":"PathQuoteSpacesW"}
+{"/rva":69488,"/size":16,"/vaddr":6442520432,"@id":"PathUnExpandEnvStringsAStub"}
+{"/rva":25936,"/size":160,"/vaddr":6442476880,"@id":"SHStripMneumonicW"}
+{"/rva":70608,"/size":16,"/vaddr":6442521552,"@id":"UrlApplySchemeAStub"}
+{"/rva":70848,"/size":16,"/vaddr":6442521792,"@id":"UrlIsAStub"}
+{"/rva":277120,"/size":0,"/vaddr":6442728064,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_thread_l1_1_0_dll"}
+{"/rva":256720,"/size":0,"/vaddr":6442707664,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":340920,"/size":0,"/vaddr":6442791864,"@id":"__imp_CoTaskMemAlloc"}
+{"/rva":341048,"/size":0,"/vaddr":6442791992,"@id":"__imp_SHStrDupA"}
+{"/rva":198824,"/size":0,"/vaddr":6442649768,"@id":"__imp_StrToIntA"}

@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37882,"/size":18,"@id":"__imp_load_SHExpandEnvironmentStringsForUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79952,"/size":16,"@id":"IStream_Reset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110624,"/size":160,"@id":"StringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62288,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39189,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteBSTR"}
