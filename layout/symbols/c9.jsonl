@@ -1,21 +1,6 @@
-{"/rva":283132,"/size":0,"/vaddr":6442734076,"@id":"#ordinal117"}
-{"/rva":284674,"/size":0,"/vaddr":6442735618,"@id":"#ordinal247"}
-{"/rva":36256,"/size":0,"/vaddr":6442487200,"@id":"#ordinal269"}
-{"/rva":280281,"/size":0,"/vaddr":6442731225,"@id":"#ordinal303"}
-{"/rva":285258,"/size":0,"/vaddr":6442736202,"@id":"#ordinal627"}
-{"/rva":244944,"/size":0,"/vaddr":6442695888,"@id":"??_C@_1DC@IMPFCHPN@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAE?$AAn?$AAc?$AAl?$AAo?$AAs?$AAu?$AAr?$AAe?$AAD?$AAo?$AAw?$AAn?$AAl?$AAo?$AAa?$AAd?$AA?$AA@"}
-{"/rva":200336,"/size":0,"/vaddr":6442651280,"@id":"??_C@_1M@FNEBKBNN@?$AA?4?$AAp?$AAs?$AAm?$AA1?$AA?$AA@"}
-{"/rva":160616,"/size":180,"/vaddr":6442611560,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
-{"/rva":12332,"/size":0,"/vaddr":6442463276,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
-{"/rva":88256,"/size":48,"/vaddr":6442539200,"@id":"CharUpperNoDBCSW"}
-{"/rva":55872,"/size":16,"/vaddr":6442506816,"@id":"ChrCmpIAStub"}
-{"/rva":30592,"/size":144,"/vaddr":6442481536,"@id":"PathIsDirectoryW"}
-{"/rva":56960,"/size":0,"/vaddr":6442507904,"@id":"PathUnExpandEnvStringsA"}
-{"/rva":122176,"/size":16,"/vaddr":6442573120,"@id":"SHLockSharedExStub"}
-{"/rva":324024,"/size":0,"/vaddr":6442774968,"@id":"__imp_PSPropertyBag_ReadGUID"}
-{"/rva":185816,"/size":0,"/vaddr":6442636760,"@id":"__imp_PathCombineA"}
-{"/rva":185784,"/size":0,"/vaddr":6442636728,"@id":"__imp_PathQuoteSpacesA"}
-{"/rva":324584,"/size":0,"/vaddr":6442775528,"@id":"__imp_RegEnumKeyW"}
-{"/rva":186672,"/size":0,"/vaddr":6442637616,"@id":"__imp_StrStrIA"}
-{"/rva":323688,"/size":0,"/vaddr":6442774632,"@id":"__imp_VariantClear"}
-{"/procedure_size":5,"/rva":49824,"/size":5,"/vaddr":6442500768,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/rva":44560,"/size":0,"/vaddr":6442495504,"@id":"??_C@_1CC@NDEEIMIB@?$AAI?$AAS?$AAt?$AAr?$AAe?$AAa?$AAm?$AA_?$AAR?$AAe?$AAa?$AAd?$AAP?$AAi?$AAd?$AAl?$AA?$AA@"}
+{"/rva":9168,"/size":256,"/vaddr":6442460112,"@id":"AssocCreate_Forwarder"}
+{"/rva":29488,"/size":240,"/vaddr":6442480432,"@id":"CharUpperNoDBCSW_Forwarder"}
+{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsPathFindOnPathWPresent"}
+{"/rva":4912,"/size":0,"/vaddr":6442455856,"@id":"PathIsDirectoryW"}
+{"/rva":70879,"/size":0,"/vaddr":6442521823,"@id":"PathUnExpandEnvStringsA"}

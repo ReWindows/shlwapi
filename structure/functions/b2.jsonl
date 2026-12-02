@@ -1,5 +1,3 @@
-{"@id":"#ordinal288","symbol_ids":["#ordinal288","IUnknown_CPContainerInvokeIndirect"]}
-{"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ","symbol_ids":["?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"]}
-{"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >","symbol_ids":["CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"]}
-{"@id":"PathQuoteSpacesW","symbol_ids":["PathQuoteSpacesW","PathQuoteSpacesWStub"]}
-{"@id":"SHStripMneumonicW","symbol_ids":["SHStripMneumonicW"]}
+{"@id":"#ordinal288","symbol_ids":["#ordinal288","IUnknown_CPContainerInvokeIndirect_Forwarder"]}
+{"@id":"SHStripMneumonicW","symbol_ids":["SHStripMneumonicW","SHStripMneumonicW_Forwarder"]}
+{"@id":"__imp_load_AssocCreate","symbol_ids":["__imp_load_AssocCreate"]}

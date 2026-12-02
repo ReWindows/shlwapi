@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127504,"/size":16,"@id":"#ordinal494"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21056,"/size":176,"@id":"#ordinal511"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58724,"/size":172,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101432,"/size":452,"@id":"?StringCchPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15600,"/size":120,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28816,"/size":16,"@id":"UrlUnescapeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45932,"/size":18,"@id":"__imp_load_CoTaskMemRealloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21600,"/size":240,"@id":"#ordinal511"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39654,"/size":18,"@id":"__imp_load_SHRestrictionLookup"}
