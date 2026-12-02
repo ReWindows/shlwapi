@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":113732,"/size":364,"@id":"?GetCipherStrength@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97760,"/size":236,"@id":"?_AssocMakeCommand@@YAJKPEAUHKEY__@@PEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32136,"/size":136,"@id":"DPA_InsertPtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86400,"/size":16,"@id":"SHQueryInfoKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37192,"/size":136,"@id":"StringCchCopyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60976,"/size":68,"@id":"_DllMainCRTStartup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66784,"/size":32,"@id":"__imp_load_SHCreateWorkerWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113424,"/size":80,"@id":"wnsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113764,"/size":364,"@id":"?GetCipherStrength@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97792,"/size":236,"@id":"?_AssocMakeCommand@@YAJKPEAUHKEY__@@PEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30700,"/size":132,"@id":"DPA_InsertPtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86432,"/size":16,"@id":"SHQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35544,"/size":136,"@id":"StringCchCopyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61008,"/size":68,"@id":"_DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66816,"/size":32,"@id":"__imp_load_SHCreateWorkerWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113456,"/size":80,"@id":"wnsprintfA"}

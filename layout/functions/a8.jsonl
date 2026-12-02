@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":88752,"/size":48,"@id":"#ordinal453"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56144,"/size":56,"@id":"??_ECViewStatePropertyBag@@EEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16676,"/size":52,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88784,"/size":48,"@id":"#ordinal453"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56176,"/size":56,"@id":"??_ECViewStatePropertyBag@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16644,"/size":52,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27536,"/size":286,"@id":"?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60208,"/size":32,"@id":"__imp_load_PropVariantToBSTR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66304,"/size":32,"@id":"__imp_load_SHRegGetCLSIDKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60240,"/size":32,"@id":"__imp_load_PropVariantToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66336,"/size":32,"@id":"__imp_load_SHRegGetCLSIDKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":20,"@id":"`dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''"}

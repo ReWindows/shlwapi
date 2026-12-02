@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37328,"/size":112,"@id":"#ordinal365"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140192,"/size":16,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86208,"/size":16,"@id":"SHDeleteValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109760,"/size":112,"@id":"StrFormatByteSize64A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35680,"/size":112,"@id":"#ordinal365"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140224,"/size":16,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86240,"/size":16,"@id":"SHDeleteValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109792,"/size":112,"@id":"StrFormatByteSize64A"}

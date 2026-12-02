@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":106816,"/size":48,"@id":"#ordinal643"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130800,"/size":56,"@id":"??_E?$DefaultModule@$00@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161196,"/size":60,"@id":"?Free@CConvertStr@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69204,"/size":92,"@id":"IsGetDeviceCapsPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55956,"/size":44,"@id":"SHCreateSkipBindCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137824,"/size":16,"@id":"SHPropertyBag_WriteBSTR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68096,"/size":32,"@id":"__imp_load_SysAllocStringLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70846,"/size":34,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106848,"/size":48,"@id":"#ordinal643"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130832,"/size":56,"@id":"??_E?$DefaultModule@$00@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161228,"/size":60,"@id":"?Free@CConvertStr@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69236,"/size":92,"@id":"IsGetDeviceCapsPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55988,"/size":44,"@id":"SHCreateSkipBindCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137856,"/size":16,"@id":"SHPropertyBag_WriteBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68128,"/size":32,"@id":"__imp_load_SysAllocStringLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70878,"/size":34,"@id":"memset"}

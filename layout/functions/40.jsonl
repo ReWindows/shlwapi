@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8236,"/size":219,"@id":"??1CXMLPropStore@@MEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71907,"/size":84,"@id":"__DllMainCRTStartup$filt$5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69456,"/size":32,"@id":"__imp_load_MsiGetProductInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65104,"/size":32,"@id":"__imp_load_SHOpenRegStreamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8204,"/size":219,"@id":"??1CXMLPropStore@@MEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71939,"/size":84,"@id":"__DllMainCRTStartup$filt$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69488,"/size":32,"@id":"__imp_load_MsiGetProductInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65136,"/size":32,"@id":"__imp_load_SHOpenRegStreamA"}

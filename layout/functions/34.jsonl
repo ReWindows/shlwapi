@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32992,"/size":29,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59664,"/size":32,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59792,"/size":32,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58000,"/size":128,"@id":"__tailMerge_MPR_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45760,"/size":29,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59696,"/size":32,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59824,"/size":32,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58032,"/size":128,"@id":"__tailMerge_MPR_dll"}

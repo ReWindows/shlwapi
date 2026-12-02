@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42336,"/size":432,"@id":"#ordinal18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118848,"/size":176,"@id":"#ordinal538"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30792,"/size":248,"@id":"IConnectionPoint_InvokeIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48736,"/size":64,"@id":"PathRemoveArgsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67008,"/size":32,"@id":"__imp_load_SHGetSizeShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61664,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40688,"/size":432,"@id":"#ordinal18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118880,"/size":176,"@id":"#ordinal538"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44616,"/size":248,"@id":"IConnectionPoint_InvokeIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48768,"/size":64,"@id":"PathRemoveArgsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67040,"/size":32,"@id":"__imp_load_SHGetSizeShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61696,"/size":36,"@id":"__security_check_cookie"}

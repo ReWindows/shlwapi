@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99280,"/size":32,"@id":"#ordinal381"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99312,"/size":32,"@id":"#ordinal381"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4772,"/size":76,"@id":"?InternalRelease@?$ComPtr@UIIdentityPath@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67616,"/size":128,"@id":"__tailMerge_OLEAUT32_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68352,"/size":128,"@id":"__tailMerge_api_ms_win_core_registry_l2_2_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67648,"/size":128,"@id":"__tailMerge_OLEAUT32_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68384,"/size":128,"@id":"__tailMerge_api_ms_win_core_registry_l2_2_0_dll"}
