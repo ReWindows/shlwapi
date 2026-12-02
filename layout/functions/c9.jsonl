@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4912,"/size":240,"@id":"PathIsDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36288,"/size":96,"@id":"#ordinal269"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173672,"/size":180,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12428,"/size":31,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58440,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30688,"/size":144,"@id":"PathIsDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69488,"/size":16,"@id":"PathUnExpandEnvStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62336,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

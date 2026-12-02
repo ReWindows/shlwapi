@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40050,"/size":18,"@id":"__imp_load_IUnknown_QueryServicePropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150300,"/size":268,"@id":"?RuntimeClassInitialize@CXMLPropStoreSaxParser@@QEAAJPEAUHKEY__@@W4SAXPARSER_READ_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47204,"/size":18,"@id":"__imp_load_GetClassInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38618,"/size":18,"@id":"__imp_load_SHChangeNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44209,"/size":18,"@id":"__imp_load_SHRegSetPathW"}

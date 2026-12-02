@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18608,"/size":240,"@id":"#ordinal536"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36944,"/size":144,"@id":"#ordinal536"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19304,"/size":72,"@id":"?StringCbLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170048,"/size":64,"@id":"?s_PropVariantResultClear@CXMLPropStoreSaxParser@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20656,"/size":48,"@id":"McGenEventUnregister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102400,"/size":176,"@id":"PathIsContentTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68944,"/size":16,"@id":"PathIsLFNFileSpecW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39117,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadBSTR"}
