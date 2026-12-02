@@ -1,6 +1,19 @@
-{"/rva":51976,"/size":0,"/vaddr":6442502920,"@id":"??_C@_1CC@PMDJAHJB@?$AAA?$AAs?$AAs?$AAo?$AAc?$AAI?$AAs?$AAD?$AAa?$AAn?$AAg?$AAe?$AAr?$AAo?$AAu@"}
-{"/rva":73266,"/size":0,"/vaddr":6442524210,"@id":"IUnknown_Set"}
-{"/rva":78917,"/size":0,"/vaddr":6442529861,"@id":"PathRemoveFileSpecW"}
-{"/rva":35664,"/size":272,"/vaddr":6442486608,"@id":"SHLoadMenuPopup_Forwarder"}
-{"/rva":103200,"/size":0,"/vaddr":6442554144,"@id":"__imp_SHRestrictionLookup"}
-{"/rva":7702,"/size":18,"/vaddr":6442458646,"@id":"__imp_load_SHAutoComplete"}
+{"/rva":360010,"/size":0,"/vaddr":6442810954,"@id":"#ordinal161"}
+{"/rva":195504,"/size":0,"/vaddr":6442646448,"@id":"#ordinal520"}
+{"/rva":270704,"/size":0,"/vaddr":6442721648,"@id":"??_C@_19KGHJPLAF@?$AA?4?$AAg?$AAi?$AAf@"}
+{"/rva":201488,"/size":336,"/vaddr":6442652432,"@id":"?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"}
+{"/rva":201824,"/size":192,"/vaddr":6442652768,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
+{"/rva":135332,"/size":196,"/vaddr":6442586276,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
+{"/rva":44624,"/size":176,"/vaddr":6442495568,"@id":"IUnknown_QueryStatus"}
+{"/rva":64160,"/size":0,"/vaddr":6442515104,"@id":"IUnknown_Set"}
+{"/rva":28256,"/size":288,"/vaddr":6442479200,"@id":"McGenControlCallbackV2"}
+{"/rva":266400,"/size":0,"/vaddr":6442717344,"@id":"Microsoft_Windows_Shell_CoreKeywords"}
+{"/rva":49680,"/size":0,"/vaddr":6442500624,"@id":"PathRemoveFileSpecW"}
+{"/rva":85648,"/size":32,"/vaddr":6442536592,"@id":"PathStripPathAStub"}
+{"/rva":195408,"/size":32,"/vaddr":6442646352,"@id":"SHCreatePropertyBagOnMemory"}
+{"/rva":22240,"/size":956,"/vaddr":6442473184,"@id":"SHGetShellKeyEx"}
+{"/rva":65072,"/size":32,"/vaddr":6442516016,"@id":"SHSetValueWStub"}
+{"/rva":254512,"/size":0,"/vaddr":6442705456,"@id":"__imp_OutputDebugStringW"}
+{"/rva":406024,"/size":0,"/vaddr":6442856968,"@id":"__imp_PSGetPropertyKeyFromName"}
+{"/rva":257416,"/size":0,"/vaddr":6442708360,"@id":"__imp_UrlCompareA"}
+{"/procedure_size":32,"/rva":7344,"/size":32,"/vaddr":6442458288,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

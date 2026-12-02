@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33712,"/size":288,"@id":"#ordinal540"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6192,"/size":84,"@id":"IsAssocQueryKeyWPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160448,"/size":64,"@id":"#ordinal540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180484,"/size":48,"@id":"??1?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98488,"/size":100,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70036,"/size":347,"@id":"IERegInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85744,"/size":32,"@id":"PathUnquoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173492,"/size":160,"@id":"RtlpGetFirstVerChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87664,"/size":32,"@id":"UrlCompareA"}

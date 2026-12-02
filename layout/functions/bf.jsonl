@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7684,"/size":18,"@id":"__imp_load_SHLoadMenuPopup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200368,"/size":16,"@id":"?AddRef@CXMLPropStore@@WCI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90928,"/size":20,"@id":"?DebugBreak@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103400,"/size":200,"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184720,"/size":160,"@id":"?deserialize@?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78240,"/size":18,"@id":"__imp_load_SHRegGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83834,"/size":18,"@id":"__imp_load_SendNotifyMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240816,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''#1"}
