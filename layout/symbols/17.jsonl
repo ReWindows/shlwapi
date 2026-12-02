@@ -1,0 +1,16 @@
+{"/rva":329660,"/size":0,"/vaddr":6442780604,"@id":"#ordinal555"}
+{"/rva":331813,"/size":0,"/vaddr":6442782757,"@id":"#ordinal646"}
+{"/rva":58784,"/size":32,"/vaddr":6442509728,"@id":"?Release@CBasePropertyBag@@W7EAAKXZ"}
+{"/rva":235696,"/size":0,"/vaddr":6442686640,"@id":"CLSID_ACLMulti"}
+{"/rva":235648,"/size":0,"/vaddr":6442686592,"@id":"CLSID_AutoComplete"}
+{"/rva":235824,"/size":0,"/vaddr":6442686768,"@id":"GUID_NULL"}
+{"/rva":88864,"/size":0,"/vaddr":6442539808,"@id":"PathBuildRootA"}
+{"/rva":74624,"/size":32,"/vaddr":6442525568,"@id":"PathParseIconLocationAStub"}
+{"/rva":159712,"/size":32,"/vaddr":6442610656,"@id":"RegOpenKeyExWrapW"}
+{"/rva":62768,"/size":32,"/vaddr":6442513712,"@id":"SHCreateStreamOnFileExStub"}
+{"/rva":166080,"/size":32,"/vaddr":6442617024,"@id":"SHPropertyBag_WriteULONGLONG"}
+{"/rva":76352,"/size":32,"/vaddr":6442527296,"@id":"StrPBrkAStub"}
+{"/rva":76960,"/size":0,"/vaddr":6442527904,"@id":"UrlGetPartA"}
+{"/rva":225288,"/size":0,"/vaddr":6442676232,"@id":"__imp_LocalSize"}
+{"/rva":226040,"/size":0,"/vaddr":6442676984,"@id":"__imp_SHRegWriteUSValueW"}
+{"/rva":47281,"/size":18,"/vaddr":6442498225,"@id":"__imp_load_PSCoerceToCanonicalValue"}

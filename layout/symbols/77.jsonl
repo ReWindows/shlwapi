@@ -1,0 +1,15 @@
+{"/rva":334911,"/size":0,"/vaddr":6442785855,"@id":"#ordinal149"}
+{"/rva":116128,"/size":0,"/vaddr":6442567072,"@id":"#ordinal407"}
+{"/rva":97552,"/size":112,"/vaddr":6442548496,"@id":"??0?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAA@$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@2@$$QEAVSemaphoreValue@12@@Z"}
+{"/rva":289008,"/size":0,"/vaddr":6442739952,"@id":"??_C@_1CE@PAICIEMF@?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AA_?$AAC?$AAh?$AAe?$AAc?$AAk?$AA_?$AAP?$AAa@"}
+{"/rva":356200,"/size":0,"/vaddr":6442807144,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
+{"/rva":157936,"/size":0,"/vaddr":6442608880,"@id":"CCDllGetVersion"}
+{"/rva":36720,"/size":32,"/vaddr":6442487664,"@id":"SHCreateThreadStub"}
+{"/rva":143904,"/size":48,"/vaddr":6442594848,"@id":"SHInvokeCommand"}
+{"/rva":25008,"/size":0,"/vaddr":6442475952,"@id":"StrCmpW"}
+{"/rva":128460,"/size":264,"/vaddr":6442579404,"@id":"_StrFromTimeIntervalW"}
+{"/rva":374296,"/size":0,"/vaddr":6442825240,"@id":"__imp_CoUninitialize"}
+{"/rva":372904,"/size":0,"/vaddr":6442823848,"@id":"__imp_GetDIBits"}
+{"/rva":227848,"/size":0,"/vaddr":6442678792,"@id":"__imp_IsInternetESCEnabled"}
+{"/rva":227944,"/size":0,"/vaddr":6442678888,"@id":"__imp_UrlCombineW"}
+{"/rva":228264,"/size":0,"/vaddr":6442679208,"@id":"__imp___CxxFrameHandler3"}

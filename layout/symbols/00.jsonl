@@ -1,0 +1,17 @@
+{"/rva":333358,"/size":0,"/vaddr":6442784302,"@id":"#ordinal143"}
+{"/rva":330724,"/size":0,"/vaddr":6442781668,"@id":"#ordinal216"}
+{"/rva":329534,"/size":0,"/vaddr":6442780478,"@id":"#ordinal261"}
+{"/rva":329506,"/size":0,"/vaddr":6442780450,"@id":"#ordinal558"}
+{"/rva":329716,"/size":0,"/vaddr":6442780660,"@id":"#ordinal559"}
+{"/rva":288040,"/size":0,"/vaddr":6442738984,"@id":"??_C@_17IHBDLLG@?$AAy?$AAe?$AAs@"}
+{"/rva":290712,"/size":0,"/vaddr":6442741656,"@id":"??_C@_1BG@POODIJDM@?$AAA?$AAu?$AAt?$AAo?$AAD?$AAe?$AAt?$AAe?$AAc?$AAt@"}
+{"/rva":293208,"/size":0,"/vaddr":6442744152,"@id":"??_C@_1CE@PNKGJIEC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
+{"/rva":61440,"/size":0,"/vaddr":6442512384,"@id":"PathFileExistsA"}
+{"/rva":36400,"/size":32,"/vaddr":6442487344,"@id":"PathFindFileNameAStub"}
+{"/rva":8448,"/size":1312,"/vaddr":6442459392,"@id":"PathFindOnPathExW"}
+{"/rva":65552,"/size":18,"/vaddr":6442516496,"@id":"SHFormatDateTimeW"}
+{"/rva":372856,"/size":0,"/vaddr":6442823800,"@id":"__imp_CreateSolidBrush"}
+{"/rva":225680,"/size":0,"/vaddr":6442676624,"@id":"__imp_OpenThreadToken"}
+{"/rva":227752,"/size":0,"/vaddr":6442678696,"@id":"__imp_UrlCreateFromPathW"}
+{"/rva":374232,"/size":0,"/vaddr":6442825176,"@id":"USERENV_NULL_THUNK_DATA_DLA"}
+{"/rva":227744,"/size":0,"/vaddr":6442678688,"@id":"api-ms-win-core-threadpool-legacy-l1-1-0_NULL_THUNK_DATA"}

@@ -1,0 +1,16 @@
+{"/rva":159488,"/size":0,"/vaddr":6442610432,"@id":"#ordinal121"}
+{"/rva":330636,"/size":0,"/vaddr":6442781580,"@id":"#ordinal360"}
+{"/rva":323683,"/size":0,"/vaddr":6442774627,"@id":"#ordinal371"}
+{"/rva":281616,"/size":0,"/vaddr":6442732560,"@id":"??_C@_19DJCNLLCE@?$AAn?$AAu?$AAl?$AAl@"}
+{"/rva":292336,"/size":0,"/vaddr":6442743280,"@id":"??_C@_1EO@BLEMDDKJ@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":292608,"/size":0,"/vaddr":6442743552,"@id":"??_C@_1FC@JEDIMHLD@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/procedure_size":92,"/rva":157728,"/size":92,"/vaddr":6442608672,"@id":"RtlpUntrustedStringLengthW"}
+{"/rva":330987,"/size":0,"/vaddr":6442781931,"@id":"SHCreateStreamWrapper"}
+{"/rva":41568,"/size":48,"/vaddr":6442492512,"@id":"SHPackDispParams"}
+{"/rva":36496,"/size":32,"/vaddr":6442487440,"@id":"StrCmpNIWStub"}
+{"/rva":306296,"/size":0,"/vaddr":6442757240,"@id":"__DELAY_IMPORT_DESCRIPTOR_shell32_dll"}
+{"/rva":227160,"/size":0,"/vaddr":6442678104,"@id":"__imp_QISearch"}
+{"/rva":46350,"/size":18,"/vaddr":6442497294,"@id":"__imp_load_SHGetDataFromIDListW"}
+{"/rva":52126,"/size":18,"/vaddr":6442503070,"@id":"__imp_load_SHRegDuplicateHKey"}
+{"/rva":355376,"/size":0,"/vaddr":6442806320,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
+{"/rva":58537,"/size":12,"/vaddr":6442509481,"@id":"memcpy"}
