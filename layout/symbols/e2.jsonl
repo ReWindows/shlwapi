@@ -1,15 +1,1 @@
-{"/rva":286194,"/size":0,"/vaddr":6442737138,"@id":"#ordinal483"}
-{"/rva":195480,"/size":0,"/vaddr":6442646424,"@id":"??_C@_1BA@FCGEKFDD@?$AAI?$AAt?$AAe?$AAm?$AAP?$AAo?$AAs?$AA?$AA@"}
-{"/rva":246280,"/size":0,"/vaddr":6442697224,"@id":"??_C@_1CG@FCMKGHJG@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe?$AAF?$AAo?$AAr?$AAm?$AAs?$AA?$AA@"}
-{"/rva":168484,"/size":160,"/vaddr":6442619428,"@id":"?ConfigureDialogWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
-{"/rva":25608,"/size":0,"/vaddr":6442476552,"@id":"?_AddSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIXMLDOMDocument2@@PEBGPEAUIXMLDOMSchemaCollection2@@@Z"}
-{"/rva":49088,"/size":16,"/vaddr":6442500032,"@id":"PathCreateFromUrlWStub"}
-{"/rva":103664,"/size":112,"/vaddr":6442554608,"@id":"PathMakePrettyA"}
-{"/rva":149632,"/size":132,"/vaddr":6442600576,"@id":"SHCoCreateInstanceAC"}
-{"/rva":151920,"/size":16,"/vaddr":6442602864,"@id":"SHPropertyBag_ReadRECTL"}
-{"/rva":152000,"/size":16,"/vaddr":6442602944,"@id":"SHPropertyBag_ReadType"}
-{"/rva":45824,"/size":0,"/vaddr":6442496768,"@id":"UrlGetPartW"}
-{"/rva":265552,"/size":0,"/vaddr":6442716496,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_sysinfo_l1_1_0_dll"}
-{"/rva":183744,"/size":0,"/vaddr":6442634688,"@id":"__imp_GetTextExtentPoint32W"}
-{"/rva":324040,"/size":0,"/vaddr":6442774984,"@id":"__imp_PSPropertyBag_WritePropertyKey"}
-{"/rva":324936,"/size":0,"/vaddr":6442775880,"@id":"__imp_SHSetValueA"}
+{"/rva":30906,"/size":0,"/vaddr":6442481850,"@id":"UrlGetPartW"}

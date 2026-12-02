@@ -1,13 +1,2 @@
-{"/rva":135584,"/size":0,"/vaddr":6442586528,"@id":"#ordinal198"}
-{"/rva":198024,"/size":0,"/vaddr":6442648968,"@id":"??_C@_17OJGINMKD@?$AA?4?$AAa?$AAu?$AA?$AA@"}
-{"/rva":201008,"/size":0,"/vaddr":6442651952,"@id":"??_C@_19GAKBKDDB@?$AA?4?$AAc?$AAs?$AAh?$AA?$AA@"}
-{"/rva":245424,"/size":0,"/vaddr":6442696368,"@id":"??_C@_1BK@FMEPAILI@?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?$AA@"}
-{"/rva":246872,"/size":0,"/vaddr":6442697816,"@id":"??_C@_1DG@DOALADBK@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAP?$AAo?$AAp?$AAu?$AAp?$AAE?$AAx?$AAc?$AAe?$AAp?$AAt?$AAi?$AAo?$AAn?$AAL?$AAi?$AAs?$AAt?$AA?$AA@"}
-{"/rva":243208,"/size":0,"/vaddr":6442694152,"@id":"POLID_DefaultFileTypeRisk"}
-{"/rva":58656,"/size":16,"/vaddr":6442509600,"@id":"PathGetDriveNumberWStub"}
-{"/rva":47664,"/size":16,"/vaddr":6442498608,"@id":"PathIsURLWStub"}
-{"/rva":88544,"/size":0,"/vaddr":6442539488,"@id":"SHRegWriteUSValueA"}
-{"/rva":184808,"/size":0,"/vaddr":6442635752,"@id":"__imp_DisableThreadLibraryCalls"}
-{"/rva":186024,"/size":0,"/vaddr":6442636968,"@id":"__imp_IsCharXDigitW"}
-{"/rva":187664,"/size":0,"/vaddr":6442638608,"@id":"__imp_NtQueryInformationToken"}
-{"/rva":186528,"/size":0,"/vaddr":6442637472,"@id":"__imp_StrCmpW"}
+{"/rva":25941,"/size":0,"/vaddr":6442476885,"@id":"SHRegWriteUSValueA"}
+{"/rva":8528,"/size":0,"/vaddr":6442459472,"@id":"__imp_DisableThreadLibraryCalls"}
