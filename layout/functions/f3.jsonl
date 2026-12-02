@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21056,"/size":642,"@id":"?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87860,"/size":164,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60912,"/size":32,"@id":"PathIsUNCServerShareA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33008,"/size":32,"@id":"SHCreateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107772,"/size":356,"@id":"_StrOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42226,"/size":18,"@id":"__imp_load_PSGetPropertyDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39757,"/size":18,"@id":"__imp_load_PathUndecorateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40688,"/size":18,"@id":"__imp_load_SHGetFileDescriptionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39937,"/size":18,"@id":"__imp_load_SHQueueUserWorkItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":168,"@id":"_tlgWriteTransfer_EventWriteTransfer"}

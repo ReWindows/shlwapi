@@ -1,9 +1,3 @@
-{"@id":"#ordinal527","symbol_ids":["#ordinal527","SHPropertyBag_ReadSHORT"]}
-{"@id":"#ordinal542","symbol_ids":["#ordinal542","GetUIVersion"]}
-{"@id":"#ordinal581","symbol_ids":["#ordinal581","CalculateAspectRatio"]}
-{"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"]}
-{"@id":"?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"ColorHLSToRGB","symbol_ids":["ColorHLSToRGB"]}
-{"@id":"PathCanonicalizeW","symbol_ids":["PathCanonicalizeW","PathCanonicalizeWStub"]}
-{"@id":"PathCommonPrefixA","symbol_ids":["PathCommonPrefixA","PathCommonPrefixAStub"]}
-{"@id":"SHIsCurrentAppElevated","symbol_ids":["SHIsCurrentAppElevated"]}
+{"@id":"#ordinal581","symbol_ids":["#ordinal581","CalculateAspectRatio_Forwarder"]}
+{"@id":"ColorHLSToRGB","symbol_ids":["ColorHLSToRGB","ColorHLSToRGB_Forwarder"]}
+{"@id":"__imp_load_SHGetCurColorRes","symbol_ids":["__imp_load_SHGetCurColorRes"]}

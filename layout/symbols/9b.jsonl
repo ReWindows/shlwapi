@@ -1,8 +1,5 @@
-{"/rva":14176,"/size":0,"/vaddr":6442465120,"@id":"#ordinal516"}
-{"/rva":212088,"/size":0,"/vaddr":6442663032,"@id":"??_C@_19DGICBEEO@?$AA?4?$AAo?$AAp?$AAs@"}
-{"/rva":257768,"/size":0,"/vaddr":6442708712,"@id":"??_C@_1CC@JNHACJEI@?$AAU?$AAs?$AAe?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAC?$AAo?$AAm?$AAp?$AAl?$AAe?$AAt@"}
-{"/rva":74560,"/size":0,"/vaddr":6442525504,"@id":"SHEnumKeyExA"}
-{"/rva":38352,"/size":0,"/vaddr":6442489296,"@id":"SHRegGetBoolUSValueW"}
-{"/rva":203936,"/size":0,"/vaddr":6442654880,"@id":"_GUID_68284faa_6a48_11d0_8c78_00c04fd918b4"}
-{"/rva":322120,"/size":0,"/vaddr":6442773064,"@id":"__hmod__apphelp_dll"}
-{"/rva":337600,"/size":0,"/vaddr":6442788544,"@id":"__imp_PathIsNetworkPathW"}
+{"/rva":23648,"/size":0,"/vaddr":6442474592,"@id":"#ordinal516"}
+{"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHSetIniStringWPresent"}
+{"/rva":76314,"/size":0,"/vaddr":6442527258,"@id":"SHEnumKeyExA"}
+{"/rva":78491,"/size":0,"/vaddr":6442529435,"@id":"SHRegGetBoolUSValueW"}
+{"/rva":98560,"/size":0,"/vaddr":6442549504,"@id":"__imp_SHFindDataBlock"}
