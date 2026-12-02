@@ -2,13 +2,13 @@
 {"/rva":47280,"/size":0,"/vaddr":6442498224,"@id":"#ordinal239"}
 {"/rva":93472,"/size":0,"/vaddr":6442544416,"@id":"#ordinal465"}
 {"/rva":234488,"/size":0,"/vaddr":6442685432,"@id":"??_C@_19DJCNLLCE@?$AAn?$AAu?$AAl?$AAl?$AA?$AA@"}
-{"/rva":231784,"/size":0,"/vaddr":6442682728,"@id":"??_C@_1BC@GLFPOBHK@?$AAV?$AAi?$AAe?$AAw?$AAV?$AAi?$AAe?$AAw?$AA?$AA@"}
-{"/rva":188072,"/size":0,"/vaddr":6442639016,"@id":"??_C@_1BC@OFMIOBLB@?$AAd?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt?$AA?$AA@"}
-{"/rva":146784,"/size":28,"/vaddr":6442597728,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
+{"/rva":231848,"/size":0,"/vaddr":6442682792,"@id":"??_C@_1BC@GLFPOBHK@?$AAV?$AAi?$AAe?$AAw?$AAV?$AAi?$AAe?$AAw?$AA?$AA@"}
+{"/rva":188136,"/size":0,"/vaddr":6442639080,"@id":"??_C@_1BC@OFMIOBLB@?$AAd?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt?$AA?$AA@"}
+{"/rva":146768,"/size":28,"/vaddr":6442597712,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
 {"/rva":83568,"/size":0,"/vaddr":6442534512,"@id":"ChrCmpIA"}
 {"/procedure_size":152,"/rva":45344,"/size":152,"/vaddr":6442496288,"@id":"EnumInvokeCallback"}
 {"/rva":84464,"/size":0,"/vaddr":6442535408,"@id":"PathRemoveFileSpecA"}
-{"/rva":137632,"/size":16,"/vaddr":6442588576,"@id":"SHPropertyBag_ReadPOINTL"}
+{"/rva":137616,"/size":16,"/vaddr":6442588560,"@id":"SHPropertyBag_ReadPOINTL"}
 {"/rva":85056,"/size":16,"/vaddr":6442536000,"@id":"SHTruncateStringStub"}
 {"/rva":39920,"/size":112,"/vaddr":6442490864,"@id":"SHWeakReleaseInterface"}
 {"/rva":85808,"/size":0,"/vaddr":6442536752,"@id":"UrlGetLocationW"}
@@ -18,7 +18,7 @@
 {"/rva":286868,"/size":0,"/vaddr":6442737812,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-1"}
 {"/rva":172200,"/size":0,"/vaddr":6442623144,"@id":"__imp_CreateHalftonePalette"}
 {"/rva":172528,"/size":0,"/vaddr":6442623472,"@id":"__imp_DestroyMenu"}
-{"/rva":175664,"/size":0,"/vaddr":6442626608,"@id":"__imp_GetFileVersionInfoExA"}
+{"/rva":175656,"/size":0,"/vaddr":6442626600,"@id":"__imp_GetFileVersionInfoExA"}
 {"/rva":320128,"/size":0,"/vaddr":6442771072,"@id":"__imp_SHAllocShared"}
 {"/rva":60320,"/size":32,"/vaddr":6442511264,"@id":"__imp_load_PropVariantChangeType"}
 {"/rva":175592,"/size":0,"/vaddr":6442626536,"@id":"api-ms-win-core-url-l1-1-0_NULL_THUNK_DATA"}

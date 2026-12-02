@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26976,"/size":599,"@id":"?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159860,"/size":224,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159844,"/size":224,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84208,"/size":16,"@id":"PathIsUNCServerShareA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57904,"/size":16,"@id":"SHCreateThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112524,"/size":356,"@id":"_StrOutW"}

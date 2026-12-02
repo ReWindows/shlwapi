@@ -1,9 +1,9 @@
 {"/rva":35728,"/size":0,"/vaddr":6442486672,"@id":"#ordinal365"}
 {"/rva":280726,"/size":0,"/vaddr":6442731670,"@id":"#ordinal563"}
-{"/rva":140208,"/size":12,"/vaddr":6442591152,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":140192,"/size":12,"/vaddr":6442591136,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":43184,"/size":144,"/vaddr":6442494128,"@id":"IShellFolder_GetDisplayNameOf"}
 {"/rva":86192,"/size":0,"/vaddr":6442537136,"@id":"SHDeleteValueA"}
 {"/rva":109744,"/size":112,"/vaddr":6442560688,"@id":"StrFormatByteSize64A"}
-{"/rva":172976,"/size":0,"/vaddr":6442623920,"@id":"__imp_GlobalUnlock"}
+{"/rva":172968,"/size":0,"/vaddr":6442623912,"@id":"__imp_GlobalUnlock"}
 {"/rva":174032,"/size":0,"/vaddr":6442624976,"@id":"__imp_PathParseIconLocationA"}
-{"/rva":173736,"/size":0,"/vaddr":6442624680,"@id":"__imp_SHRegWriteUSValueA"}
+{"/rva":173712,"/size":0,"/vaddr":6442624656,"@id":"__imp_SHRegWriteUSValueA"}

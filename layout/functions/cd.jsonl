@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":161768,"/size":324,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140192,"/size":16,"@id":"?InternalAddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161752,"/size":324,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140176,"/size":16,"@id":"?InternalAddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@IEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117368,"/size":148,"@id":"?_OpenKey@@YAPEAUHKEY__@@PEAU1@PEBGHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36092,"/size":388,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105712,"/size":64,"@id":"PathIsSystemFolderW"}

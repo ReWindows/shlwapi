@@ -1,8 +1,8 @@
-{"/rva":133296,"/size":0,"/vaddr":6442584240,"@id":"#ordinal124"}
+{"/rva":133280,"/size":0,"/vaddr":6442584224,"@id":"#ordinal124"}
 {"/rva":274612,"/size":0,"/vaddr":6442725556,"@id":"#ordinal53"}
 {"/rva":4428,"/size":0,"/vaddr":6442455372,"@id":"??1?$CComPtr@UIXMLDOMElement@@@ATL@@QEAA@XZ"}
 {"/rva":24904,"/size":152,"/vaddr":6442475848,"@id":"?_EnsureUserDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/procedure_size":128,"/rva":159056,"/size":128,"/vaddr":6442610000,"@id":"RtlpGetVerValue"}
+{"/procedure_size":128,"/rva":159040,"/size":128,"/vaddr":6442609984,"@id":"RtlpGetVerValue"}
 {"/rva":49216,"/size":160,"/vaddr":6442500160,"@id":"SHWriteDataBlockList"}
 {"/procedure_size":126,"/rva":115704,"/size":126,"/vaddr":6442566648,"@id":"StringVPrintfWorkerW"}
 {"/rva":85744,"/size":0,"/vaddr":6442536688,"@id":"UrlCreateFromPathW"}

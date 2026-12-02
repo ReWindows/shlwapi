@@ -11,9 +11,9 @@
 {"/rva":85296,"/size":16,"/vaddr":6442536240,"@id":"StrCmpNCWStub"}
 {"/rva":43328,"/size":0,"/vaddr":6442494272,"@id":"StrCmpNW"}
 {"/rva":286588,"/size":0,"/vaddr":6442737532,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
-{"/rva":172832,"/size":0,"/vaddr":6442623776,"@id":"__imp_FindNextFileA"}
+{"/rva":172824,"/size":0,"/vaddr":6442623768,"@id":"__imp_FindNextFileA"}
 {"/rva":320896,"/size":0,"/vaddr":6442771840,"@id":"__imp_SHOpenRegStreamA"}
-{"/rva":173624,"/size":0,"/vaddr":6442624568,"@id":"__imp_SHRegSetUSValueA"}
+{"/rva":173656,"/size":0,"/vaddr":6442624600,"@id":"__imp_SHRegSetUSValueA"}
 {"/rva":69344,"/size":32,"/vaddr":6442520288,"@id":"__imp_load_GetDeviceCaps"}
 {"/rva":64064,"/size":32,"/vaddr":6442515008,"@id":"__imp_load_SHCreateThreadWithHandle"}
 {"/rva":63312,"/size":128,"/vaddr":6442514256,"@id":"__tailMerge_api_ms_win_shcore_registry_l1_1_1_dll"}

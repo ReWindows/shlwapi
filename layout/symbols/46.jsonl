@@ -1,10 +1,10 @@
-{"/rva":234144,"/size":0,"/vaddr":6442685088,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb?$AA@"}
-{"/rva":192568,"/size":0,"/vaddr":6442643512,"@id":"??_C@_19DGICBEEO@?$AA?4?$AAo?$AAp?$AAs?$AA?$AA@"}
+{"/rva":187168,"/size":0,"/vaddr":6442638112,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb?$AA@"}
+{"/rva":192632,"/size":0,"/vaddr":6442643576,"@id":"??_C@_19DGICBEEO@?$AA?4?$AAo?$AAp?$AAs?$AA?$AA@"}
 {"/rva":21840,"/size":16,"/vaddr":6442472784,"@id":"IStream_ResetStub"}
 {"/rva":282324,"/size":0,"/vaddr":6442733268,"@id":"SHDeleteOrphanKeyA"}
 {"/rva":42080,"/size":84,"/vaddr":6442493024,"@id":"SHUnregisterClassesA"}
 {"/rva":48688,"/size":0,"/vaddr":6442499632,"@id":"UrlCanonicalizeW"}
 {"/rva":172496,"/size":0,"/vaddr":6442623440,"@id":"__imp_LoadCursorA"}
 {"/rva":174168,"/size":0,"/vaddr":6442625112,"@id":"__imp_PathMatchSpecExW"}
-{"/rva":174336,"/size":0,"/vaddr":6442625280,"@id":"__imp_PathUnExpandEnvStringsA"}
+{"/rva":174352,"/size":0,"/vaddr":6442625296,"@id":"__imp_PathUnExpandEnvStringsA"}
 {"/rva":58752,"/size":32,"/vaddr":6442509696,"@id":"__imp_load_PSFormatDateTimeW"}

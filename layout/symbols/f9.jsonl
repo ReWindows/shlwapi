@@ -4,7 +4,7 @@
 {"/rva":186864,"/size":0,"/vaddr":6442637808,"@id":"CLSID_ACListISF"}
 {"/rva":49568,"/size":160,"/vaddr":6442500512,"@id":"PathFindSuffixArrayW"}
 {"/rva":174264,"/size":0,"/vaddr":6442625208,"@id":"__imp_PathMatchSpecW"}
-{"/rva":320784,"/size":0,"/vaddr":6442771728,"@id":"__imp_SHQueryValueExA"}
-{"/rva":175016,"/size":0,"/vaddr":6442625960,"@id":"__imp_WideCharToMultiByte"}
+{"/rva":320776,"/size":0,"/vaddr":6442771720,"@id":"__imp_SHQueryValueExA"}
+{"/rva":175008,"/size":0,"/vaddr":6442625952,"@id":"__imp_WideCharToMultiByte"}
 {"/rva":260136,"/size":0,"/vaddr":6442711080,"@id":"__pobjectentryfirst"}
 {"/rva":319536,"/size":0,"/vaddr":6442770480,"@id":"MrmCoreR_NULL_THUNK_DATA_DLA"}

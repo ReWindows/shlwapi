@@ -7,9 +7,9 @@
 {"/procedure_size":656,"/rva":5944,"/size":656,"/vaddr":6442456888,"@id":"CXMLPropStore::_GetPathAndVarType"}
 {"/rva":20700,"/size":92,"/vaddr":6442471644,"@id":"DPA_Destroy"}
 {"/rva":186928,"/size":0,"/vaddr":6442637872,"@id":"IID_IQueryAssociations"}
-{"/rva":133584,"/size":16,"/vaddr":6442584528,"@id":"SHLockSharedStub"}
+{"/rva":133568,"/size":16,"/vaddr":6442584512,"@id":"SHLockSharedStub"}
 {"/rva":85776,"/size":0,"/vaddr":6442536720,"@id":"UrlFixupW"}
-{"/rva":175608,"/size":0,"/vaddr":6442626552,"@id":"__imp_EncodePointer"}
+{"/rva":175600,"/size":0,"/vaddr":6442626544,"@id":"__imp_EncodePointer"}
 {"/rva":172456,"/size":0,"/vaddr":6442623400,"@id":"__imp_MessageBoxW"}
 {"/rva":320728,"/size":0,"/vaddr":6442771672,"@id":"__imp_SHDeleteValueW"}
 {"/rva":59680,"/size":32,"/vaddr":6442510624,"@id":"__imp_load_PSPropertyBag_ReadPOINTL"}

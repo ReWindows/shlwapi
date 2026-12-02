@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":121792,"/size":48,"@id":"#ordinal363"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137920,"/size":16,"@id":"#ordinal526"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138608,"/size":368,"@id":"?Commit@CXMLPropStore@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149516,"/size":564,"@id":"?SHTraceSQMStream@@YAXPEBU_EVENT_DESCRIPTOR@@KPEAU_SHSQM_STREAM_ENTRY@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133872,"/size":144,"@id":"?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137904,"/size":16,"@id":"#ordinal526"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138592,"/size":368,"@id":"?Commit@CXMLPropStore@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149500,"/size":564,"@id":"?SHTraceSQMStream@@YAXPEBU_EVENT_DESCRIPTOR@@KPEAU_SHSQM_STREAM_ENTRY@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133856,"/size":144,"@id":"?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7200,"/size":569,"@id":"?_InitXPathProps@CXMLPropStore@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103880,"/size":251,"@id":"IsSystemSpecialCase#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66512,"/size":32,"@id":"__imp_load_PathBuildRootW"}

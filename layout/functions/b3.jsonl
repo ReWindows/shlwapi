@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36488,"/size":242,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131824,"/size":72,"@id":"DllGetClassObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131808,"/size":72,"@id":"DllGetClassObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89104,"/size":832,"@id":"PathCompactPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46688,"/size":16,"@id":"PathFindFileNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167528,"/size":140,"@id":"PropertySheetA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167516,"/size":140,"@id":"PropertySheetA"}

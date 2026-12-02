@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":151792,"/size":400,"@id":"#ordinal382"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162828,"/size":164,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151776,"/size":400,"@id":"#ordinal382"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163288,"/size":156,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37296,"/size":192,"@id":"PathFileExistsAndAttributesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86256,"/size":16,"@id":"SHEnumValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64640,"/size":32,"@id":"__imp_load_IUnknown_Set"}

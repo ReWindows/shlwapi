@@ -9,7 +9,7 @@
 {"/rva":321216,"/size":0,"/vaddr":6442772160,"@id":"__imp_MsiGetProductInfoW"}
 {"/rva":319632,"/size":0,"/vaddr":6442770576,"@id":"__imp_PropVariantChangeType"}
 {"/rva":320176,"/size":0,"/vaddr":6442771120,"@id":"__imp_SHGlobalCounterGetValue"}
-{"/rva":175512,"/size":0,"/vaddr":6442626456,"@id":"__imp_UrlFixupW"}
+{"/rva":175456,"/size":0,"/vaddr":6442626400,"@id":"__imp_UrlFixupW"}
 {"/rva":67600,"/size":32,"/vaddr":6442518544,"@id":"__imp_load_CoTaskMemAlloc"}
 {"/rva":65856,"/size":32,"/vaddr":6442516800,"@id":"__imp_load_SHOpenRegStreamW"}
 {"/rva":176000,"/size":0,"/vaddr":6442626944,"@id":"__imp_memcmp"}

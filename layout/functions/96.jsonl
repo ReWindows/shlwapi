@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164108,"/size":180,"@id":"BindCtx_SetMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164096,"/size":180,"@id":"BindCtx_SetMode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86160,"/size":16,"@id":"SHDeleteEmptyKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84736,"/size":16,"@id":"SHRegDeleteEmptyUSKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66336,"/size":16,"@id":"SHRegGetBoolValueFromHKCUHKLM"}

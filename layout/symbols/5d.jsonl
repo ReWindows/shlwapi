@@ -1,14 +1,14 @@
 {"/rva":280586,"/size":0,"/vaddr":6442731530,"@id":"#ordinal374"}
 {"/rva":282478,"/size":0,"/vaddr":6442733422,"@id":"#ordinal419"}
 {"/rva":276240,"/size":0,"/vaddr":6442727184,"@id":"#ordinal86"}
-{"/rva":189024,"/size":0,"/vaddr":6442639968,"@id":"??_C@_17KJEKECFF@?$AA?4?$AAw?$AAm?$AA?$AA@"}
-{"/rva":230976,"/size":0,"/vaddr":6442681920,"@id":"??_C@_1JK@IPFBDFHN@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe@"}
+{"/rva":189088,"/size":0,"/vaddr":6442640032,"@id":"??_C@_17KJEKECFF@?$AA?4?$AAw?$AAm?$AA?$AA@"}
+{"/rva":231040,"/size":0,"/vaddr":6442681984,"@id":"??_C@_1JK@IPFBDFHN@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe@"}
 {"/rva":91776,"/size":176,"/vaddr":6442542720,"@id":"PathIsContentTypeA"}
 {"/rva":85264,"/size":0,"/vaddr":6442536208,"@id":"StrCmpNA"}
 {"/rva":85568,"/size":0,"/vaddr":6442536512,"@id":"StrToInt64ExW"}
-{"/procedure_size":171,"/rva":17536,"/size":171,"/vaddr":6442468480,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_Initialize"}
-{"/rva":189568,"/size":0,"/vaddr":6442640512,"@id":"_GUID_0000010c_0000_0000_c000_000000000046"}
-{"/rva":189536,"/size":0,"/vaddr":6442640480,"@id":"_GUID_37941ab6_dadc_47a5_8f42_3f9ee5966224"}
+{"/procedure_size":171,"/rva":17336,"/size":171,"/vaddr":6442468280,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_Initialize"}
+{"/rva":189632,"/size":0,"/vaddr":6442640576,"@id":"_GUID_0000010c_0000_0000_c000_000000000046"}
+{"/rva":189600,"/size":0,"/vaddr":6442640544,"@id":"_GUID_37941ab6_dadc_47a5_8f42_3f9ee5966224"}
 {"/rva":319800,"/size":0,"/vaddr":6442770744,"@id":"__imp_PSPropertyBag_ReadSHORT"}
 {"/rva":186048,"/size":0,"/vaddr":6442636992,"@id":"__sz_api_ms_win_core_registry_l2_2_0_dll"}
 {"/rva":267768,"/size":0,"/vaddr":6442718712,"@id":"SETUPAPI_NULL_THUNK_DATA_DLB"}

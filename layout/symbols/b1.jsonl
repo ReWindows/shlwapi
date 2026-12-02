@@ -4,4 +4,4 @@
 {"/rva":86384,"/size":16,"/vaddr":6442537328,"@id":"SHQueryInfoKeyWStub"}
 {"/rva":48672,"/size":16,"/vaddr":6442499616,"@id":"StrCmpICWStub"}
 {"/rva":319856,"/size":0,"/vaddr":6442770800,"@id":"__imp_PSPropertyBag_WriteULONGLONG"}
-{"/rva":174448,"/size":0,"/vaddr":6442625392,"@id":"__imp_PathMatchSpecExA"}
+{"/rva":173928,"/size":0,"/vaddr":6442624872,"@id":"__imp_PathMatchSpecExA"}

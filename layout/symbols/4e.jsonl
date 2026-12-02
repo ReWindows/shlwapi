@@ -6,12 +6,12 @@
 {"/rva":71040,"/size":16,"/vaddr":6442521984,"@id":"?QueryInterface@CBasePropertyBag@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":26256,"/size":0,"/vaddr":6442477200,"@id":"?Write@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
 {"/rva":71456,"/size":0,"/vaddr":6442522400,"@id":"?processingInstruction@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"}
-{"/rva":134756,"/size":124,"/vaddr":6442585700,"@id":"?s_ClearRegKey@CViewStatePropertyBag@@CAJPEAUHKEY__@@KPEBG@Z"}
+{"/rva":134740,"/size":124,"/vaddr":6442585684,"@id":"?s_ClearRegKey@CViewStatePropertyBag@@CAJPEAUHKEY__@@KPEBG@Z"}
 {"/rva":53808,"/size":16,"/vaddr":6442504752,"@id":"PathRemoveBlanksWStub"}
-{"/rva":134880,"/size":592,"/vaddr":6442585824,"@id":"SHClearViewStatePropertyBag"}
+{"/rva":134864,"/size":592,"/vaddr":6442585808,"@id":"SHClearViewStatePropertyBag"}
 {"/rva":86336,"/size":0,"/vaddr":6442537280,"@id":"SHOpenRegStreamA"}
-{"/rva":190384,"/size":0,"/vaddr":6442641328,"@id":"ShellTraceId_Shlwapi_SHRegisterValidateTemplate"}
+{"/rva":190448,"/size":0,"/vaddr":6442641392,"@id":"ShellTraceId_Shlwapi_SHRegisterValidateTemplate"}
 {"/rva":109552,"/size":48,"/vaddr":6442560496,"@id":"StrCpyW"}
 {"/rva":85888,"/size":0,"/vaddr":6442536832,"@id":"UrlIsNoHistoryA"}
-{"/rva":172784,"/size":0,"/vaddr":6442623728,"@id":"__imp_GetFileAttributesW"}
-{"/rva":173056,"/size":0,"/vaddr":6442624000,"@id":"__imp_LoadStringW"}
+{"/rva":172792,"/size":0,"/vaddr":6442623736,"@id":"__imp_GetFileAttributesW"}
+{"/rva":173088,"/size":0,"/vaddr":6442624032,"@id":"__imp_LoadStringW"}

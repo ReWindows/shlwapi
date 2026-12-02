@@ -8,7 +8,7 @@
 {"/rva":124096,"/size":16,"/vaddr":6442575040,"@id":"SHRegisterClassWStub"}
 {"/rva":124304,"/size":48,"/vaddr":6442575248,"@id":"SHSearchMapInt"}
 {"/rva":85504,"/size":16,"/vaddr":6442536448,"@id":"StrSpnWStub"}
-{"/rva":231360,"/size":0,"/vaddr":6442682304,"@id":"_GUID_000214e2_0000_0000_c000_000000000046"}
+{"/rva":231424,"/size":0,"/vaddr":6442682368,"@id":"_GUID_000214e2_0000_0000_c000_000000000046"}
 {"/rva":319928,"/size":0,"/vaddr":6442770872,"@id":"__imp_PSPropertyBag_ReadStream"}
 {"/rva":173968,"/size":0,"/vaddr":6442624912,"@id":"__imp_PathCommonPrefixA"}
 {"/rva":175960,"/size":0,"/vaddr":6442626904,"@id":"__imp_wcschr"}

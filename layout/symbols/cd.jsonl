@@ -1,7 +1,7 @@
 {"/rva":275528,"/size":0,"/vaddr":6442726472,"@id":"#ordinal110"}
 {"/rva":185088,"/size":0,"/vaddr":6442636032,"@id":"??_7?$DefaultModule@$00@Details@WRL@Microsoft@@6B@"}
-{"/rva":161768,"/size":324,"/vaddr":6442612712,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
-{"/rva":140192,"/size":16,"/vaddr":6442591136,"@id":"?InternalAddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":161752,"/size":324,"/vaddr":6442612696,"@id":"?Init@CStrInW@@IEAAXPEBDH@Z"}
+{"/rva":140176,"/size":16,"/vaddr":6442591120,"@id":"?InternalAddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":117368,"/size":148,"/vaddr":6442568312,"@id":"?_OpenKey@@YAPEAUHKEY__@@PEAU1@PEBGHK@Z"}
 {"/rva":36092,"/size":0,"/vaddr":6442487036,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"}
 {"/rva":35728,"/size":112,"/vaddr":6442486672,"@id":"DoesStringRoundTripW"}
@@ -13,11 +13,11 @@
 {"/rva":86560,"/size":16,"/vaddr":6442537504,"@id":"SHSetValueAStub"}
 {"/rva":53536,"/size":16,"/vaddr":6442504480,"@id":"StrCmpNICWStub"}
 {"/rva":85472,"/size":16,"/vaddr":6442536416,"@id":"StrRStrIAStub"}
-{"/rva":173384,"/size":0,"/vaddr":6442624328,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":173368,"/size":0,"/vaddr":6442624312,"@id":"__imp_GetCurrentThreadId"}
 {"/rva":320120,"/size":0,"/vaddr":6442771064,"@id":"__imp_PathBuildRootA"}
 {"/rva":320624,"/size":0,"/vaddr":6442771568,"@id":"__imp_SHEnumValueA"}
 {"/rva":320024,"/size":0,"/vaddr":6442770968,"@id":"__imp_SetupDiGetDeviceInterfaceDetailW"}
 {"/rva":174776,"/size":0,"/vaddr":6442625720,"@id":"__imp_StrIsIntlEqualA"}
 {"/rva":59552,"/size":32,"/vaddr":6442510496,"@id":"__imp_load_PSPropertyBag_ReadULONGLONG"}
-{"/rva":196800,"/size":0,"/vaddr":6442647744,"@id":"g_abCMAP"}
+{"/rva":196864,"/size":0,"/vaddr":6442647808,"@id":"g_abCMAP"}
 {"/rva":320000,"/size":0,"/vaddr":6442770944,"@id":"PROPSYS_NULL_THUNK_DATA_DLA"}

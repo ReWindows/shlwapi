@@ -1,16 +1,16 @@
 {"/rva":280838,"/size":0,"/vaddr":6442731782,"@id":"#ordinal566"}
 {"/rva":276991,"/size":0,"/vaddr":6442727935,"@id":"#ordinal611"}
 {"/rva":235696,"/size":0,"/vaddr":6442686640,"@id":"??_C@_1EC@POKOKMC@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAM?$AAa?$AAi?$AAn@"}
-{"/rva":189064,"/size":0,"/vaddr":6442640008,"@id":"??_C@_1M@DKLHOHF@?$AA?4?$AAm?$AAp?$AAe?$AAg?$AA?$AA@"}
+{"/rva":189128,"/size":0,"/vaddr":6442640072,"@id":"??_C@_1M@DKLHOHF@?$AA?4?$AAm?$AAp?$AAe?$AAg?$AA?$AA@"}
 {"/rva":234376,"/size":0,"/vaddr":6442685320,"@id":"??_C@_1M@HLIPEPOG@?$AAi?$AAn?$AAt?$AA6?$AA4?$AA?$AA@"}
 {"/rva":116364,"/size":140,"/vaddr":6442567308,"@id":"?GetMsgBoxCheckRegPath@@YAPEBGXZ"}
-{"/rva":305832,"/size":0,"/vaddr":6442756776,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
-{"/procedure_size":129,"/rva":16220,"/size":129,"/vaddr":6442467164,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_e974c21b25106426d4b8b7302ae6bfcd> >"}
-{"/rva":171360,"/size":122,"/vaddr":6442622304,"@id":"IERegGetWz"}
-{"/rva":133536,"/size":0,"/vaddr":6442584480,"@id":"SHFreeShared"}
+{"/rva":305848,"/size":0,"/vaddr":6442756792,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
+{"/procedure_size":129,"/rva":12940,"/size":129,"/vaddr":6442463884,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_e974c21b25106426d4b8b7302ae6bfcd> >"}
+{"/rva":171344,"/size":122,"/vaddr":6442622288,"@id":"IERegGetWz"}
+{"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"SHFreeShared"}
 {"/rva":84912,"/size":0,"/vaddr":6442535856,"@id":"SHRegOpenUSKeyW"}
 {"/rva":53872,"/size":0,"/vaddr":6442504816,"@id":"UrlIsNoHistoryW"}
-{"/rva":172824,"/size":0,"/vaddr":6442623768,"@id":"__imp_FindClose"}
+{"/rva":172816,"/size":0,"/vaddr":6442623760,"@id":"__imp_FindClose"}
 {"/rva":319488,"/size":0,"/vaddr":6442770432,"@id":"__imp_GetCurrentHwProfileW"}
-{"/rva":175480,"/size":0,"/vaddr":6442626424,"@id":"__imp_ParseURLA"}
+{"/rva":175560,"/size":0,"/vaddr":6442626504,"@id":"__imp_ParseURLA"}
 {"/rva":320800,"/size":0,"/vaddr":6442771744,"@id":"__imp_SHDeleteKeyW"}

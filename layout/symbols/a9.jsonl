@@ -1,8 +1,8 @@
-{"/procedure_size":51,"/rva":168448,"/size":51,"/vaddr":6442619392,"@id":"<lambda_390c66c2908903922ef572b807d19e3b>::operator()"}
+{"/procedure_size":51,"/rva":168436,"/size":51,"/vaddr":6442619380,"@id":"<lambda_390c66c2908903922ef572b807d19e3b>::operator()"}
 {"/rva":19492,"/size":48,"/vaddr":6442470436,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
 {"/rva":181784,"/size":0,"/vaddr":6442632728,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@VNil@Details@23@V5623@V5623@V5623@V5623@V5623@V5623@V5623@@WRL@Microsoft@@6B@"}
-{"/rva":191760,"/size":0,"/vaddr":6442642704,"@id":"??_C@_19DBLNKJJC@?$AA?4?$AAa?$AAp?$AAp?$AA?$AA@"}
-{"/rva":159488,"/size":160,"/vaddr":6442610432,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/rva":191824,"/size":0,"/vaddr":6442642768,"@id":"??_C@_19DBLNKJJC@?$AA?4?$AAa?$AAp?$AAp?$AA?$AA@"}
+{"/rva":159472,"/size":160,"/vaddr":6442610416,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
 {"/rva":100928,"/size":464,"/vaddr":6442551872,"@id":"AssocMakeShell"}
 {"/rva":101392,"/size":256,"/vaddr":6442552336,"@id":"AssocQueryKeyA"}
 {"/rva":84096,"/size":0,"/vaddr":6442535040,"@id":"PathIsPrefixA"}
@@ -11,8 +11,8 @@
 {"/rva":93744,"/size":68,"/vaddr":6442544688,"@id":"PathUnmakeSystemFolderA"}
 {"/rva":111452,"/size":124,"/vaddr":6442562396,"@id":"StringCchPrintfA"}
 {"/rva":185336,"/size":0,"/vaddr":6442636280,"@id":"_GUID_dfbc7e30_f9e5_455f_88f8_fa98c1e494ca"}
-{"/rva":306480,"/size":0,"/vaddr":6442757424,"@id":"__@@_PchSym_@00@hsvooUoryUhvxfgroUlyquivUznwGEUkxsOlyq@secutil"}
-{"/rva":173352,"/size":0,"/vaddr":6442624296,"@id":"__imp_GetCurrentProcess"}
+{"/rva":306520,"/size":0,"/vaddr":6442757464,"@id":"__@@_PchSym_@00@hsvooUoryUhvxfgroUlyquivUznwGEUkxsOlyq@secutil"}
+{"/rva":173384,"/size":0,"/vaddr":6442624328,"@id":"__imp_GetCurrentProcess"}
 {"/rva":172248,"/size":0,"/vaddr":6442623192,"@id":"__imp_GetGlyphIndicesA"}
 {"/rva":320288,"/size":0,"/vaddr":6442771232,"@id":"__imp_SHGetDesktopFolder"}
 {"/rva":320008,"/size":0,"/vaddr":6442770952,"@id":"__imp_SetupDiGetClassDevsW"}

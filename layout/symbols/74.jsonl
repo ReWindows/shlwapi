@@ -1,7 +1,7 @@
 {"/rva":46144,"/size":0,"/vaddr":6442497088,"@id":"#ordinal22"}
 {"/rva":274638,"/size":0,"/vaddr":6442725582,"@id":"#ordinal300"}
 {"/rva":235688,"/size":0,"/vaddr":6442686632,"@id":"??_C@_17IHBDLLG@?$AAy?$AAe?$AAs?$AA?$AA@"}
-{"/rva":156560,"/size":1260,"/vaddr":6442607504,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
+{"/rva":156544,"/size":1260,"/vaddr":6442607488,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
 {"/rva":40680,"/size":56,"/vaddr":6442491624,"@id":"McGenEventRegister"}
 {"/rva":85536,"/size":16,"/vaddr":6442536480,"@id":"StrStrNIWStub"}
 {"/procedure_size":84,"/rva":71678,"/size":84,"/vaddr":6442522622,"@id":"__DllMainCRTStartup$filt$2"}

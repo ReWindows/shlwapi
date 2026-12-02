@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47264,"/size":16,"@id":"SHRegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85136,"/size":16,"@id":"StrCatBuffW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85616,"/size":16,"@id":"StrTrimA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166112,"/size":76,"@id":"VarTypeToString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166100,"/size":76,"@id":"VarTypeToString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64416,"/size":32,"@id":"__imp_load_SHEnumKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58656,"/size":32,"@id":"__imp_load_SHGetDesktopFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63200,"/size":10,"@id":"_guard_check_icall_nop"}

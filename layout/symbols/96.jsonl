@@ -1,9 +1,9 @@
 {"/rva":281314,"/size":0,"/vaddr":6442732258,"@id":"#ordinal243"}
 {"/rva":280488,"/size":0,"/vaddr":6442731432,"@id":"#ordinal275"}
-{"/rva":189296,"/size":0,"/vaddr":6442640240,"@id":"??_C@_19FNMGMAFF@?$AA?4?$AAh?$AAt?$AAa?$AA?$AA@"}
-{"/rva":164108,"/size":180,"/vaddr":6442615052,"@id":"BindCtx_SetMode"}
+{"/rva":189360,"/size":0,"/vaddr":6442640304,"@id":"??_C@_19FNMGMAFF@?$AA?4?$AAh?$AAt?$AAa?$AA?$AA@"}
+{"/rva":164096,"/size":180,"/vaddr":6442615040,"@id":"BindCtx_SetMode"}
 {"/rva":86160,"/size":0,"/vaddr":6442537104,"@id":"SHDeleteEmptyKeyW"}
-{"/rva":137920,"/size":16,"/vaddr":6442588864,"@id":"SHPropertyBag_WritePOINTS"}
+{"/rva":137904,"/size":16,"/vaddr":6442588848,"@id":"SHPropertyBag_WritePOINTS"}
 {"/rva":86416,"/size":16,"/vaddr":6442537360,"@id":"SHQueryValueExWStub"}
 {"/rva":84736,"/size":0,"/vaddr":6442535680,"@id":"SHRegDeleteEmptyUSKeyA"}
 {"/rva":66336,"/size":16,"/vaddr":6442517280,"@id":"SHRegGetBoolValueFromHKCUHKLM"}

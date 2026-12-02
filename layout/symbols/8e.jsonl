@@ -7,7 +7,7 @@
 {"/rva":33936,"/size":96,"/vaddr":6442484880,"@id":"DPA_Create"}
 {"/rva":85248,"/size":0,"/vaddr":6442536192,"@id":"StrCmpLogicalW"}
 {"/rva":320248,"/size":0,"/vaddr":6442771192,"@id":"__imp_SHWindowsPolicyGetValue"}
-{"/rva":172792,"/size":0,"/vaddr":6442623736,"@id":"__imp_SetFileAttributesW"}
-{"/rva":175560,"/size":0,"/vaddr":6442626504,"@id":"__imp_UrlCanonicalizeA"}
+{"/rva":172808,"/size":0,"/vaddr":6442623752,"@id":"__imp_SetFileAttributesW"}
+{"/rva":175528,"/size":0,"/vaddr":6442626472,"@id":"__imp_UrlCanonicalizeA"}
 {"/rva":70496,"/size":32,"/vaddr":6442521440,"@id":"__imp_load_SetupDiGetDeviceInterfaceDetailW"}
 {"/rva":260992,"/size":0,"/vaddr":6442711936,"@id":"MPR_NULL_THUNK_DATA_DLN"}

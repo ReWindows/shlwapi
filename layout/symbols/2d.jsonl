@@ -3,14 +3,14 @@
 {"/rva":280950,"/size":0,"/vaddr":6442731894,"@id":"#ordinal423"}
 {"/rva":234264,"/size":0,"/vaddr":6442685208,"@id":"??_C@_19FBAKEJHE@?$AAa?$AAs?$AAt?$AAr?$AA?$AA@"}
 {"/rva":238272,"/size":0,"/vaddr":6442689216,"@id":"??_C@_1HG@BEMFKIOF@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
-{"/rva":161368,"/size":52,"/vaddr":6442612312,"@id":"?Free@CConvertStrW@@IEAAXXZ"}
-{"/rva":169048,"/size":80,"/vaddr":6442619992,"@id":"?IERegGetValue@@YAJIPEAKPEAX00@Z"}
+{"/rva":161352,"/size":52,"/vaddr":6442612296,"@id":"?Free@CConvertStrW@@IEAAXXZ"}
+{"/rva":169032,"/size":80,"/vaddr":6442619976,"@id":"?IERegGetValue@@YAJIPEAKPEAX00@Z"}
 {"/procedure_size":145,"/rva":57588,"/size":145,"/vaddr":6442508532,"@id":"CDesktopUpgradePropertyBag::_ReadItemPositions"}
 {"/rva":53504,"/size":0,"/vaddr":6442504448,"@id":"PathGetArgsW"}
 {"/rva":53712,"/size":0,"/vaddr":6442504656,"@id":"PathIsRootW"}
 {"/rva":56832,"/size":0,"/vaddr":6442507776,"@id":"PathStripToRootW"}
 {"/rva":86112,"/size":16,"/vaddr":6442537056,"@id":"SHCreateStreamOnFileAStub"}
 {"/rva":234984,"/size":0,"/vaddr":6442685928,"@id":"SID_SRestrictionHandler"}
-{"/rva":174408,"/size":0,"/vaddr":6442625352,"@id":"__imp_PathGetDriveNumberA"}
+{"/rva":174424,"/size":0,"/vaddr":6442625368,"@id":"__imp_PathGetDriveNumberA"}
 {"/rva":320352,"/size":0,"/vaddr":6442771296,"@id":"__imp_SHBindToParent"}
 {"/rva":320088,"/size":0,"/vaddr":6442771032,"@id":"__imp_SHLoadRegUIStringW"}

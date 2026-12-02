@@ -1,13 +1,13 @@
 {"/rva":284381,"/size":0,"/vaddr":6442735325,"@id":"#ordinal138"}
 {"/rva":85344,"/size":0,"/vaddr":6442536288,"@id":"#ordinal399"}
-{"/rva":133552,"/size":0,"/vaddr":6442584496,"@id":"#ordinal641"}
+{"/rva":133536,"/size":0,"/vaddr":6442584480,"@id":"#ordinal641"}
 {"/rva":57264,"/size":192,"/vaddr":6442508208,"@id":"?SHGetDesktopUpgradePropertyBag@@YAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":111452,"/size":0,"/vaddr":6442562396,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/procedure_size":859,"/rva":12432,"/size":859,"/vaddr":6442463376,"@id":"CXMLPropStoreSaxParser::Parse"}
+{"/procedure_size":859,"/rva":9152,"/size":859,"/vaddr":6442460096,"@id":"CXMLPropStoreSaxParser::Parse"}
 {"/rva":50736,"/size":0,"/vaddr":6442501680,"@id":"PathCreateFromUrlW"}
 {"/rva":83952,"/size":0,"/vaddr":6442534896,"@id":"PathFindExtensionA"}
 {"/rva":33452,"/size":80,"/vaddr":6442484396,"@id":"SHFusionLoadLibrary"}
 {"/rva":85728,"/size":0,"/vaddr":6442536672,"@id":"UrlCreateFromPathA"}
 {"/rva":260800,"/size":0,"/vaddr":6442711744,"@id":"__DELAY_IMPORT_DESCRIPTOR_MrmCoreR_dll"}
-{"/rva":172928,"/size":0,"/vaddr":6442623872,"@id":"__imp_GlobalFree"}
+{"/rva":172952,"/size":0,"/vaddr":6442623896,"@id":"__imp_GlobalFree"}
 {"/rva":173408,"/size":0,"/vaddr":6442624352,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}
