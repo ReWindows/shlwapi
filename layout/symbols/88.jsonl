@@ -1,10 +1,10 @@
 {"/rva":61808,"/size":0,"/vaddr":6442512752,"@id":"#ordinal459"}
 {"/rva":188768,"/size":0,"/vaddr":6442639712,"@id":"??_7CViewStatePropertyBag@@6BIPropertyBag2@@@"}
-{"/rva":209688,"/size":0,"/vaddr":6442660632,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
-{"/rva":212760,"/size":0,"/vaddr":6442663704,"@id":"??_C@_1CC@NMPAEEBA@?$AAs?$AAh?$AAe?$AAl?$AAl?$AA?2?$AA?$CF?$AAs?$AA?2?$AAc?$AAo?$AAm?$AAm?$AAa?$AAn@"}
-{"/rva":209536,"/size":0,"/vaddr":6442660480,"@id":"??_C@_1FE@GBGEDNHB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":260960,"/size":0,"/vaddr":6442711904,"@id":"??_C@_1FK@JAILAAED@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
-{"/rva":203424,"/size":0,"/vaddr":6442654368,"@id":"??_C@_1GG@JIBOPEHI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":209704,"/size":0,"/vaddr":6442660648,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
+{"/rva":212808,"/size":0,"/vaddr":6442663752,"@id":"??_C@_1CC@NMPAEEBA@?$AAs?$AAh?$AAe?$AAl?$AAl?$AA?2?$AA?$CF?$AAs?$AA?2?$AAc?$AAo?$AAm?$AAm?$AAa?$AAn@"}
+{"/rva":209552,"/size":0,"/vaddr":6442660496,"@id":"??_C@_1FE@GBGEDNHB@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":261008,"/size":0,"/vaddr":6442711952,"@id":"??_C@_1FK@JAILAAED@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":203440,"/size":0,"/vaddr":6442654384,"@id":"??_C@_1GG@JIBOPEHI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":33360,"/size":16,"/vaddr":6442484304,"@id":"?GetFirstEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
 {"/rva":15016,"/size":88,"/vaddr":6442465960,"@id":"?_GetViewStateKey@CViewStatePropertyBag@@AEAAPEAUHKEY__@@KK@Z"}
 {"/rva":114720,"/size":176,"/vaddr":6442565664,"@id":"IUnknown_HandleIRestrict"}
@@ -12,7 +12,7 @@
 {"/rva":60464,"/size":32,"/vaddr":6442511408,"@id":"PathGetArgsAStub"}
 {"/rva":74720,"/size":32,"/vaddr":6442525664,"@id":"SHGetValueAStub"}
 {"/procedure_size":35,"/rva":54301,"/size":35,"/vaddr":6442505245,"@id":"__DllMainCRTStartup$fin$8"}
-{"/rva":303792,"/size":0,"/vaddr":6442754736,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
-{"/rva":196744,"/size":0,"/vaddr":6442647688,"@id":"__imp_OpenProcessToken"}
+{"/rva":303840,"/size":0,"/vaddr":6442754784,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":196760,"/size":0,"/vaddr":6442647704,"@id":"__imp_OpenProcessToken"}
 {"/rva":336840,"/size":0,"/vaddr":6442787784,"@id":"__imp_SHRegGetBoolValueFromHKCUHKLM"}
 {"/rva":51818,"/size":18,"/vaddr":6442502762,"@id":"__imp_load_SystemParametersInfoW"}

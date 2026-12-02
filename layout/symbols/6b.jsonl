@@ -1,6 +1,6 @@
-{"/rva":296848,"/size":0,"/vaddr":6442747792,"@id":"#ordinal411"}
-{"/rva":258792,"/size":0,"/vaddr":6442709736,"@id":"??_C@_1BM@EEPAMGNI@?$AAU?$AAN?$AAC?$AAA?$AAs?$AAI?$AAn?$AAt?$AAr?$AAa?$AAn?$AAe?$AAt@"}
-{"/rva":206736,"/size":0,"/vaddr":6442657680,"@id":"??_C@_1CK@JNHMEPDP@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAT?$AAy?$AAp?$AAe?$AAA?$AAt?$AAt?$AAr@"}
+{"/rva":296896,"/size":0,"/vaddr":6442747840,"@id":"#ordinal411"}
+{"/rva":258840,"/size":0,"/vaddr":6442709784,"@id":"??_C@_1BM@EEPAMGNI@?$AAU?$AAN?$AAC?$AAA?$AAs?$AAI?$AAn?$AAt?$AAr?$AAa?$AAn?$AAe?$AAt@"}
+{"/rva":206752,"/size":0,"/vaddr":6442657696,"@id":"??_C@_1CK@JNHMEPDP@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAT?$AAy?$AAp?$AAe?$AAA?$AAt?$AAt?$AAr@"}
 {"/rva":109112,"/size":344,"/vaddr":6442560056,"@id":"?GetCipherStrength@@YAKXZ"}
 {"/rva":112264,"/size":0,"/vaddr":6442563208,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMDocument2@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":89668,"/size":244,"/vaddr":6442540612,"@id":"?_AssocMakeCommand@@YAJKPEAUHKEY__@@PEBG1@Z"}
@@ -11,9 +11,9 @@
 {"/rva":63568,"/size":32,"/vaddr":6442514512,"@id":"StrSpnAStub"}
 {"/procedure_size":59,"/rva":9852,"/size":59,"/vaddr":6442460796,"@id":"StringCchCopyW"}
 {"/rva":42912,"/size":68,"/vaddr":6442493856,"@id":"_DllMainCRTStartup"}
-{"/rva":250872,"/size":0,"/vaddr":6442701816,"@id":"_GUID_6915c085_510b_44cd_94af_28dfa56cf92b"}
-{"/rva":303452,"/size":0,"/vaddr":6442754396,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":250920,"/size":0,"/vaddr":6442701864,"@id":"_GUID_6915c085_510b_44cd_94af_28dfa56cf92b"}
+{"/rva":303500,"/size":0,"/vaddr":6442754444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":337176,"/size":0,"/vaddr":6442788120,"@id":"__imp_IsWindowUnicode"}
 {"/rva":47822,"/size":18,"/vaddr":6442498766,"@id":"__imp_load_SHCreateWorkerWindowW"}
 {"/rva":108800,"/size":80,"/vaddr":6442559744,"@id":"wnsprintfA"}
-{"/rva":282416,"/size":0,"/vaddr":6442733360,"@id":"PROPSYS_NULL_THUNK_DATA_DLB"}
+{"/rva":282464,"/size":0,"/vaddr":6442733408,"@id":"PROPSYS_NULL_THUNK_DATA_DLB"}

@@ -1,8 +1,8 @@
-{"/rva":292414,"/size":0,"/vaddr":6442743358,"@id":"#ordinal111"}
-{"/rva":297842,"/size":0,"/vaddr":6442748786,"@id":"#ordinal223"}
-{"/rva":297814,"/size":0,"/vaddr":6442748758,"@id":"#ordinal423"}
+{"/rva":292462,"/size":0,"/vaddr":6442743406,"@id":"#ordinal111"}
+{"/rva":297890,"/size":0,"/vaddr":6442748834,"@id":"#ordinal223"}
+{"/rva":297862,"/size":0,"/vaddr":6442748806,"@id":"#ordinal423"}
 {"/rva":65084,"/size":76,"/vaddr":6442516028,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
-{"/rva":256752,"/size":0,"/vaddr":6442707696,"@id":"??_C@_1DC@IMPFCHPN@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAE?$AAn?$AAc?$AAl?$AAo?$AAs?$AAu?$AAr@"}
+{"/rva":256800,"/size":0,"/vaddr":6442707744,"@id":"??_C@_1DC@IMPFCHPN@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAE?$AAn?$AAc?$AAl?$AAo?$AAs?$AAu?$AAr@"}
 {"/rva":102448,"/size":52,"/vaddr":6442553392,"@id":"?Free@CConvertStrW@@IEAAXXZ"}
 {"/rva":184156,"/size":80,"/vaddr":6442635100,"@id":"?IERegGetValue@@YAJIPEAKPEAX00@Z"}
 {"/rva":148160,"/size":96,"/vaddr":6442599104,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
@@ -12,7 +12,7 @@
 {"/rva":38416,"/size":0,"/vaddr":6442489360,"@id":"PathIsRootW"}
 {"/rva":38320,"/size":0,"/vaddr":6442489264,"@id":"PathStripToRootW"}
 {"/rva":74240,"/size":32,"/vaddr":6442525184,"@id":"SHCreateStreamOnFileAStub"}
-{"/rva":197288,"/size":0,"/vaddr":6442648232,"@id":"__imp_PathGetDriveNumberA"}
+{"/rva":197304,"/size":0,"/vaddr":6442648248,"@id":"__imp_PathGetDriveNumberA"}
 {"/rva":336920,"/size":0,"/vaddr":6442787864,"@id":"__imp_SHBindToParent"}
 {"/rva":336784,"/size":0,"/vaddr":6442787728,"@id":"__imp_SHLoadRegUIStringW"}
 {"/rva":50994,"/size":18,"/vaddr":6442501938,"@id":"__imp_load_SetMapMode"}

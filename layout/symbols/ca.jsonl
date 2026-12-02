@@ -1,6 +1,6 @@
-{"/rva":297856,"/size":0,"/vaddr":6442748800,"@id":"#ordinal224"}
-{"/rva":252112,"/size":0,"/vaddr":6442703056,"@id":"??_C@_19FPOAHCMC@?$AAl?$AAa?$AAn?$AAg@"}
-{"/rva":253936,"/size":0,"/vaddr":6442704880,"@id":"??_C@_1CG@OAACDGJH@?$AA?$CF?$AAs?$AA?1?$AAN?$AAa?$AAm?$AAe?$AAd?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt@"}
+{"/rva":297904,"/size":0,"/vaddr":6442748848,"@id":"#ordinal224"}
+{"/rva":252160,"/size":0,"/vaddr":6442703104,"@id":"??_C@_19FPOAHCMC@?$AAl?$AAa?$AAn?$AAg@"}
+{"/rva":253984,"/size":0,"/vaddr":6442704928,"@id":"??_C@_1CG@OAACDGJH@?$AA?$CF?$AAs?$AA?1?$AAN?$AAa?$AAm?$AAe?$AAd?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt@"}
 {"/rva":70220,"/size":32,"/vaddr":6442521164,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/rva":322512,"/size":0,"/vaddr":6442773456,"@id":"?moduleLock_@ModuleBase@Details@WRL@Microsoft@@0PEAXEA"}
 {"/procedure_size":499,"/rva":29344,"/size":499,"/vaddr":6442480288,"@id":"CRegPropertyBag::Write"}
@@ -8,7 +8,7 @@
 {"/rva":37888,"/size":208,"/vaddr":6442488832,"@id":"SHSetParentHwnd"}
 {"/rva":322528,"/size":0,"/vaddr":6442773472,"@id":"WPP_MAIN_CB"}
 {"/procedure_size":84,"/rva":53920,"/size":84,"/vaddr":6442504864,"@id":"__DllMainCRTStartup$filt$4"}
-{"/rva":196424,"/size":0,"/vaddr":6442647368,"@id":"__imp_LoadLibraryExW"}
-{"/rva":197528,"/size":0,"/vaddr":6442648472,"@id":"__imp_PathIsPrefixW"}
+{"/rva":196440,"/size":0,"/vaddr":6442647384,"@id":"__imp_LoadLibraryExW"}
+{"/rva":197544,"/size":0,"/vaddr":6442648488,"@id":"__imp_PathIsPrefixW"}
 {"/rva":336176,"/size":0,"/vaddr":6442787120,"@id":"__imp_SysFreeString"}
 {"/rva":47462,"/size":0,"/vaddr":6442498406,"@id":"__tailMerge_shcore_dll"}

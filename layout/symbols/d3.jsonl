@@ -4,7 +4,7 @@
 {"/rva":60464,"/size":0,"/vaddr":6442511408,"@id":"PathGetArgsA"}
 {"/rva":60720,"/size":0,"/vaddr":6442511664,"@id":"PathIsRelativeA"}
 {"/rva":62928,"/size":32,"/vaddr":6442513872,"@id":"StrChrNIWStub"}
-{"/rva":274264,"/size":0,"/vaddr":6442725208,"@id":"__DELAY_IMPORT_DESCRIPTOR_MPR_dll"}
+{"/rva":274312,"/size":0,"/vaddr":6442725256,"@id":"__DELAY_IMPORT_DESCRIPTOR_MPR_dll"}
 {"/rva":53004,"/size":97,"/vaddr":6442503948,"@id":"__GSHandlerCheckCommon"}
 {"/rva":337536,"/size":0,"/vaddr":6442788480,"@id":"__imp_IUnknown_SetSite"}
 {"/rva":337696,"/size":0,"/vaddr":6442788640,"@id":"__imp_SHEnumKeyExW"}

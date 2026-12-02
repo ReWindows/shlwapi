@@ -1,11 +1,11 @@
-{"/rva":294317,"/size":0,"/vaddr":6442745261,"@id":"#ordinal106"}
+{"/rva":294365,"/size":0,"/vaddr":6442745309,"@id":"#ordinal106"}
 {"/rva":120080,"/size":0,"/vaddr":6442571024,"@id":"#ordinal237"}
-{"/rva":299081,"/size":0,"/vaddr":6442750025,"@id":"#ordinal358"}
+{"/rva":299129,"/size":0,"/vaddr":6442750073,"@id":"#ordinal358"}
 {"/rva":79520,"/size":0,"/vaddr":6442530464,"@id":"#ordinal445"}
 {"/rva":23472,"/size":0,"/vaddr":6442474416,"@id":"#ordinal479"}
-{"/rva":301108,"/size":0,"/vaddr":6442752052,"@id":"#ordinal560"}
+{"/rva":301156,"/size":0,"/vaddr":6442752100,"@id":"#ordinal560"}
 {"/rva":65048,"/size":36,"/vaddr":6442515992,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
-{"/rva":210776,"/size":0,"/vaddr":6442661720,"@id":"??_C@_0BA@NPNMNGGF@Program?5Manager@"}
+{"/rva":210792,"/size":0,"/vaddr":6442661736,"@id":"??_C@_0BA@NPNMNGGF@Program?5Manager@"}
 {"/rva":145248,"/size":40,"/vaddr":6442596192,"@id":"?InitializeFormat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEBGZZ"}
 {"/rva":149296,"/size":1328,"/vaddr":6442600240,"@id":"?SetNamedValue@CXMLPropStore@@UEAAJPEBGAEBUtagPROPVARIANT@@@Z"}
 {"/rva":88964,"/size":368,"/vaddr":6442539908,"@id":"?_AssocCreateAppKey@@YAJPEBGHKPEAPEAUHKEY__@@@Z"}

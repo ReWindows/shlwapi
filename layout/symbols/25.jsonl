@@ -7,5 +7,5 @@
 {"/rva":62576,"/size":0,"/vaddr":6442513520,"@id":"SHRegWriteUSValueW"}
 {"/rva":338056,"/size":0,"/vaddr":6442789000,"@id":"__imp_SHCreateThreadRef"}
 {"/rva":336632,"/size":0,"/vaddr":6442787576,"@id":"__imp_SetupDiDestroyDeviceInfoList"}
-{"/rva":198064,"/size":0,"/vaddr":6442649008,"@id":"__imp_StrSpnW"}
+{"/rva":198080,"/size":0,"/vaddr":6442649024,"@id":"__imp_StrSpnW"}
 {"/rva":52276,"/size":18,"/vaddr":6442503220,"@id":"__imp_load_SetPropW"}
