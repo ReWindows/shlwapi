@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":196816,"/size":32,"@id":"#ordinal499"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48144,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_5f1dd388c03885d19ee806198d2ac5ef>@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91100,"/size":284,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122960,"/size":1104,"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56416,"/size":32,"@id":"PathGetDriveNumberW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70352,"/size":32,"@id":"SHRegCloseUSKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121612,"/size":132,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
