@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83856,"/size":32,"@id":"#ordinal399"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154688,"/size":32,"@id":"#ordinal641"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162768,"/size":108,"@id":"??0CStubSaxParser2@CXMLPropStoreSaxParser@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40200,"/size":168,"@id":"?SHGetDesktopUpgradePropertyBag@@YAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104804,"/size":128,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":20,"@id":"PathCreateFromUrlW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81008,"/size":32,"@id":"PathFindExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20440,"/size":104,"@id":"SHFusionLoadLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84752,"/size":32,"@id":"UrlCreateFromPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26000,"/size":176,"@id":"WppInitUm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4336,"/size":58,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

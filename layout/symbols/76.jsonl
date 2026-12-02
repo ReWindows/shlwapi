@@ -1,4 +1,11 @@
-{"/rva":21008,"/size":256,"/vaddr":6442471952,"@id":"IUnknown_GetWindow_Forwarder"}
-{"/rva":33296,"/size":304,"/vaddr":6442484240,"@id":"IUnknown_QueryServiceExec_Forwarder"}
-{"/rva":79202,"/size":0,"/vaddr":6442530146,"@id":"SHRegOpenUSKeyW"}
-{"/rva":85400,"/size":0,"/vaddr":6442536344,"@id":"UrlIsNoHistoryW"}
+{"/rva":320150,"/size":0,"/vaddr":6442771094,"@id":"#ordinal566"}
+{"/rva":316303,"/size":0,"/vaddr":6442767247,"@id":"#ordinal611"}
+{"/rva":132968,"/size":44,"/vaddr":6442583912,"@id":"?GetMsgBoxCheckRegPath@@YAPEBGXZ"}
+{"/rva":344048,"/size":0,"/vaddr":6442794992,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@ZEA"}
+{"/rva":154656,"/size":0,"/vaddr":6442605600,"@id":"SHFreeShared"}
+{"/rva":82928,"/size":0,"/vaddr":6442533872,"@id":"SHRegOpenUSKeyW"}
+{"/rva":33232,"/size":0,"/vaddr":6442484176,"@id":"UrlIsNoHistoryW"}
+{"/rva":216800,"/size":0,"/vaddr":6442667744,"@id":"__imp_FindClose"}
+{"/rva":360448,"/size":0,"/vaddr":6442811392,"@id":"__imp_GetCurrentHwProfileW"}
+{"/rva":219544,"/size":0,"/vaddr":6442670488,"@id":"__imp_ParseURLA"}
+{"/rva":362296,"/size":0,"/vaddr":6442813240,"@id":"__imp_SHDeleteKeyW"}

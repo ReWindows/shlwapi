@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40652,"/size":18,"@id":"__imp_load_StrRetToBufW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146560,"/size":32,"@id":"?UIntAdd@@YAJIIPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175452,"/size":452,"@id":"?_AddUniversalSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAUIXMLDOMSchemaCollection2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33072,"/size":32,"@id":"PathRemoveExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128740,"/size":312,"@id":"_StrOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41976,"/size":18,"@id":"__imp_load_PSStrFormatKBSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46917,"/size":18,"@id":"__imp_load_SHDeleteEmptyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48242,"/size":18,"@id":"__imp_load_StrRetToBufW"}

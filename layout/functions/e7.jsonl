@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38884,"/size":84,"@id":"IsAssocQueryStringAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40027,"/size":18,"@id":"__imp_load_IntlStrEqWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160912,"/size":32,"@id":"#ordinal522"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161356,"/size":128,"@id":"??$_AllocStringWorker@VCTCoAllocPolicy@@@@YAJPEAXKPEBG_K2PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165616,"/size":48,"@id":"?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89044,"/size":96,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197424,"/size":84,"@id":"?SHTraceSQMCreateStringStreamEntry@@YAXPEAU_SHSQM_STREAM_ENTRY@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62176,"/size":268,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40848,"/size":20,"@id":"IUnknown_QueryService"}

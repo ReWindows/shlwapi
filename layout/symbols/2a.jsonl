@@ -1,5 +1,11 @@
-{"/rva":31760,"/size":0,"/vaddr":6442482704,"@id":"#ordinal271"}
-{"/rva":47536,"/size":0,"/vaddr":6442498480,"@id":"??_C@_1CE@OPJJEGFE@?$AAA?$AAs?$AAs?$AAo?$AAc?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAS?$AAt?$AAr?$AAi?$AAn@"}
-{"/rva":79612,"/size":0,"/vaddr":6442530556,"@id":"SHRegSetPathA"}
-{"/rva":98456,"/size":0,"/vaddr":6442549400,"@id":"__imp_AssocIsDangerous"}
-{"/rva":98680,"/size":0,"/vaddr":6442549624,"@id":"__imp_FDSA_Initialize"}
+{"/rva":199808,"/size":0,"/vaddr":6442650752,"@id":"#ordinal229"}
+{"/rva":7200,"/size":0,"/vaddr":6442458144,"@id":"#ordinal271"}
+{"/rva":137040,"/size":0,"/vaddr":6442587984,"@id":"#ordinal575"}
+{"/rva":273440,"/size":0,"/vaddr":6442724384,"@id":"??_C@_17KACEIPNC@?$AAK?$AAe?$AAy@"}
+{"/rva":155024,"/size":0,"/vaddr":6442605968,"@id":"??_ECDesktopUpgradePropertyBag@@EEAAPEAXI@Z"}
+{"/rva":145292,"/size":560,"/vaddr":6442596236,"@id":"?GetSharpenedBITMAPINFO@CThumbnailMaker@@QEAAJIPEAPEAUtagBITMAPINFO@@PEAK@Z"}
+{"/rva":81520,"/size":32,"/vaddr":6442532464,"@id":"PathIsUNCServerShareAStub"}
+{"/rva":82384,"/size":32,"/vaddr":6442533328,"@id":"PathUnquoteSpacesAStub"}
+{"/rva":96256,"/size":0,"/vaddr":6442547200,"@id":"SHRegSetPathA"}
+{"/rva":275472,"/size":0,"/vaddr":6442726416,"@id":"_GUID_71604b0f_97b0_4764_8577_2f13e98a1422"}
+{"/rva":218016,"/size":0,"/vaddr":6442668960,"@id":"__imp_IsCharSpaceW"}

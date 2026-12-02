@@ -1,5 +1,12 @@
-{"/rva":47704,"/size":0,"/vaddr":6442498648,"@id":"??_C@_1CM@GLKCNAIJ@?$AAA?$AAs?$AAs?$AAo?$AAc?$AAG?$AAe?$AAt?$AAP?$AAe?$AAr?$AAc?$AAe?$AAi?$AAv@"}
-{"/rva":24944,"/size":256,"/vaddr":6442475888,"@id":"IUnknown_TranslateAcceleratorIO_Forwarder"}
-{"/rva":41619,"/size":18,"/vaddr":6442492563,"@id":"__imp_load_AssocCopyVerbs"}
-{"/rva":41439,"/size":18,"/vaddr":6442492383,"@id":"__imp_load_IUnknown_OnFocusChangeIS"}
-{"/rva":47152,"/size":0,"/vaddr":6442498096,"@id":"__sz_ext_ms_win_shell_shlwapi_l1_2_1_dll"}
+{"/rva":273280,"/size":0,"/vaddr":6442724224,"@id":"??_C@_1BA@PNAKKKJG@?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs@"}
+{"/rva":35100,"/size":68,"/vaddr":6442486044,"@id":"?GetConnectionPointSink@@YAJPEAUIUnknown@@PEBU_GUID@@PEAPEAU1@@Z"}
+{"/rva":33664,"/size":0,"/vaddr":6442484608,"@id":"?Read@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUIErrorLog@@PEAUtagVARIANT@@PEAJ@Z"}
+{"/rva":100048,"/size":560,"/vaddr":6442550992,"@id":"PathCompactPathExA"}
+{"/rva":297256,"/size":0,"/vaddr":6442748200,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_registry_l2_1_0_dll"}
+{"/rva":216984,"/size":0,"/vaddr":6442667928,"@id":"__imp_FindResourceExW"}
+{"/rva":217976,"/size":0,"/vaddr":6442668920,"@id":"__imp_PathSearchAndQualifyA"}
+{"/rva":42210,"/size":18,"/vaddr":6442493154,"@id":"__imp_load_PSPropertyBag_WriteSHORT"}
+{"/rva":46737,"/size":18,"/vaddr":6442497681,"@id":"__imp_load_SHCreateMemStream"}
+{"/rva":219048,"/size":0,"/vaddr":6442669992,"@id":"__imp_lstrcmpiW"}
+{"/rva":299920,"/size":0,"/vaddr":6442750864,"@id":"api-ms-win-shcore-unicodeansi-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":300024,"/size":0,"/vaddr":6442750968,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLN"}

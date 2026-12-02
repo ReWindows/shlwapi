@@ -1,3 +1,18 @@
-{"/rva":72021,"/size":0,"/vaddr":6442522965,"@id":"PathIsUNCA"}
-{"/rva":75195,"/size":0,"/vaddr":6442526139,"@id":"SHAnsiToUnicode"}
-{"/rva":77765,"/size":0,"/vaddr":6442528709,"@id":"SHRegDeleteEmptyUSKeyW"}
+{"/rva":320780,"/size":0,"/vaddr":6442771724,"@id":"#ordinal252"}
+{"/rva":324874,"/size":0,"/vaddr":6442775818,"@id":"#ordinal427"}
+{"/rva":315729,"/size":0,"/vaddr":6442766673,"@id":"#ordinal90"}
+{"/rva":231408,"/size":0,"/vaddr":6442682352,"@id":"??_C@_19INIEGAMH@?$AA?4?$AAj?$AAs?$AAe@"}
+{"/rva":232384,"/size":0,"/vaddr":6442683328,"@id":"??_C@_1BE@BOMJBEEO@?$AA?4?$AAv?$AAs?$AAm?$AAa?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":279408,"/size":0,"/vaddr":6442730352,"@id":"??_C@_1CI@JBBBDLJG@?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAS?$AAe?$AAt?$AAt@"}
+{"/rva":234328,"/size":0,"/vaddr":6442685272,"@id":"??_C@_1CO@JAAPBGNJ@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
+{"/rva":85956,"/size":444,"/vaddr":6442536900,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/rva":100608,"/size":304,"/vaddr":6442551552,"@id":"PathFileExistsAndAttributesA"}
+{"/rva":81296,"/size":32,"/vaddr":6442532240,"@id":"PathIsPrefixAStub"}
+{"/rva":81456,"/size":0,"/vaddr":6442532400,"@id":"PathIsUNCA"}
+{"/rva":95232,"/size":0,"/vaddr":6442546176,"@id":"SHAnsiToUnicode"}
+{"/rva":82576,"/size":0,"/vaddr":6442533520,"@id":"SHRegDeleteEmptyUSKeyW"}
+{"/rva":26432,"/size":20,"/vaddr":6442477376,"@id":"StrCmpNWStub"}
+{"/rva":217272,"/size":0,"/vaddr":6442668216,"@id":"__imp_ExpandEnvironmentStringsW"}
+{"/rva":219192,"/size":0,"/vaddr":6442670136,"@id":"__imp_LeaveCriticalSection"}
+{"/rva":48494,"/size":18,"/vaddr":6442499438,"@id":"__imp_load_SHUnlockShared"}
+{"/procedure_size":5,"/rva":75088,"/size":5,"/vaddr":6442526032,"@id":"`dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}

@@ -1,3 +1,12 @@
-{"/rva":47504,"/size":0,"/vaddr":6442498448,"@id":"??_C@_1CA@CFKLKNGD@?$AAS?$AAH?$AAI?$AAs?$AAC?$AAh?$AAi?$AAl?$AAd?$AAO?$AAr?$AAS?$AAe?$AAl?$AAf@"}
-{"/rva":11456,"/size":0,"/vaddr":6442462400,"@id":"SHSendMessageBroadcastW"}
-{"/rva":45800,"/size":0,"/vaddr":6442496744,"@id":"__guard_check_icall_fptr"}
+{"/rva":36736,"/size":0,"/vaddr":6442487680,"@id":"#ordinal209"}
+{"/rva":314977,"/size":0,"/vaddr":6442765921,"@id":"#ordinal72"}
+{"/rva":233296,"/size":0,"/vaddr":6442684240,"@id":"??_C@_0O@CFGPNODG@?$CFSystemDrive?$CF@"}
+{"/rva":133544,"/size":0,"/vaddr":6442584488,"@id":"?InternalRelease@?$ComPtr@UIPersistStreamInit@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":133544,"/size":0,"/vaddr":6442584488,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMElement@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":62672,"/size":176,"/vaddr":6442513616,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/rva":141760,"/size":48,"/vaddr":6442592704,"@id":"SHSendMessageBroadcastW"}
+{"/rva":272280,"/size":0,"/vaddr":6442723224,"@id":"_GUID_00000116_0000_0000_c000_000000000046"}
+{"/rva":220104,"/size":0,"/vaddr":6442671048,"@id":"__guard_check_icall_fptr"}
+{"/rva":361968,"/size":0,"/vaddr":6442812912,"@id":"__imp_CoInitializeEx"}
+{"/rva":218320,"/size":0,"/vaddr":6442669264,"@id":"__imp_PathIsUNCServerShareW"}
+{"/rva":49732,"/size":0,"/vaddr":6442500676,"@id":"__tailMerge_ext_ms_win_advapi32_safer_l1_1_0_dll"}

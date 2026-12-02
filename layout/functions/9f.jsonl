@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":154400,"/size":128,"@id":"#ordinal126"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154720,"/size":32,"@id":"#ordinal510"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85668,"/size":56,"@id":"??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35504,"/size":144,"@id":"?EnumInvokeCallback@@YAJPEAUIUnknown@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94484,"/size":104,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142656,"/size":16,"@id":"WhichPlatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128224,"/size":252,"@id":"_StrFromTimeInterval"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52144,"/size":18,"@id":"__imp_load_SendMessageA"}

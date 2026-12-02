@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":154240,"/size":80,"@id":"#ordinal366"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69600,"/size":8,"@id":"<lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22976,"/size":268,"@id":"?_ProcessDetach@@YAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80976,"/size":32,"@id":"PathCreateFromUrlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83536,"/size":32,"@id":"StrChrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85040,"/size":32,"@id":"UrlIsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66664,"/size":136,"@id":"wil_details_NtQueryWnfStateData"}
