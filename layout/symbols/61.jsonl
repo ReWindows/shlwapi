@@ -1,1 +1,15 @@
-{"/rva":17264,"/size":0,"/vaddr":6442468208,"@id":"#ordinal197"}
+{"/rva":40432,"/size":0,"/vaddr":6442491376,"@id":"#ordinal197"}
+{"/rva":43776,"/size":0,"/vaddr":6442494720,"@id":"#ordinal638"}
+{"/rva":195752,"/size":332,"/vaddr":6442646696,"@id":"??$_ExecuteForAllSubkeys@V<lambda_7231eddedfda81c4fc45d67c49edc006>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_7231eddedfda81c4fc45d67c49edc006>@@@Z"}
+{"/rva":318584,"/size":0,"/vaddr":6442769528,"@id":"??_C@_1BG@GFPFGAND@?$AAP?$AAr?$AAi?$AAv?$AAa?$AAc?$AAy?$AAT?$AAa?$AAb@"}
+{"/rva":93236,"/size":220,"/vaddr":6442544180,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
+{"/rva":230304,"/size":40,"/vaddr":6442681248,"@id":"?_ZoneAddPropSheetPage@@YAHPEAU_PSP@@_J@Z"}
+{"/rva":42496,"/size":668,"/vaddr":6442493440,"@id":"SHAreIconsEqual"}
+{"/rva":101856,"/size":32,"/vaddr":6442552800,"@id":"SHOpenRegStreamWStub"}
+{"/rva":256328,"/size":0,"/vaddr":6442707272,"@id":"__imp_ReleaseSRWLockShared"}
+{"/rva":254880,"/size":0,"/vaddr":6442705824,"@id":"__imp_RtlVirtualUnwind"}
+{"/rva":407856,"/size":0,"/vaddr":6442858800,"@id":"__imp_SetWindowLongW"}
+{"/rva":257048,"/size":0,"/vaddr":6442707992,"@id":"__imp__malloc_base"}
+{"/rva":78334,"/size":0,"/vaddr":6442529278,"@id":"_initialize_onexit_table"}
+{"/rva":78346,"/size":0,"/vaddr":6442529290,"@id":"_invalid_parameter_noinfo"}
+{"/procedure_size":25,"/rva":241113,"/size":25,"/vaddr":6442692057,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}

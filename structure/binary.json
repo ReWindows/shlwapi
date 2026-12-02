@@ -1,9 +1,13 @@
 {
+  "dependencies": [
+    "KERNELBASE.dll",
+    "ntdll.dll"
+  ],
   "file": "shlwapi.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "0537C2640D27D7BE97A37168E63163B1",
+  "pdb_guid": "051A357CE7C64FB00F70687E592FBA52",
   "pdb_name": "shlwapi.pdb",
-  "sha256": "dddd34c4f9638b88bcebcb0ddd8d2243235e2ed1c6197408cb1f2674c35b655c",
-  "timestamp": "2659901541"
+  "sha256": "8959f889e8d09eb83865cea329ada7f72fb8249f67d16a26a08d1b0dd97bb699",
+  "timestamp": "3126288724"
 }

@@ -1,3 +1,10 @@
-{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHCreatePropertyStoreOnXMLPresent"}
-{"/rva":21904,"/size":128,"/vaddr":6442472848,"@id":"SKSetValueW_Forwarder"}
-{"/rva":70280,"/size":0,"/vaddr":6442521224,"@id":"__imp_IUnknown_QueryServiceExec"}
+{"/rva":355264,"/size":0,"/vaddr":6442806208,"@id":"#ordinal341"}
+{"/rva":357403,"/size":0,"/vaddr":6442808347,"@id":"#ordinal376"}
+{"/rva":315272,"/size":0,"/vaddr":6442766216,"@id":"??_C@_0BD@MLKENMFK@TaskDialogIndirect@"}
+{"/rva":262504,"/size":0,"/vaddr":6442713448,"@id":"??_C@_1CG@IMCEDDEK@?$AAB?$AAa?$AAg?$AAs?$AA?2?$AAA?$AAl?$AAl?$AAF?$AAo?$AAl?$AAd?$AAe?$AAr?$AAs@"}
+{"/rva":118160,"/size":228,"/vaddr":6442569104,"@id":"?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/rva":51632,"/size":160,"/vaddr":6442502576,"@id":"SHGetMenuFromID"}
+{"/rva":101824,"/size":32,"/vaddr":6442552768,"@id":"SHOpenRegStreamAStub"}
+{"/rva":385024,"/size":0,"/vaddr":6442835968,"@id":"WPP_REGISTRATION_GUIDS"}
+{"/rva":405888,"/size":0,"/vaddr":6442856832,"@id":"__imp_PSPropertyBag_ReadRECTL"}
+{"/rva":72966,"/size":18,"/vaddr":6442523910,"@id":"__imp_load_PSPropertyBag_WriteStr"}

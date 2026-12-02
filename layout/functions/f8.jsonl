@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":194016,"/size":32,"@id":"#ordinal523"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155216,"/size":160,"@id":"#ordinal546"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120244,"/size":360,"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9248,"/size":80,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24384,"/size":112,"@id":"?_ResetTryAgainFlag@CViewStatePropertyBag@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69580,"/size":216,"@id":"ResourceCStrToStrW"}
