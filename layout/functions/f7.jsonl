@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20992,"/size":320,"@id":"#ordinal201"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82736,"/size":32,"@id":"#ordinal162"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142736,"/size":208,"@id":"#ordinal201"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164224,"/size":32,"@id":"#ordinal534"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169136,"/size":184,"@id":"?Append@CComBSTR@ATL@@QEAAJPEBGH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40164,"/size":56,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196224,"/size":528,"@id":"InitPropVariantFromStringEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75546,"/size":18,"@id":"__imp_load_StrRetToBSTR"}
