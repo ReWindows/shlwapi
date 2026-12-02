@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":63008,"/size":48,"@id":"#ordinal448"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192272,"/size":112,"@id":"#ordinal518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124912,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81280,"/size":32,"@id":"PathFindNextComponentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114336,"/size":72,"@id":"PathIsSystemFolderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72704,"/size":80,"@id":"_FindPESection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79474,"/size":18,"@id":"__imp_load_SetupDiEnumDeviceInterfaces"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15520,"/size":256,"@id":"#ordinal448"}

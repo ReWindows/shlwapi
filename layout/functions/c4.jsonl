@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":117416,"/size":104,"@id":"??1Completer@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130192,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148820,"/size":156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ID47274802@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37872,"/size":352,"@id":"AssocQueryStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82864,"/size":32,"@id":"SHRegQueryInfoUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79894,"/size":18,"@id":"__imp_load_GetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12752,"/size":304,"@id":"AssocQueryStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8224,"/size":18,"@id":"__imp_load_SHSetIniStringW"}

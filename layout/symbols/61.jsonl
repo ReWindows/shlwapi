@@ -1,13 +1,2 @@
-{"/rva":39744,"/size":0,"/vaddr":6442490688,"@id":"#ordinal197"}
-{"/rva":42352,"/size":0,"/vaddr":6442493296,"@id":"#ordinal638"}
-{"/rva":210872,"/size":332,"/vaddr":6442661816,"@id":"??$_ExecuteForAllSubkeys@V<lambda_7231eddedfda81c4fc45d67c49edc006>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_7231eddedfda81c4fc45d67c49edc006>@@@Z"}
-{"/rva":333856,"/size":0,"/vaddr":6442784800,"@id":"??_C@_1BG@GFPFGAND@?$AAP?$AAr?$AAi?$AAv?$AAa?$AAc?$AAy?$AAT?$AAa?$AAb@"}
-{"/rva":126496,"/size":264,"/vaddr":6442577440,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":87844,"/size":268,"/vaddr":6442538788,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/rva":243216,"/size":40,"/vaddr":6442694160,"@id":"?_ZoneAddPropSheetPage@@YAHPEAU_PSP@@_J@Z"}
-{"/rva":33568,"/size":668,"/vaddr":6442484512,"@id":"SHAreIconsEqual"}
-{"/rva":96272,"/size":32,"/vaddr":6442547216,"@id":"SHOpenRegStreamWStub"}
-{"/rva":72675,"/size":12,"/vaddr":6442523619,"@id":"_XcptFilter"}
-{"/rva":272472,"/size":0,"/vaddr":6442723416,"@id":"__imp_ReleaseSRWLockShared"}
-{"/rva":271040,"/size":0,"/vaddr":6442721984,"@id":"__imp_RtlVirtualUnwind"}
-{"/rva":424224,"/size":0,"/vaddr":6442875168,"@id":"__imp_SetWindowLongW"}
+{"/rva":29488,"/size":0,"/vaddr":6442480432,"@id":"#ordinal197"}
+{"/rva":49840,"/size":0,"/vaddr":6442500784,"@id":"__imp_RtlVirtualUnwind"}

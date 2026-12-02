@@ -1,14 +1,2 @@
-{"/rva":203264,"/size":0,"/vaddr":6442654208,"@id":"#ordinal120"}
-{"/rva":368276,"/size":0,"/vaddr":6442819220,"@id":"#ordinal37"}
-{"/rva":185440,"/size":0,"/vaddr":6442636384,"@id":"#ordinal436"}
-{"/rva":370756,"/size":0,"/vaddr":6442821700,"@id":"#ordinal96"}
-{"/rva":98168,"/size":56,"/vaddr":6442549112,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/rva":323232,"/size":0,"/vaddr":6442774176,"@id":"??_C@_1O@DGBBOFII@?$AAs?$AAt?$AAr?$AAi?$AAn?$AAg@"}
-{"/rva":153152,"/size":148,"/vaddr":6442604096,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":56896,"/size":32,"/vaddr":6442507840,"@id":"SHRegGetUSValueWStub"}
-{"/rva":402252,"/size":0,"/vaddr":6442853196,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUhsvooUoryUhvxfgroUlyquivUznwGEUkxsOlyq@secutil"}
-{"/rva":75128,"/size":18,"/vaddr":6442526072,"@id":"__imp_load_IStream_WriteStr"}
-{"/rva":75020,"/size":18,"/vaddr":6442525964,"@id":"__imp_load_SHRegGetIntW"}
-{"/rva":76635,"/size":18,"/vaddr":6442527579,"@id":"__imp_load_SysFreeString"}
-{"/rva":400768,"/size":0,"/vaddr":6442851712,"@id":"g_wil_details_realtimeFeatureUsageHook"}
-{"/procedure_size":100,"/rva":55376,"/size":100,"/vaddr":6442506320,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
+{"/rva":52320,"/size":0,"/vaddr":6442503264,"@id":"??_C@_1CM@LGHMDLJD@?$AAS?$AAH?$AAL?$AAo?$AAa?$AAd?$AAF?$AAr?$AAo?$AAm?$AAP?$AAr?$AAo?$AAp?$AAe@"}
+{"/rva":103016,"/size":0,"/vaddr":6442553960,"@id":"__imp_SHMessageBoxCheckExW"}

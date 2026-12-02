@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60704,"/size":112,"@id":"#ordinal211"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80800,"/size":32,"@id":"#ordinal31"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27936,"/size":224,"@id":"#ordinal316"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56784,"/size":20,"@id":"#ordinal460"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171344,"/size":828,"@id":"?GetBatteryState@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218320,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82800,"/size":32,"@id":"SHRegGetUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79948,"/size":18,"@id":"__imp_load_CreatePopupMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14688,"/size":272,"@id":"#ordinal211"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16048,"/size":288,"@id":"#ordinal316"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8566,"/size":18,"@id":"__imp_load_IUnknown_Exec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8242,"/size":18,"@id":"__imp_load_SHFreeDataBlockList"}
