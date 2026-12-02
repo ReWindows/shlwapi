@@ -1,7 +1,1 @@
-{"@id":"#ordinal448","symbol_ids":["#ordinal448","FixSlashesAndColonW"]}
-{"@id":"#ordinal518","symbol_ids":["#ordinal518","SKDeleteValueW"]}
-{"@id":"?ensure_data@?$tip_test@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ","symbol_ids":["?ensure_data@?$tip_test@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@@tip2@@AEBAAEAV?$com_ptr_t@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ"]}
-{"@id":"?write_name@output_archive@tson@@AEAA_N_N@Z","symbol_ids":["?write_name@output_archive@tson@@AEAA_N_N@Z"]}
-{"@id":"PathFindNextComponentW","symbol_ids":["PathFindNextComponentW","PathFindNextComponentWStub"]}
-{"@id":"PathIsSystemFolderA","symbol_ids":["PathIsSystemFolderA"]}
-{"@id":"__imp_load_SetupDiEnumDeviceInterfaces","symbol_ids":["__imp_load_SetupDiEnumDeviceInterfaces"]}
+{"@id":"#ordinal448","symbol_ids":["#ordinal448","FixSlashesAndColonW_Forwarder"]}

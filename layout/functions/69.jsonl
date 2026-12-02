@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":236180,"/size":276,"@id":"?Dith16to8@@YAXPEAEPEBGHHPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4IIIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216220,"/size":48,"@id":"?_EnsureCount@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43584,"/size":32,"@id":"PathIsPrefixW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88848,"/size":32,"@id":"StrChrNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81254,"/size":18,"@id":"__imp_load_SHLoadRegUIStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6361,"/size":18,"@id":"__imp_load_PathFileExistsDefExtW"}

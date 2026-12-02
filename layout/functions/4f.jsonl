@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":213000,"/size":112,"@id":"?_Concat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194672,"/size":64,"@id":"?write_type@output_archive@tson@@AEAA_N_NW4archive_marker@details@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65984,"/size":1088,"@id":"PathCompactPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84725,"/size":139,"@id":"__imp_load_CreateBindCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85716,"/size":18,"@id":"__imp_load_GetMenuItemCount"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79803,"/size":18,"@id":"__imp_load_SHGetValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81434,"/size":18,"@id":"__imp_load_SHLockSharedEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75832,"/size":164,"@id":"__report_securityfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77148,"/size":372,"@id":"__scrt_fastfail"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14576,"/size":112,"@id":"PathCompactPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7724,"/size":18,"@id":"__imp_load_IUnknown_TranslateAcceleratorIO"}

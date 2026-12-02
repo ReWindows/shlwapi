@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176208,"/size":32,"@id":"#ordinal350"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93028,"/size":192,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125720,"/size":360,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120272,"/size":256,"@id":"PathIsDirectoryEmptyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102064,"/size":32,"@id":"SHDeleteEmptyKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102352,"/size":32,"@id":"SHOpenRegStream2A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40720,"/size":32,"@id":"StrStrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82061,"/size":18,"@id":"__imp_load_CoCreateInstance"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80801,"/size":18,"@id":"__imp_load_SHSetValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72108,"/size":139,"@id":"__imp_load_WNetGetResourceInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152256,"/size":80,"@id":"wvnsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15360,"/size":80,"@id":"PathIsDirectoryEmptyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9136,"/size":80,"@id":"wvnsprintfA"}
