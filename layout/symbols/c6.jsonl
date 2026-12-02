@@ -3,7 +3,7 @@
 {"/rva":202276,"/size":272,"/vaddr":6442653220,"@id":"?SetUnicode@CStrUTF7@@QEAAXPEBG@Z"}
 {"/procedure_size":246,"/rva":29344,"/size":246,"/vaddr":6442480288,"@id":"CalcAspectScaledRect"}
 {"/rva":235872,"/size":0,"/vaddr":6442686816,"@id":"IID_IConnectionPointContainer"}
-{"/rva":287504,"/size":0,"/vaddr":6442738448,"@id":"PKEY_MediumKeywords"}
+{"/rva":287456,"/size":0,"/vaddr":6442738400,"@id":"PKEY_MediumKeywords"}
 {"/rva":61632,"/size":0,"/vaddr":6442512576,"@id":"PathIsUNCServerShareW"}
 {"/rva":5584,"/size":176,"/vaddr":6442456528,"@id":"SHExpandEnvironmentStringsAlloc"}
 {"/rva":76576,"/size":32,"/vaddr":6442527520,"@id":"StrToInt64ExAStub"}

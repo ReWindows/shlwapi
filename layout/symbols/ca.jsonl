@@ -4,10 +4,10 @@
 {"/rva":283824,"/size":0,"/vaddr":6442734768,"@id":"??_C@_19FPOAHCMC@?$AAl?$AAa?$AAn?$AAg@"}
 {"/rva":285648,"/size":0,"/vaddr":6442736592,"@id":"??_C@_1CG@OAACDGJH@?$AA?$CF?$AAs?$AA?1?$AAN?$AAa?$AAm?$AAe?$AAd?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt@"}
 {"/rva":85752,"/size":32,"/vaddr":6442536696,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
-{"/rva":355816,"/size":0,"/vaddr":6442806760,"@id":"?moduleLock_@ModuleBase@Details@WRL@Microsoft@@0PEAXEA"}
+{"/rva":355520,"/size":0,"/vaddr":6442806464,"@id":"?moduleLock_@ModuleBase@Details@WRL@Microsoft@@0PEAXEA"}
 {"/rva":36624,"/size":32,"/vaddr":6442487568,"@id":"PathIsRelativeWStub"}
 {"/rva":43504,"/size":224,"/vaddr":6442494448,"@id":"SHSetParentHwnd"}
-{"/rva":355520,"/size":0,"/vaddr":6442806464,"@id":"WPP_MAIN_CB"}
+{"/rva":355584,"/size":0,"/vaddr":6442806528,"@id":"WPP_MAIN_CB"}
 {"/procedure_size":84,"/rva":59744,"/size":84,"/vaddr":6442510688,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":225368,"/size":0,"/vaddr":6442676312,"@id":"__imp_LoadLibraryExW"}
 {"/rva":226288,"/size":0,"/vaddr":6442677232,"@id":"__imp_PathIsPrefixW"}

@@ -3,7 +3,7 @@
 {"/rva":293872,"/size":0,"/vaddr":6442744816,"@id":"??_C@_1JK@LIADLGPF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
 {"/rva":170564,"/size":60,"/vaddr":6442621508,"@id":"?AppendPtr@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAAJPEAUPROPVALUERESULT@@PEAH@Z"}
 {"/rva":184368,"/size":204,"/vaddr":6442635312,"@id":"?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z"}
-{"/rva":355824,"/size":0,"/vaddr":6442806768,"@id":"?objectCount_@ModuleBase@Details@WRL@Microsoft@@1KC"}
+{"/rva":355528,"/size":0,"/vaddr":6442806472,"@id":"?objectCount_@ModuleBase@Details@WRL@Microsoft@@1KC"}
 {"/rva":107088,"/size":164,"/vaddr":6442558032,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/rva":88736,"/size":0,"/vaddr":6442539680,"@id":"IStream_WriteStr"}
 {"/rva":165152,"/size":32,"/vaddr":6442616096,"@id":"SHPropertyBag_ReadBSTR"}
