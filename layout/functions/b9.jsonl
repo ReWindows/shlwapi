@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":163728,"/size":192,"@id":"#ordinal410"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251504,"/size":492,"@id":"?DithScan16to8@@YAXPEAEPEBGPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4III@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135740,"/size":224,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129600,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229388,"/size":72,"@id":"?_EnsureXPathProps@CXMLPropStore@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143364,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115408,"/size":32,"@id":"IsCharSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148752,"/size":448,"@id":"PathMakeSystemFolderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190512,"/size":48,"@id":"SHSendMessageBroadcastA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163056,"/size":192,"@id":"#ordinal410"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250832,"/size":492,"@id":"?DithScan16to8@@YAXPEAEPEBGPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4III@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135068,"/size":224,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128928,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228716,"/size":72,"@id":"?_EnsureXPathProps@CXMLPropStore@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142692,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114736,"/size":32,"@id":"IsCharSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148080,"/size":448,"@id":"PathMakeSystemFolderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189840,"/size":48,"@id":"SHSendMessageBroadcastA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47569,"/size":18,"@id":"__imp_load_PSPropertyBag_Delete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101792,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101168,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}

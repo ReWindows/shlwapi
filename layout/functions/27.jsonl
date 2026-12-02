@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35024,"/size":80,"@id":"#ordinal231"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203696,"/size":80,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218088,"/size":920,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203024,"/size":80,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217416,"/size":920,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31200,"/size":224,"@id":"IStream_ReadPidl"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58046,"/size":18,"@id":"__imp_load_GetSysColor"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52540,"/size":18,"@id":"__imp_load_SHCreateStreamOnFileW"}

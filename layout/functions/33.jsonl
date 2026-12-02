@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":209056,"/size":32,"@id":"#ordinal497"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160316,"/size":152,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115824,"/size":32,"@id":"PathIsLFNFileSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208384,"/size":32,"@id":"#ordinal497"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159644,"/size":152,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115152,"/size":32,"@id":"PathIsLFNFileSpecA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36288,"/size":32,"@id":"PathParseIconLocationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116384,"/size":32,"@id":"PathRemoveExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115712,"/size":32,"@id":"PathRemoveExtensionA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32656,"/size":68,"@id":"__delayLoadHelper2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52877,"/size":18,"@id":"__imp_load_SHRegGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55224,"/size":18,"@id":"__imp_load_UnregisterClassA"}

@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":92136,"/size":228,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93236,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ID49718509@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102912,"/size":32,"@id":"PathFileExistsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107072,"/size":18,"@id":"SHFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102288,"/size":32,"@id":"PathFileExistsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106400,"/size":18,"@id":"SHFormatDateTimeW"}

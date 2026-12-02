@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":141252,"/size":180,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129972,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140580,"/size":180,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129300,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14204,"/size":112,"@id":"?_ReadUserDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174416,"/size":128,"@id":"HueToRGB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116800,"/size":32,"@id":"SHRegDeleteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173744,"/size":128,"@id":"HueToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116128,"/size":32,"@id":"SHRegDeleteUSValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47119,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadStrAlloc"}

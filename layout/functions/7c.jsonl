@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23888,"/size":336,"@id":"#ordinal18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184848,"/size":176,"@id":"#ordinal538"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157600,"/size":112,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184176,"/size":176,"@id":"#ordinal538"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156928,"/size":112,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90484,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfNum@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40584,"/size":252,"@id":"IConnectionPoint_InvokeIndirect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33312,"/size":80,"@id":"PathRemoveArgsW"}
