@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":147936,"/size":16,"@id":"#ordinal127"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101792,"/size":608,"@id":"#ordinal5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51856,"/size":16,"@id":"PathUnquoteSpacesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89104,"/size":16,"@id":"StrToIntExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63360,"/size":376,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68944,"/size":128,"@id":"__tailMerge_api_ms_win_core_com_l1_1_1_dll"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64746,"/size":12,"@id":"_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5856,"/size":390,"@id":"__report_gsfailure"}

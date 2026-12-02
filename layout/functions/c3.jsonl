@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39872,"/size":112,"@id":"#ordinal283"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72480,"/size":16,"@id":"?QueryInterface@CBasePropertyBag@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57480,"/size":442,"@id":"?SHInvokeCommandOnContextMenu2@@YAJPEAUHWND__@@PEAUIUnknown@@PEAUIContextMenu@@KIPEBDPEBGPEBUtagPOINT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111084,"/size":380,"@id":"?_MakeCommandString@@YAJPEAKPEBG1AEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49088,"/size":16,"@id":"StrCmpICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69872,"/size":32,"@id":"__imp_load_RegQueryValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70336,"/size":128,"@id":"__tailMerge_ext_ms_win_ntuser_windowclass_l1_1_1_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5492,"/size":16,"@id":"_decode_pointer"}

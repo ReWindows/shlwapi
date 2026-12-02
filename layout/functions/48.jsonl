@@ -1,5 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39088,"/size":248,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6240,"/size":866,"@id":"ApplyDefaultExts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88256,"/size":16,"@id":"SHRegDeleteUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128936,"/size":126,"@id":"StringVPrintfWorkerW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73808,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

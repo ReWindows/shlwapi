@@ -1,13 +1,1 @@
-{"/rva":53040,"/size":0,"/vaddr":6442503984,"@id":"#ordinal348"}
-{"/rva":197816,"/size":0,"/vaddr":6442648760,"@id":"??_C@_08KFPKLAKH@ReturnHr?$AA@"}
-{"/rva":242472,"/size":0,"/vaddr":6442693416,"@id":"??_C@_17LGGGMOOB@?$AA?$CF?$AAh?$AAs?$AA?$AA@"}
-{"/rva":199784,"/size":0,"/vaddr":6442650728,"@id":"??_C@_19PINKOIBI@?$AA?4?$AAb?$AAa?$AAt?$AA?$AA@"}
-{"/rva":246384,"/size":0,"/vaddr":6442697328,"@id":"??_C@_1EG@EPDPDKFG@?$AAE?$AAr?$AAr?$AAo?$AAr?$AA?5?$AAD?$AAl?$AAg?$AA?5?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AAe?$AAd?$AA?5?$AAO?$AAn?$AA?5?$AAE?$AAv?$AAe?$AAr?$AAy?$AA?5?$AAE?$AAr?$AAr@"}
-{"/rva":153792,"/size":12,"/vaddr":6442604736,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":70548,"/size":0,"/vaddr":6442521492,"@id":"IsUnregisterClassAPresent"}
-{"/rva":87296,"/size":16,"/vaddr":6442538240,"@id":"PathAddBackslashAStub"}
-{"/rva":87744,"/size":0,"/vaddr":6442538688,"@id":"PathIsUNCServerW"}
-{"/rva":166976,"/size":256,"/vaddr":6442617920,"@id":"SHRegisterValidateTemplate"}
-{"/rva":122592,"/size":80,"/vaddr":6442573536,"@id":"StrNCatW"}
-{"/rva":292916,"/size":0,"/vaddr":6442743860,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-winrt-error-l1-1-1"}
-{"/rva":186240,"/size":0,"/vaddr":6442637184,"@id":"__imp_SHRegQueryInfoUSKeyW"}
+{"/rva":18679,"/size":0,"/vaddr":6442469623,"@id":"PathIsUNCServerW"}

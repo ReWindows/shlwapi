@@ -1,13 +1,2 @@
-{"/rva":290664,"/size":0,"/vaddr":6442741608,"@id":"#ordinal140"}
-{"/rva":290416,"/size":0,"/vaddr":6442741360,"@id":"#ordinal194"}
-{"/rva":283772,"/size":0,"/vaddr":6442734716,"@id":"#ordinal397"}
-{"/rva":136608,"/size":0,"/vaddr":6442587552,"@id":"#ordinal519"}
-{"/rva":286990,"/size":0,"/vaddr":6442737934,"@id":"#ordinal554"}
-{"/rva":152720,"/size":0,"/vaddr":6442603664,"@id":"#ordinal578"}
-{"/rva":120240,"/size":212,"/vaddr":6442571184,"@id":"??0CStrOutW@@QEAA@PEADH@Z"}
-{"/rva":111724,"/size":76,"/vaddr":6442562668,"@id":"?_TryEnvSubst@@YAHAEAVShStrW@@@Z"}
-{"/rva":96864,"/size":16,"/vaddr":6442547808,"@id":"IStream_SizeStub"}
-{"/rva":48864,"/size":0,"/vaddr":6442499808,"@id":"SHStrDupW"}
-{"/procedure_size":588,"/rva":62660,"/size":588,"/vaddr":6442513604,"@id":"__DllMainCRTStartup"}
-{"/rva":184560,"/size":0,"/vaddr":6442635504,"@id":"__imp_GetSystemPaletteEntries"}
-{"/rva":184744,"/size":0,"/vaddr":6442635688,"@id":"__imp_SelectObject"}
+{"/rva":26398,"/size":0,"/vaddr":6442477342,"@id":"SHStrDupW"}
+{"/rva":5140,"/size":316,"/vaddr":6442456084,"@id":"__DllMainCRTStartup"}

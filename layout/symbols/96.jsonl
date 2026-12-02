@@ -1,15 +1,2 @@
-{"/rva":287522,"/size":0,"/vaddr":6442738466,"@id":"#ordinal243"}
-{"/rva":286696,"/size":0,"/vaddr":6442737640,"@id":"#ordinal275"}
-{"/rva":199720,"/size":0,"/vaddr":6442650664,"@id":"??_C@_19FNMGMAFF@?$AA?4?$AAh?$AAt?$AAa?$AA?$AA@"}
-{"/rva":72316,"/size":24,"/vaddr":6442523260,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/rva":314712,"/size":0,"/vaddr":6442765656,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
-{"/procedure_size":210,"/rva":32752,"/size":210,"/vaddr":6442483696,"@id":"PROPVALUERESULT::~PROPVALUERESULT"}
-{"/rva":97088,"/size":0,"/vaddr":6442548032,"@id":"SHDeleteEmptyKeyW"}
-{"/rva":152624,"/size":16,"/vaddr":6442603568,"@id":"SHPropertyBag_WritePOINTS"}
-{"/rva":59520,"/size":32,"/vaddr":6442510464,"@id":"SHQueryValueExWStub"}
-{"/rva":88224,"/size":0,"/vaddr":6442539168,"@id":"SHRegDeleteEmptyUSKeyA"}
-{"/rva":67872,"/size":16,"/vaddr":6442518816,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
-{"/rva":266912,"/size":0,"/vaddr":6442717856,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
-{"/rva":187832,"/size":0,"/vaddr":6442638776,"@id":"__imp_DeleteTimerQueueTimer"}
-{"/rva":184976,"/size":0,"/vaddr":6442635920,"@id":"__imp_DialogBoxParamW"}
-{"/rva":71168,"/size":32,"/vaddr":6442522112,"@id":"__imp_load_ApphelpCheckShellObject"}
+{"/rva":22224,"/size":0,"/vaddr":6442473168,"@id":"SHDeleteEmptyKeyW"}
+{"/rva":23805,"/size":0,"/vaddr":6442474749,"@id":"SHRegDeleteEmptyUSKeyA"}

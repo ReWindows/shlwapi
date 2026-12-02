@@ -1,15 +1,2 @@
-{"/rva":57248,"/size":0,"/vaddr":6442508192,"@id":"#ordinal571"}
-{"/rva":282570,"/size":0,"/vaddr":6442733514,"@id":"#ordinal81"}
-{"/rva":242048,"/size":0,"/vaddr":6442692992,"@id":"??_C@_13HOIJIPNN@?$AA?5?$AA?$AA@"}
-{"/rva":198808,"/size":0,"/vaddr":6442649752,"@id":"??_C@_19MKPFFCJK@?$AA?4?$AAa?$AAv?$AAi?$AA?$AA@"}
-{"/rva":196016,"/size":0,"/vaddr":6442646960,"@id":"??_C@_1GG@JIBOPEHI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe@"}
-{"/rva":36108,"/size":0,"/vaddr":6442487052,"@id":"?InternalRelease@?$ComPtr@UIPropertyDescription@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":24268,"/size":156,"/vaddr":6442475212,"@id":"?_AddResourceSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUHINSTANCE__@@HPEBG1PEAUIXMLDOMSchemaCollection2@@@Z"}
-{"/rva":311312,"/size":0,"/vaddr":6442762256,"@id":"Microsoft_Windows_Shell_Core_Provider_Context"}
-{"/rva":87344,"/size":0,"/vaddr":6442538288,"@id":"PathAppendA"}
-{"/rva":197568,"/size":0,"/vaddr":6442648512,"@id":"SID_STopLevelBrowser"}
-{"/rva":89008,"/size":0,"/vaddr":6442539952,"@id":"StrSpnW"}
-{"/rva":195864,"/size":0,"/vaddr":6442646808,"@id":"_GUID_c46ca590_3c3f_11d2_bee6_0000f805ca57"}
-{"/rva":292776,"/size":0,"/vaddr":6442743720,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l2-1-0"}
-{"/rva":187368,"/size":0,"/vaddr":6442638312,"@id":"__imp_StrCpyNW"}
-{"/rva":59968,"/size":32,"/vaddr":6442510912,"@id":"__imp_load_ILFree"}
+{"/rva":15705,"/size":0,"/vaddr":6442466649,"@id":"PathAppendA"}
+{"/rva":29112,"/size":0,"/vaddr":6442480056,"@id":"StrSpnW"}

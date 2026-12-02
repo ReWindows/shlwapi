@@ -1,9 +1,2 @@
-{"/rva":201240,"/size":0,"/vaddr":6442652184,"@id":"??_C@_19DGICBEEO@?$AA?4?$AAo?$AAp?$AAs?$AA?$AA@"}
-{"/rva":72276,"/size":28,"/vaddr":6442523220,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/rva":54368,"/size":16,"/vaddr":6442505312,"@id":"IStream_ResetStub"}
-{"/rva":288532,"/size":0,"/vaddr":6442739476,"@id":"SHDeleteOrphanKeyA"}
-{"/rva":136512,"/size":96,"/vaddr":6442587456,"@id":"SHUnregisterClassesA"}
-{"/rva":47696,"/size":0,"/vaddr":6442498640,"@id":"UrlCanonicalizeW"}
-{"/rva":186936,"/size":0,"/vaddr":6442637880,"@id":"__imp_PathMatchSpecExW"}
-{"/rva":186512,"/size":0,"/vaddr":6442637456,"@id":"__imp_PathUnExpandEnvStringsA"}
-{"/rva":60288,"/size":32,"/vaddr":6442511232,"@id":"__imp_load_PSFormatDateTimeW"}
+{"/rva":30202,"/size":0,"/vaddr":6442481146,"@id":"UrlCanonicalizeW"}
+{"/procedure_size":3,"/rva":4256,"/size":3,"/vaddr":6442455200,"@id":"_TlgDefineProvider_annotation__Tlgg_hForwarderLoggingProviderProv"}

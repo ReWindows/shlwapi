@@ -1,8 +1,1 @@
-{"@id":"?GetCipherStrength@@YAKXZ","symbol_ids":["?GetCipherStrength@@YAKXZ"]}
-{"@id":"?_AssocMakeCommand@@YAJKPEAUHKEY__@@PEBG1@Z","symbol_ids":["?_AssocMakeCommand@@YAJKPEAUHKEY__@@PEBG1@Z"]}
-{"@id":"DPA_InsertPtr","symbol_ids":["DPA_InsertPtr"]}
-{"@id":"SHQueryInfoKeyW","symbol_ids":["SHQueryInfoKeyW","SHQueryInfoKeyWStub"]}
-{"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
-{"@id":"__imp_load_SHCreateWorkerWindowW","symbol_ids":["__imp_load_SHCreateWorkerWindowW"]}
-{"@id":"wnsprintfA","symbol_ids":["wnsprintfA"]}
