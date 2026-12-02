@@ -1,6 +1,6 @@
 {"/rva":23008,"/size":0,"/vaddr":6442473952,"@id":"#ordinal211"}
 {"/rva":124272,"/size":0,"/vaddr":6442575216,"@id":"??_C@_1O@FHBGLCIO@?$AAC?$AAL?$AAS?$AAI?$AAD?$AA?2?$AA?$AA@"}
-{"/rva":91104,"/size":16,"/vaddr":6442542048,"@id":"?QueryInterface@CXMLPropStore@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":91264,"/size":16,"/vaddr":6442542208,"@id":"?QueryInterface@CXMLPropStore@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":33968,"/size":144,"/vaddr":6442484912,"@id":"IUnknown_QueryServiceForWebBrowserApp"}
 {"/rva":158539,"/size":0,"/vaddr":6442609483,"@id":"SHRegGetUSValueA"}
 {"/rva":114832,"/size":0,"/vaddr":6442565776,"@id":"__imp_CloseHandle"}
@@ -8,4 +8,4 @@
 {"/rva":189240,"/size":0,"/vaddr":6442640184,"@id":"__imp_GetMenuItemCount"}
 {"/rva":115440,"/size":0,"/vaddr":6442566384,"@id":"__imp_PathFindExtensionW"}
 {"/rva":188824,"/size":0,"/vaddr":6442639768,"@id":"__imp_PropVariantCopy"}
-{"/rva":104035,"/size":133,"/vaddr":6442554979,"@id":"__imp_load_CreatePopupMenu"}
+{"/rva":104195,"/size":133,"/vaddr":6442555139,"@id":"__imp_load_CreatePopupMenu"}

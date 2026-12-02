@@ -5,5 +5,5 @@
 {"/rva":114856,"/size":0,"/vaddr":6442565800,"@id":"__imp_HeapFree"}
 {"/rva":116040,"/size":0,"/vaddr":6442566984,"@id":"__imp_SHCoCreateInstance"}
 {"/rva":189432,"/size":0,"/vaddr":6442640376,"@id":"__imp_SetParent"}
-{"/rva":102726,"/size":12,"/vaddr":6442553670,"@id":"__imp_load_SHQueryValueExW"}
+{"/rva":102886,"/size":12,"/vaddr":6442553830,"@id":"__imp_load_SHQueryValueExW"}
 {"/rva":114664,"/size":0,"/vaddr":6442565608,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

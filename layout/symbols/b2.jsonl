@@ -2,7 +2,7 @@
 {"/rva":110912,"/size":0,"/vaddr":6442561856,"@id":"??_7CIniPropertyBag@@6BIPropertyBag2@@@"}
 {"/rva":76884,"/size":924,"/vaddr":6442527828,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
 {"/rva":178504,"/size":0,"/vaddr":6442629448,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
-{"/procedure_size":327,"/rva":89856,"/size":327,"/vaddr":6442540800,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"}
+{"/procedure_size":327,"/rva":90016,"/size":327,"/vaddr":6442540960,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"}
 {"/rva":152735,"/size":0,"/vaddr":6442603679,"@id":"PathQuoteSpacesW"}
 {"/rva":36176,"/size":208,"/vaddr":6442487120,"@id":"SHStripMneumonicW"}
 {"/rva":136976,"/size":0,"/vaddr":6442587920,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_thread_l1_1_0_dll"}

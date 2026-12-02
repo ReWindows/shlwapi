@@ -1,9 +1,9 @@
 {"/rva":110976,"/size":0,"/vaddr":6442561920,"@id":"??_7CRegPropertyBag@@6BIPropertyBag@@@"}
 {"/rva":43264,"/size":352,"/vaddr":6442494208,"@id":"?EnumConnectionPointSinks@@YAJPEAUIConnectionPoint@@PEBU_GUID@@1P6AJPEAUIUnknown@@_J@Z3@Z"}
-{"/rva":91072,"/size":16,"/vaddr":6442542016,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":91232,"/size":16,"/vaddr":6442542176,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":162166,"/size":0,"/vaddr":6442613110,"@id":"StrCmpNW"}
 {"/rva":166124,"/size":0,"/vaddr":6442617068,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
-{"/rva":104714,"/size":133,"/vaddr":6442555658,"@id":"__imp_load_GetDeviceCaps"}
-{"/rva":105777,"/size":133,"/vaddr":6442556721,"@id":"__imp_load_GetTextExtentExPointI"}
-{"/rva":102678,"/size":12,"/vaddr":6442553622,"@id":"__imp_load_SHCreateThreadWithHandle"}
-{"/rva":102134,"/size":0,"/vaddr":6442553078,"@id":"__tailMerge_api_ms_win_shcore_registry_l1_1_1_dll"}
+{"/rva":104874,"/size":133,"/vaddr":6442555818,"@id":"__imp_load_GetDeviceCaps"}
+{"/rva":105937,"/size":133,"/vaddr":6442556881,"@id":"__imp_load_GetTextExtentExPointI"}
+{"/rva":102838,"/size":12,"/vaddr":6442553782,"@id":"__imp_load_SHCreateThreadWithHandle"}
+{"/rva":102294,"/size":0,"/vaddr":6442553238,"@id":"__tailMerge_api_ms_win_shcore_registry_l1_1_1_dll"}

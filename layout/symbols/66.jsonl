@@ -6,5 +6,5 @@
 {"/rva":178144,"/size":0,"/vaddr":6442629088,"@id":"__hmod__ext_ms_win_advapi32_safer_l1_1_0_dll"}
 {"/rva":115632,"/size":0,"/vaddr":6442566576,"@id":"__imp_StrCmpNW"}
 {"/rva":116152,"/size":0,"/vaddr":6442567096,"@id":"__imp__get_errno"}
-{"/rva":104216,"/size":12,"/vaddr":6442555160,"@id":"__imp_load_RemoveMenu"}
+{"/rva":104376,"/size":12,"/vaddr":6442555320,"@id":"__imp_load_RemoveMenu"}
 {"/rva":140592,"/size":0,"/vaddr":6442591536,"@id":"api-ms-win-shcore-comhelpers-l1-1-0_NULL_THUNK_DATA_DLB"}

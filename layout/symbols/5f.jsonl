@@ -4,6 +4,6 @@
 {"/rva":166384,"/size":0,"/vaddr":6442617328,"@id":"__IMPORT_DESCRIPTOR_MrmCoreR"}
 {"/rva":188544,"/size":0,"/vaddr":6442639488,"@id":"__imp_InitPropVariantFromStringAsVector"}
 {"/rva":115624,"/size":0,"/vaddr":6442566568,"@id":"__imp_StrDupW"}
-{"/rva":105644,"/size":0,"/vaddr":6442556588,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}
+{"/rva":105804,"/size":0,"/vaddr":6442556748,"@id":"__tailMerge_ext_ms_win_gdi_draw_l1_1_1_dll"}
 {"/rva":189304,"/size":0,"/vaddr":6442640248,"@id":"ext-ms-win-ole32-bindctx-l1-1-0_NULL_THUNK_DATA_DLA"}
 {"/rva":138712,"/size":0,"/vaddr":6442589656,"@id":"ext-ms-win-rtcore-ntuser-sysparams-l1-1-0_NULL_THUNK_DATA_DLN"}

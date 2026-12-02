@@ -1,7 +1,7 @@
 {"/rva":122704,"/size":0,"/vaddr":6442573648,"@id":"??_C@_1M@DPKCEAKN@?$AAa?$AAu?$AAd?$AAi?$AAo?$AA?$AA@"}
 {"/rva":126512,"/size":0,"/vaddr":6442577456,"@id":"??_C@_1O@BFCALFK@?$AAB?$AAa?$AAg?$AAM?$AAR?$AAU?$AA?$AA@"}
 {"/rva":153607,"/size":0,"/vaddr":6442604551,"@id":"PathRenameExtensionA"}
-{"/rva":99252,"/size":572,"/vaddr":6442550196,"@id":"_CRT_INIT"}
+{"/rva":99412,"/size":572,"/vaddr":6442550356,"@id":"_CRT_INIT"}
 {"/rva":115656,"/size":0,"/vaddr":6442566600,"@id":"__imp_StrCmpNIW"}
 {"/rva":129672,"/size":0,"/vaddr":6442580616,"@id":"__pfnDliFailureHook2"}
 {"/rva":115168,"/size":0,"/vaddr":6442566112,"@id":"api-ms-win-core-privateprofile-l1-1-1_NULL_THUNK_DATA"}

@@ -5,7 +5,7 @@
 {"/rva":126592,"/size":0,"/vaddr":6442577536,"@id":"??_C@_1CG@IMCEDDEK@?$AAB?$AAa?$AAg?$AAs?$AA?2?$AAA?$AAl?$AAl?$AAF?$AAo?$AAl?$AAd?$AAe?$AAr?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
 {"/rva":68208,"/size":0,"/vaddr":6442519152,"@id":"?endPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"}
 {"/rva":12048,"/size":436,"/vaddr":6442462992,"@id":"AssocGetPerceivedType"}
-{"/rva":103056,"/size":6,"/vaddr":6442554000,"@id":"SHRegGetCLSIDKey"}
-{"/rva":106626,"/size":6,"/vaddr":6442557570,"@id":"__chkstk"}
+{"/rva":103216,"/size":6,"/vaddr":6442554160,"@id":"SHRegGetCLSIDKey"}
+{"/rva":106786,"/size":6,"/vaddr":6442557730,"@id":"__chkstk"}
 {"/rva":115800,"/size":0,"/vaddr":6442566744,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":115640,"/size":0,"/vaddr":6442566584,"@id":"__imp_StrRStrIW"}

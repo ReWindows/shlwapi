@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22512,"/size":160,"@id":"#ordinal208"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32080,"/size":144,"@id":"#ordinal509"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90960,"/size":16,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104490,"/size":12,"@id":"__imp_load_UnregisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91120,"/size":16,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104650,"/size":12,"@id":"__imp_load_UnregisterClassW"}

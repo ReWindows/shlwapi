@@ -6,4 +6,4 @@
 {"/rva":154819,"/size":0,"/vaddr":6442605763,"@id":"SHAnsiToUnicode"}
 {"/rva":157565,"/size":0,"/vaddr":6442608509,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/rva":115176,"/size":0,"/vaddr":6442566120,"@id":"__imp_ExpandEnvironmentStringsW"}
-{"/rva":102822,"/size":0,"/vaddr":6442553766,"@id":"__tailMerge_SHCORE_dll"}
+{"/rva":102982,"/size":0,"/vaddr":6442553926,"@id":"__tailMerge_SHCORE_dll"}

@@ -6,7 +6,7 @@
 {"/rva":57824,"/size":288,"/vaddr":6442508768,"@id":"?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z"}
 {"/rva":74784,"/size":364,"/vaddr":6442525728,"@id":"SHCreatePropertyStoreOnXML"}
 {"/rva":37376,"/size":240,"/vaddr":6442488320,"@id":"SHInvokeCommandWithFlagsAndSite"}
-{"/rva":102086,"/size":26,"/vaddr":6442553030,"@id":"__imp_load_IUnknown_SetSite"}
-{"/procedure_size":27,"/rva":107648,"/size":27,"/vaddr":6442558592,"@id":"_onexit$fin$0"}
+{"/rva":102246,"/size":26,"/vaddr":6442553190,"@id":"__imp_load_IUnknown_SetSite"}
+{"/procedure_size":27,"/rva":107808,"/size":27,"/vaddr":6442558752,"@id":"_onexit$fin$0"}
 {"/procedure_size":10,"/rva":4240,"/size":10,"/vaddr":6442455184,"@id":"`dynamic initializer for 'g_csrwlockRestrictions''"}
 {"/rva":189176,"/size":0,"/vaddr":6442640120,"@id":"ext-ms-win-ntuser-dialogbox-l1-1-1_NULL_THUNK_DATA_DLA"}

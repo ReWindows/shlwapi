@@ -4,4 +4,4 @@
 {"/rva":75968,"/size":160,"/vaddr":6442526912,"@id":"?GetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"}
 {"/rva":4400,"/size":16,"/vaddr":6442455344,"@id":"SHCreateThreadWithHandleStub"}
 {"/rva":116120,"/size":0,"/vaddr":6442567064,"@id":"__imp_malloc"}
-{"/rva":104726,"/size":0,"/vaddr":6442555670,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
+{"/rva":104886,"/size":0,"/vaddr":6442555830,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}

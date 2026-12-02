@@ -3,7 +3,7 @@
 {"/rva":45568,"/size":48,"/vaddr":6442496512,"@id":"QuerySourceCreateFromKey"}
 {"/rva":21392,"/size":32,"/vaddr":6442472336,"@id":"ShellMessageBoxW"}
 {"/rva":164473,"/size":0,"/vaddr":6442615417,"@id":"UrlCombineA"}
-{"/rva":101600,"/size":48,"/vaddr":6442552544,"@id":"_ValidateImageBase"}
+{"/rva":101760,"/size":48,"/vaddr":6442552704,"@id":"_ValidateImageBase"}
 {"/rva":188560,"/size":0,"/vaddr":6442639504,"@id":"__imp_PSPropertyKeyFromString"}
-{"/rva":99084,"/size":12,"/vaddr":6442550028,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
-{"/rva":103737,"/size":12,"/vaddr":6442554681,"@id":"__imp_load_PropVariantClear"}
+{"/rva":99244,"/size":12,"/vaddr":6442550188,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
+{"/rva":103897,"/size":12,"/vaddr":6442554841,"@id":"__imp_load_PropVariantClear"}

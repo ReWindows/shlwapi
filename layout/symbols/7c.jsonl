@@ -7,5 +7,5 @@
 {"/rva":39520,"/size":160,"/vaddr":6442490464,"@id":"SKSetValueW"}
 {"/rva":137552,"/size":0,"/vaddr":6442588496,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_gdi_font_l1_1_3_dll"}
 {"/rva":129672,"/size":0,"/vaddr":6442580616,"@id":"__pfnDefaultDliFailureHook2"}
-{"/rva":100496,"/size":32,"/vaddr":6442551440,"@id":"__security_check_cookie"}
+{"/rva":100656,"/size":32,"/vaddr":6442551600,"@id":"__security_check_cookie"}
 {"/rva":114880,"/size":0,"/vaddr":6442565824,"@id":"api-ms-win-core-heap-l1-2-0_NULL_THUNK_DATA"}

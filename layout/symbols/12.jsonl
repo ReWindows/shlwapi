@@ -4,4 +4,4 @@
 {"/rva":163557,"/size":0,"/vaddr":6442614501,"@id":"StrStrNIW"}
 {"/rva":129400,"/size":0,"/vaddr":6442580344,"@id":"_GUID_7fd52380_4e07_101b_ae2d_08002b2ec713"}
 {"/rva":188664,"/size":0,"/vaddr":6442639608,"@id":"__imp_GUIDFromStringW"}
-{"/rva":104168,"/size":12,"/vaddr":6442555112,"@id":"__imp_load_GetMenuDefaultItem"}
+{"/rva":104328,"/size":12,"/vaddr":6442555272,"@id":"__imp_load_GetMenuDefaultItem"}

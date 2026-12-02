@@ -1,7 +1,7 @@
 {"/rva":121536,"/size":0,"/vaddr":6442572480,"@id":"??_C@_19IIFKHNNO@?$AA?4?$AAp?$AAs?$AAt?$AA?$AA@"}
 {"/rva":121632,"/size":0,"/vaddr":6442572576,"@id":"??_C@_19PCBDLANM@?$AA?4?$AAs?$AAh?$AAs?$AA?$AA@"}
 {"/rva":122664,"/size":0,"/vaddr":6442573608,"@id":"??_C@_1BG@NJOGOKOK@?$AA?4?$AAs?$AAe?$AAa?$AAr?$AAc?$AAh?$AA?9?$AAm?$AAs?$AA?$AA@"}
-{"/rva":88176,"/size":496,"/vaddr":6442539120,"@id":"?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEAUHKEY__@@PEBG@Z"}
+{"/rva":88336,"/size":496,"/vaddr":6442539280,"@id":"?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEAUHKEY__@@PEBG@Z"}
 {"/rva":7168,"/size":240,"/vaddr":6442458112,"@id":"AssocQueryStringByKeyW"}
 {"/rva":155948,"/size":0,"/vaddr":6442606892,"@id":"SHEnumKeyExW"}
 {"/rva":129520,"/size":0,"/vaddr":6442580464,"@id":"WPP_ThisDir_CTLGUID_ShellTraceImageValidatorProvider"}

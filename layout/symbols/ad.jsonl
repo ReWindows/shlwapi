@@ -4,6 +4,6 @@
 {"/rva":161090,"/size":0,"/vaddr":6442612034,"@id":"StrChrIA"}
 {"/rva":4368,"/size":16,"/vaddr":6442455312,"@id":"StrIsIntlEqualWStub"}
 {"/rva":165864,"/size":0,"/vaddr":6442616808,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
-{"/rva":103701,"/size":12,"/vaddr":6442554645,"@id":"__imp_load_VariantInit"}
+{"/rva":103861,"/size":12,"/vaddr":6442554805,"@id":"__imp_load_VariantInit"}
 {"/rva":115192,"/size":0,"/vaddr":6442566136,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}
 {"/rva":189472,"/size":0,"/vaddr":6442640416,"@id":"ext-ms-win-rtcore-ntuser-window-ext-l1-1-0_NULL_THUNK_DATA_DLA"}

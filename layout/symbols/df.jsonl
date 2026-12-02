@@ -5,6 +5,6 @@
 {"/rva":37680,"/size":64,"/vaddr":6442488624,"@id":"SHInvokeCommandOnContextMenuEx"}
 {"/rva":162949,"/size":0,"/vaddr":6442613893,"@id":"StrRChrIA"}
 {"/rva":163271,"/size":0,"/vaddr":6442614215,"@id":"StrSpnA"}
-{"/procedure_size":102,"/rva":107479,"/size":102,"/vaddr":6442558423,"@id":"__DllMainCRTStartup$filt$7"}
+{"/procedure_size":102,"/rva":107639,"/size":102,"/vaddr":6442558583,"@id":"__DllMainCRTStartup$filt$7"}
 {"/rva":188520,"/size":0,"/vaddr":6442639464,"@id":"__imp_PropVariantToStringAlloc"}
-{"/rva":105499,"/size":133,"/vaddr":6442556443,"@id":"__imp_load_SelectObject"}
+{"/rva":105659,"/size":133,"/vaddr":6442556603,"@id":"__imp_load_SelectObject"}

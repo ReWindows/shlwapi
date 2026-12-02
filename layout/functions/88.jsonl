@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":95744,"/size":16,"@id":"?GetFirstEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95904,"/size":16,"@id":"?GetFirstEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5376,"/size":168,"@id":"?SetStr@ShStrW@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49148,"/size":60,"@id":"?_GetViewStateKey@CViewStatePropertyBag@@AEAAPEAUHKEY__@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107581,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104847,"/size":133,"@id":"__imp_load_SystemParametersInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107741,"/size":35,"@id":"__DllMainCRTStartup$fin$8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105007,"/size":133,"@id":"__imp_load_SystemParametersInfoW"}

@@ -4,9 +4,9 @@
 {"/rva":178608,"/size":0,"/vaddr":6442629552,"@id":"?module_@ModuleBase@Details@WRL@Microsoft@@2PEAV1234@EA"}
 {"/rva":7408,"/size":216,"/vaddr":6442458352,"@id":"AssocQueryKeyW"}
 {"/rva":157888,"/size":0,"/vaddr":6442608832,"@id":"SHRegEnumUSKeyA"}
-{"/rva":101520,"/size":80,"/vaddr":6442552464,"@id":"_IsNonwritableInCurrentImage"}
-{"/rva":102774,"/size":12,"/vaddr":6442553718,"@id":"__imp_load_IStream_Reset"}
-{"/rva":99060,"/size":12,"/vaddr":6442550004,"@id":"__imp_load_PropVariantToVariant"}
-{"/rva":105765,"/size":12,"/vaddr":6442556709,"@id":"__imp_load_SetBkColor"}
+{"/rva":101680,"/size":80,"/vaddr":6442552624,"@id":"_IsNonwritableInCurrentImage"}
+{"/rva":102934,"/size":12,"/vaddr":6442553878,"@id":"__imp_load_IStream_Reset"}
+{"/rva":99220,"/size":12,"/vaddr":6442550164,"@id":"__imp_load_PropVariantToVariant"}
+{"/rva":105925,"/size":12,"/vaddr":6442556869,"@id":"__imp_load_SetBkColor"}
 {"/rva":118880,"/size":0,"/vaddr":6442569824,"@id":"__sz_ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_dll"}
 {"/rva":178576,"/size":0,"/vaddr":6442629520,"@id":"g_pfnResultLoggingCallback"}

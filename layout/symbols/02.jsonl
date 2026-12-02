@@ -6,5 +6,5 @@
 {"/rva":129144,"/size":0,"/vaddr":6442580088,"@id":"_GUID_1545cdfa_9e4e_4497_a8a4_2bf7d0112c44"}
 {"/rva":178080,"/size":0,"/vaddr":6442629024,"@id":"__hmod__api_ms_win_shcore_thread_l1_1_0_dll"}
 {"/rva":189448,"/size":0,"/vaddr":6442640392,"@id":"__imp_GetPropW"}
-{"/rva":105378,"/size":0,"/vaddr":6442556322,"@id":"__tailMerge_ext_ms_win_msiltcfg_msi_l1_1_0_dll"}
-{"/rva":101872,"/size":4,"/vaddr":6442552816,"@id":"_guard_check_icall_nop"}
+{"/rva":105538,"/size":0,"/vaddr":6442556482,"@id":"__tailMerge_ext_ms_win_msiltcfg_msi_l1_1_0_dll"}
+{"/rva":102032,"/size":4,"/vaddr":6442552976,"@id":"_guard_check_icall_nop"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":96768,"/size":48,"@id":"??_E?$DefaultModule@$00@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104636,"/size":78,"@id":"IsGetDeviceCapsPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103761,"/size":12,"@id":"__imp_load_SysAllocStringLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106644,"/size":28,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96928,"/size":48,"@id":"??_E?$DefaultModule@$00@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104796,"/size":78,"@id":"IsGetDeviceCapsPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103921,"/size":12,"@id":"__imp_load_SysAllocStringLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106804,"/size":28,"@id":"memset"}

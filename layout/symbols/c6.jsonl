@@ -1,7 +1,7 @@
 {"/rva":42148,"/size":160,"/vaddr":6442493092,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
 {"/rva":4500,"/size":156,"/vaddr":6442455444,"@id":"?GetObjectFromBindCtx@@YAJPEAUIBindCtx@@PEBGAEBU_GUID@@PEAPEAX@Z"}
-{"/rva":93100,"/size":272,"/vaddr":6442544044,"@id":"?SetUnicode@CStrUTF7@@QEAAXPEBG@Z"}
+{"/rva":93260,"/size":272,"/vaddr":6442544204,"@id":"?SetUnicode@CStrUTF7@@QEAAXPEBG@Z"}
 {"/rva":119288,"/size":0,"/vaddr":6442570232,"@id":"IID_IConnectionPointContainer"}
 {"/rva":129832,"/size":0,"/vaddr":6442580776,"@id":"PKEY_MediumKeywords"}
 {"/rva":151726,"/size":0,"/vaddr":6442602670,"@id":"PathIsUNCServerShareW"}
-{"/rva":92272,"/size":284,"/vaddr":6442543216,"@id":"SHExpandEnvironmentStringsAlloc"}
+{"/rva":92432,"/size":284,"/vaddr":6442543376,"@id":"SHExpandEnvironmentStringsAlloc"}

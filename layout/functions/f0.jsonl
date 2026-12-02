@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79664,"/size":208,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10108,"/size":180,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31424,"/size":176,"@id":"IUnknown_QueryStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102080,"/size":6,"@id":"IUnknown_Set"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96864,"/size":280,"@id":"McGenControlCallbackV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102240,"/size":6,"@id":"IUnknown_Set"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97024,"/size":280,"@id":"McGenControlCallbackV2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39248,"/size":96,"@id":"SHGetShellKeyEx"}

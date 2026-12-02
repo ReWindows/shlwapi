@@ -1,7 +1,7 @@
 {"/rva":46720,"/size":0,"/vaddr":6442497664,"@id":"#ordinal19"}
 {"/rva":35200,"/size":0,"/vaddr":6442486144,"@id":"#ordinal238"}
 {"/rva":22384,"/size":0,"/vaddr":6442473328,"@id":"#ordinal617"}
-{"/rva":90896,"/size":16,"/vaddr":6442541840,"@id":"?AddRef@CXMLPropStore@@W7EAAKXZ"}
+{"/rva":91056,"/size":16,"/vaddr":6442542000,"@id":"?AddRef@CXMLPropStore@@W7EAAKXZ"}
 {"/rva":178360,"/size":0,"/vaddr":6442629304,"@id":"?g_pProcessLocalData@details_abi@wil@@3PEAV?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@12@EA"}
 {"/rva":39344,"/size":176,"/vaddr":6442490288,"@id":"SKGetValueW"}
 {"/rva":162709,"/size":0,"/vaddr":6442613653,"@id":"StrIsIntlEqualW"}

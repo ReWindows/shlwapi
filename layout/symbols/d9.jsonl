@@ -2,9 +2,9 @@
 {"/rva":151869,"/size":0,"/vaddr":6442602813,"@id":"PathIsUNCW"}
 {"/rva":152983,"/size":0,"/vaddr":6442603927,"@id":"PathRemoveBackslashA"}
 {"/rva":23696,"/size":396,"/vaddr":6442474640,"@id":"SHPinDllOfCLSID"}
-{"/procedure_size":84,"/rva":107116,"/size":84,"/vaddr":6442558060,"@id":"__DllMainCRTStartup$filt$3"}
+{"/procedure_size":84,"/rva":107276,"/size":84,"/vaddr":6442558220,"@id":"__DllMainCRTStartup$filt$3"}
 {"/rva":189152,"/size":0,"/vaddr":6442640096,"@id":"__imp_MsiGetProductInfoW"}
 {"/rva":188536,"/size":0,"/vaddr":6442639480,"@id":"__imp_PropVariantChangeType"}
 {"/rva":188648,"/size":0,"/vaddr":6442639592,"@id":"__imp_SHGlobalCounterGetValue"}
-{"/rva":103532,"/size":12,"/vaddr":6442554476,"@id":"__imp_load_CoTaskMemAlloc"}
+{"/rva":103692,"/size":12,"/vaddr":6442554636,"@id":"__imp_load_CoTaskMemAlloc"}
 {"/rva":116296,"/size":0,"/vaddr":6442567240,"@id":"__imp_memcmp"}

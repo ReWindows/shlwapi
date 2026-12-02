@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":70348,"/size":276,"@id":"?RetrieveRootNodeAndNamespace@CStubSaxParser2@CXMLPropStoreSaxParser@@QEAAJPEAPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106536,"/size":90,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103809,"/size":15,"@id":"__imp_load_CoWaitForMultipleHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105318,"/size":12,"@id":"__imp_load_GetPropW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106696,"/size":90,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103969,"/size":15,"@id":"__imp_load_CoWaitForMultipleHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105478,"/size":12,"@id":"__imp_load_GetPropW"}

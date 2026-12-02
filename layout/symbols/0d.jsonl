@@ -1,6 +1,6 @@
 {"/rva":128488,"/size":0,"/vaddr":6442579432,"@id":"??_C@_0CI@HDPAHIOI@Error?5?8?$CFws?8?0?5line?5?$CFd?0?5column?5?$CFd?5@"}
 {"/rva":74160,"/size":0,"/vaddr":6442525104,"@id":"??_ECStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z"}
-{"/rva":91152,"/size":16,"/vaddr":6442542096,"@id":"?QueryInterface@CXMLPropStore@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":91312,"/size":16,"/vaddr":6442542256,"@id":"?QueryInterface@CXMLPropStore@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":52864,"/size":324,"/vaddr":6442503808,"@id":"?Write@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
 {"/rva":76328,"/size":556,"/vaddr":6442527272,"@id":"?_AddPropKeysToDSA@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@AEBU_GUID@@@Z"}
 {"/rva":68048,"/size":112,"/vaddr":6442518992,"@id":"?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ"}

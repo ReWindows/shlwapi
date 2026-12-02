@@ -7,5 +7,5 @@
 {"/rva":166364,"/size":0,"/vaddr":6442617308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-shell-shellcom-l1-1-0"}
 {"/rva":188576,"/size":0,"/vaddr":6442639520,"@id":"__imp_PSGetPropertyDescription"}
 {"/rva":116136,"/size":0,"/vaddr":6442567080,"@id":"__imp___C_specific_handler"}
-{"/rva":104180,"/size":12,"/vaddr":6442555124,"@id":"__imp_load_DestroyMenu"}
-{"/rva":105789,"/size":0,"/vaddr":6442556733,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_3_dll"}
+{"/rva":104340,"/size":12,"/vaddr":6442555284,"@id":"__imp_load_DestroyMenu"}
+{"/rva":105949,"/size":0,"/vaddr":6442556893,"@id":"__tailMerge_ext_ms_win_gdi_font_l1_1_3_dll"}

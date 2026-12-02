@@ -4,6 +4,6 @@
 {"/rva":178352,"/size":0,"/vaddr":6442629296,"@id":"?depth@?4??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4JC"}
 {"/rva":155575,"/size":0,"/vaddr":6442606519,"@id":"SHDeleteEmptyKeyW"}
 {"/rva":157475,"/size":0,"/vaddr":6442608419,"@id":"SHRegDeleteEmptyUSKeyA"}
-{"/rva":103024,"/size":6,"/vaddr":6442553968,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
+{"/rva":103184,"/size":6,"/vaddr":6442554128,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
 {"/rva":137328,"/size":0,"/vaddr":6442588272,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rtcore_gdi_devcaps_l1_1_0_dll"}
 {"/rva":114848,"/size":0,"/vaddr":6442565792,"@id":"__imp_HeapReAlloc"}

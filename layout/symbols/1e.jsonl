@@ -3,6 +3,6 @@
 {"/rva":86784,"/size":432,"/vaddr":6442537728,"@id":"?Commit@CXMLPropStore@@UEAAJXZ"}
 {"/rva":80196,"/size":768,"/vaddr":6442531140,"@id":"?_InitXPathProps@CXMLPropStore@@IEAAJXZ"}
 {"/rva":114696,"/size":0,"/vaddr":6442565640,"@id":"__imp_DelayLoadFailureHook"}
-{"/rva":101244,"/size":144,"/vaddr":6442552188,"@id":"_onexit"}
+{"/rva":101404,"/size":144,"/vaddr":6442552348,"@id":"_onexit"}
 {"/rva":114928,"/size":0,"/vaddr":6442565872,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}
 {"/rva":138448,"/size":0,"/vaddr":6442589392,"@id":"ext-ms-win-gdi-font-l1-1-1_NULL_THUNK_DATA_DLN"}

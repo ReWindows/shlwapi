@@ -7,5 +7,5 @@
 {"/rva":178472,"/size":0,"/vaddr":6442629416,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
 {"/rva":21200,"/size":176,"/vaddr":6442472144,"@id":"SHExpandEnvironmentStringsForUserW"}
 {"/rva":159761,"/size":0,"/vaddr":6442610705,"@id":"SHRegWriteUSValueW"}
-{"/rva":105330,"/size":12,"/vaddr":6442556274,"@id":"__imp_load_SetPropW"}
+{"/rva":105490,"/size":12,"/vaddr":6442556434,"@id":"__imp_load_SetPropW"}
 {"/rva":141232,"/size":0,"/vaddr":6442592176,"@id":"ext-ms-win-rtcore-ntuser-sysparams-l1-1-0_NULL_THUNK_DATA_DLB"}

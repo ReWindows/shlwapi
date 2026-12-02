@@ -3,4 +3,4 @@
 {"/rva":151978,"/size":0,"/vaddr":6442602922,"@id":"PathIsURLW"}
 {"/rva":19488,"/size":28,"/vaddr":6442470432,"@id":"PathUnExpandEnvStringsForUserW"}
 {"/rva":126768,"/size":0,"/vaddr":6442577712,"@id":"_GUID_5ebc8d33_d04e_4576_ae40_0a8631f319e6"}
-{"/procedure_size":84,"/rva":106864,"/size":84,"/vaddr":6442557808,"@id":"__DllMainCRTStartup$filt$0"}
+{"/procedure_size":84,"/rva":107024,"/size":84,"/vaddr":6442557968,"@id":"__DllMainCRTStartup$filt$0"}

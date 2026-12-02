@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":5876,"/size":168,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97200,"/size":56,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102786,"/size":12,"@id":"__imp_load_SHRegGetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104478,"/size":12,"@id":"__imp_load_UnregisterClassA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99200,"/size":52,"@id":"pre_c_init"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97360,"/size":56,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102946,"/size":12,"@id":"__imp_load_SHRegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104638,"/size":12,"@id":"__imp_load_UnregisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99360,"/size":52,"@id":"pre_c_init"}

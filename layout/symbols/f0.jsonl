@@ -2,8 +2,8 @@
 {"/rva":79664,"/size":208,"/vaddr":6442530608,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
 {"/rva":10108,"/size":180,"/vaddr":6442461052,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
 {"/rva":31424,"/size":176,"/vaddr":6442482368,"@id":"IUnknown_QueryStatus"}
-{"/rva":102080,"/size":6,"/vaddr":6442553024,"@id":"IUnknown_Set"}
-{"/rva":96864,"/size":280,"/vaddr":6442547808,"@id":"McGenControlCallbackV2"}
+{"/rva":102240,"/size":6,"/vaddr":6442553184,"@id":"IUnknown_Set"}
+{"/rva":97024,"/size":280,"/vaddr":6442547968,"@id":"McGenControlCallbackV2"}
 {"/rva":178288,"/size":0,"/vaddr":6442629232,"@id":"Microsoft_Windows_Shell_CoreHandle"}
 {"/rva":119312,"/size":0,"/vaddr":6442570256,"@id":"Microsoft_Windows_Shell_CoreKeywords"}
 {"/rva":153528,"/size":0,"/vaddr":6442604472,"@id":"PathRemoveFileSpecW"}

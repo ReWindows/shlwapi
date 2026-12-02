@@ -5,5 +5,5 @@
 {"/rva":50464,"/size":192,"/vaddr":6442501408,"@id":"?_ReadPidlBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
 {"/rva":149052,"/size":0,"/vaddr":6442599996,"@id":"PathCommonPrefixW"}
 {"/rva":42976,"/size":256,"/vaddr":6442493920,"@id":"SHPackDispParamsV"}
-{"/rva":102992,"/size":6,"/vaddr":6442553936,"@id":"SHQueueUserWorkItem"}
+{"/rva":103152,"/size":6,"/vaddr":6442554096,"@id":"SHQueueUserWorkItem"}
 {"/rva":115840,"/size":0,"/vaddr":6442566784,"@id":"__imp_AcquireSRWLockShared"}

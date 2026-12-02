@@ -3,7 +3,7 @@
 {"/rva":128976,"/size":0,"/vaddr":6442579920,"@id":"??_C@_1CG@PLDDIKEB@?$AA?4?$AA?1?$AA?$CF?$AAs?$AA?$FL?$AA?$EA?$AAN?$AAa?$AAm?$AAe?$AA?$DN?$AA?8?$AA?$CF?$AA?$CF?$AAl?$AAs?$AA?8?$AA?$FN?$AA?$AA@"}
 {"/rva":47712,"/size":0,"/vaddr":6442498656,"@id":"?Read@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUIErrorLog@@PEAUtagVARIANT@@PEAJ@Z"}
 {"/rva":115000,"/size":0,"/vaddr":6442565944,"@id":"__imp_FindResourceExW"}
-{"/rva":102642,"/size":12,"/vaddr":6442553586,"@id":"__imp_load_SHCreateMemStream"}
+{"/rva":102802,"/size":12,"/vaddr":6442553746,"@id":"__imp_load_SHCreateMemStream"}
 {"/rva":115776,"/size":0,"/vaddr":6442566720,"@id":"__imp_lstrcmpiW"}
 {"/rva":115128,"/size":0,"/vaddr":6442566072,"@id":"api-ms-win-core-localization-l1-2-1_NULL_THUNK_DATA"}
 {"/rva":138360,"/size":0,"/vaddr":6442589304,"@id":"api-ms-win-shcore-unicodeansi-l1-1-0_NULL_THUNK_DATA_DLN"}

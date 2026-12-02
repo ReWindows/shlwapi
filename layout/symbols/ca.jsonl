@@ -4,7 +4,7 @@
 {"/rva":178632,"/size":0,"/vaddr":6442629576,"@id":"?moduleLock_@ModuleBase@Details@WRL@Microsoft@@0PEAXEA"}
 {"/rva":32464,"/size":240,"/vaddr":6442483408,"@id":"SHSetParentHwnd"}
 {"/rva":178656,"/size":0,"/vaddr":6442629600,"@id":"WPP_MAIN_CB"}
-{"/procedure_size":84,"/rva":107200,"/size":84,"/vaddr":6442558144,"@id":"__DllMainCRTStartup$filt$4"}
+{"/procedure_size":84,"/rva":107360,"/size":84,"/vaddr":6442558304,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":178232,"/size":0,"/vaddr":6442629176,"@id":"__hmod__ext_ms_win_gdi_dc_l1_2_0_dll"}
 {"/rva":114984,"/size":0,"/vaddr":6442565928,"@id":"__imp_LoadLibraryExW"}
 {"/rva":188440,"/size":0,"/vaddr":6442639384,"@id":"__imp_SysFreeString"}

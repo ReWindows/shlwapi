@@ -1,4 +1,4 @@
 {"/rva":120464,"/size":0,"/vaddr":6442571408,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd?$AA?$AA@"}
 {"/rva":121664,"/size":0,"/vaddr":6442572608,"@id":"??_C@_19LKKOIHJI@?$AA?4?$AAt?$AAm?$AAp?$AA?$AA@"}
-{"/rva":103689,"/size":12,"/vaddr":6442554633,"@id":"__imp_load_SysFreeString"}
+{"/rva":103849,"/size":12,"/vaddr":6442554793,"@id":"__imp_load_SysFreeString"}
 {"/procedure_size":29,"/rva":4096,"/size":29,"/vaddr":6442455040,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

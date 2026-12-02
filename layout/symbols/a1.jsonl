@@ -6,4 +6,4 @@
 {"/rva":153371,"/size":0,"/vaddr":6442604315,"@id":"PathRemoveExtensionW"}
 {"/rva":114776,"/size":0,"/vaddr":6442565720,"@id":"__imp_GetFileAttributesA"}
 {"/rva":188888,"/size":0,"/vaddr":6442639832,"@id":"__imp_SHQueryValueExW"}
-{"/rva":103094,"/size":26,"/vaddr":6442554038,"@id":"__imp_load_StrRetToBufW"}
+{"/rva":103254,"/size":26,"/vaddr":6442554198,"@id":"__imp_load_StrRetToBufW"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":36720,"/size":64,"@id":"#ordinal221"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56896,"/size":96,"@id":"??1CRegPropertyBag@@EEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12048,"/size":436,"@id":"AssocGetPerceivedType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103056,"/size":6,"@id":"SHRegGetCLSIDKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106626,"/size":6,"@id":"__chkstk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103216,"/size":6,"@id":"SHRegGetCLSIDKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106786,"/size":6,"@id":"__chkstk"}

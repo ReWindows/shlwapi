@@ -4,5 +4,5 @@
 {"/rva":129696,"/size":0,"/vaddr":6442580640,"@id":"CLSID_SAXXMLReader60"}
 {"/rva":148162,"/size":0,"/vaddr":6442599106,"@id":"PathAddBackslashA"}
 {"/rva":114992,"/size":0,"/vaddr":6442565936,"@id":"__imp_GetModuleHandleExW"}
-{"/rva":102630,"/size":12,"/vaddr":6442553574,"@id":"__imp_load_IStream_Write"}
-{"/rva":103749,"/size":12,"/vaddr":6442554693,"@id":"__imp_load_SysAllocStringByteLen"}
+{"/rva":102790,"/size":12,"/vaddr":6442553734,"@id":"__imp_load_IStream_Write"}
+{"/rva":103909,"/size":12,"/vaddr":6442554853,"@id":"__imp_load_SysAllocStringByteLen"}

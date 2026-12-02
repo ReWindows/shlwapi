@@ -1,4 +1,4 @@
-{"/rva":92556,"/size":380,"/vaddr":6442543500,"@id":"??0CStrIn@@QEAA@PEBG@Z"}
+{"/rva":92716,"/size":380,"/vaddr":6442543660,"@id":"??0CStrIn@@QEAA@PEBG@Z"}
 {"/rva":125160,"/size":0,"/vaddr":6442576104,"@id":"??_C@_19CGKOHEDH@?$AAb?$AAl?$AAo?$AAb?$AA?$AA@"}
 {"/rva":128584,"/size":0,"/vaddr":6442579528,"@id":"??_C@_1BK@OLDEOCGM@?$AAX?$AAM?$AAL?$AAP?$AAr?$AAo?$AAp?$AAS?$AAt?$AAo?$AAr?$AAe?$AA?$AA@"}
 {"/rva":68208,"/size":0,"/vaddr":6442519152,"@id":"?ignorableWhitespace@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"}
@@ -6,5 +6,5 @@
 {"/rva":155256,"/size":0,"/vaddr":6442606200,"@id":"SHCreateStreamOnFileW"}
 {"/rva":163673,"/size":0,"/vaddr":6442614617,"@id":"StrStrW"}
 {"/rva":164524,"/size":0,"/vaddr":6442615468,"@id":"UrlCombineW"}
-{"/procedure_size":102,"/rva":107377,"/size":102,"/vaddr":6442558321,"@id":"__DllMainCRTStartup$filt$6"}
-{"/rva":105282,"/size":12,"/vaddr":6442556226,"@id":"__imp_load_GetParent"}
+{"/procedure_size":102,"/rva":107537,"/size":102,"/vaddr":6442558481,"@id":"__DllMainCRTStartup$filt$6"}
+{"/rva":105442,"/size":12,"/vaddr":6442556386,"@id":"__imp_load_GetParent"}

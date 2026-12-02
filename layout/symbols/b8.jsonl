@@ -6,5 +6,5 @@
 {"/rva":26252,"/size":308,"/vaddr":6442477196,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
 {"/rva":14272,"/size":96,"/vaddr":6442465216,"@id":"PathMakePrettyW"}
 {"/rva":35648,"/size":144,"/vaddr":6442486592,"@id":"SHLoadFromPropertyBag"}
-{"/rva":104192,"/size":12,"/vaddr":6442555136,"@id":"__imp_load_LoadMenuW"}
+{"/rva":104352,"/size":12,"/vaddr":6442555296,"@id":"__imp_load_LoadMenuW"}
 {"/rva":141160,"/size":0,"/vaddr":6442592104,"@id":"ext-ms-win-ntuser-windowclass-l1-1-1_NULL_THUNK_DATA_DLB"}
