@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":132336,"/size":128,"@id":"#ordinal126"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132656,"/size":32,"@id":"#ordinal510"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35408,"/size":144,"@id":"?EnumInvokeCallback@@YAJPEAUIUnknown@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73364,"/size":104,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121328,"/size":16,"@id":"WhichPlatform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106896,"/size":252,"@id":"_StrFromTimeInterval"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51680,"/size":18,"@id":"__imp_load_SendMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132384,"/size":128,"@id":"#ordinal126"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132704,"/size":32,"@id":"#ordinal510"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35344,"/size":144,"@id":"?EnumInvokeCallback@@YAJPEAUIUnknown@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73412,"/size":104,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121376,"/size":16,"@id":"WhichPlatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106944,"/size":252,"@id":"_StrFromTimeInterval"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51616,"/size":18,"@id":"__imp_load_SendMessageA"}

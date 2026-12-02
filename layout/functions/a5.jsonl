@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":148752,"/size":280,"@id":"?RuntimeClassInitialize@CXMLPropStoreSaxParser@@QEAAJPEAUHKEY__@@W4SAXPARSER_READ_MODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148896,"/size":280,"@id":"?RuntimeClassInitialize@CXMLPropStoreSaxParser@@QEAAJPEAUHKEY__@@W4SAXPARSER_READ_MODE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13932,"/size":156,"@id":"?_EnsureInheritBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49552,"/size":18,"@id":"__imp_load_GetClassInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41107,"/size":18,"@id":"__imp_load_SHChangeNotify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46417,"/size":18,"@id":"__imp_load_SHRegSetPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49488,"/size":18,"@id":"__imp_load_GetClassInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41043,"/size":18,"@id":"__imp_load_SHChangeNotify"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46353,"/size":18,"@id":"__imp_load_SHRegSetPathW"}

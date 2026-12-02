@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":138432,"/size":32,"@id":"#ordinal527"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114096,"/size":16,"@id":"#ordinal542"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138480,"/size":32,"@id":"#ordinal527"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114144,"/size":16,"@id":"#ordinal542"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26624,"/size":64,"@id":"#ordinal581"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66768,"/size":128,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66816,"/size":128,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27664,"/size":32,"@id":"?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37648,"/size":160,"@id":"ColorHLSToRGB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60192,"/size":32,"@id":"PathCanonicalizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60256,"/size":32,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37584,"/size":160,"@id":"ColorHLSToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60240,"/size":32,"@id":"PathCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60304,"/size":32,"@id":"PathCommonPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10008,"/size":208,"@id":"SHIsCurrentAppElevated"}
