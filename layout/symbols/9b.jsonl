@@ -1,11 +1,5 @@
-{"/rva":19504,"/size":0,"/vaddr":6442470448,"@id":"#ordinal516"}
-{"/rva":268544,"/size":0,"/vaddr":6442719488,"@id":"??_C@_19DGICBEEO@?$AA?4?$AAo?$AAp?$AAs@"}
-{"/rva":321552,"/size":0,"/vaddr":6442772496,"@id":"??_C@_1CC@JNHACJEI@?$AAU?$AAs?$AAe?$AA?5?$AAA?$AAu?$AAt?$AAo?$AAC?$AAo?$AAm?$AAp?$AAl?$AAe?$AAt@"}
-{"/rva":119588,"/size":500,"/vaddr":6442570532,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/rva":101632,"/size":0,"/vaddr":6442552576,"@id":"SHEnumKeyExA"}
-{"/rva":65296,"/size":0,"/vaddr":6442516240,"@id":"SHRegGetBoolUSValueW"}
-{"/rva":267096,"/size":0,"/vaddr":6442718040,"@id":"_GUID_68284faa_6a48_11d0_8c78_00c04fd918b4"}
-{"/rva":388032,"/size":0,"/vaddr":6442838976,"@id":"__hmod__apphelp_dll"}
-{"/rva":411384,"/size":0,"/vaddr":6442862328,"@id":"__imp_PathIsNetworkPathW"}
-{"/rva":261432,"/size":0,"/vaddr":6442712376,"@id":"__imp_memmove_s"}
-{"/rva":329792,"/size":0,"/vaddr":6442780736,"@id":"_tls_start"}
+{"/rva":21776,"/size":0,"/vaddr":6442472720,"@id":"#ordinal516"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHSetIniStringWPresent"}
+{"/rva":49710,"/size":0,"/vaddr":6442500654,"@id":"SHEnumKeyExA"}
+{"/rva":51887,"/size":0,"/vaddr":6442502831,"@id":"SHRegGetBoolUSValueW"}
+{"/rva":69888,"/size":0,"/vaddr":6442520832,"@id":"__imp_SHFindDataBlock"}
