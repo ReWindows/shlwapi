@@ -1,16 +1,16 @@
-{"/rva":189920,"/size":0,"/vaddr":6442640864,"@id":"#ordinal221"}
-{"/rva":371758,"/size":0,"/vaddr":6442822702,"@id":"#ordinal406"}
-{"/rva":372430,"/size":0,"/vaddr":6442823374,"@id":"#ordinal424"}
-{"/rva":155424,"/size":0,"/vaddr":6442606368,"@id":"#ordinal463"}
-{"/rva":195888,"/size":0,"/vaddr":6442646832,"@id":"#ordinal582"}
+{"/rva":189824,"/size":0,"/vaddr":6442640768,"@id":"#ordinal221"}
+{"/rva":371630,"/size":0,"/vaddr":6442822574,"@id":"#ordinal406"}
+{"/rva":372302,"/size":0,"/vaddr":6442823246,"@id":"#ordinal424"}
+{"/rva":155328,"/size":0,"/vaddr":6442606272,"@id":"#ordinal463"}
+{"/rva":195792,"/size":0,"/vaddr":6442646736,"@id":"#ordinal582"}
 {"/rva":277376,"/size":0,"/vaddr":6442728320,"@id":"??_C@_1BO@MFOKJHPK@?$AAk?$AAe?$AAr?$AAn?$AAe?$AAl?$AAb?$AAa?$AAs?$AAe?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":331488,"/size":0,"/vaddr":6442782432,"@id":"??_C@_1EG@EPDPDKFG@?$AAE?$AAr?$AAr?$AAo?$AAr?$AA?5?$AAD?$AAl?$AAg?$AA?5?$AAD?$AAi?$AAs?$AAp?$AAl@"}
+{"/rva":331440,"/size":0,"/vaddr":6442782384,"@id":"??_C@_1EG@EPDPDKFG@?$AAE?$AAr?$AAr?$AAo?$AAr?$AA?5?$AAD?$AAl?$AAg?$AA?5?$AAD?$AAi?$AAs?$AAp?$AAl@"}
 {"/rva":38384,"/size":16,"/vaddr":6442489328,"@id":"?endPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"}
 {"/rva":17680,"/size":560,"/vaddr":6442468624,"@id":"AssocGetPerceivedType"}
 {"/rva":53950,"/size":12,"/vaddr":6442504894,"@id":"CompareStringW"}
 {"/rva":53232,"/size":12,"/vaddr":6442504176,"@id":"SHRegGetCLSIDKey"}
-{"/rva":349224,"/size":0,"/vaddr":6442800168,"@id":"__DELAY_IMPORT_DESCRIPTOR_userenv_dll"}
-{"/rva":99665,"/size":12,"/vaddr":6442550609,"@id":"__chkstk"}
+{"/rva":349104,"/size":0,"/vaddr":6442800048,"@id":"__DELAY_IMPORT_DESCRIPTOR_userenv_dll"}
+{"/rva":99569,"/size":12,"/vaddr":6442550513,"@id":"__chkstk"}
 {"/rva":268432,"/size":0,"/vaddr":6442719376,"@id":"__imp_OpenSemaphoreW"}
 {"/rva":267928,"/size":0,"/vaddr":6442718872,"@id":"__imp_StrRStrIW"}
 {"/rva":267992,"/size":0,"/vaddr":6442718936,"@id":"__imp_StrStrA"}
@@ -19,4 +19,4 @@
 {"/rva":46746,"/size":18,"/vaddr":6442497690,"@id":"__imp_load_ILClone"}
 {"/rva":47173,"/size":18,"/vaddr":6442498117,"@id":"__imp_load_PSPropertyBag_ReadInt"}
 {"/rva":47497,"/size":18,"/vaddr":6442498441,"@id":"__imp_load_PSPropertyBag_ReadStream"}
-{"/procedure_size":289,"/rva":98380,"/size":289,"/vaddr":6442549324,"@id":"`anonymous namespace'::details::GetDialogTemplate"}
+{"/procedure_size":289,"/rva":98284,"/size":289,"/vaddr":6442549228,"@id":"`anonymous namespace'::details::GetDialogTemplate"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":209060,"/size":164,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211140,"/size":68,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208964,"/size":164,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211044,"/size":68,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68480,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115296,"/size":32,"@id":"PathCreateFromUrlA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148928,"/size":352,"@id":"PathSetDlgItemPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116816,"/size":32,"@id":"SHRegQueryUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115200,"/size":32,"@id":"PathCreateFromUrlA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148832,"/size":352,"@id":"PathSetDlgItemPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116720,"/size":32,"@id":"SHRegQueryUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52576,"/size":18,"@id":"__imp_load_SHQueryValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4608,"/size":12,"@id":"`dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}

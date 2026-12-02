@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":208592,"/size":32,"@id":"#ordinal499"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208496,"/size":32,"@id":"#ordinal499"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32272,"/size":64,"@id":"?<lambda_invoker_cdecl>@<lambda_5f1dd388c03885d19ee806198d2ac5ef>@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120092,"/size":220,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152528,"/size":1104,"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119996,"/size":220,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152432,"/size":1104,"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5984,"/size":32,"@id":"PathGetDriveNumberW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116272,"/size":32,"@id":"SHRegCloseUSKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116176,"/size":32,"@id":"SHRegCloseUSKey"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59092,"/size":156,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}

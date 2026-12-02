@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43936,"/size":224,"@id":"#ordinal167"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109024,"/size":166,"@id":"#ordinal294"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117488,"/size":32,"@id":"#ordinal400"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166416,"/size":144,"@id":"#ordinal468"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108928,"/size":166,"@id":"#ordinal294"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117392,"/size":32,"@id":"#ordinal400"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166320,"/size":144,"@id":"#ordinal468"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68944,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100384,"/size":32,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100288,"/size":32,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15340,"/size":196,"@id":"?_IsSystemFolder@CViewStatePropertyBag@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117392,"/size":32,"@id":"StrCmpNCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117296,"/size":32,"@id":"StrCmpNCW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47749,"/size":18,"@id":"__imp_load_PSGetPropertyKeyFromName"}

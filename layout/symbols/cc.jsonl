@@ -1,12 +1,12 @@
-{"/rva":201312,"/size":0,"/vaddr":6442652256,"@id":"#ordinal350"}
-{"/rva":326280,"/size":0,"/vaddr":6442777224,"@id":"??_C@_1BM@MFKOLPPG@?$AAV?$AAa?$AAl?$AAu?$AAe?$AAO?$AAv?$AAe?$AAr?$AAr?$AAi?$AAd?$AAe@"}
-{"/rva":327584,"/size":0,"/vaddr":6442778528,"@id":"??_C@_1O@HBKDAIGN@?$AAP?$AAr?$AAo?$AAp?$AAI?$AAD@"}
-{"/rva":121424,"/size":192,"/vaddr":6442572368,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/rva":154320,"/size":360,"/vaddr":6442605264,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
-{"/rva":114880,"/size":32,"/vaddr":6442565824,"@id":"HashDataStub"}
-{"/rva":147776,"/size":240,"/vaddr":6442598720,"@id":"PathIsDirectoryEmptyA"}
-{"/rva":130352,"/size":0,"/vaddr":6442581296,"@id":"SHDeleteEmptyKeyA"}
-{"/rva":130576,"/size":0,"/vaddr":6442581520,"@id":"SHOpenRegStream2A"}
+{"/rva":201216,"/size":0,"/vaddr":6442652160,"@id":"#ordinal350"}
+{"/rva":326184,"/size":0,"/vaddr":6442777128,"@id":"??_C@_1BM@MFKOLPPG@?$AAV?$AAa?$AAl?$AAu?$AAe?$AAO?$AAv?$AAe?$AAr?$AAr?$AAi?$AAd?$AAe@"}
+{"/rva":327424,"/size":0,"/vaddr":6442778368,"@id":"??_C@_1O@HBKDAIGN@?$AAP?$AAr?$AAo?$AAp?$AAI?$AAD@"}
+{"/rva":121328,"/size":192,"/vaddr":6442572272,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/rva":154224,"/size":360,"/vaddr":6442605168,"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/rva":114784,"/size":32,"/vaddr":6442565728,"@id":"HashDataStub"}
+{"/rva":147680,"/size":240,"/vaddr":6442598624,"@id":"PathIsDirectoryEmptyA"}
+{"/rva":130256,"/size":0,"/vaddr":6442581200,"@id":"SHDeleteEmptyKeyA"}
+{"/rva":130480,"/size":0,"/vaddr":6442581424,"@id":"SHOpenRegStream2A"}
 {"/rva":37120,"/size":0,"/vaddr":6442488064,"@id":"StrStrIW"}
 {"/rva":419008,"/size":0,"/vaddr":6442869952,"@id":"__imp_GetWindowTextW"}
 {"/rva":419248,"/size":0,"/vaddr":6442870192,"@id":"__imp_IsChild"}
@@ -14,4 +14,4 @@
 {"/rva":52895,"/size":18,"/vaddr":6442503839,"@id":"__imp_load_SHSetValueA"}
 {"/rva":46445,"/size":139,"/vaddr":6442497389,"@id":"__imp_load_WNetGetResourceInformationW"}
 {"/rva":396088,"/size":0,"/vaddr":6442847032,"@id":"__onexitbegin"}
-{"/rva":178128,"/size":80,"/vaddr":6442629072,"@id":"wvnsprintfA"}
+{"/rva":178032,"/size":80,"/vaddr":6442628976,"@id":"wvnsprintfA"}
