@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":80,"@id":"#ordinal192"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8511,"/size":18,"@id":"__imp_load_SHGetViewStatePropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51440,"/size":160,"@id":"#ordinal192"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32544,"/size":96,"@id":"#ordinal239"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121840,"/size":48,"@id":"#ordinal465"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130760,"/size":156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ID53375151@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223680,"/size":48,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86032,"/size":32,"@id":"ChrCmpIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70208,"/size":32,"@id":"PathRemoveFileSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89984,"/size":32,"@id":"UrlGetLocationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84116,"/size":18,"@id":"__imp_load_GetTextExtentPointA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73356,"/size":18,"@id":"__imp_load_PropVariantChangeType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74952,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}

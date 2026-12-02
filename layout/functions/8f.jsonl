@@ -1,4 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17168,"/size":128,"@id":"#ordinal464"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10544,"/size":80,"@id":"AssocIsDangerous"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18608,"/size":112,"@id":"SHGetViewStatePropertyBag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7580,"/size":18,"@id":"__imp_load_SHClearViewStatePropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128336,"/size":32,"@id":"#ordinal170"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14272,"/size":176,"@id":"#ordinal464"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90320,"/size":28,"@id":"??$GetProcAddress@P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z@details@wil@@YAP6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZPEAUHINSTANCE__@@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220688,"/size":704,"@id":"?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61776,"/size":48,"@id":"AssocIsDangerous"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105716,"/size":178,"@id":"CaseConvertPathExceptDBCS#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43232,"/size":352,"@id":"ConnectToConnectionPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28480,"/size":32,"@id":"QISearch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101920,"/size":32,"@id":"SHCopyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67776,"/size":1472,"@id":"SHGetViewStatePropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84134,"/size":18,"@id":"__imp_load_GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79379,"/size":139,"@id":"__imp_load_SHRegGetPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7040,"/size":44,"@id":"_tlgKeywordOn"}
