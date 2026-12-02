@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6722,"/size":18,"@id":"__imp_load_SHGetInverseCMAP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188416,"/size":32,"@id":"#ordinal181"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100312,"/size":384,"@id":"?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218704,"/size":16,"@id":"?Release@CXMLPropStore@@WCA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153004,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_SettingsDel@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93660,"/size":60,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236432,"/size":1792,"@id":"?endElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"}

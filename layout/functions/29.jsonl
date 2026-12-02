@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8903,"/size":18,"@id":"__imp_load_StrFromTimeIntervalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61300,"/size":508,"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149888,"/size":156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219456,"/size":16,"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187184,"/size":32,"@id":"MLLoadLibraryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81696,"/size":32,"@id":"PathIsUNCServerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173600,"/size":96,"@id":"ShellMessageBoxInternal"}

@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19904,"/size":272,"@id":"#ordinal478"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208784,"/size":32,"@id":"#ordinal477"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28160,"/size":160,"@id":"#ordinal478"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130456,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218720,"/size":16,"@id":"?Release@CXMLPropStore@@WCI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236400,"/size":32,"@id":"?endDocument@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115664,"/size":240,"@id":"PathUndecorateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79178,"/size":139,"@id":"__imp_load_GetTextExtentPoint32W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69251,"/size":18,"@id":"__imp_load_SHCoCreateInstance"}

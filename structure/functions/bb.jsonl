@@ -1,1 +1,8 @@
-{"@id":"SHCreateWorkerWindowW","symbol_ids":["SHCreateWorkerWindowW","SHCreateWorkerWindowW_Forwarder"]}
+{"@id":"#ordinal230","symbol_ids":["#ordinal230","ZoneCheckUrlExA"]}
+{"@id":"??1?$CComPtr@UIObjectWithRegistryKey@@@ATL@@QEAA@XZ","symbol_ids":["??1?$CComPtr@UIObjectWithRegistryKey@@@ATL@@QEAA@XZ","??1?$CComPtr@UIPropertyDescription@@@ATL@@QEAA@XZ","??1?$CComPtr@UIStream@@@ATL@@QEAA@XZ","??1?$CComPtr@UIXMLDOMAttribute@@@ATL@@QEAA@XZ","??1?$CComPtr@UIXMLDOMDocument2@@@ATL@@QEAA@XZ","??1?$CComPtr@UIXMLDOMDocument@@@ATL@@QEAA@XZ","??1?$CComPtr@UIXMLDOMElement@@@ATL@@QEAA@XZ","??1?$CComPtr@UIXMLDOMNode@@@ATL@@QEAA@XZ","??1?$CComPtr@UIXMLDOMNodeList@@@ATL@@QEAA@XZ","??1?$CComPtr@UIXMLDOMText@@@ATL@@QEAA@XZ","??1?$CComPtr@VCXMLPropStore@@@ATL@@QEAA@XZ"]}
+{"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z","symbol_ids":["?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"]}
+{"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z","symbol_ids":["?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"IERegGetBool","symbol_ids":["IERegGetBool"]}
+{"@id":"SHCreateWorkerWindowW","symbol_ids":["SHCreateWorkerWindowW","SHCreateWorkerWindowWStub"]}
+{"@id":"__imp_load_SHQueryInfoKeyW","symbol_ids":["__imp_load_SHQueryInfoKeyW"]}

@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38496,"/size":272,"@id":"SHSendMessageBroadcastW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61088,"/size":80,"@id":"#ordinal209"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84820,"/size":16,"@id":"??$?8XUprocess_heap_deleter@wil@@@wistd@@YA_NAEBV?$unique_ptr@XUprocess_heap_deleter@wil@@@0@$$T@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123328,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147932,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218736,"/size":28,"@id":"?ResultFromWin32Bool@@YAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106724,"/size":176,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167704,"/size":136,"@id":"InDelimitedList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191440,"/size":48,"@id":"SHSendMessageBroadcastW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184708,"/size":185,"@id":"`anonymous namespace'::ScaleDialogTemplate"}

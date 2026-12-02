@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7774,"/size":18,"@id":"__imp_load_FixSlashesAndColonW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180520,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136264,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WOSFixes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143504,"/size":212,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83312,"/size":32,"@id":"StrChrIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74341,"/size":18,"@id":"__imp_load_SHSetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76846,"/size":18,"@id":"__imp_load_VariantInit"}

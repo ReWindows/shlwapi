@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28608,"/size":320,"@id":"SHCreateWorkerWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244640,"/size":176,"@id":"#ordinal230"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212200,"/size":36,"@id":"??1?$CComPtr@UIObjectWithRegistryKey@@@ATL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216160,"/size":48,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92136,"/size":192,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154188,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253080,"/size":548,"@id":"IERegGetBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67232,"/size":32,"@id":"SHCreateWorkerWindowW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75002,"/size":18,"@id":"__imp_load_SHQueryInfoKeyW"}

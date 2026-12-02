@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12448,"/size":304,"@id":"AssocQueryStringByKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6583,"/size":139,"@id":"__imp_load_PathUnExpandEnvStringsForUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126232,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219396,"/size":60,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28640,"/size":352,"@id":"AssocQueryStringByKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63888,"/size":32,"@id":"SHEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78553,"/size":139,"@id":"__imp_load_GetCurrentHwProfileW"}

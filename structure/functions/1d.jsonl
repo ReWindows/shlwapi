@@ -1,3 +1,8 @@
-{"@id":"#ordinal544","symbol_ids":["#ordinal544","QuerySourceCreateFromKey_Forwarder"]}
+{"@id":"#ordinal544","symbol_ids":["#ordinal544","QuerySourceCreateFromKey"]}
+{"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","symbol_ids":["?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"]}
+{"@id":"?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z","symbol_ids":["?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z","symbol_ids":["?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"]}
+{"@id":"SHAnsiToAnsi","symbol_ids":["SHAnsiToAnsi","SHAnsiToAnsiStub"]}
+{"@id":"StrPBrkA","symbol_ids":["StrPBrkA","StrPBrkAStub"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
-{"@id":"__imp_load_SHForwardContextMenuMsg","symbol_ids":["__imp_load_SHForwardContextMenuMsg"]}

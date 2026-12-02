@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19632,"/size":272,"@id":"#ordinal173"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7455,"/size":18,"@id":"__imp_load_IStream_WritePidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7828,"/size":18,"@id":"__imp_load_IUnknown_SetOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50704,"/size":144,"@id":"#ordinal173"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84848,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132832,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148368,"/size":84,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149288,"/size":156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80992,"/size":32,"@id":"PathAddBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74305,"/size":18,"@id":"__imp_load_IStream_Write"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76918,"/size":18,"@id":"__imp_load_SysAllocStringByteLen"}
