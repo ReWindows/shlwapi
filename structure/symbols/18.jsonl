@@ -1,0 +1,1 @@
+{"@id":"UrlHashA","confidence":"certain","coverage":"auto","exported":true,"forwarder":"DLLName { export: \"UrlHashA\", lib: \"api-ms-win-core-url-l1-1-0\" }","id":"UrlHashA","is_code":false,"kind":"c-func","library":false,"mangled":"UrlHashA","ordinal":336,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

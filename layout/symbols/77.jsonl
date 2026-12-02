@@ -1,0 +1,6 @@
+{"/rva":10688,"/size":0,"/vaddr":6442461632,"@id":"#ordinal407"}
+{"/rva":18688,"/size":144,"/vaddr":6442469632,"@id":"SHInvokeCommandOnContextMenuEx_Forwarder"}
+{"/rva":21488,"/size":80,"/vaddr":6442472432,"@id":"SHWeakReleaseInterface_Forwarder"}
+{"/rva":55773,"/size":0,"/vaddr":6442506717,"@id":"StrCmpW"}
+{"/rva":70360,"/size":0,"/vaddr":6442521304,"@id":"__imp_MayExecForward"}
+{"/rva":70480,"/size":0,"/vaddr":6442521424,"@id":"__imp_SHInvokeCommandOnContextMenuEx"}

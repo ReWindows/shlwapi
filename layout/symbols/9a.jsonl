@@ -1,0 +1,8 @@
+{"/rva":10304,"/size":0,"/vaddr":6442461248,"@id":"AssocCreate"}
+{"/rva":15248,"/size":0,"/vaddr":6442466192,"@id":"PathIsDirectoryA"}
+{"/rva":15248,"/size":80,"/vaddr":6442466192,"@id":"PathIsDirectoryA_Forwarder"}
+{"/rva":47701,"/size":0,"/vaddr":6442498645,"@id":"PathSkipRootA"}
+{"/rva":22368,"/size":0,"/vaddr":6442473312,"@id":"StrRetToBufW"}
+{"/rva":70648,"/size":0,"/vaddr":6442521592,"@id":"__imp_AssocQueryKeyW"}
+{"/rva":6150,"/size":18,"/vaddr":6442457094,"@id":"__imp_load_SHWeakQueryInterface"}
+{"/rva":29392,"/size":0,"/vaddr":6442480336,"@id":"api-ms-win-core-shlwapi-legacy-l1-1-0_NULL_THUNK_DATA"}

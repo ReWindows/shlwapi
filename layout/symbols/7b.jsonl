@@ -1,0 +1,4 @@
+{"/rva":41307,"/size":0,"/vaddr":6442492251,"@id":"IStream_WriteStr"}
+{"/rva":16224,"/size":96,"/vaddr":6442467168,"@id":"SHAddDataBlock_Forwarder"}
+{"/rva":70352,"/size":0,"/vaddr":6442521296,"@id":"__imp_IUnknown_TranslateAcceleratorIO"}
+{"/rva":69632,"/size":0,"/vaddr":6442520576,"@id":"__imp_SHUnicodeToAnsiCP"}

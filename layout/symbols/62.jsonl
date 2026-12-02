@@ -1,0 +1,6 @@
+{"/rva":13664,"/size":0,"/vaddr":6442464608,"@id":"#ordinal173"}
+{"/rva":42122,"/size":0,"/vaddr":6442493066,"@id":"PathAddBackslashA"}
+{"/rva":59380,"/size":0,"/vaddr":6442510324,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":63056,"/size":0,"/vaddr":6442514000,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_1_0_dll"}
+{"/rva":6739,"/size":18,"/vaddr":6442457683,"@id":"__imp_load_IStream_WritePidl"}
+{"/rva":7112,"/size":18,"/vaddr":6442458056,"@id":"__imp_load_IUnknown_SetOwner"}

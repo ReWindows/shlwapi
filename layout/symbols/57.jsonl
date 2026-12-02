@@ -1,0 +1,6 @@
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHExpandEnvironmentStringsForUserWPresent"}
+{"/rva":46258,"/size":0,"/vaddr":6442497202,"@id":"PathParseIconLocationA"}
+{"/rva":16912,"/size":144,"/vaddr":6442467856,"@id":"SHCreateWorkerWindowW_Forwarder"}
+{"/rva":19952,"/size":160,"/vaddr":6442470896,"@id":"SHQueueUserWorkItem_Forwarder"}
+{"/rva":59140,"/size":0,"/vaddr":6442510084,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
+{"/rva":6950,"/size":18,"/vaddr":6442457894,"@id":"__imp_load_FDSA_Initialize"}

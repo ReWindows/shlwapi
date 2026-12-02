@@ -1,0 +1,5 @@
+{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsIsCharBlankWPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsMIME_GetExtensionWPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHWeakQueryInterfacePresent"}
+{"/rva":49155,"/size":0,"/vaddr":6442500099,"@id":"SHCreateThreadRef"}
+{"/rva":70560,"/size":0,"/vaddr":6442521504,"@id":"__imp_IUnknown_QueryServiceForWebBrowserApp"}

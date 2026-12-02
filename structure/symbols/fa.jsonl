@@ -1,0 +1,1 @@
+{"@id":"SHUnicodeToAnsi","confidence":"certain","coverage":"auto","exported":true,"forwarder":"DLLName { export: \"SHUnicodeToAnsi\", lib: \"api-ms-win-shcore-unicodeansi-l1-1-0\" }","id":"SHUnicodeToAnsi","is_code":false,"kind":"c-func","library":false,"mangled":"SHUnicodeToAnsi","ordinal":217,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

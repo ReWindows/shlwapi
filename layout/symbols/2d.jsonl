@@ -1,0 +1,5 @@
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathUnExpandEnvStringsForUserWPresent"}
+{"/rva":44026,"/size":0,"/vaddr":6442494970,"@id":"PathGetArgsW"}
+{"/rva":45201,"/size":0,"/vaddr":6442496145,"@id":"PathIsRootW"}
+{"/rva":48044,"/size":0,"/vaddr":6442498988,"@id":"PathStripToRootW"}
+{"/rva":8385,"/size":18,"/vaddr":6442459329,"@id":"__imp_load_PathIsDirectoryW"}

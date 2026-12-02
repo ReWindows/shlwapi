@@ -1,0 +1,4 @@
+{"/rva":52307,"/size":0,"/vaddr":6442503251,"@id":"SHRegGetValueA"}
+{"/rva":55657,"/size":0,"/vaddr":6442506601,"@id":"StrCmpNIW"}
+{"/rva":55943,"/size":0,"/vaddr":6442506887,"@id":"StrDupW"}
+{"/rva":69664,"/size":0,"/vaddr":6442520608,"@id":"__imp_PathIsDirectoryW"}

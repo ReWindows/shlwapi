@@ -1,0 +1,7 @@
+{"/rva":21568,"/size":0,"/vaddr":6442472512,"@id":"#ordinal17"}
+{"/rva":9344,"/size":0,"/vaddr":6442460288,"@id":"#ordinal32"}
+{"/rva":12944,"/size":0,"/vaddr":6442463888,"@id":"IUnknown_Exec"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHCreatePropertyBagOnRegKeyPresent"}
+{"/rva":15408,"/size":0,"/vaddr":6442466352,"@id":"PathIsDirectoryEmptyW"}
+{"/rva":17840,"/size":128,"/vaddr":6442468784,"@id":"SHGetFileDescriptionW_Forwarder"}
+{"/rva":4947,"/size":29,"/vaddr":6442455891,"@id":"_initterm"}

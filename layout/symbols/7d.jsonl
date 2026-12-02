@@ -1,0 +1,6 @@
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHFreeDataBlockListPresent"}
+{"/rva":70384,"/size":0,"/vaddr":6442521328,"@id":"__imp_IShellFolder_GetDisplayNameOf"}
+{"/rva":69704,"/size":0,"/vaddr":6442520648,"@id":"__imp_SHGetInverseCMAP"}
+{"/rva":7778,"/size":18,"/vaddr":6442458722,"@id":"__imp_load_SHCreateShellPalette"}
+{"/rva":29176,"/size":0,"/vaddr":6442480120,"@id":"api-ms-win-core-crt-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":69720,"/size":0,"/vaddr":6442520664,"@id":"ext-ms-win-shell-shlwapi-l1-1-1_NULL_THUNK_DATA_DLA"}

@@ -1,0 +1,7 @@
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHExpandEnvironmentStringsAllocPresent"}
+{"/rva":50630,"/size":0,"/vaddr":6442501574,"@id":"SHQueryInfoKeyW"}
+{"/rva":4336,"/size":68,"/vaddr":6442455280,"@id":"_DllMainCRTStartup"}
+{"/rva":69952,"/size":0,"/vaddr":6442520896,"@id":"__imp_AssocQueryStringByKeyW"}
+{"/rva":6914,"/size":18,"/vaddr":6442457858,"@id":"__imp_load_SHCreateWorkerWindowW"}
+{"/rva":8349,"/size":18,"/vaddr":6442459293,"@id":"__imp_load_SHRemoveDataBlock"}
+{"/rva":8944,"/size":80,"/vaddr":6442459888,"@id":"wnsprintfA"}

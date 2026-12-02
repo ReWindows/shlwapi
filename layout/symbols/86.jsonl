@@ -1,0 +1,8 @@
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsSHLoadFromPropertyBagPresent"}
+{"/rva":43120,"/size":0,"/vaddr":6442494064,"@id":"PathCreateFromUrlA"}
+{"/rva":52849,"/size":0,"/vaddr":6442503793,"@id":"SHRegQueryUSValueA"}
+{"/rva":29240,"/size":0,"/vaddr":6442480184,"@id":"__imp_HeapFree"}
+{"/rva":70208,"/size":0,"/vaddr":6442521152,"@id":"__imp_IUnknown_CPContainerInvokeIndirect"}
+{"/rva":29136,"/size":0,"/vaddr":6442480080,"@id":"__imp__vsnwprintf_s"}
+{"/rva":6505,"/size":18,"/vaddr":6442457449,"@id":"__imp_load_SHGetPerScreenResName"}
+{"/rva":29120,"/size":0,"/vaddr":6442480064,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

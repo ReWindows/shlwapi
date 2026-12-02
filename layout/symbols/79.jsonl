@@ -1,0 +1,5 @@
+{"/rva":10912,"/size":128,"/vaddr":6442461856,"@id":"AssocQueryStringA_Forwarder"}
+{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsSHExpandEnvironmentStringsWPresent"}
+{"/rva":18352,"/size":112,"/vaddr":6442469296,"@id":"SHGetRestriction_Forwarder"}
+{"/rva":54393,"/size":0,"/vaddr":6442505337,"@id":"StrCatBuffA"}
+{"/rva":7202,"/size":18,"/vaddr":6442458146,"@id":"__imp_load_SHIsChildOrSelf"}

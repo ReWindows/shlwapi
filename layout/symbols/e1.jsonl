@@ -1,0 +1,4 @@
+{"/rva":13824,"/size":96,"/vaddr":6442464768,"@id":"IUnknown_UIActivateIO_Forwarder"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHWriteDataBlockListPresent"}
+{"/rva":15728,"/size":80,"/vaddr":6442466672,"@id":"PathRemoveArgsW_Forwarder"}
+{"/rva":29320,"/size":0,"/vaddr":6442480264,"@id":"__imp_SHExpandEnvironmentStringsW"}

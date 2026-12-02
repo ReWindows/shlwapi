@@ -1,0 +1,9 @@
+{"/rva":42196,"/size":0,"/vaddr":6442493140,"@id":"PathAddBackslashW"}
+{"/rva":44471,"/size":0,"/vaddr":6442495415,"@id":"PathIsFileSpecA"}
+{"/rva":17776,"/size":64,"/vaddr":6442468720,"@id":"SHGetCurColorRes_Forwarder"}
+{"/rva":18832,"/size":112,"/vaddr":6442469776,"@id":"SHInvokeCommandOnContextMenu_Forwarder"}
+{"/rva":51560,"/size":0,"/vaddr":6442502504,"@id":"SHRegEnumUSKeyW"}
+{"/rva":52765,"/size":0,"/vaddr":6442503709,"@id":"SHRegQueryInfoUSKeyW"}
+{"/rva":21104,"/size":0,"/vaddr":6442472048,"@id":"SHSkipJunction"}
+{"/rva":54273,"/size":0,"/vaddr":6442505217,"@id":"StrCSpnIW"}
+{"/rva":7238,"/size":18,"/vaddr":6442458182,"@id":"__imp_load_SHStringFromGUIDW"}

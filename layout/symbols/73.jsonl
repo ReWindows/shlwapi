@@ -1,0 +1,5 @@
+{"/rva":46897,"/size":0,"/vaddr":6442497841,"@id":"PathRemoveBlanksA"}
+{"/rva":55107,"/size":0,"/vaddr":6442506051,"@id":"StrCmpICW"}
+{"/rva":58236,"/size":0,"/vaddr":6442509180,"@id":"UrlEscapeA"}
+{"/rva":70088,"/size":0,"/vaddr":6442521032,"@id":"__imp_QuerySourceCreateFromKey"}
+{"/rva":7832,"/size":18,"/vaddr":6442458776,"@id":"__imp_load_AssocGetPerceivedType"}

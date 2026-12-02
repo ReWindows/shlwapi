@@ -1,0 +1,9 @@
+{"/rva":40968,"/size":0,"/vaddr":6442491912,"@id":"IStream_Read"}
+{"/rva":41700,"/size":0,"/vaddr":6442492644,"@id":"IUnknown_SetSite"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_QueryServiceExecPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHAddDataBlockPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHInvokeCommandPresent"}
+{"/rva":19376,"/size":96,"/vaddr":6442470320,"@id":"SHIsExpandableFolder_Forwarder"}
+{"/rva":54698,"/size":0,"/vaddr":6442505642,"@id":"StrChrIW"}
+{"/rva":22032,"/size":0,"/vaddr":6442472976,"@id":"StrFormatByteSizeEx"}
+{"/rva":30264,"/size":0,"/vaddr":6442481208,"@id":"__guard_iat_table"}

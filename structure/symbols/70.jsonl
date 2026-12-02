@@ -1,0 +1,2 @@
+{"@id":"#ordinal179","confidence":"certain","coverage":"auto","exported":true,"id":"#ordinal179","is_code":true,"kind":"c-func","library":false,"mangled":"#ordinal179","ordinal":179,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}
+{"@id":"IUnknown_GetWindow","confidence":"certain","coverage":"auto","exported":true,"id":"IUnknown_GetWindow","is_code":true,"kind":"c-func","library":false,"mangled":"IUnknown_GetWindow","ordinal":172,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

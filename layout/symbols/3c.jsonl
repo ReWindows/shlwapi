@@ -1,0 +1,4 @@
+{"/rva":5392,"/size":84,"/vaddr":6442456336,"@id":"IsStrRetToStrWPresent"}
+{"/rva":14848,"/size":80,"/vaddr":6442465792,"@id":"PathFileExistsDefExtW_Forwarder"}
+{"/rva":44541,"/size":0,"/vaddr":6442495485,"@id":"PathIsFileSpecW"}
+{"/rva":69872,"/size":0,"/vaddr":6442520816,"@id":"__imp_PathFindOnPathW"}

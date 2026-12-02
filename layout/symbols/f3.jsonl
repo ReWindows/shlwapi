@@ -1,0 +1,5 @@
+{"/rva":45545,"/size":0,"/vaddr":6442496489,"@id":"PathIsUNCServerShareA"}
+{"/rva":49090,"/size":0,"/vaddr":6442500034,"@id":"SHCreateThread"}
+{"/rva":6433,"/size":18,"/vaddr":6442457377,"@id":"__imp_load_PathUndecorateW"}
+{"/rva":7382,"/size":18,"/vaddr":6442458326,"@id":"__imp_load_SHGetFileDescriptionW"}
+{"/rva":6613,"/size":18,"/vaddr":6442457557,"@id":"__imp_load_SHQueueUserWorkItem"}

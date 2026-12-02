@@ -1,0 +1,7 @@
+{"/rva":16112,"/size":0,"/vaddr":6442467056,"@id":"#ordinal544"}
+{"/rva":48510,"/size":0,"/vaddr":6442499454,"@id":"SHAnsiToAnsi"}
+{"/rva":21200,"/size":96,"/vaddr":6442472144,"@id":"SHStringFromGUIDW_Forwarder"}
+{"/rva":22256,"/size":112,"/vaddr":6442473200,"@id":"StrFromTimeIntervalW_Forwarder"}
+{"/rva":56204,"/size":0,"/vaddr":6442507148,"@id":"StrPBrkA"}
+{"/rva":8529,"/size":12,"/vaddr":6442459473,"@id":"__C_specific_handler"}
+{"/rva":7256,"/size":18,"/vaddr":6442458200,"@id":"__imp_load_SHForwardContextMenuMsg"}

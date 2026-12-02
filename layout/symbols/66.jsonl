@@ -1,0 +1,5 @@
+{"/rva":15328,"/size":80,"/vaddr":6442466272,"@id":"PathIsDirectoryEmptyA_Forwarder"}
+{"/rva":46971,"/size":0,"/vaddr":6442497915,"@id":"PathRemoveBlanksW"}
+{"/rva":49462,"/size":0,"/vaddr":6442500406,"@id":"SHDeleteKeyA"}
+{"/rva":22480,"/size":96,"/vaddr":6442473424,"@id":"StrRetToStrW_Forwarder"}
+{"/rva":7400,"/size":18,"/vaddr":6442458344,"@id":"__imp_load_IUnknown_CPContainerInvokeIndirect"}

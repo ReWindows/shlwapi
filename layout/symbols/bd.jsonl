@@ -1,0 +1,5 @@
+{"/rva":45267,"/size":0,"/vaddr":6442496211,"@id":"PathIsSameRootA"}
+{"/rva":49987,"/size":0,"/vaddr":6442500931,"@id":"SHGetThreadRef"}
+{"/rva":51965,"/size":0,"/vaddr":6442502909,"@id":"SHRegGetIntW"}
+{"/rva":55473,"/size":0,"/vaddr":6442506417,"@id":"StrCmpNIA"}
+{"/rva":8295,"/size":18,"/vaddr":6442459239,"@id":"__imp_load_IUnknown_QueryServiceForWebBrowserApp"}

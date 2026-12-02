@@ -1,0 +1,8 @@
+{"/rva":14928,"/size":0,"/vaddr":6442465872,"@id":"#ordinal6"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHGetViewStatePropertyBagPresent"}
+{"/rva":15648,"/size":0,"/vaddr":6442466592,"@id":"PathMakeSystemFolderW"}
+{"/rva":53070,"/size":0,"/vaddr":6442504014,"@id":"SHRegSetPathW"}
+{"/rva":29344,"/size":0,"/vaddr":6442480288,"@id":"__imp_IsCharBlankW"}
+{"/rva":69648,"/size":0,"/vaddr":6442520592,"@id":"__imp_SHPinDllOfCLSID"}
+{"/rva":7076,"/size":18,"/vaddr":6442458020,"@id":"__imp_load_SHCreatePropertyBagOnProfileSection"}
+{"/rva":6932,"/size":18,"/vaddr":6442457876,"@id":"__imp_load_SHCreatePropertyBagOnRegKey"}

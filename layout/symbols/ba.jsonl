@@ -1,0 +1,6 @@
+{"/rva":41379,"/size":0,"/vaddr":6442492323,"@id":"IUnknown_AtomicRelease"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHGetCurColorResPresent"}
+{"/rva":18256,"/size":96,"/vaddr":6442469200,"@id":"SHGetPerScreenResName_Forwarder"}
+{"/rva":22480,"/size":0,"/vaddr":6442473424,"@id":"StrRetToStrW"}
+{"/rva":7364,"/size":18,"/vaddr":6442458308,"@id":"__imp_load_SHRemoveDefaultDialogFont"}
+{"/rva":8331,"/size":18,"/vaddr":6442459275,"@id":"__imp_load_ZoneCheckUrlExW"}

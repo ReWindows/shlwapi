@@ -1,0 +1,6 @@
+{"/rva":22768,"/size":0,"/vaddr":6442473712,"@id":"PathCompactPathA"}
+{"/rva":43688,"/size":0,"/vaddr":6442494632,"@id":"PathFindFileNameW"}
+{"/rva":29232,"/size":0,"/vaddr":6442480176,"@id":"__imp_GetProcessHeap"}
+{"/rva":69904,"/size":0,"/vaddr":6442520848,"@id":"__imp_PathMakePrettyW"}
+{"/rva":70168,"/size":0,"/vaddr":6442521112,"@id":"__imp_SHStripMneumonicW"}
+{"/rva":29264,"/size":0,"/vaddr":6442480208,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
