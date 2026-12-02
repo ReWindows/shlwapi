@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":61952,"/size":32,"@id":"PathUnExpandEnvStringsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62544,"/size":32,"@id":"PathUnExpandEnvStringsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":35968,"/size":20,"@id":"SHRegGetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75888,"/size":32,"@id":"StrCatBuffW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76624,"/size":32,"@id":"StrTrimA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76480,"/size":32,"@id":"StrCatBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77216,"/size":32,"@id":"StrTrimA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51323,"/size":18,"@id":"__imp_load_SHEnumKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46316,"/size":18,"@id":"__imp_load_SHGetDesktopFolder"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50272,"/size":22,"@id":"_guard_check_icall_nop"}

@@ -1,12 +1,12 @@
 {"/rva":27104,"/size":0,"/vaddr":6442478048,"@id":"#ordinal22"}
-{"/rva":323534,"/size":0,"/vaddr":6442774478,"@id":"#ordinal300"}
+{"/rva":323454,"/size":0,"/vaddr":6442774398,"@id":"#ordinal300"}
 {"/rva":242016,"/size":0,"/vaddr":6442692960,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
-{"/rva":155208,"/size":1464,"/vaddr":6442606152,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
-{"/rva":87304,"/size":696,"/vaddr":6442538248,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/rva":286216,"/size":0,"/vaddr":6442737160,"@id":"?g_SHSqmGlobalSession@@3U_GUID@@B"}
-{"/rva":62400,"/size":32,"/vaddr":6442513344,"@id":"StrStrNIWStub"}
-{"/rva":356536,"/size":0,"/vaddr":6442807480,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuhsvooUhsodzkrUhixdUlyquivUznwGEUkireOlyq@shlwuni"}
-{"/procedure_size":84,"/rva":59560,"/size":84,"/vaddr":6442510504,"@id":"__DllMainCRTStartup$filt$2"}
+{"/rva":155224,"/size":1464,"/vaddr":6442606168,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
+{"/rva":87896,"/size":696,"/vaddr":6442538840,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
+{"/rva":286136,"/size":0,"/vaddr":6442737080,"@id":"?g_SHSqmGlobalSession@@3U_GUID@@B"}
+{"/rva":62992,"/size":32,"/vaddr":6442513936,"@id":"StrStrNIWStub"}
+{"/rva":356520,"/size":0,"/vaddr":6442807464,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxuhsvooUhsodzkrUhixdUlyquivUznwGEUkireOlyq@shlwuni"}
+{"/procedure_size":84,"/rva":60152,"/size":84,"/vaddr":6442511096,"@id":"__DllMainCRTStartup$filt$2"}
 {"/rva":374416,"/size":0,"/vaddr":6442825360,"@id":"__imp_IUnknown_QueryService"}
 {"/rva":373368,"/size":0,"/vaddr":6442824312,"@id":"__imp_PSPropertyBag_WriteStr"}
 {"/rva":226752,"/size":0,"/vaddr":6442677696,"@id":"__imp_PathFileExistsA"}
@@ -15,4 +15,4 @@
 {"/rva":46797,"/size":18,"/vaddr":6442497741,"@id":"__imp_load_PSPropertyBag_ReadLONG"}
 {"/rva":51984,"/size":18,"/vaddr":6442502928,"@id":"__imp_load_SHCopyKeyA"}
 {"/rva":56566,"/size":18,"/vaddr":6442507510,"@id":"__imp_load_SetupDiDestroyDeviceInfoList"}
-{"/rva":315856,"/size":0,"/vaddr":6442766800,"@id":"api-ms-win-core-registry-l2-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":315776,"/size":0,"/vaddr":6442766720,"@id":"api-ms-win-core-registry-l2-1-0_NULL_THUNK_DATA_DLB"}

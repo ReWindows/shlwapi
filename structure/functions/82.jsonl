@@ -4,3 +4,4 @@
 {"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z","symbol_ids":["?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"]}
 {"@id":"PathGetDriveNumberW","symbol_ids":["PathGetDriveNumberW","PathGetDriveNumberWStub"]}
 {"@id":"SHRegCloseUSKey","symbol_ids":["SHRegCloseUSKey","SHRegCloseUSKeyStub"]}
+{"@id":"wil_RtlStagingConfig_RecordFeatureUsage","symbol_ids":["wil_RtlStagingConfig_RecordFeatureUsage"]}

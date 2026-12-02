@@ -1,11 +1,11 @@
-{"/rva":330308,"/size":0,"/vaddr":6442781252,"@id":"#ordinal251"}
-{"/rva":330518,"/size":0,"/vaddr":6442781462,"@id":"#ordinal390"}
-{"/rva":324756,"/size":0,"/vaddr":6442775700,"@id":"#ordinal77"}
-{"/rva":325363,"/size":0,"/vaddr":6442776307,"@id":"#ordinal92"}
-{"/rva":238424,"/size":0,"/vaddr":6442689368,"@id":"??_C@_19CAGICHHK@?$AA?4?$AAs?$AAc?$AAr@"}
-{"/rva":289936,"/size":0,"/vaddr":6442740880,"@id":"??_C@_1CG@BFFIKDKI@?$AAC?$AAo?$AAd?$AAe?$AAB?$AAa?$AAs?$AAe?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAP@"}
-{"/rva":84320,"/size":876,"/vaddr":6442535264,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
-{"/rva":108368,"/size":156,"/vaddr":6442559312,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":330228,"/size":0,"/vaddr":6442781172,"@id":"#ordinal251"}
+{"/rva":330438,"/size":0,"/vaddr":6442781382,"@id":"#ordinal390"}
+{"/rva":324676,"/size":0,"/vaddr":6442775620,"@id":"#ordinal77"}
+{"/rva":325283,"/size":0,"/vaddr":6442776227,"@id":"#ordinal92"}
+{"/rva":238504,"/size":0,"/vaddr":6442689448,"@id":"??_C@_19CAGICHHK@?$AA?4?$AAs?$AAc?$AAr@"}
+{"/rva":289856,"/size":0,"/vaddr":6442740800,"@id":"??_C@_1CG@BFFIKDKI@?$AAC?$AAo?$AAd?$AAe?$AAB?$AAa?$AAs?$AAe?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAP@"}
+{"/rva":84912,"/size":876,"/vaddr":6442535856,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z"}
+{"/rva":108976,"/size":156,"/vaddr":6442559920,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":6096,"/size":0,"/vaddr":6442457040,"@id":"GetAcceptLanguagesA"}
 {"/rva":374264,"/size":0,"/vaddr":6442825208,"@id":"__imp_CoGetMalloc"}
 {"/rva":373064,"/size":0,"/vaddr":6442824008,"@id":"__imp_SysStringLen"}
@@ -13,4 +13,5 @@
 {"/rva":46977,"/size":18,"/vaddr":6442497921,"@id":"__imp_load_PSPropertyBag_ReadPOINTS"}
 {"/rva":50870,"/size":139,"/vaddr":6442501814,"@id":"__imp_load_SHCreateStreamOnFileEx"}
 {"/rva":55639,"/size":0,"/vaddr":6442506583,"@id":"__tailMerge_gdi32_dll"}
+{"/rva":356224,"/size":0,"/vaddr":6442807168,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}
 {"/rva":225584,"/size":0,"/vaddr":6442676528,"@id":"api-ms-win-core-localization-obsolete-l1-2-0_NULL_THUNK_DATA"}
