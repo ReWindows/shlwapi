@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":138240,"/size":32,"@id":"#ordinal496"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32976,"/size":32,"@id":"SHLoadIndirectString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104640,"/size":80,"@id":"Shlwapi_StrNCatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108296,"/size":184,"@id":"StringCchVPrintfExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64448,"/size":32,"@id":"UrlIsOpaqueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47487,"/size":33,"@id":"__imp_load_SHRegGetBoolValueFromHKCUHKLM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41246,"/size":139,"@id":"__imp_load_AssocQueryKeyW"}
