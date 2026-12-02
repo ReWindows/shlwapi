@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":147400,"/size":472,"@id":"?GetCacheEntry@Details@WRL@Microsoft@@YAJPEAVModuleBase@123@PEAIAEBU_GUID@@PEBUCreatorMap@123@PEAPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90648,"/size":76,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65196,"/size":96,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25924,"/size":76,"@id":"McGenEventRegister_EtwEventRegister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80352,"/size":32,"@id":"PathIsURLA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203848,"/size":144,"@id":"PropertySheetW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81856,"/size":32,"@id":"SHRegSetUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40512,"/size":32,"@id":"SHSetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38784,"/size":32,"@id":"StrToIntExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128480,"/size":123,"@id":"StringVPrintfWorkerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52400,"/size":18,"@id":"__imp_load_DestroyMenu"}

@@ -1,6 +1,19 @@
-{"/rva":46896,"/size":0,"/vaddr":6442497840,"@id":"??_C@_1EA@COLNHJLA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl@"}
-{"/rva":92248,"/size":0,"/vaddr":6442543192,"@id":"HotPatchSpareGlobal12"}
-{"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsPathFileExistsDefExtAndAttributesWPresent"}
-{"/rva":69877,"/size":0,"/vaddr":6442520821,"@id":"PathCreateFromUrlW"}
-{"/rva":70082,"/size":0,"/vaddr":6442521026,"@id":"PathFindExtensionA"}
-{"/rva":84718,"/size":0,"/vaddr":6442535662,"@id":"UrlCreateFromPathA"}
+{"/rva":323597,"/size":0,"/vaddr":6442774541,"@id":"#ordinal138"}
+{"/rva":82592,"/size":0,"/vaddr":6442533536,"@id":"#ordinal399"}
+{"/rva":152624,"/size":0,"/vaddr":6442603568,"@id":"#ordinal641"}
+{"/rva":160704,"/size":108,"/vaddr":6442611648,"@id":"??0CStubSaxParser2@CXMLPropStoreSaxParser@@QEAA@XZ"}
+{"/rva":230384,"/size":0,"/vaddr":6442681328,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
+{"/rva":279024,"/size":0,"/vaddr":6442729968,"@id":"??_C@_1BK@FMEPAILI@?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr@"}
+{"/rva":277896,"/size":0,"/vaddr":6442728840,"@id":"??_C@_1CK@GOKGLOFO@?$AAB?$AAa?$AAc?$AAk?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAS?$AAy?$AAn?$AAc?$AAS@"}
+{"/rva":233928,"/size":0,"/vaddr":6442684872,"@id":"??_C@_1M@LAJNLKJI@?$AA?4?$AAv?$AAh?$AAd?$AAx@"}
+{"/rva":40200,"/size":168,"/vaddr":6442491144,"@id":"?SHGetDesktopUpgradePropertyBag@@YAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":103540,"/size":0,"/vaddr":6442554484,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/rva":342736,"/size":0,"/vaddr":6442793680,"@id":"HotPatchSpareGlobal12"}
+{"/rva":31280,"/size":0,"/vaddr":6442482224,"@id":"PathCreateFromUrlW"}
+{"/rva":79744,"/size":0,"/vaddr":6442530688,"@id":"PathFindExtensionA"}
+{"/rva":20440,"/size":104,"/vaddr":6442471384,"@id":"SHFusionLoadLibrary"}
+{"/rva":83488,"/size":0,"/vaddr":6442534432,"@id":"UrlCreateFromPathA"}
+{"/rva":26000,"/size":176,"/vaddr":6442476944,"@id":"WppInitUm"}
+{"/rva":297352,"/size":0,"/vaddr":6442748296,"@id":"__DELAY_IMPORT_DESCRIPTOR_MrmCoreR_dll"}
+{"/rva":216880,"/size":0,"/vaddr":6442667824,"@id":"__imp_GlobalFree"}
+{"/procedure_size":58,"/rva":4336,"/size":58,"/vaddr":6442455280,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
