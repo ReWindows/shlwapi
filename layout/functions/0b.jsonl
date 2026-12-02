@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":118928,"/size":48,"@id":"#ordinal643"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147344,"/size":56,"@id":"??_E?$DefaultModule@$00@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193252,"/size":60,"@id":"?Free@CConvertStr@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120256,"/size":48,"@id":"#ordinal643"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149408,"/size":56,"@id":"??_E?$DefaultModule@$00@Details@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195316,"/size":60,"@id":"?Free@CConvertStr@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50208,"/size":84,"@id":"IsGetDeviceCapsPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158688,"/size":32,"@id":"SHPropertyBag_WriteBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160752,"/size":32,"@id":"SHPropertyBag_WriteBSTR"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49350,"/size":18,"@id":"__imp_load_SysAllocStringLen"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72461,"/size":35,"@id":"memset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73725,"/size":35,"@id":"memset"}

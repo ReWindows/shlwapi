@@ -1,9 +1,9 @@
-{"/rva":197376,"/size":0,"/vaddr":6442648320,"@id":"#ordinal230"}
+{"/rva":199440,"/size":0,"/vaddr":6442650384,"@id":"#ordinal230"}
 {"/procedure_size":118,"/rva":53392,"/size":118,"/vaddr":6442504336,"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"}
-{"/rva":165152,"/size":48,"/vaddr":6442616096,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
+{"/rva":167216,"/size":48,"/vaddr":6442618160,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
 {"/rva":53028,"/size":124,"/vaddr":6442503972,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/rva":205960,"/size":533,"/vaddr":6442656904,"@id":"IERegGetBool"}
-{"/rva":79712,"/size":32,"/vaddr":6442530656,"@id":"PathCreateFromUrlAllocStub"}
+{"/rva":208024,"/size":533,"/vaddr":6442658968,"@id":"IERegGetBool"}
+{"/rva":80976,"/size":32,"/vaddr":6442531920,"@id":"PathCreateFromUrlAllocStub"}
 {"/rva":17344,"/size":384,"/vaddr":6442468288,"@id":"SHCreatePropertyBagOnRegKey"}
 {"/rva":39696,"/size":0,"/vaddr":6442490640,"@id":"SHCreateWorkerWindowW"}
 {"/rva":362048,"/size":0,"/vaddr":6442812992,"@id":"__imp_CLSIDFromString"}

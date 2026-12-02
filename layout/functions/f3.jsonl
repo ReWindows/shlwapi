@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":56160,"/size":148,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21216,"/size":642,"@id":"?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107684,"/size":164,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80256,"/size":32,"@id":"PathIsUNCServerShareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108948,"/size":164,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81520,"/size":32,"@id":"PathIsUNCServerShareA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33168,"/size":32,"@id":"SHCreateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127724,"/size":356,"@id":"_StrOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129052,"/size":356,"@id":"_StrOutW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42750,"/size":18,"@id":"__imp_load_PSGetPropertyDescription"}

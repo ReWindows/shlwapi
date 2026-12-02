@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":151120,"/size":32,"@id":"#ordinal350"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85136,"/size":176,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101312,"/size":240,"@id":"PathIsDirectoryEmptyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94192,"/size":32,"@id":"SHDeleteEmptyKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94576,"/size":32,"@id":"SHOpenRegStream2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153184,"/size":32,"@id":"#ordinal350"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86400,"/size":176,"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102576,"/size":240,"@id":"PathIsDirectoryEmptyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95456,"/size":32,"@id":"SHDeleteEmptyKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95840,"/size":32,"@id":"SHOpenRegStream2A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27376,"/size":32,"@id":"StrStrIW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49067,"/size":18,"@id":"__imp_load_CoCreateInstance"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47807,"/size":18,"@id":"__imp_load_SHSetValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41428,"/size":139,"@id":"__imp_load_WNetGetResourceInformationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128928,"/size":64,"@id":"wvnsprintfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130256,"/size":64,"@id":"wvnsprintfA"}

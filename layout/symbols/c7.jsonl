@@ -1,12 +1,12 @@
-{"/rva":320628,"/size":0,"/vaddr":6442771572,"@id":"#ordinal251"}
-{"/rva":320838,"/size":0,"/vaddr":6442771782,"@id":"#ordinal390"}
-{"/rva":315076,"/size":0,"/vaddr":6442766020,"@id":"#ordinal77"}
-{"/rva":315683,"/size":0,"/vaddr":6442766627,"@id":"#ordinal92"}
-{"/rva":230272,"/size":0,"/vaddr":6442681216,"@id":"??_C@_19CAGICHHK@?$AA?4?$AAs?$AAc?$AAr@"}
-{"/rva":279296,"/size":0,"/vaddr":6442730240,"@id":"??_C@_1CG@BFFIKDKI@?$AAC?$AAo?$AAd?$AAe?$AAB?$AAa?$AAs?$AAe?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAP@"}
+{"/rva":320724,"/size":0,"/vaddr":6442771668,"@id":"#ordinal251"}
+{"/rva":320934,"/size":0,"/vaddr":6442771878,"@id":"#ordinal390"}
+{"/rva":315172,"/size":0,"/vaddr":6442766116,"@id":"#ordinal77"}
+{"/rva":315779,"/size":0,"/vaddr":6442766723,"@id":"#ordinal92"}
+{"/rva":230288,"/size":0,"/vaddr":6442681232,"@id":"??_C@_19CAGICHHK@?$AA?4?$AAs?$AAc?$AAr@"}
+{"/rva":279320,"/size":0,"/vaddr":6442730264,"@id":"??_C@_1CG@BFFIKDKI@?$AAC?$AAo?$AAd?$AAe?$AAB?$AAa?$AAs?$AAe?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AAP@"}
 {"/rva":61848,"/size":224,"/vaddr":6442512792,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/rva":79072,"/size":0,"/vaddr":6442530016,"@id":"GetAcceptLanguagesA"}
-{"/rva":297480,"/size":0,"/vaddr":6442748424,"@id":"__DELAY_IMPORT_DESCRIPTOR_SETUPAPI_dll"}
+{"/rva":80336,"/size":0,"/vaddr":6442531280,"@id":"GetAcceptLanguagesA"}
+{"/rva":297576,"/size":0,"/vaddr":6442748520,"@id":"__DELAY_IMPORT_DESCRIPTOR_SETUPAPI_dll"}
 {"/rva":361984,"/size":0,"/vaddr":6442812928,"@id":"__imp_CoGetMalloc"}
 {"/rva":360776,"/size":0,"/vaddr":6442811720,"@id":"__imp_SysStringLen"}
 {"/rva":52508,"/size":20,"/vaddr":6442503452,"@id":"__imp_load_IsWindowUnicode"}
@@ -14,4 +14,4 @@
 {"/rva":46230,"/size":139,"/vaddr":6442497174,"@id":"__imp_load_SHCreateStreamOnFileEx"}
 {"/rva":50999,"/size":0,"/vaddr":6442501943,"@id":"__tailMerge_gdi32_dll"}
 {"/rva":342896,"/size":0,"/vaddr":6442793840,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}
-{"/rva":217200,"/size":0,"/vaddr":6442668144,"@id":"api-ms-win-core-localization-obsolete-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":217216,"/size":0,"/vaddr":6442668160,"@id":"api-ms-win-core-localization-obsolete-l1-2-0_NULL_THUNK_DATA"}

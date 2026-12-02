@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":158176,"/size":32,"@id":"#ordinal507"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131684,"/size":152,"@id":"?IContextMenu_SetInvokeVerbs@@YAJPEAUIContextMenu@@QEBQEBGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160240,"/size":32,"@id":"#ordinal507"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70128,"/size":136,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_2848082232@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133012,"/size":152,"@id":"?IContextMenu_SetInvokeVerbs@@YAJPEAUIContextMenu@@QEBQEBGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57272,"/size":260,"@id":"?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z"}
