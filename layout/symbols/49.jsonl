@@ -1,3 +1,14 @@
-{"/rva":46120,"/size":0,"/vaddr":6442497064,"@id":"??_C@_1DO@PLGBIDKA@?$AAP?$AAa?$AAt?$AAh?$AAU?$AAn?$AAE?$AAx?$AAp?$AAa?$AAn?$AAd?$AAE?$AAn?$AAv@"}
-{"/rva":63302,"/size":0,"/vaddr":6442514246,"@id":"IStream_Size"}
-{"/rva":41720,"/size":0,"/vaddr":6442492664,"@id":"__guard_fids_table"}
+{"/rva":284102,"/size":0,"/vaddr":6442735046,"@id":"#ordinal417"}
+{"/rva":277407,"/size":0,"/vaddr":6442728351,"@id":"#ordinal52"}
+{"/rva":80524,"/size":112,"/vaddr":6442531468,"@id":"?_AssocOpenRegKey@@YAJPEAUHKEY__@@PEBGKPEAPEAU1@H@Z"}
+{"/rva":66416,"/size":0,"/vaddr":6442517360,"@id":"IStream_Size"}
+{"/procedure_size":115,"/rva":139188,"/size":115,"/vaddr":6442590132,"@id":"StringCopyWorkerW#2"}
+{"/rva":263528,"/size":0,"/vaddr":6442714472,"@id":"__DELAY_IMPORT_DESCRIPTOR_msiltcfg_dll"}
+{"/rva":289144,"/size":0,"/vaddr":6442740088,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":187952,"/size":0,"/vaddr":6442638896,"@id":"__guard_fids_table"}
+{"/rva":323744,"/size":0,"/vaddr":6442774688,"@id":"__imp_PSStrFormatByteSizeW"}
+{"/rva":185200,"/size":0,"/vaddr":6442636144,"@id":"__imp_RegOpenKeyExW"}
+{"/rva":325024,"/size":0,"/vaddr":6442775968,"@id":"__imp_SHOpenRegStream2W"}
+{"/rva":187544,"/size":0,"/vaddr":6442638488,"@id":"__imp__unlock"}
+{"/rva":43171,"/size":139,"/vaddr":6442494115,"@id":"__imp_load_SHAnsiToAnsi"}
+{"/rva":45152,"/size":18,"/vaddr":6442496096,"@id":"__imp_load_SHGlobalCounterGetValue"}

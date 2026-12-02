@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37412,"/size":84,"@id":"IsAssocQueryStringWPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36464,"/size":12,"@id":"_guard_check_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56400,"/size":16,"@id":"PathUnExpandEnvStringsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30528,"/size":16,"@id":"SHRegGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56928,"/size":16,"@id":"StrCatBuffW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57472,"/size":16,"@id":"StrTrimA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43467,"/size":18,"@id":"__imp_load_SHEnumKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38250,"/size":18,"@id":"__imp_load_SHGetDesktopFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42368,"/size":9,"@id":"_guard_check_icall_nop"}

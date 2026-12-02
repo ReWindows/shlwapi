@@ -1,2 +1,8 @@
-{"@id":"#ordinal519","symbol_ids":["#ordinal519","SKAllocValueW_Forwarder"]}
+{"@id":"#ordinal519","symbol_ids":["#ordinal519","SKAllocValueW"]}
+{"@id":"#ordinal578","symbol_ids":["#ordinal578","SHPropertyBag_WriteULONGLONG"]}
+{"@id":"??0CStrOutW@@QEAA@PEADH@Z","symbol_ids":["??0CStrOutW@@QEAA@PEADH@Z"]}
+{"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ","symbol_ids":["?GetLastErrorFailHr@details@wil@@YAJXZ"]}
+{"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z","symbol_ids":["?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"]}
+{"@id":"?_TryEnvSubst@@YAHAEAVShStrW@@@Z","symbol_ids":["?_TryEnvSubst@@YAHAEAVShStrW@@@Z"]}
+{"@id":"SHStrDupW","symbol_ids":["SHStrDupW","SHStrDupWStub"]}
 {"@id":"__DllMainCRTStartup","symbol_ids":["__DllMainCRTStartup"]}

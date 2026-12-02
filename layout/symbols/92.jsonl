@@ -1,2 +1,13 @@
-{"/rva":46280,"/size":0,"/vaddr":6442497224,"@id":"??_C@_1BI@CIKFNDJM@?$AAS?$AAK?$AAS?$AAe?$AAt?$AAV?$AAa?$AAl?$AAu?$AAe?$AAW@"}
-{"/rva":45224,"/size":0,"/vaddr":6442496168,"@id":"??_C@_1CI@NNCFKLAE@?$AAS?$AAt?$AAr?$AAF?$AAo?$AAr?$AAm?$AAa?$AAt?$AAB?$AAy?$AAt?$AAe?$AAS?$AAi@"}
+{"/rva":285740,"/size":0,"/vaddr":6442736684,"@id":"#ordinal439"}
+{"/rva":200288,"/size":0,"/vaddr":6442651232,"@id":"??_C@_19LJBGDBGP@?$AA?4?$AAp?$AAr?$AAf@"}
+{"/rva":31088,"/size":32,"/vaddr":6442482032,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":31152,"/size":16,"/vaddr":6442482096,"@id":"?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/rva":103740,"/size":228,"/vaddr":6442554684,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
+{"/rva":153744,"/size":544,"/vaddr":6442604688,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
+{"/rva":310704,"/size":0,"/vaddr":6442761648,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":243664,"/size":0,"/vaddr":6442694608,"@id":"PKEY_LowKeywords"}
+{"/rva":66656,"/size":16,"/vaddr":6442517600,"@id":"SHDeleteEmptyKeyAStub"}
+{"/rva":165056,"/size":344,"/vaddr":6442616000,"@id":"ZoneConfigureW"}
+{"/rva":38178,"/size":18,"/vaddr":6442489122,"@id":"__imp_load_ShellExecuteExW"}
+{"/procedure_size":12,"/rva":4208,"/size":12,"/vaddr":6442455152,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/rva":324712,"/size":0,"/vaddr":6442775656,"@id":"api-ms-win-shcore-path-l1-1-0_NULL_THUNK_DATA_DLA"}
