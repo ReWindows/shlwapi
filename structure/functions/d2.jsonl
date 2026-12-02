@@ -1,10 +1,2 @@
-{"@id":"#ordinal192","symbol_ids":["#ordinal192","SHGetMenuFromID"]}
-{"@id":"#ordinal239","symbol_ids":["#ordinal239","SHUnregisterClassesW"]}
-{"@id":"#ordinal465","symbol_ids":["#ordinal465","PathUnExpandEnvStringsForUserA"]}
-{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
-{"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z","symbol_ids":["?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"]}
-{"@id":"ChrCmpIA","symbol_ids":["ChrCmpIA","ChrCmpIAStub"]}
-{"@id":"PathRemoveFileSpecA","symbol_ids":["PathRemoveFileSpecA","PathRemoveFileSpecAStub"]}
-{"@id":"UrlGetLocationW","symbol_ids":["UrlGetLocationW","UrlGetLocationWStub"]}
-{"@id":"__imp_load_GetTextExtentPointA","symbol_ids":["__imp_load_GetTextExtentPointA"]}
-{"@id":"__imp_load_PropVariantChangeType","symbol_ids":["__imp_load_PropVariantChangeType"]}
+{"@id":"#ordinal192","symbol_ids":["#ordinal192","SHGetMenuFromID_Forwarder"]}
+{"@id":"__imp_load_SHGetViewStatePropertyBag","symbol_ids":["__imp_load_SHGetViewStatePropertyBag"]}

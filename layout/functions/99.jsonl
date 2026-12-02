@@ -1,11 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":182752,"/size":32,"@id":"#ordinal128"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166592,"/size":144,"@id":"#ordinal200"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104960,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191260,"/size":60,"@id":"??1?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127924,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101504,"/size":16,"@id":"PathFindOnPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104032,"/size":64,"@id":"PathRemoveArgsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171088,"/size":112,"@id":"SHStripMneumonicA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80460,"/size":18,"@id":"__imp_load_IsDlgButtonChecked"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79826,"/size":18,"@id":"__imp_load_SetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77052,"/size":18,"@id":"__imp_load_SysStringLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21312,"/size":304,"@id":"#ordinal200"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6024,"/size":84,"@id":"IsAssocCopyVerbsPresent"}

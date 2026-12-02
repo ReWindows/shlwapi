@@ -1,10 +1,1 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?Init@CStrIn@@IEAAXPEBGH@Z","symbol_ids":["?Init@CStrIn@@IEAAXPEBGH@Z"]}
-{"@id":"?InitPropVariantFromString@@YAJPEBGPEAUtagPROPVARIANT@@@Z","symbol_ids":["?InitPropVariantFromString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"]}
-{"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z","symbol_ids":["?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"]}
-{"@id":"?characters@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z","symbol_ids":["?characters@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"]}
-{"@id":"SHLockShared","symbol_ids":["SHLockShared","SHLockSharedStub"]}
-{"@id":"__imp_load_GetClientRect","symbol_ids":["__imp_load_GetClientRect"]}
-{"@id":"__imp_load_IUnknown_GetSite","symbol_ids":["__imp_load_IUnknown_GetSite"]}
-{"@id":"_purecall","symbol_ids":["_purecall"]}
+{"@id":"__imp_load_SHInvokeCommand","symbol_ids":["__imp_load_SHInvokeCommand"]}

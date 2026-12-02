@@ -1,16 +1,5 @@
-{"/rva":353552,"/size":0,"/vaddr":6442804496,"@id":"#ordinal492"}
-{"/rva":188480,"/size":0,"/vaddr":6442639424,"@id":"#ordinal508"}
-{"/rva":353120,"/size":0,"/vaddr":6442804064,"@id":"#ordinal576"}
-{"/rva":264680,"/size":0,"/vaddr":6442715624,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDe@"}
-{"/rva":263736,"/size":0,"/vaddr":6442714680,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
-{"/rva":259232,"/size":0,"/vaddr":6442710176,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp@"}
-{"/rva":380840,"/size":0,"/vaddr":6442831784,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@3@XZ@4V453@A"}
-{"/rva":380240,"/size":0,"/vaddr":6442831184,"@id":"?wil_details_ntdllModuleHandle@?1??wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ@4PEAU2@EA"}
-{"/rva":156264,"/size":120,"/vaddr":6442607208,"@id":"DupAnsiToAnsi"}
-{"/rva":260920,"/size":0,"/vaddr":6442711864,"@id":"POLID_HighRiskFileTypes"}
-{"/rva":81152,"/size":0,"/vaddr":6442532096,"@id":"PathCanonicalizeA"}
-{"/rva":82768,"/size":0,"/vaddr":6442533712,"@id":"SHRegEnumUSValueA"}
-{"/rva":304432,"/size":0,"/vaddr":6442755376,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
-{"/rva":251312,"/size":0,"/vaddr":6442702256,"@id":"__imp_StrChrIA"}
-{"/rva":250088,"/size":0,"/vaddr":6442701032,"@id":"__imp_WritePrivateProfileStringW"}
-{"/procedure_size":32,"/rva":233927,"/size":32,"/vaddr":6442684871,"@id":"`operator new'::`1'::catch$0"}
+{"/rva":54888,"/size":0,"/vaddr":6442505832,"@id":"??_C@_1CE@KKPAMPFP@?$AAS?$AAH?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAr?$AAo?$AAm?$AAG?$AAU?$AAI@"}
+{"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsSHGetFileDescriptionWPresent"}
+{"/rva":74274,"/size":0,"/vaddr":6442525218,"@id":"PathCanonicalizeA"}
+{"/rva":83270,"/size":0,"/vaddr":6442534214,"@id":"SHRegEnumUSValueA"}
+{"/rva":49912,"/size":0,"/vaddr":6442500856,"@id":"__imp_EventSetInformation"}

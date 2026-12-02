@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174816,"/size":608,"@id":"#ordinal580"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173132,"/size":132,"@id":"?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107168,"/size":76,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19324,"/size":224,"@id":"?PrettifyFileDescription@@YAXPEAGPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24928,"/size":116,"@id":"?s_GetMRUSize@CViewStatePropertyBag@@SAKPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81696,"/size":32,"@id":"PathIsSameRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96176,"/size":32,"@id":"SHGetThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96464,"/size":32,"@id":"SHRegGetIntW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49184,"/size":32,"@id":"StrCmpNIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76697,"/size":18,"@id":"__imp_load_SysAllocString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9011,"/size":18,"@id":"__imp_load_IUnknown_QueryServiceForWebBrowserApp"}

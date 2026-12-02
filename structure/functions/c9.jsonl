@@ -1,8 +1,1 @@
-{"@id":"#ordinal269","symbol_ids":["#ordinal269","GUIDFromStringA"]}
-{"@id":"??$_InitializeHelper@V<lambda_fe718337787c493ce2d833414db25eba>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_fe718337787c493ce2d833414db25eba>@@@Z","symbol_ids":["??$_InitializeHelper@V<lambda_fe718337787c493ce2d833414db25eba>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_fe718337787c493ce2d833414db25eba>@@@Z"]}
-{"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z","symbol_ids":["?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"]}
-{"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z","symbol_ids":["?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"]}
-{"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ","symbol_ids":["?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"]}
-{"@id":"PathIsDirectoryW","symbol_ids":["PathIsDirectoryW"]}
-{"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA","PathUnExpandEnvStringsAStub"]}
-{"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}
+{"@id":"PathIsDirectoryW","symbol_ids":["PathIsDirectoryW","PathIsDirectoryW_Forwarder"]}

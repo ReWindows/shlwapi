@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":223840,"/size":192,"@id":"#ordinal232"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168960,"/size":304,"@id":"#ordinal291"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62032,"/size":192,"@id":"#ordinal561"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86460,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139748,"/size":320,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestUx32@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66820,"/size":40,"@id":"?ResultFromWin32FromStatus@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152304,"/size":16,"@id":"PathFindOnPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81440,"/size":32,"@id":"PathGetCharTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23264,"/size":272,"@id":"PathFindOnPathW"}

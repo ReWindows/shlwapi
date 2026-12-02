@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37144,"/size":232,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109300,"/size":60,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57392,"/size":64,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116212,"/size":236,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79114,"/size":18,"@id":"__imp_load_CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70082,"/size":18,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70154,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7280,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9984,"/size":272,"@id":"SHUnicodeToAnsiCP"}
