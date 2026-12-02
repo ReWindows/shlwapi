@@ -1,13 +1,4 @@
-{"/rva":364752,"/size":0,"/vaddr":6442815696,"@id":"#ordinal566"}
-{"/rva":360905,"/size":0,"/vaddr":6442811849,"@id":"#ordinal611"}
-{"/rva":155844,"/size":44,"/vaddr":6442606788,"@id":"?GetMsgBoxCheckRegPath@@YAPEBGXZ"}
-{"/rva":119128,"/size":104,"/vaddr":6442570072,"@id":"?RecordFeatureUsageUnderLock@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/rva":191672,"/size":248,"/vaddr":6442642616,"@id":"?search@input_archive@tson@@AEAA_NXZ"}
-{"/rva":177040,"/size":0,"/vaddr":6442627984,"@id":"SHFreeShared"}
-{"/rva":65248,"/size":0,"/vaddr":6442516192,"@id":"SHRegOpenUSKeyW"}
-{"/rva":64816,"/size":0,"/vaddr":6442515760,"@id":"UrlIsNoHistoryW"}
-{"/rva":258032,"/size":0,"/vaddr":6442708976,"@id":"__imp_FindClose"}
-{"/rva":409600,"/size":0,"/vaddr":6442860544,"@id":"__imp_GetCurrentHwProfileW"}
-{"/rva":260672,"/size":0,"/vaddr":6442711616,"@id":"__imp_ParseURLA"}
-{"/rva":411384,"/size":0,"/vaddr":6442862328,"@id":"__imp_SHDeleteKeyW"}
-{"/rva":261136,"/size":0,"/vaddr":6442712080,"@id":"__imp__initialize_onexit_table"}
+{"/rva":13104,"/size":80,"/vaddr":6442464048,"@id":"IUnknown_GetWindow_Forwarder"}
+{"/rva":13344,"/size":144,"/vaddr":6442464288,"@id":"IUnknown_QueryServiceExec_Forwarder"}
+{"/rva":52598,"/size":0,"/vaddr":6442503542,"@id":"SHRegOpenUSKeyW"}
+{"/rva":58796,"/size":0,"/vaddr":6442509740,"@id":"UrlIsNoHistoryW"}

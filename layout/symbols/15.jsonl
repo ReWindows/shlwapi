@@ -1,22 +1,3 @@
-{"/rva":365382,"/size":0,"/vaddr":6442816326,"@id":"#ordinal252"}
-{"/rva":369500,"/size":0,"/vaddr":6442820444,"@id":"#ordinal427"}
-{"/rva":360331,"/size":0,"/vaddr":6442811275,"@id":"#ordinal90"}
-{"/rva":267952,"/size":0,"/vaddr":6442718896,"@id":"??_C@_19INIEGAMH@?$AA?4?$AAj?$AAs?$AAe@"}
-{"/rva":269016,"/size":0,"/vaddr":6442719960,"@id":"??_C@_1BE@BOMJBEEO@?$AA?4?$AAv?$AAs?$AAm?$AAa?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":321880,"/size":0,"/vaddr":6442772824,"@id":"??_C@_1CI@JBBBDLJG@?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAS?$AAe?$AAt?$AAt@"}
-{"/rva":275152,"/size":0,"/vaddr":6442726096,"@id":"??_C@_1CO@JAAPBGNJ@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
-{"/rva":92824,"/size":380,"/vaddr":6442543768,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/rva":157436,"/size":156,"/vaddr":6442608380,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":193920,"/size":176,"/vaddr":6442644864,"@id":"?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z"}
-{"/rva":107264,"/size":304,"/vaddr":6442558208,"@id":"PathFileExistsAndAttributesA"}
-{"/rva":87152,"/size":32,"/vaddr":6442538096,"@id":"PathIsPrefixAStub"}
-{"/rva":71056,"/size":0,"/vaddr":6442522000,"@id":"PathIsUNCA"}
-{"/rva":65408,"/size":0,"/vaddr":6442516352,"@id":"SHAnsiToUnicode"}
-{"/rva":88160,"/size":0,"/vaddr":6442539104,"@id":"SHRegDeleteEmptyUSKeyW"}
-{"/rva":49440,"/size":32,"/vaddr":6442500384,"@id":"StrCmpNWStub"}
-{"/rva":258544,"/size":0,"/vaddr":6442709488,"@id":"__imp_ExpandEnvironmentStringsW"}
-{"/rva":260408,"/size":0,"/vaddr":6442711352,"@id":"__imp_LeaveCriticalSection"}
-{"/rva":81664,"/size":18,"/vaddr":6442532608,"@id":"__imp_load_SHUnlockShared"}
-{"/rva":76860,"/size":160,"/vaddr":6442527804,"@id":"__tlregdtor"}
-{"/rva":269712,"/size":0,"/vaddr":6442720656,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}
-{"/procedure_size":50,"/rva":48768,"/size":50,"/vaddr":6442499712,"@id":"`dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}
+{"/rva":45402,"/size":0,"/vaddr":6442496346,"@id":"PathIsUNCA"}
+{"/rva":48576,"/size":0,"/vaddr":6442499520,"@id":"SHAnsiToUnicode"}
+{"/rva":51161,"/size":0,"/vaddr":6442502105,"@id":"SHRegDeleteEmptyUSKeyW"}

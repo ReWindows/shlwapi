@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196720,"/size":208,"@id":"#ordinal472"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178920,"/size":124,"@id":"??$?RV?$nvp@AEA_K@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEA_K@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182800,"/size":168,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableViewStatePidlNormalization_55063784@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96532,"/size":452,"@id":"?HrToNtStatus@details@wil@@YAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70552,"/size":40,"@id":"?Length@CComBSTR@ATL@@QEBAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31900,"/size":56,"@id":"McGenEventUnregister_EtwEventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71184,"/size":32,"@id":"PathBuildRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149536,"/size":80,"@id":"SHGetInverseCMAP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14712,"/size":83,"@id":"StringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82044,"/size":18,"@id":"__imp_load_ExpandEnvironmentStringsForUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":112,"@id":"#ordinal472"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18128,"/size":80,"@id":"SHGetInverseCMAP"}

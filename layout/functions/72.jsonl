@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":162288,"/size":48,"@id":"#ordinal279"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72116,"/size":150,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93856,"/size":100,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240204,"/size":80,"@id":"DPA_Destroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90080,"/size":32,"@id":"UrlFixupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73246,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadPOINTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242860,"/size":23,"@id":"`dllmain_crt_process_attach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19984,"/size":160,"@id":"#ordinal260"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19232,"/size":96,"@id":"#ordinal279"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7310,"/size":18,"@id":"__imp_load_SHStripMneumonicW"}
