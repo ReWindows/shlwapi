@@ -1,22 +1,5 @@
-{"/rva":57568,"/size":0,"/vaddr":6442508512,"@id":"#ordinal210"}
-{"/rva":360230,"/size":0,"/vaddr":6442811174,"@id":"#ordinal324"}
-{"/rva":360118,"/size":0,"/vaddr":6442811062,"@id":"#ordinal398"}
-{"/rva":355576,"/size":0,"/vaddr":6442806520,"@id":"#ordinal75"}
-{"/rva":199232,"/size":120,"/vaddr":6442650176,"@id":"??0PROPVALUERESULT@@QEAA@XZ"}
-{"/rva":269800,"/size":0,"/vaddr":6442720744,"@id":"??_C@_1M@IDADAHFF@?$AAs?$AAh?$AAe?$AAl?$AAl@"}
-{"/rva":200800,"/size":32,"/vaddr":6442651744,"@id":"?AddRef@CXMLPropStore@@UEAAKXZ"}
-{"/rva":189184,"/size":836,"/vaddr":6442640128,"@id":"?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAUtest_flag@tip2@@@Z"}
-{"/rva":52220,"/size":100,"/vaddr":6442503164,"@id":"DPA_DeletePtr"}
-{"/rva":143812,"/size":172,"/vaddr":6442594756,"@id":"DisplayNameOfW"}
-{"/rva":88128,"/size":32,"/vaddr":6442539072,"@id":"SHRegQueryInfoUSKeyAStub"}
-{"/rva":88864,"/size":32,"/vaddr":6442539808,"@id":"StrCpyNXAStub"}
-{"/rva":89312,"/size":0,"/vaddr":6442540256,"@id":"StrToInt64ExA"}
-{"/rva":309312,"/size":0,"/vaddr":6442760256,"@id":"_GUID_0811aebe_0b87_4c54_9e72_548cf649016b"}
-{"/rva":265088,"/size":0,"/vaddr":6442716032,"@id":"_GUID_55272a00_42cb_11ce_8135_00aa004bb851"}
-{"/rva":366964,"/size":0,"/vaddr":6442817908,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
-{"/rva":407096,"/size":0,"/vaddr":6442858040,"@id":"__imp_CoTaskMemRealloc"}
-{"/rva":254024,"/size":0,"/vaddr":6442704968,"@id":"__imp_LocalAlloc"}
-{"/rva":255048,"/size":0,"/vaddr":6442705992,"@id":"__imp_PathCombineW"}
-{"/rva":257096,"/size":0,"/vaddr":6442708040,"@id":"__imp__o__crt_atexit"}
-{"/procedure_size":31,"/rva":241424,"/size":31,"/vaddr":6442692368,"@id":"`dynamic atexit destructor for 'CViewStatePropertyBag::s_mruCachedNormalized''"}
-{"/rva":385216,"/size":0,"/vaddr":6442836160,"@id":"g_hinstCC"}
+{"/rva":12096,"/size":0,"/vaddr":6442463040,"@id":"#ordinal210"}
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsSHWeakReleaseInterfacePresent"}
+{"/rva":9936,"/size":112,"/vaddr":6442460880,"@id":"SHExpandEnvironmentStringsW_Forwarder"}
+{"/rva":57165,"/size":0,"/vaddr":6442508109,"@id":"StrToInt64ExA"}
+{"/rva":7562,"/size":18,"/vaddr":6442458506,"@id":"__imp_load_IUnknown_QueryServiceExec"}

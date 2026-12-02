@@ -1,9 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200188,"/size":72,"@id":"??4CComBSTR@ATL@@QEAAAEAV01@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153668,"/size":268,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID56287097@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155728,"/size":160,"@id":"?IsLowMICProcess@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205616,"/size":96,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65520,"/size":32,"@id":"ParseURLW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102064,"/size":32,"@id":"SHReleaseThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88800,"/size":32,"@id":"StrCmpNICA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84194,"/size":18,"@id":"__imp_load_GetObjectW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85740,"/size":18,"@id":"__imp_load_SendNotifyMessageW"}

@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49408,"/size":176,"@id":"#ordinal179"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148048,"/size":144,"@id":"#ordinal23"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93440,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116932,"/size":116,"@id":"?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221064,"/size":200,"@id":"?_NodeFromXPath@CXMLPropStore@@IEAAJPEBGAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29248,"/size":400,"@id":"IUnknown_GetWindow"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81903,"/size":18,"@id":"__imp_load_CLSIDFromProgID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81921,"/size":139,"@id":"__imp_load_CLSIDFromString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79519,"/size":18,"@id":"__imp_load_SHUnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19632,"/size":80,"@id":"#ordinal179"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13072,"/size":80,"@id":"IUnknown_GetWindow"}

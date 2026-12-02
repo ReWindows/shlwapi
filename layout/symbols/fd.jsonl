@@ -1,15 +1,2 @@
-{"/rva":231616,"/size":0,"/vaddr":6442682560,"@id":"#ordinal228"}
-{"/rva":361859,"/size":0,"/vaddr":6442812803,"@id":"#ordinal628"}
-{"/rva":263744,"/size":0,"/vaddr":6442714688,"@id":"??_C@_19FKOGHAFJ@?$AA?4?$AAh?$AAl?$AAp@"}
-{"/rva":264096,"/size":0,"/vaddr":6442715040,"@id":"??_C@_19JJEGJNNB@?$AA?4?$AAm?$AAa?$AAu@"}
-{"/rva":120820,"/size":104,"/vaddr":6442571764,"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"}
-{"/rva":384168,"/size":0,"/vaddr":6442835112,"@id":"?g_pfnRtlNtStatusToDosErrorNoTeb@details@wil@@3P6AKJ@_EEA"}
-{"/rva":384752,"/size":0,"/vaddr":6442835696,"@id":"?s_langID@?1??IsBiDiLocalizedSystemEx@@YAHPEAG@Z@4GA"}
-{"/rva":16440,"/size":88,"/vaddr":6442467384,"@id":"IDListContainerIsConsistent"}
-{"/rva":100944,"/size":0,"/vaddr":6442551888,"@id":"IStream_Write"}
-{"/rva":88000,"/size":32,"/vaddr":6442538944,"@id":"SHRegEnumUSValueWStub"}
-{"/rva":88544,"/size":32,"/vaddr":6442539488,"@id":"StrCatChainWStub"}
-{"/rva":255848,"/size":0,"/vaddr":6442706792,"@id":"__imp_StrPBrkA"}
-{"/rva":80553,"/size":18,"/vaddr":6442531497,"@id":"__imp_load_IsOS"}
-{"/rva":73344,"/size":18,"/vaddr":6442524288,"@id":"__imp_load_PSPropertyBag_WriteStream"}
-{"/rva":254104,"/size":0,"/vaddr":6442705048,"@id":"api-ms-win-core-interlocked-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":41226,"/size":0,"/vaddr":6442492170,"@id":"IStream_Write"}
+{"/rva":17360,"/size":80,"/vaddr":6442468304,"@id":"SHFindDataBlock_Forwarder"}

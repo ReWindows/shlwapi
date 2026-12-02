@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197040,"/size":20,"@id":"#ordinal637"}
-{"/cfg_edges":[],"/instructions":[],"/rva":233596,"/size":144,"@id":"?AllocDitherBuffers@@YAJJPEAPEAUERRBUF@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46920,"/size":136,"@id":"?_IsSamePidl@CViewStatePropertyBag@@AEAAHPEBU_ITEMIDLIST_ABSOLUTE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240768,"/size":68,"@id":"IsPolicyKeyPresentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88032,"/size":32,"@id":"SHRegGetBoolUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73470,"/size":18,"@id":"__imp_load_PSPropertyBag_WritePropertyKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72858,"/size":18,"@id":"__imp_load_VariantToPropVariant"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241272,"/size":24,"@id":"__scrt_is_nonwritable_in_current_image$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127156,"/size":332,"@id":"wil_details_RecordCachedUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6024,"/size":18,"@id":"__imp_load_PathFindSuffixArrayW"}
