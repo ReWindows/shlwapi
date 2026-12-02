@@ -1,0 +1,18 @@
+{"/rva":280782,"/size":0,"/vaddr":6442731726,"@id":"#ordinal133"}
+{"/rva":274684,"/size":0,"/vaddr":6442725628,"@id":"#ordinal71"}
+{"/rva":192640,"/size":0,"/vaddr":6442643584,"@id":"??_C@_19PBJFKIJE@?$AA?4?$AAw?$AAm?$AAx?$AA?$AA@"}
+{"/rva":66816,"/size":48,"/vaddr":6442517760,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
+{"/rva":56464,"/size":16,"/vaddr":6442507408,"@id":"PathAppendAStub"}
+{"/rva":56704,"/size":16,"/vaddr":6442507648,"@id":"PathIsLFNFileSpecAStub"}
+{"/rva":20336,"/size":16,"/vaddr":6442471280,"@id":"PathIsUNCWStub"}
+{"/rva":89456,"/size":320,"/vaddr":6442540400,"@id":"PathSetDlgItemPathW"}
+{"/rva":57504,"/size":0,"/vaddr":6442508448,"@id":"SHRegEnumUSValueW"}
+{"/rva":57536,"/size":16,"/vaddr":6442508480,"@id":"SHRegGetUSValueAStub"}
+{"/rva":108080,"/size":112,"/vaddr":6442559024,"@id":"SHRegisterClassA"}
+{"/rva":17952,"/size":16,"/vaddr":6442468896,"@id":"UrlIsWStub"}
+{"/procedure_size":121,"/rva":37448,"/size":121,"/vaddr":6442488392,"@id":"_OpenKey"}
+{"/rva":182984,"/size":0,"/vaddr":6442633928,"@id":"__imp_PathCreateFromUrlW"}
+{"/rva":183368,"/size":0,"/vaddr":6442634312,"@id":"__imp__XcptFilter"}
+{"/rva":42716,"/size":24,"/vaddr":6442493660,"@id":"atexit"}
+{"/procedure_size":99,"/rva":14720,"/size":99,"/vaddr":6442465664,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder * __ptr64>"}
+{"/rva":180384,"/size":0,"/vaddr":6442631328,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":125392,"/size":16,"@id":"#ordinal508"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93336,"/size":104,"@id":"DupAnsiToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56480,"/size":16,"@id":"PathCanonicalizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57488,"/size":16,"@id":"SHRegEnumUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49419,"/size":32,"@id":"`operator new'::`1'::catch$0"}

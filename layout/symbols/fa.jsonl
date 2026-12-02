@@ -1,0 +1,14 @@
+{"/rva":235752,"/size":0,"/vaddr":6442686696,"@id":"??_C@_1CK@NJCDOKAF@?$AAt?$AAa?$AAr?$AAg?$AAe?$AAt?$AAN?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe?$AA?$DN?$AA?$CC?$AA?$CF?$AAs?$AA?$CC?$AA?$AA@"}
+{"/rva":195952,"/size":0,"/vaddr":6442646896,"@id":"??_C@_1M@MNGJJFNI@?$AA?4?$AAm?$AAs?$AAh?$AA2?$AA?$AA@"}
+{"/rva":163320,"/size":428,"/vaddr":6442614264,"@id":"?DithScan24to8@@YAXPEAEPEBEPEBUtagRGBQUAD@@1PEAUERRBUF@@3III@Z"}
+{"/rva":37760,"/size":0,"/vaddr":6442488704,"@id":"?Read@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/rva":87248,"/size":48,"/vaddr":6442538192,"@id":"FixSlashesAndColonW"}
+{"/rva":19504,"/size":16,"/vaddr":6442470448,"@id":"PathAddBackslashWStub"}
+{"/procedure_size":111,"/rva":117068,"/size":111,"/vaddr":6442568012,"@id":"RtlpDetermineVersionResourceValueLengthInBytes"}
+{"/rva":67392,"/size":16,"/vaddr":6442518336,"@id":"SHQueryInfoKeyAStub"}
+{"/rva":67600,"/size":0,"/vaddr":6442518544,"@id":"SHUnicodeToAnsi"}
+{"/rva":58224,"/size":16,"/vaddr":6442509168,"@id":"StrStrAStub"}
+{"/rva":320840,"/size":0,"/vaddr":6442771784,"@id":"__imp_SHRegGetValueFromHKCUHKLM"}
+{"/rva":45005,"/size":12,"/vaddr":6442495949,"@id":"__imp_load_IStream_Copy"}
+{"/rva":43264,"/size":144,"/vaddr":6442494208,"@id":"__imp_load_SHRegGetValueFromHKCUHKLM"}
+{"/rva":190448,"/size":0,"/vaddr":6442641392,"@id":"__sz_MrmCoreR_dll"}

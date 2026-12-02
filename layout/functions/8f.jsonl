@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":76448,"/size":24,"@id":"#ordinal170"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5296,"/size":112,"@id":"#ordinal464"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145612,"/size":644,"@id":"?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82208,"/size":32,"@id":"AssocIsDangerous"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86716,"/size":163,"@id":"CaseConvertPathExceptDBCS#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17360,"/size":296,"@id":"ConnectToConnectionPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15120,"/size":16,"@id":"QISearch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67088,"/size":16,"@id":"SHCopyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20912,"/size":476,"@id":"SHGetViewStatePropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126840,"/size":242,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_InitializeHelper<<lambda_ba3db7aa6f4c4ff7c0aefa43081dccfe> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43825,"/size":12,"@id":"__imp_load_SHRegGetPathA"}

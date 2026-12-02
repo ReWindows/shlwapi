@@ -1,0 +1,13 @@
+{"/rva":37216,"/size":0,"/vaddr":6442488160,"@id":"#ordinal173"}
+{"/rva":244880,"/size":0,"/vaddr":6442695824,"@id":"??_C@_17FGJJPDOI@?$AAY?$AAE?$AAS?$AA?$AA@"}
+{"/rva":196008,"/size":0,"/vaddr":6442646952,"@id":"??_C@_19OAIGMOHD@?$AA?4?$AAm?$AAs?$AAp?$AA?$AA@"}
+{"/rva":245640,"/size":0,"/vaddr":6442696584,"@id":"CLSID_SAXXMLReader60"}
+{"/procedure_size":595,"/rva":25760,"/size":595,"/vaddr":6442476704,"@id":"CRegPropertyBag::Read"}
+{"/rva":118976,"/size":48,"/vaddr":6442569920,"@id":"IConnectionPoint_OnChanged"}
+{"/procedure_size":216,"/rva":11800,"/size":216,"/vaddr":6442462744,"@id":"IsValidDataBlock"}
+{"/rva":56416,"/size":0,"/vaddr":6442507360,"@id":"PathAddBackslashA"}
+{"/rva":119680,"/size":32,"/vaddr":6442570624,"@id":"RegDeleteKeyWrapW"}
+{"/rva":180632,"/size":0,"/vaddr":6442631576,"@id":"__imp_GetModuleHandleExW"}
+{"/rva":319784,"/size":0,"/vaddr":6442770728,"@id":"__imp_PSPropertyBag_ReadDWORD"}
+{"/rva":44139,"/size":12,"/vaddr":6442495083,"@id":"__imp_load_IStream_Write"}
+{"/rva":46043,"/size":12,"/vaddr":6442496987,"@id":"__imp_load_SysAllocStringByteLen"}

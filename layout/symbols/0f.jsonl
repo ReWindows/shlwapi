@@ -1,0 +1,13 @@
+{"/rva":190888,"/size":0,"/vaddr":6442641832,"@id":"??_C@_0CA@BIKDFFBC@internal?2sdk?2inc?2wil?2resource?4h?$AA@"}
+{"/rva":241696,"/size":0,"/vaddr":6442692640,"@id":"??_C@_1EK@FNECMJKN@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAS?$AAe?$AAc?$AAu@"}
+{"/rva":16048,"/size":16,"/vaddr":6442466992,"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/rva":47840,"/size":8,"/vaddr":6442498784,"@id":"ApiSetQueryApiSetPresence"}
+{"/rva":56256,"/size":16,"/vaddr":6442507200,"@id":"GetAcceptLanguagesAStub"}
+{"/rva":18672,"/size":16,"/vaddr":6442469616,"@id":"IUnknown_SetStub"}
+{"/procedure_size":599,"/rva":117180,"/size":599,"/vaddr":6442568124,"@id":"RtlpFindVersionResource"}
+{"/rva":57760,"/size":0,"/vaddr":6442508704,"@id":"StrCSpnIA"}
+{"/rva":58080,"/size":0,"/vaddr":6442509024,"@id":"StrIsIntlEqualA"}
+{"/rva":179712,"/size":0,"/vaddr":6442630656,"@id":"__imp_GetObjectW"}
+{"/rva":179800,"/size":0,"/vaddr":6442630744,"@id":"__imp_LoadMenuW"}
+{"/rva":183016,"/size":0,"/vaddr":6442633960,"@id":"__imp_UrlApplySchemeW"}
+{"/rva":39802,"/size":12,"/vaddr":6442490746,"@id":"__imp_load_ILGetSize"}

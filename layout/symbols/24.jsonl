@@ -1,0 +1,15 @@
+{"/rva":279248,"/size":0,"/vaddr":6442730192,"@id":"#ordinal470"}
+{"/rva":192960,"/size":0,"/vaddr":6442643904,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
+{"/rva":31040,"/size":16,"/vaddr":6442481984,"@id":"?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/rva":143068,"/size":536,"/vaddr":6442594012,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/rva":17344,"/size":16,"/vaddr":6442468288,"@id":"PathFindExtensionWStub"}
+{"/rva":56768,"/size":16,"/vaddr":6442507712,"@id":"PathIsRootAStub"}
+{"/rva":56784,"/size":16,"/vaddr":6442507728,"@id":"PathIsSameRootAStub"}
+{"/rva":56800,"/size":0,"/vaddr":6442507744,"@id":"PathIsSameRootW"}
+{"/rva":29740,"/size":100,"/vaddr":6442480684,"@id":"SHActivateContext"}
+{"/rva":57456,"/size":16,"/vaddr":6442508400,"@id":"SHRegEnumUSKeyAStub"}
+{"/rva":58128,"/size":16,"/vaddr":6442509072,"@id":"StrRChrAStub"}
+{"/rva":180368,"/size":0,"/vaddr":6442631312,"@id":"__imp_FindNextFileW"}
+{"/rva":179968,"/size":0,"/vaddr":6442630912,"@id":"__imp_GetSubMenu"}
+{"/rva":180536,"/size":0,"/vaddr":6442631480,"@id":"__imp_MulDiv"}
+{"/rva":180136,"/size":0,"/vaddr":6442631080,"@id":"__imp_SetWindowTextA"}

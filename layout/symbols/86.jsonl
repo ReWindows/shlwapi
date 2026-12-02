@@ -1,0 +1,16 @@
+{"/rva":280676,"/size":0,"/vaddr":6442731620,"@id":"#ordinal226"}
+{"/rva":273404,"/size":0,"/vaddr":6442724348,"@id":"#ordinal46"}
+{"/rva":274642,"/size":0,"/vaddr":6442725586,"@id":"#ordinal69"}
+{"/rva":127084,"/size":52,"/vaddr":6442578028,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
+{"/rva":172768,"/size":0,"/vaddr":6442623712,"@id":"??_7CDesktopUpgradePropertyBag@@6BIPropertyBag@@@"}
+{"/rva":56544,"/size":0,"/vaddr":6442507488,"@id":"PathCreateFromUrlA"}
+{"/rva":56864,"/size":16,"/vaddr":6442507808,"@id":"PathIsUNCServerShareWStub"}
+{"/rva":74144,"/size":304,"/vaddr":6442525088,"@id":"PathSetDlgItemPathA"}
+{"/rva":57632,"/size":0,"/vaddr":6442508576,"@id":"SHRegQueryUSValueA"}
+{"/rva":57920,"/size":16,"/vaddr":6442508864,"@id":"StrCmpLogicalWStub"}
+{"/rva":234440,"/size":0,"/vaddr":6442685384,"@id":"_GUID_649e2263_dc09_466f_9d66_3eb133ee8f81"}
+{"/rva":180408,"/size":0,"/vaddr":6442631352,"@id":"__imp_HeapFree"}
+{"/rva":320264,"/size":0,"/vaddr":6442771208,"@id":"__imp_SHCoCreateInstance"}
+{"/rva":179808,"/size":0,"/vaddr":6442630752,"@id":"__imp_SetParent"}
+{"/rva":44692,"/size":12,"/vaddr":6442495636,"@id":"__imp_load_SHQueryValueExW"}
+{"/rva":180192,"/size":0,"/vaddr":6442631136,"@id":"api-ms-win-core-apiquery-l1-1-0_NULL_THUNK_DATA"}

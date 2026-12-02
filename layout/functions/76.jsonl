@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":100216,"/size":136,"@id":"?GetMsgBoxCheckRegPath@@YAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168184,"/size":122,"@id":"IERegGetWz"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120144,"/size":16,"@id":"SHFreeShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57584,"/size":16,"@id":"SHRegOpenUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20640,"/size":16,"@id":"UrlIsNoHistoryW"}
