@@ -1,12 +1,4 @@
-{"@id":"#ordinal170","symbol_ids":["#ordinal170","PathSkipLeadingSlashesA"]}
-{"@id":"#ordinal464","symbol_ids":["#ordinal464","SHExpandEnvironmentStringsForUserW"]}
-{"@id":"??$GetProcAddress@P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z@details@wil@@YAP6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZPEAUHINSTANCE__@@PEBD@Z","symbol_ids":["??$GetProcAddress@P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z@details@wil@@YAP6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZPEAUHINSTANCE__@@PEBD@Z"]}
-{"@id":"?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z","symbol_ids":["?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"]}
-{"@id":"AssocIsDangerous","symbol_ids":["AssocIsDangerous"]}
-{"@id":"CaseConvertPathExceptDBCS#1","symbol_ids":["CaseConvertPathExceptDBCS"]}
-{"@id":"ConnectToConnectionPoint","symbol_ids":["ConnectToConnectionPoint"]}
-{"@id":"QISearch","symbol_ids":["QISearch","QISearchStub"]}
-{"@id":"SHCopyKeyW","symbol_ids":["SHCopyKeyW","SHCopyKeyWStub"]}
-{"@id":"SHGetViewStatePropertyBag","symbol_ids":["SHGetViewStatePropertyBag"]}
-{"@id":"__imp_load_GetGlyphIndicesA","symbol_ids":["__imp_load_GetGlyphIndicesA"]}
-{"@id":"__imp_load_SHRegGetPathA","symbol_ids":["__imp_load_SHRegGetPathA"]}
+{"@id":"#ordinal464","symbol_ids":["#ordinal464","SHExpandEnvironmentStringsForUserW_Forwarder"]}
+{"@id":"AssocIsDangerous","symbol_ids":["AssocIsDangerous","AssocIsDangerous_Forwarder"]}
+{"@id":"SHGetViewStatePropertyBag","symbol_ids":["SHGetViewStatePropertyBag","SHGetViewStatePropertyBag_Forwarder"]}
+{"@id":"__imp_load_SHClearViewStatePropertyBag","symbol_ids":["__imp_load_SHClearViewStatePropertyBag"]}

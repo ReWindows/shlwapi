@@ -1,9 +1,2 @@
-{"/rva":50448,"/size":0,"/vaddr":6442501392,"@id":"#ordinal282"}
-{"/rva":361186,"/size":0,"/vaddr":6442812130,"@id":"#ordinal476"}
-{"/rva":168560,"/size":32,"/vaddr":6442619504,"@id":"?DecrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":133736,"/size":256,"/vaddr":6442584680,"@id":"?_AssocCopyVerb@@YAJPEAUHKEY__@@0PEBG@Z"}
-{"/rva":158080,"/size":64,"/vaddr":6442609024,"@id":"SHInvokeCommandsOnContextMenuEx"}
-{"/rva":92336,"/size":32,"/vaddr":6442543280,"@id":"StrCSpnAStub"}
-{"/rva":365084,"/size":0,"/vaddr":6442816028,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
-{"/rva":402640,"/size":0,"/vaddr":6442853584,"@id":"__imp_SendMessageA"}
-{"/rva":339048,"/size":0,"/vaddr":6442789992,"@id":"api-ms-win-shcore-thread-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":14592,"/size":112,"/vaddr":6442465536,"@id":"PathFindOnPathExW_Forwarder"}
+{"/rva":9696,"/size":80,"/vaddr":6442460640,"@id":"PathIsValidCharA_Forwarder"}

@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46960,"/size":80,"@id":"#ordinal231"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151196,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnlockAndFreeResource@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178640,"/size":80,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97352,"/size":44,"@id":"?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59752,"/size":888,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43504,"/size":264,"@id":"IStream_ReadPidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89728,"/size":18,"@id":"__imp_load_GetSysColor"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84078,"/size":18,"@id":"__imp_load_SHCreateStreamOnFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21600,"/size":124,"@id":"#ordinal231"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12432,"/size":80,"@id":"IStream_ReadPidl"}

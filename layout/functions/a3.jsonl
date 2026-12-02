@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":173104,"/size":32,"@id":"#ordinal130"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173392,"/size":144,"@id":"#ordinal263"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53412,"/size":604,"@id":"?IERegQueryInfoKey@@YAJPEBGHPEAK1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205476,"/size":168,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_FixXmlSaxParserOverread@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70760,"/size":68,"@id":"?Reset@ShStrW@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101252,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":222260,"/size":108,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_FixXmlSaxParserOverread@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14748,"/size":81,"@id":"StringCopyWorkerW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89530,"/size":18,"@id":"__imp_load_EndDialog"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85048,"/size":18,"@id":"__imp_load_SHAllocShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8277,"/size":18,"@id":"__imp_load_AssocMakeApplicationByKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7688,"/size":18,"@id":"__imp_load_DupWideToAnsi"}

@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":99676,"/size":788,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7W4FailureFlags@2@PEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123816,"/size":76,"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103216,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190316,"/size":44,"@id":"?startNode@input_archive@tson@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48736,"/size":144,"@id":"HueToRGB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91824,"/size":32,"@id":"SHRegDeleteUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77674,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadStrAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7418,"/size":18,"@id":"__imp_load_AssocQueryStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6060,"/size":18,"@id":"__imp_load_IUnknown_UIActivateIO"}

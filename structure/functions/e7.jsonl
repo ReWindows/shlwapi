@@ -1,8 +1,2 @@
-{"@id":"#ordinal522","symbol_ids":["#ordinal522","SHPropertyBag_WritePOINTL"]}
-{"@id":"??$_AllocStringWorker@VCTCoAllocPolicy@@@@YAJPEAXKPEBG_K2PEAPEAG@Z","symbol_ids":["??$_AllocStringWorker@VCTCoAllocPolicy@@@@YAJPEAXKPEBG_K2PEAPEAG@Z"]}
-{"@id":"??1?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
-{"@id":"??C?$tip_test@V?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@@tip2@@QEAA?AV?$test_data_control@V?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@@1@XZ","symbol_ids":["??C?$tip_test@V?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@@tip2@@QEAA?AV?$test_data_control@V?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@@1@XZ"]}
-{"@id":"?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z","symbol_ids":["?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z"]}
-{"@id":"?SHTraceSQMCreateStringStreamEntry@@YAXPEAU_SHSQM_STREAM_ENTRY@@PEBG@Z","symbol_ids":["?SHTraceSQMCreateStringStreamEntry@@YAXPEAU_SHSQM_STREAM_ENTRY@@PEBG@Z"]}
-{"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z","symbol_ids":["?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"]}
-{"@id":"IUnknown_QueryService","symbol_ids":["IUnknown_QueryService","IUnknown_QueryServiceStub"]}
+{"@id":"IsAssocQueryStringAPresent","symbol_ids":["IsAssocQueryStringAPresent","IsSHCreateShellPalettePresent","IsSHGetInverseCMAPPresent"]}
+{"@id":"__imp_load_IntlStrEqWorkerW","symbol_ids":["__imp_load_IntlStrEqWorkerW"]}

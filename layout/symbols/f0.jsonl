@@ -1,21 +1,5 @@
-{"/rva":359114,"/size":0,"/vaddr":6442810058,"@id":"#ordinal161"}
-{"/rva":194192,"/size":0,"/vaddr":6442645136,"@id":"#ordinal520"}
-{"/rva":270296,"/size":0,"/vaddr":6442721240,"@id":"??_C@_19KGHJPLAF@?$AA?4?$AAg?$AAi?$AAf@"}
-{"/rva":320864,"/size":0,"/vaddr":6442771808,"@id":"??_C@_1EC@DNAALBNE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAm?$AAm?$AAe?$AAr?$AAs@"}
-{"/rva":315712,"/size":0,"/vaddr":6442766656,"@id":"??_C@_1EC@POKOKMC@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn@"}
-{"/rva":201680,"/size":352,"/vaddr":6442652624,"@id":"?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"}
-{"/rva":202032,"/size":208,"/vaddr":6442652976,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
-{"/rva":134396,"/size":192,"/vaddr":6442585340,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
-{"/rva":44272,"/size":176,"/vaddr":6442495216,"@id":"IUnknown_QueryStatus"}
-{"/rva":63392,"/size":0,"/vaddr":6442514336,"@id":"IUnknown_Set"}
-{"/rva":27808,"/size":272,"/vaddr":6442478752,"@id":"McGenControlCallbackV2"}
-{"/rva":266048,"/size":0,"/vaddr":6442716992,"@id":"Microsoft_Windows_Shell_CoreKeywords"}
-{"/rva":48912,"/size":0,"/vaddr":6442499856,"@id":"PathRemoveFileSpecW"}
-{"/rva":91504,"/size":32,"/vaddr":6442542448,"@id":"PathStripPathAStub"}
-{"/rva":194096,"/size":32,"/vaddr":6442645040,"@id":"SHCreatePropertyBagOnMemory"}
-{"/rva":21824,"/size":964,"/vaddr":6442472768,"@id":"SHGetShellKeyEx"}
-{"/rva":64432,"/size":32,"/vaddr":6442515376,"@id":"SHSetValueWStub"}
-{"/rva":253768,"/size":0,"/vaddr":6442704712,"@id":"__imp_OutputDebugStringW"}
-{"/rva":401936,"/size":0,"/vaddr":6442852880,"@id":"__imp_PSGetPropertyKeyFromName"}
-{"/rva":256712,"/size":0,"/vaddr":6442707656,"@id":"__imp_UrlCompareA"}
-{"/procedure_size":157,"/rva":47632,"/size":157,"/vaddr":6442498576,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
+{"/rva":41538,"/size":0,"/vaddr":6442492482,"@id":"IUnknown_Set"}
+{"/rva":47189,"/size":0,"/vaddr":6442498133,"@id":"PathRemoveFileSpecW"}
+{"/rva":18880,"/size":80,"/vaddr":6442469824,"@id":"SHLoadMenuPopup_Forwarder"}
+{"/rva":70432,"/size":0,"/vaddr":6442521376,"@id":"__imp_SHRestrictionLookup"}
+{"/rva":6986,"/size":18,"/vaddr":6442457930,"@id":"__imp_load_SHAutoComplete"}

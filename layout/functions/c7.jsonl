@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121492,"/size":156,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180796,"/size":156,"@id":"?SetViewStateCachedNormalized@CViewStatePropertyBag@@SAJPEBU_ITEMIDLIST_ABSOLUTE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53392,"/size":20,"@id":"GetAcceptLanguagesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89312,"/size":32,"@id":"__imp_load_IsWindowUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77980,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadPOINTS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82977,"/size":18,"@id":"__imp_load_SHCreateStreamOnFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8241,"/size":18,"@id":"__imp_load_SHFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7166,"/size":18,"@id":"__imp_load_StrFormatByteSizeW"}
