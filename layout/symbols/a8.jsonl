@@ -1,0 +1,13 @@
+{"/rva":99584,"/size":0,"/vaddr":6442550528,"@id":"#ordinal453"}
+{"/rva":55664,"/size":0,"/vaddr":6442506608,"@id":"??_ECViewStatePropertyBag@@EEAAPEAXI@Z"}
+{"/rva":30956,"/size":52,"/vaddr":6442481900,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
+{"/rva":15964,"/size":0,"/vaddr":6442466908,"@id":"?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z"}
+{"/rva":133328,"/size":16,"/vaddr":6442584272,"@id":"SHBoolSystemParametersInfo"}
+{"/procedure_size":242,"/rva":7848,"/size":242,"/vaddr":6442458792,"@id":"_UnExpandEnvironmentString"}
+{"/rva":266560,"/size":0,"/vaddr":6442717504,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_stream_l1_1_0_dll"}
+{"/rva":184720,"/size":0,"/vaddr":6442635664,"@id":"__imp_CreateDIBSection"}
+{"/rva":186120,"/size":0,"/vaddr":6442637064,"@id":"__imp_SHRegEnumUSValueA"}
+{"/rva":329264,"/size":0,"/vaddr":6442780208,"@id":"__imp_SHUnicodeToUnicode"}
+{"/rva":61920,"/size":32,"/vaddr":6442512864,"@id":"__imp_load_PropVariantToBSTR"}
+{"/rva":67888,"/size":32,"/vaddr":6442518832,"@id":"__imp_load_SHRegGetCLSIDKey"}
+{"/procedure_size":20,"/rva":4256,"/size":20,"/vaddr":6442455200,"@id":"`dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''"}

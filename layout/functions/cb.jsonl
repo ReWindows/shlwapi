@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":151616,"/size":256,"@id":"#ordinal472"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22184,"/size":40,"@id":"?Length@CComBSTR@ATL@@QEBAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58704,"/size":16,"@id":"PathBuildRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124064,"/size":144,"@id":"SHGetInverseCMAP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10400,"/size":78,"@id":"StringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69136,"/size":32,"@id":"__imp_load_ExpandEnvironmentStringsForUserW"}

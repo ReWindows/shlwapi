@@ -1,1 +1,14 @@
-{"/rva":15415,"/size":0,"/vaddr":6442466359,"@id":"PathAddBackslashA"}
+{"/rva":49248,"/size":0,"/vaddr":6442500192,"@id":"#ordinal173"}
+{"/rva":250352,"/size":0,"/vaddr":6442701296,"@id":"??_C@_17FGJJPDOI@?$AAY?$AAE?$AAS?$AA?$AA@"}
+{"/rva":201192,"/size":0,"/vaddr":6442652136,"@id":"??_C@_19OAIGMOHD@?$AA?4?$AAm?$AAs?$AAp?$AA?$AA@"}
+{"/rva":96656,"/size":96,"/vaddr":6442547600,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@@Z"}
+{"/rva":194296,"/size":0,"/vaddr":6442645240,"@id":"CLSID_SAXXMLReader60"}
+{"/procedure_size":579,"/rva":15376,"/size":579,"/vaddr":6442466320,"@id":"CRegPropertyBag::Read"}
+{"/rva":39824,"/size":48,"/vaddr":6442490768,"@id":"IConnectionPoint_OnChanged"}
+{"/procedure_size":248,"/rva":39088,"/size":248,"/vaddr":6442490032,"@id":"IsValidDataBlock"}
+{"/rva":87296,"/size":0,"/vaddr":6442538240,"@id":"PathAddBackslashA"}
+{"/rva":147520,"/size":32,"/vaddr":6442598464,"@id":"RegDeleteKeyWrapW"}
+{"/rva":185640,"/size":0,"/vaddr":6442636584,"@id":"__imp_GetModuleHandleExW"}
+{"/rva":327976,"/size":0,"/vaddr":6442778920,"@id":"__imp_PSPropertyBag_ReadDWORD"}
+{"/rva":65792,"/size":32,"/vaddr":6442516736,"@id":"__imp_load_IStream_Write"}
+{"/rva":69616,"/size":32,"/vaddr":6442520560,"@id":"__imp_load_SysAllocStringByteLen"}

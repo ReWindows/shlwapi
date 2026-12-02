@@ -1,1 +1,15 @@
-{"/rva":26834,"/size":0,"/vaddr":6442477778,"@id":"StrCatBuffA"}
+{"/rva":283401,"/size":0,"/vaddr":6442734345,"@id":"#ordinal27"}
+{"/rva":280523,"/size":0,"/vaddr":6442731467,"@id":"#ordinal45"}
+{"/rva":177624,"/size":0,"/vaddr":6442628568,"@id":"??_7CXMLPropStoreSaxParser@@6BISAXContentHandler@@@"}
+{"/rva":247152,"/size":0,"/vaddr":6442698096,"@id":"??_C@_1M@LCGAOEJE@?$AAP?$AAr?$AAo?$AAx?$AAy?$AA?$AA@"}
+{"/rva":90996,"/size":44,"/vaddr":6442541940,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
+{"/procedure_size":897,"/rva":28080,"/size":897,"/vaddr":6442479024,"@id":"CXMLPropStoreSaxParser::startElement"}
+{"/rva":40096,"/size":72,"/vaddr":6442491040,"@id":"IConnectionPoint_SimpleInvoke"}
+{"/rva":4592,"/size":32,"/vaddr":6442455536,"@id":"IStream_ReadStub"}
+{"/rva":115696,"/size":144,"/vaddr":6442566640,"@id":"RunIndirectRegCommand"}
+{"/rva":88608,"/size":0,"/vaddr":6442539552,"@id":"StrCatBuffA"}
+{"/rva":186296,"/size":0,"/vaddr":6442637240,"@id":"__imp_PathGetArgsA"}
+{"/rva":186080,"/size":0,"/vaddr":6442637024,"@id":"__imp_SHRegGetBoolUSValueA"}
+{"/rva":59904,"/size":32,"/vaddr":6442510848,"@id":"__imp_load_SHParseDisplayName"}
+{"/rva":69552,"/size":32,"/vaddr":6442520496,"@id":"__imp_load_VariantClear"}
+{"/rva":196512,"/size":0,"/vaddr":6442647456,"@id":"__sz_api_ms_win_shcore_stream_l1_1_0_dll"}

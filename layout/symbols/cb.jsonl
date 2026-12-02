@@ -1,1 +1,15 @@
-{"/rva":8688,"/size":0,"/vaddr":6442459632,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":282092,"/size":0,"/vaddr":6442733036,"@id":"#ordinal458"}
+{"/rva":151616,"/size":0,"/vaddr":6442602560,"@id":"#ordinal472"}
+{"/rva":245904,"/size":0,"/vaddr":6442696848,"@id":"??_C@_1FM@BOBDAFEK@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAS?$AAe?$AAc?$AAu@"}
+{"/rva":22184,"/size":40,"/vaddr":6442473128,"@id":"?Length@CComBSTR@ATL@@QEBAIXZ"}
+{"/rva":39872,"/size":112,"/vaddr":6442490816,"@id":"IConnectionPoint_InvokeWithCancel"}
+{"/rva":147344,"/size":160,"/vaddr":6442598288,"@id":"MIME_GetExtensionW"}
+{"/rva":58704,"/size":0,"/vaddr":6442509648,"@id":"PathBuildRootW"}
+{"/rva":105312,"/size":160,"/vaddr":6442556256,"@id":"SHExpandEnvironmentStringsForUserA"}
+{"/rva":124064,"/size":144,"/vaddr":6442575008,"@id":"SHGetInverseCMAP"}
+{"/procedure_size":78,"/rva":10400,"/size":78,"/vaddr":6442461344,"@id":"StringCopyWorkerW"}
+{"/rva":328272,"/size":0,"/vaddr":6442779216,"@id":"__imp_PathIsNetworkPathA"}
+{"/rva":187696,"/size":0,"/vaddr":6442638640,"@id":"__imp_ReleaseMutex"}
+{"/rva":186064,"/size":0,"/vaddr":6442637008,"@id":"__imp_SHRegGetUSValueW"}
+{"/rva":69136,"/size":32,"/vaddr":6442520080,"@id":"__imp_load_ExpandEnvironmentStringsForUserW"}
+{"/rva":188184,"/size":0,"/vaddr":6442639128,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}
