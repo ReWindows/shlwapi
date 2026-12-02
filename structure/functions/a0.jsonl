@@ -1,1 +1,5 @@
-{"@id":"#ordinal21","symbol_ids":["#ordinal21","SHRemoveDataBlock_Forwarder"]}
+{"@id":"#ordinal21","symbol_ids":["#ordinal21","SHRemoveDataBlock"]}
+{"@id":"#ordinal456","symbol_ids":["#ordinal456","PathIsValidCharWStub"]}
+{"@id":"GetSafeSaveStream","symbol_ids":["GetSafeSaveStream"]}
+{"@id":"UrlCanonicalizeA","symbol_ids":["UrlCanonicalizeA","UrlCanonicalizeAStub"]}
+{"@id":"__imp_load_PathBuildRootA","symbol_ids":["__imp_load_PathBuildRootA"]}

@@ -1,4 +1,12 @@
-{"/rva":47808,"/size":0,"/vaddr":6442498752,"@id":"??_C@_1CA@BLKEKOHA@?$AAF?$AAD?$AAS?$AAA?$AA_?$AAI?$AAn?$AAs?$AAe?$AAr?$AAt?$AAI?$AAt?$AAe?$AAm?$AA?$AA@"}
-{"/rva":37244,"/size":0,"/vaddr":6442488188,"@id":"IsIUnknown_ExecPresent"}
-{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsSHGetIniStringWPresent"}
-{"/rva":4400,"/size":0,"/vaddr":6442455344,"@id":"SHUnicodeToAnsiCP"}
+{"/rva":280637,"/size":0,"/vaddr":6442731581,"@id":"#ordinal104"}
+{"/rva":199704,"/size":0,"/vaddr":6442650648,"@id":"??_C@_19BGCEAKIG@?$AA?4?$AAm?$AAa?$AAq?$AA?$AA@"}
+{"/rva":237272,"/size":0,"/vaddr":6442688216,"@id":"??_C@_1CA@HIKLBPIH@?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAe?$AAd?$AAO?$AAw?$AAn?$AAe?$AAr?$AA?$AA@"}
+{"/rva":35712,"/size":0,"/vaddr":6442486656,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
+{"/rva":66840,"/size":96,"/vaddr":6442517784,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/rva":109648,"/size":288,"/vaddr":6442560592,"@id":"SHMessageBoxCheckExA"}
+{"/rva":287398,"/size":0,"/vaddr":6442738342,"@id":"SHUnicodeToAnsiCP"}
+{"/rva":186888,"/size":0,"/vaddr":6442637832,"@id":"__imp_CreateEventExW"}
+{"/rva":185528,"/size":0,"/vaddr":6442636472,"@id":"__imp_PathIsUNCServerA"}
+{"/rva":39133,"/size":18,"/vaddr":6442490077,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
+{"/rva":39205,"/size":18,"/vaddr":6442490149,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
+{"/rva":270984,"/size":0,"/vaddr":6442721928,"@id":"MrmCoreR_NULL_THUNK_DATA_DLB"}
