@@ -1,2 +1,11 @@
-{"/rva":15212,"/size":0,"/vaddr":6442466156,"@id":"IsInternetESCEnabled"}
-{"/rva":8656,"/size":0,"/vaddr":6442459600,"@id":"__imp_GetTickCount"}
+{"/rva":49760,"/size":0,"/vaddr":6442500704,"@id":"#ordinal193"}
+{"/rva":245432,"/size":0,"/vaddr":6442696376,"@id":"??_C@_19PGAANAKB@?$AAB?$AAa?$AAg?$AAs?$AA?$AA@"}
+{"/rva":87264,"/size":0,"/vaddr":6442538208,"@id":"IsInternetESCEnabled"}
+{"/rva":118228,"/size":204,"/vaddr":6442569172,"@id":"PathIsValidCharW"}
+{"/rva":136848,"/size":288,"/vaddr":6442587792,"@id":"SKAllocValueW"}
+{"/rva":51920,"/size":16,"/vaddr":6442502864,"@id":"StrStrWStub"}
+{"/rva":313968,"/size":0,"/vaddr":6442764912,"@id":"__dyn_tls_init_callback"}
+{"/rva":191176,"/size":0,"/vaddr":6442642120,"@id":"__imp_GetTickCount"}
+{"/rva":328808,"/size":0,"/vaddr":6442779752,"@id":"__imp_SHRegGetPathW"}
+{"/rva":65024,"/size":32,"/vaddr":6442515968,"@id":"__imp_load_SHCreateThread"}
+{"/rva":191904,"/size":0,"/vaddr":6442642848,"@id":"__imp_memmove"}

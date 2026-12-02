@@ -1,0 +1,15 @@
+{"/rva":51488,"/size":0,"/vaddr":6442502432,"@id":"#ordinal178"}
+{"/rva":289780,"/size":0,"/vaddr":6442740724,"@id":"#ordinal329"}
+{"/rva":56240,"/size":0,"/vaddr":6442507184,"@id":"#ordinal481"}
+{"/rva":250968,"/size":0,"/vaddr":6442701912,"@id":"??_C@_1BA@JJMCCKFL@?$AAH?$AAi?$AAs?$AAt?$AAo?$AAr?$AAy?$AA?$AA@"}
+{"/rva":253264,"/size":0,"/vaddr":6442704208,"@id":"??_C@_1BG@FAEHHMAB@?$AAT?$AAo?$AAt?$AAa?$AAl?$AAL?$AAi?$AAm?$AAi?$AAt?$AA?$AA@"}
+{"/rva":251304,"/size":0,"/vaddr":6442702248,"@id":"??_C@_1BG@LBPHFEOI@?$AAG?$AAe?$AAn?$AAe?$AAr?$AAa?$AAl?$AAT?$AAa?$AAb?$AA?$AA@"}
+{"/rva":72528,"/size":0,"/vaddr":6442523472,"@id":"?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z"}
+{"/rva":144196,"/size":48,"/vaddr":6442595140,"@id":"?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AVSyncLockExclusive@Details@234@PEAU_RTL_SRWLOCK@@@Z"}
+{"/rva":56048,"/size":16,"/vaddr":6442506992,"@id":"PathStripToRootWStub"}
+{"/rva":46928,"/size":176,"/vaddr":6442497872,"@id":"SHRemoveDataBlock"}
+{"/rva":49056,"/size":16,"/vaddr":6442500000,"@id":"UrlEscapeWStub"}
+{"/rva":89296,"/size":16,"/vaddr":6442540240,"@id":"UrlGetLocationAStub"}
+{"/rva":66048,"/size":32,"/vaddr":6442516992,"@id":"__imp_load_SHEnumValueW"}
+{"/rva":68144,"/size":32,"/vaddr":6442519088,"@id":"__imp_load_SHWindowsPolicyGetValue"}
+{"/rva":313976,"/size":0,"/vaddr":6442764920,"@id":"_pRawDllMain"}

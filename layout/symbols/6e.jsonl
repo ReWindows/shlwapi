@@ -1,0 +1,16 @@
+{"/rva":291510,"/size":0,"/vaddr":6442742454,"@id":"#ordinal134"}
+{"/rva":292468,"/size":0,"/vaddr":6442743412,"@id":"#ordinal205"}
+{"/rva":290970,"/size":0,"/vaddr":6442741914,"@id":"#ordinal259"}
+{"/rva":112464,"/size":0,"/vaddr":6442563408,"@id":"#ordinal381"}
+{"/rva":36108,"/size":0,"/vaddr":6442487052,"@id":"?InternalRelease@?$ComPtr@UIIdentityPath@@@WRL@Microsoft@@IEAAKXZ"}
+{"/procedure_size":75,"/rva":50480,"/size":75,"/vaddr":6442501424,"@id":"ATL::AtlComPtrAssign"}
+{"/rva":56816,"/size":40,"/vaddr":6442507760,"@id":"CharLowerNoDBCSW"}
+{"/rva":48864,"/size":16,"/vaddr":6442499808,"@id":"SHStrDupWStub"}
+{"/rva":89168,"/size":16,"/vaddr":6442540112,"@id":"UrlCanonicalizeAStub"}
+{"/rva":199496,"/size":0,"/vaddr":6442650440,"@id":"_GUID_000214e4_0000_0000_c000_000000000046"}
+{"/rva":313800,"/size":0,"/vaddr":6442764744,"@id":"__hmod__api_ms_win_shcore_stream_l1_1_0_dll"}
+{"/rva":189672,"/size":0,"/vaddr":6442640616,"@id":"__imp_PathIsPrefixA"}
+{"/rva":188664,"/size":0,"/vaddr":6442639608,"@id":"__imp_SetFileAttributesA"}
+{"/rva":190760,"/size":0,"/vaddr":6442641704,"@id":"__imp_StrCmpLogicalW"}
+{"/rva":69232,"/size":128,"/vaddr":6442520176,"@id":"__tailMerge_OLEAUT32_dll"}
+{"/rva":69904,"/size":128,"/vaddr":6442520848,"@id":"__tailMerge_api_ms_win_core_registry_l2_2_0_dll"}

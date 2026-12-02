@@ -1,2 +1,14 @@
-{"/rva":29652,"/size":0,"/vaddr":6442480596,"@id":"StrToIntA"}
-{"/rva":30640,"/size":0,"/vaddr":6442481584,"@id":"UrlEscapeW"}
+{"/rva":143728,"/size":56,"/vaddr":6442594672,"@id":"??_G?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":147536,"/size":48,"/vaddr":6442598480,"@id":"GetFileVersionInfoWrapW"}
+{"/rva":131120,"/size":144,"/vaddr":6442582064,"@id":"IUnknown_DoContextMenuPopup"}
+{"/rva":89088,"/size":0,"/vaddr":6442540032,"@id":"StrToIntA"}
+{"/rva":49056,"/size":0,"/vaddr":6442500000,"@id":"UrlEscapeW"}
+{"/rva":190016,"/size":0,"/vaddr":6442640960,"@id":"__imp_PathIsRelativeA"}
+{"/rva":189928,"/size":0,"/vaddr":6442640872,"@id":"__imp_PathStripToRootW"}
+{"/rva":329248,"/size":0,"/vaddr":6442780192,"@id":"__imp_SHAnsiToUnicode"}
+{"/rva":328432,"/size":0,"/vaddr":6442779376,"@id":"__imp_SHCreateWorkerWindowW"}
+{"/rva":190688,"/size":0,"/vaddr":6442641632,"@id":"__imp_StrCpyNXA"}
+{"/rva":190528,"/size":0,"/vaddr":6442641472,"@id":"__imp_StrToIntExW"}
+{"/rva":191240,"/size":0,"/vaddr":6442642184,"@id":"__imp_UrlIsNoHistoryA"}
+{"/rva":191480,"/size":0,"/vaddr":6442642424,"@id":"__imp_UrlIsOpaqueA"}
+{"/rva":127312,"/size":68,"/vaddr":6442578256,"@id":"wvnsprintfW"}

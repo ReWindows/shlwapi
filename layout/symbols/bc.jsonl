@@ -1,1 +1,10 @@
-{"/rva":8208,"/size":0,"/vaddr":6442459152,"@id":"_load_config_used"}
+{"/rva":284195,"/size":0,"/vaddr":6442735139,"@id":"#ordinal393"}
+{"/rva":114096,"/size":0,"/vaddr":6442565040,"@id":"#ordinal408"}
+{"/rva":181552,"/size":0,"/vaddr":6442632496,"@id":"??_7CStubSaxParser2@CXMLPropStoreSaxParser@@6B@"}
+{"/rva":202432,"/size":0,"/vaddr":6442653376,"@id":"??_C@_19KGHJPLAF@?$AA?4?$AAg?$AAi?$AAf?$AA?$AA@"}
+{"/rva":97392,"/size":16,"/vaddr":6442548336,"@id":"SHRegGetPathWStub"}
+{"/procedure_size":120,"/rva":21584,"/size":120,"/vaddr":6442472528,"@id":"StringCchPrintfW"}
+{"/rva":189664,"/size":0,"/vaddr":6442640608,"@id":"__imp_PathRemoveBackslashW"}
+{"/rva":189552,"/size":0,"/vaddr":6442640496,"@id":"__imp_SHRegCreateUSKeyW"}
+{"/rva":183104,"/size":0,"/vaddr":6442634048,"@id":"_load_config_used"}
+{"/rva":183064,"/size":0,"/vaddr":6442634008,"@id":"g_Feature_2384361784_63101309_FeatureDescriptorDetails"}

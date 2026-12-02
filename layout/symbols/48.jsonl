@@ -1,1 +1,14 @@
-{"/rva":23982,"/size":0,"/vaddr":6442474926,"@id":"SHRegDeleteUSValueA"}
+{"/rva":289948,"/size":0,"/vaddr":6442740892,"@id":"#ordinal188"}
+{"/rva":285335,"/size":0,"/vaddr":6442736279,"@id":"#ordinal70"}
+{"/rva":206208,"/size":0,"/vaddr":6442657152,"@id":"??_C@_0ED@GBPJBNO@Software?2Microsoft?2Windows?2Curre@"}
+{"/rva":243584,"/size":0,"/vaddr":6442694528,"@id":"??_C@_19FAEBCJLC@?$AAg?$AAu?$AAi?$AAd?$AA?$AA@"}
+{"/rva":203968,"/size":0,"/vaddr":6442654912,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp?$AA?$AA@"}
+{"/rva":39088,"/size":0,"/vaddr":6442490032,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
+{"/procedure_size":866,"/rva":6240,"/size":866,"/vaddr":6442457184,"@id":"ApplyDefaultExts"}
+{"/rva":49744,"/size":16,"/vaddr":6442500688,"@id":"PathParseIconLocationWStub"}
+{"/rva":54384,"/size":16,"/vaddr":6442505328,"@id":"SHCreateStreamOnFileWStub"}
+{"/rva":88256,"/size":0,"/vaddr":6442539200,"@id":"SHRegDeleteUSValueA"}
+{"/procedure_size":126,"/rva":126940,"/size":126,"/vaddr":6442577884,"@id":"StringVPrintfWorkerW#1"}
+{"/rva":191152,"/size":0,"/vaddr":6442642096,"@id":"__imp_GetWindowsDirectoryW"}
+{"/rva":327792,"/size":0,"/vaddr":6442778736,"@id":"__imp_VariantChangeType"}
+{"/procedure_size":5,"/rva":73808,"/size":5,"/vaddr":6442524752,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

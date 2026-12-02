@@ -1,1 +1,9 @@
-{"/rva":26230,"/size":0,"/vaddr":6442477174,"@id":"SHSetValueA"}
+{"/rva":196188,"/size":0,"/vaddr":6442647132,"@id":"??_C@_15LMBEHFEA@?$AA?4?$AA?$CK?$AA?$AA@"}
+{"/rva":112496,"/size":240,"/vaddr":6442563440,"@id":"AssocGetUrlAction"}
+{"/rva":4704,"/size":176,"/vaddr":6442455648,"@id":"PathFileExistsDefExtAndAttributesW"}
+{"/rva":97472,"/size":0,"/vaddr":6442548416,"@id":"SHSetValueA"}
+{"/rva":313952,"/size":0,"/vaddr":6442764896,"@id":"__hmod__ole32_dll"}
+{"/rva":329128,"/size":0,"/vaddr":6442780072,"@id":"__imp_SHCreateStreamOnFileA"}
+{"/rva":328360,"/size":0,"/vaddr":6442779304,"@id":"__imp_SHFreeShared"}
+{"/rva":190544,"/size":0,"/vaddr":6442641488,"@id":"__imp_StrStrNIW"}
+{"/rva":66176,"/size":32,"/vaddr":6442517120,"@id":"__imp_load_SHCreateThreadRef"}
