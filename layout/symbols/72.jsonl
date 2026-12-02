@@ -1,18 +1,18 @@
-{"/rva":332094,"/size":0,"/vaddr":6442783038,"@id":"#ordinal260"}
-{"/rva":144512,"/size":0,"/vaddr":6442595456,"@id":"#ordinal279"}
-{"/rva":324637,"/size":0,"/vaddr":6442775581,"@id":"#ordinal442"}
-{"/rva":330080,"/size":0,"/vaddr":6442781024,"@id":"#ordinal474"}
-{"/rva":323381,"/size":0,"/vaddr":6442774325,"@id":"#ordinal49"}
-{"/rva":168860,"/size":0,"/vaddr":6442619804,"@id":"??1?$CComPtr@UIXMLDOMAttribute@@@ATL@@QEAA@XZ"}
-{"/rva":81120,"/size":96,"/vaddr":6442532064,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
+{"/rva":332110,"/size":0,"/vaddr":6442783054,"@id":"#ordinal260"}
+{"/rva":145024,"/size":0,"/vaddr":6442595968,"@id":"#ordinal279"}
+{"/rva":324653,"/size":0,"/vaddr":6442775597,"@id":"#ordinal442"}
+{"/rva":330096,"/size":0,"/vaddr":6442781040,"@id":"#ordinal474"}
+{"/rva":323397,"/size":0,"/vaddr":6442774341,"@id":"#ordinal49"}
+{"/rva":168828,"/size":0,"/vaddr":6442619772,"@id":"??1?$CComPtr@UIXMLDOMAttribute@@@ATL@@QEAA@XZ"}
+{"/rva":81104,"/size":96,"/vaddr":6442532048,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
 {"/rva":355500,"/size":0,"/vaddr":6442806444,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
-{"/rva":210768,"/size":92,"/vaddr":6442661712,"@id":"DPA_Destroy"}
+{"/rva":210736,"/size":92,"/vaddr":6442661680,"@id":"DPA_Destroy"}
 {"/rva":235744,"/size":0,"/vaddr":6442686688,"@id":"IID_IQueryAssociations"}
-{"/procedure_size":44,"/rva":29600,"/size":44,"/vaddr":6442480544,"@id":"Microsoft::WRL::Details::DefaultModule<1>::`scalar deleting destructor'"}
-{"/rva":160160,"/size":32,"/vaddr":6442611104,"@id":"SHLockSharedStub"}
-{"/rva":76864,"/size":0,"/vaddr":6442527808,"@id":"UrlFixupW"}
+{"/procedure_size":44,"/rva":29584,"/size":44,"/vaddr":6442480528,"@id":"Microsoft::WRL::Details::DefaultModule<1>::`scalar deleting destructor'"}
+{"/rva":160128,"/size":32,"/vaddr":6442611072,"@id":"SHLockSharedStub"}
+{"/rva":76848,"/size":0,"/vaddr":6442527792,"@id":"UrlFixupW"}
 {"/rva":228064,"/size":0,"/vaddr":6442679008,"@id":"__imp_EncodePointer"}
 {"/rva":373912,"/size":0,"/vaddr":6442824856,"@id":"__imp_MessageBoxW"}
 {"/rva":374560,"/size":0,"/vaddr":6442825504,"@id":"__imp_SHDeleteValueW"}
-{"/rva":46957,"/size":18,"/vaddr":6442497901,"@id":"__imp_load_PSPropertyBag_ReadPOINTL"}
+{"/rva":46941,"/size":18,"/vaddr":6442497885,"@id":"__imp_load_PSPropertyBag_ReadPOINTL"}
 {"/rva":234672,"/size":0,"/vaddr":6442685616,"@id":"__sz_SHCORE_dll"}

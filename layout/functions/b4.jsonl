@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":132848,"/size":216,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U?$_tlgWrapperByVal@$00@@U1@U3@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@AEBU?$_tlgWrapperByVal@$00@@35AEBU?$_tlgWrapperByVal@$07@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87144,"/size":128,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180040,"/size":160,"@id":"?_AddEntryForContent@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125856,"/size":88,"@id":"DelayLoadFailureHook"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62128,"/size":32,"@id":"StrChrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126352,"/size":16,"@id":"StrFormatByteSizeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55365,"/size":139,"@id":"__imp_load_ResourceManagerQueueGetString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54376,"/size":139,"@id":"__imp_load_SaferiIsExecutableFileType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98272,"/size":216,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U?$_tlgWrapperByVal@$00@@U1@U3@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@AEBU?$_tlgWrapperByVal@$00@@35AEBU?$_tlgWrapperByVal@$07@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87128,"/size":128,"@id":"?TryGetPointer@SemaphoreValue@details_abi@wil@@SAJPEBGPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180008,"/size":160,"@id":"?_AddEntryForContent@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131392,"/size":88,"@id":"DelayLoadFailureHook"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62112,"/size":32,"@id":"StrChrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131888,"/size":16,"@id":"StrFormatByteSizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55349,"/size":139,"@id":"__imp_load_ResourceManagerQueueGetString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54360,"/size":139,"@id":"__imp_load_SaferiIsExecutableFileType"}

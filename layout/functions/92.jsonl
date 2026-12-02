@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37280,"/size":32,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37424,"/size":16,"@id":"?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139744,"/size":236,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194612,"/size":652,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46260,"/size":18,"@id":"__imp_load_ShellExecuteExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":32,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37408,"/size":16,"@id":"?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140448,"/size":240,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194580,"/size":652,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46244,"/size":18,"@id":"__imp_load_ShellExecuteExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4304,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
