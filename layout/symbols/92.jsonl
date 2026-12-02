@@ -1,2 +1,13 @@
-{"/rva":44360,"/size":0,"/vaddr":6442495304,"@id":"??_C@_1CC@MILMNAHH@?$AAS?$AAH?$AAG?$AAe?$AAt?$AAC?$AAu?$AAr?$AAC?$AAo?$AAl?$AAo?$AAr?$AAR?$AAe?$AAs?$AA?$AA@"}
-{"/rva":44480,"/size":0,"/vaddr":6442495424,"@id":"??_C@_1EM@PAPHLFPH@?$AAI?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA_?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAS?$AAe?$AAr?$AAv?$AAi?$AAc?$AAe?$AAF?$AAo?$AAr?$AAW?$AAe?$AAb?$AAB?$AAr?$AAo?$AAw?$AAs@"}
+{"/rva":300012,"/size":0,"/vaddr":6442750956,"@id":"#ordinal439"}
+{"/rva":71884,"/size":28,"/vaddr":6442522828,"@id":"??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ"}
+{"/rva":32368,"/size":32,"/vaddr":6442483312,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":32432,"/size":16,"/vaddr":6442483376,"@id":"?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/rva":117804,"/size":228,"/vaddr":6442568748,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
+{"/rva":167440,"/size":544,"/vaddr":6442618384,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
+{"/rva":323376,"/size":0,"/vaddr":6442774320,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":256792,"/size":0,"/vaddr":6442707736,"@id":"PKEY_LowKeywords"}
+{"/rva":80656,"/size":16,"/vaddr":6442531600,"@id":"SHDeleteEmptyKeyAStub"}
+{"/rva":178768,"/size":344,"/vaddr":6442629712,"@id":"ZoneConfigureW"}
+{"/rva":38726,"/size":18,"/vaddr":6442489670,"@id":"__imp_load_ShellExecuteExW"}
+{"/procedure_size":12,"/rva":4224,"/size":12,"/vaddr":6442455168,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/rva":341096,"/size":0,"/vaddr":6442792040,"@id":"api-ms-win-shcore-path-l1-1-0_NULL_THUNK_DATA_DLA"}

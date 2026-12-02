@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23184,"/size":240,"@id":"#ordinal581"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32768,"/size":256,"@id":"ColorHLSToRGB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38327,"/size":18,"@id":"__imp_load_SHGetCurColorRes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140912,"/size":16,"@id":"#ordinal527"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118064,"/size":16,"@id":"#ordinal542"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26096,"/size":64,"@id":"#ordinal581"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71960,"/size":32,"@id":"??1last_error_context@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73600,"/size":112,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27728,"/size":32,"@id":"?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35376,"/size":160,"@id":"ColorHLSToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69136,"/size":16,"@id":"PathCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69184,"/size":16,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9684,"/size":180,"@id":"SHIsCurrentAppElevated"}

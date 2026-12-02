@@ -1,3 +1,12 @@
-{"/rva":64851,"/size":0,"/vaddr":6442515795,"@id":"PathAddExtensionA"}
-{"/rva":7952,"/size":240,"/vaddr":6442458896,"@id":"PathIsDirectoryEmptyW_Forwarder"}
-{"/rva":94560,"/size":0,"/vaddr":6442545504,"@id":"__imp_GetMenuPosFromID"}
+{"/rva":69968,"/size":0,"/vaddr":6442520912,"@id":"#ordinal459"}
+{"/rva":188768,"/size":0,"/vaddr":6442639712,"@id":"??_7CViewStatePropertyBag@@6BIPropertyBag2@@@"}
+{"/rva":32288,"/size":16,"/vaddr":6442483232,"@id":"?GetFirstEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/rva":14120,"/size":88,"/vaddr":6442465064,"@id":"?_GetViewStateKey@CViewStatePropertyBag@@AEAAPEAUHKEY__@@KK@Z"}
+{"/rva":118624,"/size":176,"/vaddr":6442569568,"@id":"IUnknown_HandleIRestrict"}
+{"/rva":69056,"/size":0,"/vaddr":6442520000,"@id":"PathAddExtensionA"}
+{"/rva":69264,"/size":16,"/vaddr":6442520208,"@id":"PathGetArgsAStub"}
+{"/rva":80832,"/size":16,"/vaddr":6442531776,"@id":"SHGetValueAStub"}
+{"/procedure_size":35,"/rva":62605,"/size":35,"/vaddr":6442513549,"@id":"__DllMainCRTStartup$fin$8"}
+{"/rva":304056,"/size":0,"/vaddr":6442755000,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":197544,"/size":0,"/vaddr":6442648488,"@id":"__imp_OpenProcessToken"}
+{"/rva":340536,"/size":0,"/vaddr":6442791480,"@id":"__imp_SHRegGetBoolValueFromHKCUHKLM"}

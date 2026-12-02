@@ -1,4 +1,10 @@
-{"/rva":28720,"/size":0,"/vaddr":6442479664,"@id":"IStream_WritePidl"}
-{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsSHFormatDateTimeWPresent"}
-{"/rva":94392,"/size":0,"/vaddr":6442545336,"@id":"__imp_SHWeakReleaseInterface"}
-{"/rva":39186,"/size":18,"/vaddr":6442490130,"@id":"__imp_load_IUnknown_HasFocusIO"}
+{"/rva":294519,"/size":0,"/vaddr":6442745463,"@id":"#ordinal309"}
+{"/rva":122256,"/size":0,"/vaddr":6442573200,"@id":"#ordinal541"}
+{"/rva":190968,"/size":0,"/vaddr":6442641912,"@id":"??_7CXMLPropStore@@6BIXMLPropertyStoreInit@@@"}
+{"/rva":151032,"/size":52,"/vaddr":6442601976,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
+{"/rva":155920,"/size":384,"/vaddr":6442606864,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
+{"/rva":37744,"/size":128,"/vaddr":6442488688,"@id":"IStream_WritePidl"}
+{"/rva":104128,"/size":72,"/vaddr":6442555072,"@id":"PathUnmakeSystemFolderW"}
+{"/rva":70064,"/size":16,"/vaddr":6442521008,"@id":"SHRegDeleteUSValueAStub"}
+{"/rva":16944,"/size":112,"/vaddr":6442467888,"@id":"SHWeakQueryInterface"}
+{"/rva":199312,"/size":0,"/vaddr":6442650256,"@id":"__imp_EnterCriticalSection"}

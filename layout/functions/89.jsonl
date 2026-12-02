@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34672,"/size":272,"@id":"#ordinal621"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173456,"/size":240,"@id":"#ordinal621"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81168,"/size":704,"@id":"ApplyDefaultExts#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141572,"/size":306,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_0cc3b98b8705d0bb9bf0e95b5e816a0a> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68976,"/size":16,"@id":"IsCharSpaceA"}
