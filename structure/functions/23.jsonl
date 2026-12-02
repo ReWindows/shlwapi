@@ -1,5 +1,1 @@
-{"@id":"#ordinal178","symbol_ids":["#ordinal178","SHPropagateMessage"]}
-{"@id":"#ordinal481","symbol_ids":["#ordinal481","IUnknown_HasFocusIO"]}
-{"@id":"?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z","symbol_ids":["?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z","?GetPropertyInfo@CBasePropertyBag@@UEAAJKKPEAUtagPROPBAG2@@PEAK@Z","?LoadObject@CBasePropertyBag@@UEAAJPEBGKPEAUIUnknown@@PEAUIErrorLog@@@Z","?Read@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUIErrorLog@@PEAUtagVARIANT@@PEAJ@Z","?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z","?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"]}
-{"@id":"__imp_load_SHEnumValueW","symbol_ids":["__imp_load_SHEnumValueW"]}
-{"@id":"__imp_load_SHWindowsPolicyGetValue","symbol_ids":["__imp_load_SHWindowsPolicyGetValue"]}
+{"@id":"#ordinal481","symbol_ids":["#ordinal481","IUnknown_HasFocusIO_Forwarder"]}

@@ -1,9 +1,4 @@
-{"/rva":280727,"/size":0,"/vaddr":6442731671,"@id":"#ordinal309"}
-{"/rva":108864,"/size":0,"/vaddr":6442559808,"@id":"#ordinal541"}
-{"/rva":178568,"/size":0,"/vaddr":6442629512,"@id":"??_7CXMLPropStore@@6BIXMLPropertyStoreInit@@@"}
-{"/rva":137640,"/size":52,"/vaddr":6442588584,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
-{"/rva":142528,"/size":384,"/vaddr":6442593472,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
-{"/rva":37648,"/size":128,"/vaddr":6442488592,"@id":"IStream_WritePidl"}
-{"/rva":90736,"/size":72,"/vaddr":6442541680,"@id":"PathUnmakeSystemFolderW"}
-{"/rva":57136,"/size":16,"/vaddr":6442508080,"@id":"SHRegDeleteUSValueAStub"}
-{"/rva":16848,"/size":112,"/vaddr":6442467792,"@id":"SHWeakQueryInterface"}
+{"/rva":28720,"/size":0,"/vaddr":6442479664,"@id":"IStream_WritePidl"}
+{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsSHFormatDateTimeWPresent"}
+{"/rva":94392,"/size":0,"/vaddr":6442545336,"@id":"__imp_SHWeakReleaseInterface"}
+{"/rva":39186,"/size":18,"/vaddr":6442490130,"@id":"__imp_load_IUnknown_HasFocusIO"}

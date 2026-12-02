@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109936,"/size":240,"@id":"#ordinal292"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144128,"/size":416,"@id":"?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170588,"/size":84,"@id":"DSA_Create"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67696,"/size":16,"@id":"SHRegDuplicateHKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44314,"/size":18,"@id":"__imp_load_SHRegGetPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15792,"/size":304,"@id":"#ordinal292"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38291,"/size":18,"@id":"__imp_load_AssocMakeProgid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38417,"/size":18,"@id":"__imp_load_IUnknown_EnableModeless"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39294,"/size":18,"@id":"__imp_load_SHInvokeDefaultCommand"}

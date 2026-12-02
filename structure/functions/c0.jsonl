@@ -1,6 +1,2 @@
-{"@id":"#ordinal267","symbol_ids":["#ordinal267","SHWeakQueryInterface"]}
-{"@id":"PathIsNetworkPathW","symbol_ids":["PathIsNetworkPathW","PathIsNetworkPathWStub"]}
-{"@id":"StrTrimW","symbol_ids":["StrTrimW","StrTrimWStub"]}
-{"@id":"__imp_load_SHEnumValueA","symbol_ids":["__imp_load_SHEnumValueA"]}
+{"@id":"#ordinal267","symbol_ids":["#ordinal267","SHWeakQueryInterface_Forwarder"]}
 {"@id":"__imp_load_SHRegisterClassW","symbol_ids":["__imp_load_SHRegisterClassW"]}
-{"@id":"_amsg_exit","symbol_ids":["_amsg_exit"]}
