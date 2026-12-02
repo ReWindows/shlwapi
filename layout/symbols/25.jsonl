@@ -1,10 +1,2 @@
-{"/rva":81440,"/size":0,"/vaddr":6442532384,"@id":"#ordinal455"}
-{"/rva":136240,"/size":0,"/vaddr":6442587184,"@id":"#ordinal504"}
-{"/rva":351412,"/size":0,"/vaddr":6442802356,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
-{"/rva":100832,"/size":84,"/vaddr":6442551776,"@id":"PathFileExistsDefExtA"}
-{"/rva":14704,"/size":176,"/vaddr":6442465648,"@id":"SHExpandEnvironmentStringsForUserW"}
-{"/rva":67584,"/size":0,"/vaddr":6442518528,"@id":"SHRegWriteUSValueW"}
-{"/rva":370800,"/size":0,"/vaddr":6442821744,"@id":"__imp_SHCreateThreadRef"}
-{"/rva":369400,"/size":0,"/vaddr":6442820344,"@id":"__imp_SetupDiDestroyDeviceInfoList"}
-{"/rva":226872,"/size":0,"/vaddr":6442677816,"@id":"__imp_StrSpnW"}
-{"/rva":79666,"/size":18,"/vaddr":6442530610,"@id":"__imp_load_SetPropW"}
+{"/rva":85007,"/size":0,"/vaddr":6442535951,"@id":"SHRegWriteUSValueW"}
+{"/rva":8813,"/size":18,"/vaddr":6442459757,"@id":"__imp_load_PathFindOnPathExW"}
