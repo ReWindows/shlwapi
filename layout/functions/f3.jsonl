@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7149,"/size":18,"@id":"__imp_load_PathUndecorateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8098,"/size":18,"@id":"__imp_load_SHGetFileDescriptionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7329,"/size":18,"@id":"__imp_load_SHQueueUserWorkItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":184,"@id":"_tlgWriteTransfer_EventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107584,"/size":160,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137376,"/size":220,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27952,"/size":880,"@id":"?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144808,"/size":164,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81792,"/size":32,"@id":"PathIsUNCServerShareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95856,"/size":32,"@id":"SHCreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159528,"/size":360,"@id":"_StrOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70442,"/size":18,"@id":"__imp_load_PSGetPropertyDescription"}

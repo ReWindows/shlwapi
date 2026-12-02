@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":86244,"/size":124,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139356,"/size":220,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221140,"/size":284,"@id":"?SetUnicode@CStrUTF7@@QEAAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67408,"/size":20,"@id":"PathIsUNCServerShareW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64244,"/size":84,"@id":"_LocalReAlloc"}

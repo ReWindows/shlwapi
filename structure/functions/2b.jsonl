@@ -1,2 +1,6 @@
-{"@id":"#ordinal540","symbol_ids":["#ordinal540","SHInvokeCommandOnContextMenu_Forwarder"]}
-{"@id":"IsAssocQueryKeyWPresent","symbol_ids":["IsAssocQueryKeyWPresent"]}
+{"@id":"#ordinal540","symbol_ids":["#ordinal540","SHInvokeCommandOnContextMenu"]}
+{"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z","symbol_ids":["?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"]}
+{"@id":"IERegInit","symbol_ids":["IERegInit"]}
+{"@id":"PathUnquoteSpacesA","symbol_ids":["PathUnquoteSpacesA","PathUnquoteSpacesAStub"]}
+{"@id":"RtlpGetFirstVerChild","symbol_ids":["RtlpGetFirstVerChild"]}
+{"@id":"UrlCompareA","symbol_ids":["UrlCompareA","UrlCompareAStub"]}

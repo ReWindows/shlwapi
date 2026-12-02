@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39328,"/size":288,"@id":"#ordinal165"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45952,"/size":128,"@id":"#ordinal165"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188704,"/size":32,"@id":"#ordinal524"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85292,"/size":84,"@id":"??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192720,"/size":16,"@id":"?AddRef@CXMLPropStore@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193808,"/size":80,"@id":"?GetCount@CXMLPropStore@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134736,"/size":220,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_02_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117596,"/size":48,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74902,"/size":18,"@id":"__imp_load_SHDeleteEmptyKeyA"}

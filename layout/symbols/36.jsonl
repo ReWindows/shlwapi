@@ -1,5 +1,12 @@
-{"/rva":53080,"/size":0,"/vaddr":6442504024,"@id":"??_C@_1CO@CJBNGGDI@?$AAS?$AAH?$AAI?$AAn?$AAv?$AAo?$AAk?$AAe?$AAD?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@"}
-{"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsPathMakePrettyWPresent"}
-{"/rva":78277,"/size":0,"/vaddr":6442529221,"@id":"PathRelativePathToW"}
-{"/rva":57304,"/size":0,"/vaddr":6442508248,"@id":"_TraceLoggingMetadata"}
-{"/rva":102904,"/size":0,"/vaddr":6442553848,"@id":"__imp_SHStringFromGUIDW"}
+{"/rva":348003,"/size":0,"/vaddr":6442798947,"@id":"#ordinal373"}
+{"/rva":315288,"/size":0,"/vaddr":6442766232,"@id":"??_C@_1DI@GCGOIJFJ@?$AAB?$AAl?$AAo?$AAc?$AAk?$AAN?$AAo?$AAn?$AAA?$AAd?$AAm?$AAi?$AAn?$AAA?$AAc@"}
+{"/rva":260176,"/size":0,"/vaddr":6442711120,"@id":"??_C@_1M@FNEBKBNN@?$AA?4?$AAp?$AAs?$AAm?$AA1@"}
+{"/rva":48832,"/size":56,"/vaddr":6442499776,"@id":"??_GCViewStatePropertyBag@@EEAAPEAXI@Z"}
+{"/rva":171468,"/size":1664,"/vaddr":6442622412,"@id":"?AddDIBSECTION@CThumbnailMaker@@QEAAJPEAUtagBITMAPINFO@@PEAX@Z"}
+{"/rva":126868,"/size":264,"/vaddr":6442577812,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":136716,"/size":220,"/vaddr":6442587660,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/rva":111608,"/size":184,"/vaddr":6442562552,"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"}
+{"/rva":58464,"/size":288,"/vaddr":6442509408,"@id":"?_ValidateMUICache@@YAXPEAUHKEY__@@@Z"}
+{"/rva":82096,"/size":0,"/vaddr":6442533040,"@id":"PathRelativePathToW"}
+{"/rva":317672,"/size":0,"/vaddr":6442768616,"@id":"_TraceLoggingMetadata"}
+{"/rva":338584,"/size":0,"/vaddr":6442789528,"@id":"SHELL32_NULL_THUNK_DATA_DLB"}

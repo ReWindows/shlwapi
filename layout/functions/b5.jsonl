@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":192060,"/size":72,"@id":"??4CComBSTR@ATL@@QEAAAEAV01@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131884,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138476,"/size":220,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163528,"/size":168,"@id":"?IsLowMICProcess@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197504,"/size":96,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64992,"/size":32,"@id":"ParseURLW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96656,"/size":32,"@id":"SHReleaseThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83600,"/size":32,"@id":"StrCmpNICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79042,"/size":18,"@id":"__imp_load_GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80118,"/size":18,"@id":"__imp_load_SendNotifyMessageW"}

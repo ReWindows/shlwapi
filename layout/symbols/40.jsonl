@@ -1,3 +1,12 @@
-{"/rva":51400,"/size":0,"/vaddr":6442502344,"@id":"??_C@_1CE@IAHFKEPA@?$AAS?$AAH?$AAU?$AAn?$AAi?$AAc?$AAo?$AAd?$AAe?$AAT?$AAo?$AAA?$AAn?$AAs?$AAi@"}
-{"/rva":38192,"/size":304,"/vaddr":6442489136,"@id":"SHRestrictionLookup_Forwarder"}
-{"/rva":5878,"/size":0,"/vaddr":6442456822,"@id":"__tailMerge_ext_ms_onecore_shlwapi_l1_1_0_dll"}
+{"/rva":358770,"/size":0,"/vaddr":6442809714,"@id":"#ordinal146"}
+{"/rva":354686,"/size":0,"/vaddr":6442805630,"@id":"#ordinal604"}
+{"/rva":191460,"/size":280,"/vaddr":6442642404,"@id":"??1CXMLPropStore@@MEAA@XZ"}
+{"/rva":305248,"/size":0,"/vaddr":6442756192,"@id":"??_C@_1BE@NHICNDFE@?$AAN?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe@"}
+{"/rva":65056,"/size":32,"/vaddr":6442516000,"@id":"SHEnumKeyExWStub"}
+{"/rva":62416,"/size":32,"/vaddr":6442513360,"@id":"SHRegGetValueWStub"}
+{"/rva":330648,"/size":0,"/vaddr":6442781592,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_registry_l1_1_1_dll"}
+{"/procedure_size":93,"/rva":233556,"/size":93,"/vaddr":6442684500,"@id":"__DllMainCRTStartup$filt$5"}
+{"/rva":251104,"/size":0,"/vaddr":6442702048,"@id":"__imp_PathGetCharTypeA"}
+{"/rva":398768,"/size":0,"/vaddr":6442849712,"@id":"__imp_SystemParametersInfoW"}
+{"/rva":78216,"/size":139,"/vaddr":6442529160,"@id":"__imp_load_MsiGetProductInfoW"}
+{"/rva":74493,"/size":18,"/vaddr":6442525437,"@id":"__imp_load_SHOpenRegStreamA"}

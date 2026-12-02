@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11856,"/size":288,"@id":"AssocQueryKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136056,"/size":220,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_08_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204224,"/size":368,"@id":"?_CreateRelativeXPath@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGPEAPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47552,"/size":336,"@id":"AssocQueryKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82704,"/size":32,"@id":"SHRegEnumUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72864,"/size":96,"@id":"_IsNonwritableInCurrentImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75437,"/size":18,"@id":"__imp_load_IStream_Reset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69956,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69686,"/size":18,"@id":"__imp_load_PropVariantToVariant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79024,"/size":18,"@id":"__imp_load_SetBkColor"}

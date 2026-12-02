@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14688,"/size":272,"@id":"#ordinal211"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16048,"/size":288,"@id":"#ordinal316"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8566,"/size":18,"@id":"__imp_load_IUnknown_Exec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8242,"/size":18,"@id":"__imp_load_SHFreeDataBlockList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61872,"/size":112,"@id":"#ordinal211"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80864,"/size":32,"@id":"#ordinal31"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28896,"/size":224,"@id":"#ordinal316"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57952,"/size":20,"@id":"#ordinal460"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153616,"/size":828,"@id":"?GetBatteryState@@YAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197344,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82864,"/size":32,"@id":"SHRegGetUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80028,"/size":18,"@id":"__imp_load_CreatePopupMenu"}
