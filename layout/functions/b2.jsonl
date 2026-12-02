@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19840,"/size":240,"@id":"SHStripMneumonicW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36546,"/size":12,"@id":"__imp_load_AssocCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32800,"/size":112,"@id":"#ordinal288"}
+{"/cfg_edges":[],"/instructions":[],"/rva":145056,"/size":836,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128780,"/size":328,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56736,"/size":16,"@id":"PathQuoteSpacesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25840,"/size":160,"@id":"SHStripMneumonicW"}

@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35800,"/size":12,"@id":"__imp_load_AssocQueryStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37254,"/size":12,"@id":"__imp_load_IStream_ReadPidl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109200,"/size":96,"@id":"#ordinal177"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9952,"/size":832,"@id":"#ordinal24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8392,"/size":44,"@id":"??$_AllocArray@GVCTCoAllocPolicy@@@@YAJPEAXK_KPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8188,"/size":52,"@id":"?ResultFromKnownLastError@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67040,"/size":16,"@id":"IStream_Copy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56208,"/size":16,"@id":"PathCombineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95776,"/size":48,"@id":"Shlwapi_StrCpyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42693,"/size":12,"@id":"_unlock"}

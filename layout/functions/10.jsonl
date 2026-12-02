@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33624,"/size":232,"@id":"_CRT_INIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37647,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127408,"/size":16,"@id":"#ordinal529"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59488,"/size":44,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56848,"/size":16,"@id":"PathRenameExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118820,"/size":52,"@id":"RtlpCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39948,"/size":580,"@id":"_CRT_INIT"}

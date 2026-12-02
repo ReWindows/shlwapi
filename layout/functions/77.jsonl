@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31312,"/size":256,"@id":"SHInvokeCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83744,"/size":512,"@id":"#ordinal407"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120400,"/size":192,"@id":"CCDllGetVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17648,"/size":16,"@id":"StrCmpW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98200,"/size":264,"@id":"_StrFromTimeIntervalW"}

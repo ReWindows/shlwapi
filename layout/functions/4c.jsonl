@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":160,"@id":"_TlgWrite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34560,"/size":384,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122096,"/size":16,"@id":"#ordinal127"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72176,"/size":608,"@id":"#ordinal5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38064,"/size":16,"@id":"PathUnquoteSpacesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58048,"/size":16,"@id":"StrToIntExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41296,"/size":376,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42681,"/size":12,"@id":"_lock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4096,"/size":43,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

@@ -1,2 +1,2 @@
-{"@id":"IntlStrEqWorkerW","symbol_ids":["IntlStrEqWorkerW","IntlStrEqWorkerW_Forwarder"]}
-{"@id":"IsSHUnicodeToAnsiCPPresent","symbol_ids":["IsSHUnicodeToAnsiCPPresent"]}
+{"@id":"IntlStrEqWorkerW","symbol_ids":["IntlStrEqWorkerW","StrIsIntlEqualW","StrIsIntlEqualWStub"]}
+{"@id":"StrStrNIW","symbol_ids":["StrStrNIW","StrStrNIWStub"]}

@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32176,"/size":240,"@id":"IUnknown_UIActivateIO"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36053,"/size":12,"@id":"__imp_load_SHRegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16848,"/size":112,"@id":"#ordinal267"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31008,"/size":16,"@id":"PathIsNetworkPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34816,"/size":16,"@id":"StrTrimW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45003,"/size":18,"@id":"__imp_load_SHEnumValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45420,"/size":18,"@id":"__imp_load_SHRegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42171,"/size":21,"@id":"_amsg_exit"}

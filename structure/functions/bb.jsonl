@@ -1,2 +1,5 @@
-{"@id":"SHCreatePropertyBagOnRegKey","symbol_ids":["SHCreatePropertyBagOnRegKey","SHCreatePropertyBagOnRegKey_Forwarder"]}
-{"@id":"SHCreateWorkerWindowW","symbol_ids":["SHCreateWorkerWindowW","SHCreateWorkerWindowW_Forwarder"]}
+{"@id":"#ordinal230","symbol_ids":["#ordinal230","ZoneCheckUrlExA"]}
+{"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z","symbol_ids":["?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"]}
+{"@id":"IERegGetBool","symbol_ids":["IERegGetBool"]}
+{"@id":"SHCreateWorkerWindowW","symbol_ids":["SHCreateWorkerWindowW","SHCreateWorkerWindowWStub"]}
+{"@id":"__imp_load_SHQueryInfoKeyW","symbol_ids":["__imp_load_SHQueryInfoKeyW"]}

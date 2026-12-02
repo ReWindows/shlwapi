@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37302,"/size":10,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36570,"/size":12,"@id":"__imp_load_SHForwardContextMenuMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25552,"/size":48,"@id":"#ordinal544"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62216,"/size":324,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126960,"/size":200,"@id":"?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153736,"/size":184,"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67216,"/size":16,"@id":"SHAnsiToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57808,"/size":16,"@id":"StrPBrkA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42651,"/size":21,"@id":"__C_specific_handler"}

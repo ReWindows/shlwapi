@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14208,"/size":256,"@id":"SHSetWindowBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125844,"/size":204,"@id":"?SHGetCachedPrivateProfile@@YAJPEBGW4CACHEDPRIVATEPROFILEFLAGS@@PEAPEAUICachedPrivateProfile@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69100,"/size":136,"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67728,"/size":16,"@id":"SHRegGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36176,"/size":16,"@id":"StrCmpNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28272,"/size":16,"@id":"StrDupW"}

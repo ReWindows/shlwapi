@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30240,"/size":304,"@id":"IUnknown_QueryServiceExec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130548,"/size":60,"@id":"??4CComBSTR@ATL@@QEAAAEAV01@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136640,"/size":80,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36160,"/size":16,"@id":"ParseURLW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67776,"/size":16,"@id":"SHReleaseThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57696,"/size":16,"@id":"StrCmpNICA"}

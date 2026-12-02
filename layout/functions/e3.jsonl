@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36894,"/size":12,"@id":"__imp_load_PathSetDlgItemPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15872,"/size":344,"@id":"#ordinal471"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113372,"/size":420,"@id":"?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85408,"/size":336,"@id":"AssocQueryStringByKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67152,"/size":16,"@id":"IUnknown_GetSite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67312,"/size":16,"@id":"SHCreateStreamOnFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57984,"/size":16,"@id":"StrStrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30880,"/size":16,"@id":"UrlCombineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49457,"/size":102,"@id":"__DllMainCRTStartup$filt$6"}

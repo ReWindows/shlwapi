@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36654,"/size":12,"@id":"__imp_load_IUnknown_CPContainerInvokeIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64648,"/size":40,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143676,"/size":324,"@id":"?_CreateSchemaCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMSchemaCollection@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66904,"/size":88,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31824,"/size":16,"@id":"PathRemoveBlanksW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67376,"/size":16,"@id":"SHDeleteKeyA"}

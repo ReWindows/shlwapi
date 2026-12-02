@@ -1,4 +1,13 @@
-{"/rva":43360,"/size":0,"/vaddr":6442494304,"@id":"??_C@_1CI@GEODKIMH@?$AAS?$AAH?$AAQ?$AAu?$AAe?$AAu?$AAe?$AAU?$AAs?$AAe?$AAr?$AAW?$AAo?$AAr?$AAk?$AAI?$AAt?$AAe?$AAm?$AA?$AA@"}
-{"/rva":66175,"/size":0,"/vaddr":6442517119,"@id":"PathFindExtensionW"}
-{"/rva":24512,"/size":0,"/vaddr":6442475456,"@id":"SHRegisterClassW"}
-{"/rva":36065,"/size":12,"/vaddr":6442487009,"@id":"__imp_load_SKGetValueW"}
+{"/rva":284688,"/size":0,"/vaddr":6442735632,"@id":"#ordinal249"}
+{"/rva":199392,"/size":0,"/vaddr":6442650336,"@id":"??_C@_19MFCGFKFD@?$AA?4?$AAc?$AAn?$AAt?$AA?$AA@"}
+{"/rva":247680,"/size":0,"/vaddr":6442698624,"@id":"??_C@_1BK@CAHMBLAA@?$AAN?$AAo?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AAB?$AAa?$AAr?$AA?$AA@"}
+{"/rva":200192,"/size":0,"/vaddr":6442651136,"@id":"??_C@_1BO@LEALLKHE@?$AA?4?$AAp?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt?$AA?$AA@"}
+{"/rva":117360,"/size":0,"/vaddr":6442568304,"@id":"?RegisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAPEBGPEAPEAU<unnamed-type-RO_REGISTRATION_COOKIE>@@I@Z"}
+{"/rva":56144,"/size":16,"/vaddr":6442507088,"@id":"PathAppendWStub"}
+{"/rva":27664,"/size":0,"/vaddr":6442478608,"@id":"PathFindExtensionW"}
+{"/rva":56416,"/size":16,"/vaddr":6442507360,"@id":"PathIsLFNFileSpecWStub"}
+{"/rva":110800,"/size":48,"/vaddr":6442561744,"@id":"SHRestrictedMessageBox"}
+{"/rva":263728,"/size":0,"/vaddr":6442714672,"@id":"__DELAY_IMPORT_DESCRIPTOR_USERENV_dll"}
+{"/rva":185584,"/size":0,"/vaddr":6442636528,"@id":"__imp_PathRenameExtensionW"}
+{"/rva":186552,"/size":0,"/vaddr":6442637496,"@id":"__imp_StrCmpIW"}
+{"/rva":263304,"/size":0,"/vaddr":6442714248,"@id":"__pobjectentrylast"}

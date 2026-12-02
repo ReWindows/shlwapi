@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37086,"/size":12,"@id":"__imp_load_PathIsDirectoryEmptyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35474,"/size":133,"@id":"__imp_load_SHSimulateDrop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34264,"/size":12,"@id":"_encoded_null"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56032,"/size":16,"@id":"#ordinal34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127440,"/size":16,"@id":"#ordinal525"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102076,"/size":424,"@id":"?ACGetLists@@YAPEAUIUnknown@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63988,"/size":288,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64728,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28220,"/size":39,"@id":"?_ExpandedEnvironmentStringsCheckForTruncation@@YAKKPEBGPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153692,"/size":44,"@id":"?_TerminateParsing@CXMLPropStoreSaxParser@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24572,"/size":260,"@id":"SHFusionInitializeFromModuleID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38032,"/size":16,"@id":"SHSetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24220,"/size":92,"@id":"_GetProcFromComCtl32"}

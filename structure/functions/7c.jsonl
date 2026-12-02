@@ -1,4 +1,6 @@
-{"@id":"PathRemoveArgsW","symbol_ids":["PathRemoveArgsW","SHFillRectClr","_guard_check_icall_nop"]}
-{"@id":"SKSetValueW","symbol_ids":["SKSetValueW","SKSetValueW_Forwarder"]}
-{"@id":"__imp_load_SHInvokeCommandOnContextMenu","symbol_ids":["__imp_load_SHInvokeCommandOnContextMenu"]}
+{"@id":"#ordinal18","symbol_ids":["#ordinal18","SHReadDataBlockList"]}
+{"@id":"#ordinal538","symbol_ids":["#ordinal538","IUnknown_QueryServiceForWebBrowserApp"]}
+{"@id":"IConnectionPoint_InvokeIndirect","symbol_ids":["IConnectionPoint_InvokeIndirect"]}
+{"@id":"PathRemoveArgsW","symbol_ids":["PathRemoveArgsW"]}
+{"@id":"__imp_load_SHGetSizeShared","symbol_ids":["__imp_load_SHGetSizeShared"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}

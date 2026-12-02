@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36786,"/size":12,"@id":"__imp_load_SHSetDefaultDialogFont"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122208,"/size":16,"@id":"#ordinal11"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48896,"/size":16,"@id":"?Release@CXMLPropStore@@WBI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82204,"/size":404,"@id":"?_TrySubst@@YAHAEAVShStrW@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131560,"/size":52,"@id":"CharsToByte"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27152,"/size":16,"@id":"UrlIsW"}

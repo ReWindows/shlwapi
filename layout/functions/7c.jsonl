@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33520,"/size":16,"@id":"PathRemoveArgsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21632,"/size":272,"@id":"SKSetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36930,"/size":12,"@id":"__imp_load_SHInvokeCommandOnContextMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34224,"/size":32,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18400,"/size":304,"@id":"#ordinal18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105504,"/size":144,"@id":"#ordinal538"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32984,"/size":248,"@id":"IConnectionPoint_InvokeIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27696,"/size":64,"@id":"PathRemoveArgsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45564,"/size":18,"@id":"__imp_load_SHGetSizeShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41200,"/size":36,"@id":"__security_check_cookie"}

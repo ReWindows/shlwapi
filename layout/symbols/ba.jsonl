@@ -1,8 +1,14 @@
-{"/rva":43656,"/size":0,"/vaddr":6442494600,"@id":"??_C@_1BK@ECKCEIFK@?$AAS?$AAt?$AAr?$AAR?$AAe?$AAt?$AAT?$AAo?$AAB?$AAu?$AAf?$AAW?$AA?$AA@"}
-{"/rva":44280,"/size":0,"/vaddr":6442495224,"@id":"??_C@_1CK@GIFFHGPO@?$AAD?$AAo?$AAe?$AAs?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAR?$AAo?$AAu?$AAn?$AAd?$AAT?$AAr?$AAi?$AAp?$AAW?$AA?$AA@"}
-{"/rva":63547,"/size":0,"/vaddr":6442514491,"@id":"IUnknown_AtomicRelease"}
-{"/rva":35316,"/size":0,"/vaddr":6442486260,"@id":"IsSHGetCurColorResPresent"}
-{"/rva":8176,"/size":0,"/vaddr":6442459120,"@id":"StrRetToStrW"}
-{"/rva":26704,"/size":0,"/vaddr":6442477648,"@id":"ZoneCheckUrlExW"}
-{"/rva":36630,"/size":12,"/vaddr":6442487574,"@id":"__imp_load_SHRemoveDefaultDialogFont"}
-{"/rva":37170,"/size":12,"/vaddr":6442488114,"@id":"__imp_load_ZoneCheckUrlExW"}
+{"/rva":285120,"/size":0,"/vaddr":6442736064,"@id":"#ordinal600"}
+{"/rva":280507,"/size":0,"/vaddr":6442731451,"@id":"#ordinal99"}
+{"/rva":199600,"/size":0,"/vaddr":6442650544,"@id":"??_C@_17KGMEHDLM@?$AA?4?$AAj?$AAs?$AA?$AA@"}
+{"/rva":200496,"/size":0,"/vaddr":6442651440,"@id":"??_C@_19JNNDCDA@?$AA?4?$AAv?$AAb?$AAp?$AA?$AA@"}
+{"/rva":246984,"/size":0,"/vaddr":6442697928,"@id":"??_C@_1BM@EEPAMGNI@?$AAU?$AAN?$AAC?$AAA?$AAs?$AAI?$AAn?$AAt?$AAr?$AAa?$AAn?$AAe?$AAt?$AA?$AA@"}
+{"/rva":171056,"/size":800,"/vaddr":6442622000,"@id":"?IERegGetValueInternal@@YAJIPEAKPEAX00PEBG2@Z"}
+{"/rva":310692,"/size":0,"/vaddr":6442761636,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
+{"/rva":32480,"/size":0,"/vaddr":6442483424,"@id":"?processingInstruction@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"}
+{"/procedure_size":312,"/rva":128460,"/size":312,"/vaddr":6442579404,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_b626e44a9f7c27fdfec6a5960c6d1b34> >"}
+{"/rva":67136,"/size":0,"/vaddr":6442518080,"@id":"IUnknown_AtomicRelease"}
+{"/rva":31712,"/size":16,"/vaddr":6442482656,"@id":"StrChrIWStub"}
+{"/rva":96608,"/size":0,"/vaddr":6442547552,"@id":"StrRetToStrW"}
+{"/rva":29952,"/size":80,"/vaddr":6442480896,"@id":"ZoneCheckUrlExW"}
+{"/rva":183776,"/size":0,"/vaddr":6442634720,"@id":"__imp_GetTextExtentExPointI"}
