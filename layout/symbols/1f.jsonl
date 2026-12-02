@@ -1,10 +1,10 @@
 {"/rva":13056,"/size":0,"/vaddr":6442464000,"@id":"#ordinal581"}
-{"/rva":53192,"/size":0,"/vaddr":6442504136,"@id":"??_C@_1CC@BHNHCCNH@?$AAI?$AAn?$AAt?$AAl?$AAS?$AAt?$AAr?$AAE?$AAq?$AAW?$AAo?$AAr?$AAk?$AAe?$AAr@"}
+{"/rva":53208,"/size":0,"/vaddr":6442504152,"@id":"??_C@_1CC@BHNHCCNH@?$AAI?$AAn?$AAt?$AAl?$AAS?$AAt?$AAr?$AAE?$AAq?$AAW?$AAo?$AAr?$AAk?$AAe?$AAr@"}
 {"/rva":13584,"/size":0,"/vaddr":6442464528,"@id":"ColorHLSToRGB"}
 {"/rva":74348,"/size":0,"/vaddr":6442525292,"@id":"PathCanonicalizeW"}
 {"/rva":74550,"/size":0,"/vaddr":6442525494,"@id":"PathCommonPrefixA"}
 {"/rva":37136,"/size":272,"/vaddr":6442488080,"@id":"SHReadDataBlockList_Forwarder"}
 {"/rva":64212,"/size":0,"/vaddr":6442515156,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell_shlwapi_l1_1_0_dll"}
-{"/rva":49760,"/size":0,"/vaddr":6442500704,"@id":"__imp_GetCurrentProcessId"}
+{"/rva":49768,"/size":0,"/vaddr":6442500712,"@id":"__imp_GetCurrentProcessId"}
 {"/rva":103352,"/size":0,"/vaddr":6442554296,"@id":"__imp_SHRemoveDataBlock"}
 {"/rva":7275,"/size":18,"/vaddr":6442458219,"@id":"__imp_load_SHGetCurColorRes"}

@@ -1,4 +1,4 @@
 {"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsIUnknown_GetWindowPresent"}
 {"/rva":86679,"/size":0,"/vaddr":6442537623,"@id":"StrCmpICA"}
-{"/rva":49968,"/size":0,"/vaddr":6442500912,"@id":"__guard_xfg_check_icall_fptr"}
+{"/rva":49976,"/size":0,"/vaddr":6442500920,"@id":"__guard_xfg_check_icall_fptr"}
 {"/rva":4984,"/size":16,"/vaddr":6442455928,"@id":"_decode_pointer"}

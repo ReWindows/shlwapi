@@ -1,4 +1,4 @@
 {"/rva":74417,"/size":0,"/vaddr":6442525361,"@id":"PathCombineA"}
-{"/rva":50032,"/size":0,"/vaddr":6442500976,"@id":"__guard_eh_cont_table"}
+{"/rva":50040,"/size":0,"/vaddr":6442500984,"@id":"__guard_eh_cont_table"}
 {"/rva":8350,"/size":18,"/vaddr":6442459294,"@id":"__imp_load_SHSkipJunction"}
-{"/rva":49736,"/size":0,"/vaddr":6442500680,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":49744,"/size":0,"/vaddr":6442500688,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

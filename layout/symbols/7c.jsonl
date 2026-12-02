@@ -3,5 +3,5 @@
 {"/rva":16048,"/size":288,"/vaddr":6442466992,"@id":"IShellFolder_GetDisplayNameOf_Forwarder"}
 {"/rva":25344,"/size":0,"/vaddr":6442476288,"@id":"PathRemoveArgsW"}
 {"/rva":8530,"/size":18,"/vaddr":6442459474,"@id":"__imp_load_SHInvokeCommandOnContextMenu"}
-{"/rva":57032,"/size":0,"/vaddr":6442507976,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":57048,"/size":0,"/vaddr":6442507992,"@id":"__pfnDefaultDliFailureHook2"}
 {"/rva":44688,"/size":64,"/vaddr":6442495632,"@id":"__security_check_cookie"}

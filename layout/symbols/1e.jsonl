@@ -1,6 +1,6 @@
 {"/rva":34320,"/size":0,"/vaddr":6442485264,"@id":"#ordinal363"}
 {"/rva":44432,"/size":16,"/vaddr":6442495376,"@id":"PathCompactPathA_Stub"}
-{"/rva":49656,"/size":0,"/vaddr":6442500600,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":49664,"/size":0,"/vaddr":6442500608,"@id":"__imp_DelayLoadFailureHook"}
 {"/rva":7491,"/size":139,"/vaddr":6442458435,"@id":"__imp_load_PathFileExistsAndAttributesA"}
 {"/rva":6595,"/size":0,"/vaddr":6442457539,"@id":"__tailMerge_ext_ms_win_shell_shlwapi_l1_1_1_dll"}
 {"/rva":102408,"/size":0,"/vaddr":6442553352,"@id":"ext-ms-onecore-shlwapi-l1-1-0_NULL_THUNK_DATA_DLA"}
