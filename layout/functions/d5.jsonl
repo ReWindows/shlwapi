@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33936,"/size":304,"@id":"__DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35920,"/size":256,"@id":"#ordinal519"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125504,"/size":16,"@id":"#ordinal578"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90856,"/size":208,"@id":"??0CStrOutW@@QEAA@PEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48544,"/size":44,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80792,"/size":68,"@id":"?_TryEnvSubst@@YAHAEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20288,"/size":16,"@id":"SHStrDupW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40688,"/size":588,"@id":"__DllMainCRTStartup"}

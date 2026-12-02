@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16080,"/size":272,"@id":"AssocQueryStringByKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35623,"/size":12,"@id":"__imp_load_PathUnExpandEnvStringsForUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128296,"/size":55,"@id":"<lambda_b626e44a9f7c27fdfec6a5960c6d1b34>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130896,"/size":464,"@id":"?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEAUHKEY__@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120432,"/size":100,"@id":"?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30880,"/size":240,"@id":"AssocQueryStringByKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66464,"/size":16,"@id":"SHEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48090,"/size":133,"@id":"__imp_load_GetCurrentHwProfileW"}

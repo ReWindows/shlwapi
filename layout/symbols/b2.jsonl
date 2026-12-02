@@ -1,6 +1,18 @@
-{"/rva":43872,"/size":0,"/vaddr":6442494816,"@id":"??_C@_1BM@LPMJIFOL@?$AAI?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA_?$AAE?$AAx?$AAe?$AAc?$AA?$AA@"}
-{"/rva":69174,"/size":0,"/vaddr":6442520118,"@id":"PathQuoteSpacesW"}
-{"/rva":32704,"/size":272,"/vaddr":6442483648,"@id":"SHCreatePropertyStoreOnXML_Forwarder"}
-{"/rva":19840,"/size":0,"/vaddr":6442470784,"@id":"SHStripMneumonicW"}
-{"/rva":48132,"/size":0,"/vaddr":6442499076,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
-{"/rva":36562,"/size":12,"/vaddr":6442487506,"@id":"__imp_load_AssocCreate"}
+{"/rva":284352,"/size":0,"/vaddr":6442735296,"@id":"#ordinal139"}
+{"/rva":33664,"/size":0,"/vaddr":6442484608,"@id":"#ordinal288"}
+{"/rva":280674,"/size":0,"/vaddr":6442731618,"@id":"#ordinal461"}
+{"/rva":173904,"/size":0,"/vaddr":6442624848,"@id":"??_7CIniPropertyBag@@6BIPropertyBag2@@@"}
+{"/rva":142564,"/size":832,"/vaddr":6442593508,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
+{"/rva":306560,"/size":0,"/vaddr":6442757504,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
+{"/rva":81568,"/size":192,"/vaddr":6442532512,"@id":"AssocMakeApplicationByKeyA"}
+{"/procedure_size":328,"/rva":126444,"/size":328,"/vaddr":6442577388,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"}
+{"/rva":56416,"/size":0,"/vaddr":6442507360,"@id":"PathQuoteSpacesW"}
+{"/rva":56640,"/size":16,"/vaddr":6442507584,"@id":"PathUnExpandEnvStringsAStub"}
+{"/rva":16832,"/size":160,"/vaddr":6442467776,"@id":"SHStripMneumonicW"}
+{"/rva":57696,"/size":16,"/vaddr":6442508640,"@id":"UrlApplySchemeAStub"}
+{"/rva":57936,"/size":16,"/vaddr":6442508880,"@id":"UrlIsAStub"}
+{"/rva":260152,"/size":0,"/vaddr":6442711096,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_thread_l1_1_0_dll"}
+{"/rva":239664,"/size":0,"/vaddr":6442690608,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":320424,"/size":0,"/vaddr":6442771368,"@id":"__imp_CoTaskMemAlloc"}
+{"/rva":320560,"/size":0,"/vaddr":6442771504,"@id":"__imp_SHStrDupA"}
+{"/rva":182232,"/size":0,"/vaddr":6442633176,"@id":"__imp_StrToIntA"}

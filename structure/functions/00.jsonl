@@ -1,3 +1,2 @@
-{"@id":"PathFindOnPathExW","symbol_ids":["PathFindOnPathExW","PathFindOnPathExW_Forwarder"]}
-{"@id":"SHFormatDateTimeW","symbol_ids":["SHFormatDateTimeW","SHFormatDateTimeW_Forwarder"]}
-{"@id":"_TlgEnableCallback","symbol_ids":["_TlgEnableCallback"]}
+{"@id":"PathFileExistsA","symbol_ids":["PathFileExistsA","PathFileExistsAStub"]}
+{"@id":"SHFormatDateTimeW","symbol_ids":["SHFormatDateTimeW"]}

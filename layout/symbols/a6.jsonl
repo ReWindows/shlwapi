@@ -1,5 +1,11 @@
-{"/rva":27008,"/size":0,"/vaddr":6442477952,"@id":"IStream_WritePidl"}
-{"/rva":35412,"/size":0,"/vaddr":6442486356,"@id":"IsSHFormatDateTimeWPresent"}
-{"/rva":24256,"/size":0,"/vaddr":6442475200,"@id":"SHWeakQueryInterface"}
-{"/rva":94400,"/size":0,"/vaddr":6442545344,"@id":"__imp_SHWeakReleaseInterface"}
-{"/rva":36694,"/size":12,"/vaddr":6442487638,"@id":"__imp_load_IUnknown_HasFocusIO"}
+{"/rva":277351,"/size":0,"/vaddr":6442728295,"@id":"#ordinal309"}
+{"/rva":105968,"/size":0,"/vaddr":6442556912,"@id":"#ordinal541"}
+{"/rva":174456,"/size":0,"/vaddr":6442625400,"@id":"??_7CXMLPropStore@@6BIXMLPropertyStoreInit@@@"}
+{"/rva":189592,"/size":0,"/vaddr":6442640536,"@id":"??_C@_0BM@HLJJNPAH@InitializeConditionVariable?$AA@"}
+{"/rva":135224,"/size":44,"/vaddr":6442586168,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
+{"/rva":139964,"/size":380,"/vaddr":6442590908,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
+{"/rva":118800,"/size":112,"/vaddr":6442569744,"@id":"IStream_WritePidl"}
+{"/rva":89552,"/size":64,"/vaddr":6442540496,"@id":"PathUnmakeSystemFolderW"}
+{"/rva":56784,"/size":16,"/vaddr":6442507728,"@id":"SHRegDeleteUSValueAStub"}
+{"/rva":10928,"/size":112,"/vaddr":6442461872,"@id":"SHWeakQueryInterface"}
+{"/rva":182784,"/size":0,"/vaddr":6442633728,"@id":"__imp_EnterCriticalSection"}

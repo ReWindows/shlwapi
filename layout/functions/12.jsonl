@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13952,"/size":256,"@id":"IntlStrEqWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34960,"/size":78,"@id":"IsSHUnicodeToAnsiCPPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57456,"/size":16,"@id":"IntlStrEqWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57600,"/size":16,"@id":"StrStrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43468,"/size":8,"@id":"__crtInitCritSecAndSpinCountEx"}

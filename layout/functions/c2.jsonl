@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10960,"/size":256,"@id":"SHLoadMenuPopup"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34512,"/size":64,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91440,"/size":196,"@id":"#ordinal438"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46972,"/size":78,"@id":"IsSaferiIsExecutableFileTypePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56016,"/size":16,"@id":"PathGetCharTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41328,"/size":64,"@id":"__raise_securityfailure"}

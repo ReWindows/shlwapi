@@ -1,1 +1,16 @@
-{"/rva":35412,"/size":0,"/vaddr":6442486356,"@id":"IsAssocCopyVerbsPresent"}
+{"/rva":119680,"/size":0,"/vaddr":6442570624,"@id":"#ordinal128"}
+{"/rva":104064,"/size":0,"/vaddr":6442555008,"@id":"#ordinal200"}
+{"/rva":276035,"/size":0,"/vaddr":6442726979,"@id":"#ordinal403"}
+{"/rva":193368,"/size":0,"/vaddr":6442644312,"@id":"??_C@_19BPJLJBCH@?$AA?4?$AAI?$AAV?$AAF?$AA?$AA@"}
+{"/rva":195936,"/size":0,"/vaddr":6442646880,"@id":"??_C@_19NHCLCCOG@?$AA?4?$AAf?$AAx?$AAp?$AA?$AA@"}
+{"/rva":71072,"/size":16,"/vaddr":6442522016,"@id":"PathFindOnPathA"}
+{"/rva":73312,"/size":64,"/vaddr":6442524256,"@id":"PathRemoveArgsA"}
+{"/rva":108640,"/size":96,"/vaddr":6442559584,"@id":"SHStripMneumonicA"}
+{"/rva":321112,"/size":0,"/vaddr":6442772056,"@id":"__imp_ApphelpCheckShellObject"}
+{"/rva":180184,"/size":0,"/vaddr":6442631128,"@id":"__imp_GetClientRect"}
+{"/rva":180136,"/size":0,"/vaddr":6442631080,"@id":"__imp_GetDC"}
+{"/rva":180088,"/size":0,"/vaddr":6442631032,"@id":"__imp_LoadCursorW"}
+{"/rva":320080,"/size":0,"/vaddr":6442771024,"@id":"__imp_SHRegSetValue"}
+{"/rva":180344,"/size":0,"/vaddr":6442631288,"@id":"__imp_SetErrorMode"}
+{"/rva":46767,"/size":12,"/vaddr":6442497711,"@id":"__imp_load_SysStringLen"}
+{"/rva":320480,"/size":0,"/vaddr":6442771424,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLA"}

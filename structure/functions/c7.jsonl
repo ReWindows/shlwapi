@@ -1,2 +1,4 @@
-{"@id":"__imp_load_SHFormatDateTimeW","symbol_ids":["__imp_load_SHFormatDateTimeW"]}
-{"@id":"__imp_load_StrFormatByteSizeW","symbol_ids":["__imp_load_StrFormatByteSizeW"]}
+{"@id":"GetAcceptLanguagesA","symbol_ids":["GetAcceptLanguagesA","GetAcceptLanguagesAStub"]}
+{"@id":"_Init_thread_notify","symbol_ids":["_Init_thread_notify"]}
+{"@id":"__imp_load_PSPropertyBag_ReadPOINTS","symbol_ids":["__imp_load_PSPropertyBag_ReadPOINTS"]}
+{"@id":"__imp_load_SHCreateStreamOnFileEx","symbol_ids":["__imp_load_SHCreateStreamOnFileEx"]}

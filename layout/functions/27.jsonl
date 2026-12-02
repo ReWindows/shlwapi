@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13216,"/size":240,"@id":"IStream_ReadPidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15232,"/size":288,"@id":"SHRestrictionLookup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18560,"/size":80,"@id":"#ordinal231"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120288,"/size":64,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133124,"/size":876,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":200,"@id":"IStream_ReadPidl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45342,"/size":12,"@id":"__imp_load_SHCreateStreamOnFileW"}

@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":18048,"/size":240,"@id":"SHExpandEnvironmentStringsAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58008,"/size":140,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158400,"/size":236,"@id":"?SetUnicode@CStrUTF7@@QEAAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56240,"/size":16,"@id":"PathIsUNCServerShareW"}

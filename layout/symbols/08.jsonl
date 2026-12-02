@@ -1,4 +1,11 @@
-{"/rva":22672,"/size":0,"/vaddr":6442473616,"@id":"IUnknown_TranslateAcceleratorIO"}
-{"/rva":35412,"/size":0,"/vaddr":6442486356,"@id":"IsSHMessageBoxCheckExWPresent"}
-{"/rva":71724,"/size":0,"/vaddr":6442522668,"@id":"SHCreateStreamOnFileA"}
-{"/rva":94880,"/size":0,"/vaddr":6442545824,"@id":"__imp_PathSetDlgItemPathW"}
+{"/rva":280492,"/size":0,"/vaddr":6442731436,"@id":"#ordinal264"}
+{"/rva":276203,"/size":0,"/vaddr":6442727147,"@id":"#ordinal389"}
+{"/rva":192744,"/size":0,"/vaddr":6442643688,"@id":"??_C@_19NAFKPKBH@?$AA?4?$AAr?$AAl?$AAe?$AA?$AA@"}
+{"/rva":29364,"/size":324,"/vaddr":6442480308,"@id":"?s_GetMRUSlots@CViewStatePropertyBag@@CAJPEBU_ITEMIDLIST_ABSOLUTE@@KPEAUHKEY__@@QEAKKPEAKPEAH@Z"}
+{"/rva":12224,"/size":144,"/vaddr":6442463168,"@id":"IUnknown_TranslateAcceleratorIO"}
+{"/rva":66352,"/size":0,"/vaddr":6442517296,"@id":"SHCreateStreamOnFileA"}
+{"/rva":14624,"/size":96,"/vaddr":6442465568,"@id":"SHDefWindowProc"}
+{"/rva":57120,"/size":16,"/vaddr":6442508064,"@id":"StrCSpnIAStub"}
+{"/rva":320456,"/size":0,"/vaddr":6442771400,"@id":"__imp_CLSIDFromProgID"}
+{"/rva":319872,"/size":0,"/vaddr":6442770816,"@id":"__imp_PSPropertyBag_WriteRECTL"}
+{"/rva":180688,"/size":0,"/vaddr":6442631632,"@id":"__imp_SizeofResource"}

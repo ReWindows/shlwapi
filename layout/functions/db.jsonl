@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35876,"/size":133,"@id":"__imp_load_PathIsDirectoryEmptyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36622,"/size":12,"@id":"__imp_load_SHGetMenuFromID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36165,"/size":12,"@id":"__imp_load_SKAllocValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37424,"/size":160,"@id":"#ordinal208"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18416,"/size":144,"@id":"#ordinal509"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56560,"/size":16,"@id":"PathSearchAndQualifyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45703,"/size":12,"@id":"__imp_load_IUnknown_AtomicRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47442,"/size":12,"@id":"__imp_load_UnregisterClassW"}

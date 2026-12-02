@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11712,"/size":272,"@id":"SHCreatePropertyBagOnProfileSection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23712,"/size":272,"@id":"SHSimulateDrop"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37018,"/size":12,"@id":"__imp_load_ColorHLSToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106160,"/size":176,"@id":"#ordinal195"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19792,"/size":144,"@id":"#ordinal317"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105536,"/size":16,"@id":"#ordinal342"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66528,"/size":16,"@id":"SHGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56736,"/size":16,"@id":"SHRegCreateUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97040,"/size":80,"@id":"wnsprintfW"}

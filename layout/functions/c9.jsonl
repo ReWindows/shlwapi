@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27776,"/size":240,"@id":"CharUpperNoDBCSW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4896,"/size":240,"@id":"PathIsDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36784,"/size":96,"@id":"#ordinal269"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157428,"/size":176,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22696,"/size":31,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19584,"/size":144,"@id":"PathIsDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56640,"/size":16,"@id":"PathUnExpandEnvStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50064,"/size":5,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

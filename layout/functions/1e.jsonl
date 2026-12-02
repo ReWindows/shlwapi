@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36261,"/size":12,"@id":"__imp_load_PathFileExistsAndAttributesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105552,"/size":48,"@id":"#ordinal363"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125408,"/size":16,"@id":"#ordinal526"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129120,"/size":352,"@id":"?Commit@CXMLPropStore@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159364,"/size":588,"@id":"?SHTraceSQMStream@@YAXPEBU_EVENT_DESCRIPTOR@@KPEAU_SHSQM_STREAM_ENTRY@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120532,"/size":136,"@id":"?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146552,"/size":688,"@id":"?_InitXPathProps@CXMLPropStore@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86208,"/size":251,"@id":"IsSystemSpecialCase#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45378,"/size":12,"@id":"__imp_load_PathBuildRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42012,"/size":144,"@id":"_onexit"}

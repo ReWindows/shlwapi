@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36129,"/size":12,"@id":"__imp_load_SHFindDataBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48536,"/size":8,"@id":"??B?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEBA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78288,"/size":256,"@id":"?Trim@ShStrW@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68268,"/size":376,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57712,"/size":16,"@id":"UrlApplySchemeW"}
