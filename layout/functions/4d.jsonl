@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29920,"/size":112,"@id":"#ordinal165"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140704,"/size":16,"@id":"#ordinal524"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61200,"/size":16,"@id":"?AddRef@CXMLPropStore@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145184,"/size":64,"@id":"?GetCount@CXMLPropStore@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142192,"/size":16,"@id":"#ordinal524"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61888,"/size":16,"@id":"?AddRef@CXMLPropStore@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146672,"/size":64,"@id":"?GetCount@CXMLPropStore@@UEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44564,"/size":18,"@id":"__imp_load_SHDeleteEmptyKeyA"}

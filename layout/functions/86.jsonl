@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":142312,"/size":60,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68768,"/size":16,"@id":"PathCreateFromUrlA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87344,"/size":304,"@id":"PathSetDlgItemPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69840,"/size":16,"@id":"SHRegQueryUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143800,"/size":60,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69456,"/size":16,"@id":"PathCreateFromUrlA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88032,"/size":304,"@id":"PathSetDlgItemPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70528,"/size":16,"@id":"SHRegQueryUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44816,"/size":18,"@id":"__imp_load_SHQueryValueExW"}

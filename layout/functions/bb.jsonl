@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177440,"/size":176,"@id":"#ordinal230"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146688,"/size":48,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185812,"/size":532,"@id":"IERegGetBool"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178928,"/size":176,"@id":"#ordinal230"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148176,"/size":48,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60988,"/size":396,"@id":"?QueryFeatureOverride@@YAHIHPEAW4reg_FeatureEnabledState@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187300,"/size":532,"@id":"IERegGetBool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37536,"/size":16,"@id":"SHCreateWorkerWindowW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44744,"/size":18,"@id":"__imp_load_SHQueryInfoKeyW"}
