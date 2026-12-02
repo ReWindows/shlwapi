@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26292,"/size":149,"@id":"??1?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145376,"/size":276,"@id":"?Load@CXMLPropStore@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31808,"/size":304,"@id":"SHCreateShellPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99792,"/size":112,"@id":"SHExpandEnvironmentStringsForSystemW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62736,"/size":32,"@id":"StrCSpnW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37056,"/size":32,"@id":"StrRChrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6528,"/size":240,"@id":"SHCreateShellPalette"}
