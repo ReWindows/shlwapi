@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12720,"/size":80,"@id":"IStream_WritePidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7436,"/size":18,"@id":"__imp_load_IUnknown_HasFocusIO"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161152,"/size":64,"@id":"#ordinal541"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208680,"/size":56,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213732,"/size":428,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174944,"/size":136,"@id":"IStream_WritePidl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144976,"/size":84,"@id":"PathUnmakeSystemFolderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73700,"/size":16,"@id":"__local_stdio_printf_options"}

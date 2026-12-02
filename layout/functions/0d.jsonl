@@ -1,1 +1,14 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":22288,"/size":112,"@id":"StrFromTimeIntervalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163504,"/size":112,"@id":"#ordinal384"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81328,"/size":12,"@id":"#ordinal631"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200912,"/size":64,"@id":"??_ECStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207296,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99200,"/size":80,"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18896,"/size":108,"@id":"?Write@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212160,"/size":512,"@id":"?_AddPropKeysToDSA@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@AEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185140,"/size":276,"@id":"?complete_helper@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXW4TestQueryOptions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101464,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191280,"/size":152,"@id":"?serialize@?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228208,"/size":128,"@id":"?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102848,"/size":32,"@id":"SHQueryInfoKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149984,"/size":132,"@id":"StrFromTimeIntervalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89936,"/size":32,"@id":"UrlApplySchemeA"}

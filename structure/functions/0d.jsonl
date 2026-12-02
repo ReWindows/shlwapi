@@ -1,1 +1,14 @@
-{"@id":"StrFromTimeIntervalW","symbol_ids":["StrFromTimeIntervalW","StrFromTimeIntervalW_Forwarder"]}
+{"@id":"#ordinal384","symbol_ids":["#ordinal384","SHRestrictedMessageBox"]}
+{"@id":"#ordinal631","symbol_ids":["#ordinal631","SHRegSetValue"]}
+{"@id":"??_ECStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z","symbol_ids":["??_ECStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z","??_GCStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z"]}
+{"@id":"?QueryInterface@CXMLPropStore@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CXMLPropStore@@WBI@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z","symbol_ids":["?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z"]}
+{"@id":"?Write@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z","symbol_ids":["?Write@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"]}
+{"@id":"?_AddPropKeysToDSA@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@AEBU_GUID@@@Z","symbol_ids":["?_AddPropKeysToDSA@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@AEBU_GUID@@@Z"]}
+{"@id":"?complete_helper@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXW4TestQueryOptions@@@Z","symbol_ids":["?complete_helper@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXW4TestQueryOptions@@@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
+{"@id":"?serialize@?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z","symbol_ids":["?serialize@?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z"]}
+{"@id":"?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ","symbol_ids":["?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ"]}
+{"@id":"SHQueryInfoKeyA","symbol_ids":["SHQueryInfoKeyA","SHQueryInfoKeyAStub"]}
+{"@id":"StrFromTimeIntervalW","symbol_ids":["StrFromTimeIntervalW"]}
+{"@id":"UrlApplySchemeA","symbol_ids":["UrlApplySchemeA","UrlApplySchemeAStub"]}

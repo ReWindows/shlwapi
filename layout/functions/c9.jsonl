@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15520,"/size":80,"@id":"PathIsDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149216,"/size":112,"@id":"#ordinal269"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199112,"/size":200,"@id":"??$_InitializeHelper@V<lambda_fe718337787c493ce2d833414db25eba>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_fe718337787c493ce2d833414db25eba>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179332,"/size":156,"@id":"??$save_nothrow@AEAU_tip_BagsComparisonTest@@@tson@@YAXAEAVoutput_archive@0@AEAV?$nvp@AEAU_tip_BagsComparisonTest@@@0@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62752,"/size":208,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98384,"/size":168,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26400,"/size":44,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35504,"/size":288,"@id":"PathIsDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88112,"/size":32,"@id":"PathUnExpandEnvStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244432,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
