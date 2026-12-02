@@ -1,4 +1,2 @@
-{"@id":"#ordinal348","symbol_ids":["#ordinal348","SHGetFileDescriptionW"]}
-{"@id":"IsUnregisterClassAPresent","symbol_ids":["IsUnregisterClassAPresent","IsUnregisterClassWPresent"]}
-{"@id":"PathIsUNCServerW","symbol_ids":["PathIsUNCServerW","PathIsUNCServerWStub"]}
-{"@id":"SHRegisterValidateTemplate","symbol_ids":["SHRegisterValidateTemplate"]}
+{"@id":"#ordinal348","symbol_ids":["#ordinal348","SHGetFileDescriptionW_Forwarder"]}
+{"@id":"__imp_load_SHCreatePropertyStoreOnXML","symbol_ids":["__imp_load_SHCreatePropertyStoreOnXML"]}
