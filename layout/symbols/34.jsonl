@@ -1,0 +1,14 @@
+{"/rva":282557,"/size":0,"/vaddr":6442733501,"@id":"#ordinal104"}
+{"/rva":201512,"/size":0,"/vaddr":6442652456,"@id":"??_C@_19BGCEAKIG@?$AA?4?$AAm?$AAa?$AAq?$AA?$AA@"}
+{"/rva":238584,"/size":0,"/vaddr":6442689528,"@id":"??_C@_1CA@HIKLBPIH@?$AAR?$AAe?$AAg?$AAi?$AAs?$AAt?$AAe?$AAr?$AAe?$AAd?$AAO?$AAw?$AAn?$AAe?$AAr?$AA?$AA@"}
+{"/rva":41104,"/size":0,"/vaddr":6442492048,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
+{"/rva":96560,"/size":96,"/vaddr":6442547504,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/procedure_size":199,"/rva":44672,"/size":199,"/vaddr":6442495616,"@id":"Microsoft::WRL::Details::TerminateMap"}
+{"/rva":134320,"/size":288,"/vaddr":6442585264,"@id":"SHMessageBoxCheckExA"}
+{"/rva":289318,"/size":0,"/vaddr":6442740262,"@id":"SHUnicodeToAnsiCP"}
+{"/rva":186920,"/size":0,"/vaddr":6442637864,"@id":"__imp_CreateEventExW"}
+{"/rva":185576,"/size":0,"/vaddr":6442636520,"@id":"__imp_PathIsUNCServerA"}
+{"/rva":61248,"/size":32,"/vaddr":6442512192,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
+{"/rva":61376,"/size":32,"/vaddr":6442512320,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
+{"/rva":59584,"/size":128,"/vaddr":6442510528,"@id":"__tailMerge_MPR_dll"}
+{"/rva":272912,"/size":0,"/vaddr":6442723856,"@id":"MrmCoreR_NULL_THUNK_DATA_DLB"}

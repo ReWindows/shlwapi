@@ -1,1 +1,15 @@
-{"/rva":28328,"/size":0,"/vaddr":6442479272,"@id":"StrDupA"}
+{"/rva":245880,"/size":0,"/vaddr":6442696824,"@id":"??_C@_1BG@FAKKIFCJ@?$AAA?$AAu?$AAt?$AAo?$AAS?$AAe?$AAa?$AAr?$AAc?$AAh?$AA?$AA@"}
+{"/rva":92568,"/size":248,"/vaddr":6442543512,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/rva":123376,"/size":320,"/vaddr":6442574320,"@id":"GetStringType3ExW"}
+{"/rva":51904,"/size":16,"/vaddr":6442502848,"@id":"SHExpandEnvironmentStringsWStub"}
+{"/rva":152176,"/size":16,"/vaddr":6442603120,"@id":"SHPropertyBag_WriteSHORT"}
+{"/rva":97456,"/size":16,"/vaddr":6442548400,"@id":"SHReleaseThreadRefStub"}
+{"/rva":54352,"/size":16,"/vaddr":6442505296,"@id":"SHUnicodeToAnsiStub"}
+{"/rva":88880,"/size":0,"/vaddr":6442539824,"@id":"StrDupA"}
+{"/rva":185968,"/size":0,"/vaddr":6442636912,"@id":"__imp_PathAddBackslashW"}
+{"/rva":185752,"/size":0,"/vaddr":6442636696,"@id":"__imp_PathAppendW"}
+{"/rva":185984,"/size":0,"/vaddr":6442636928,"@id":"__imp_PathIsFileSpecA"}
+{"/rva":185184,"/size":0,"/vaddr":6442636128,"@id":"__imp_RegOpenCurrentUser"}
+{"/rva":324832,"/size":0,"/vaddr":6442775776,"@id":"__imp_SHEnumValueW"}
+{"/rva":70528,"/size":20,"/vaddr":6442521472,"@id":"__imp_load_RegisterClassA"}
+{"/rva":267256,"/size":0,"/vaddr":6442718200,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLN"}

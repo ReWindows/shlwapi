@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":4880,"/size":1360,"@id":"#ordinal6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152000,"/size":16,"@id":"#ordinal636"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12528,"/size":932,"@id":"?Read@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33088,"/size":80,"@id":"DSA_Destroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117808,"/size":400,"@id":"PathMakeSystemFolderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134848,"/size":384,"@id":"SHMessageBoxCheckW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97440,"/size":16,"@id":"SHRegSetPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69744,"/size":32,"@id":"__imp_load_CreateStreamOnHGlobal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68176,"/size":32,"@id":"__imp_load_SHWindowsPolicy"}

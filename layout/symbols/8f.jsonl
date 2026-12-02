@@ -1,2 +1,23 @@
-{"/rva":21333,"/size":0,"/vaddr":6442472277,"@id":"QISearch"}
-{"/rva":21581,"/size":0,"/vaddr":6442472525,"@id":"SHCopyKeyW"}
+{"/rva":106528,"/size":0,"/vaddr":6442557472,"@id":"#ordinal170"}
+{"/rva":8096,"/size":0,"/vaddr":6442459040,"@id":"#ordinal464"}
+{"/rva":201720,"/size":0,"/vaddr":6442652664,"@id":"??_C@_19JBOIBMDE@?$AA?4?$AAm?$AAd?$AAz?$AA?$AA@"}
+{"/rva":201464,"/size":0,"/vaddr":6442652408,"@id":"??_C@_19NLOKGFKA@?$AA?4?$AAm?$AAa?$AAf?$AA?$AA@"}
+{"/rva":195144,"/size":0,"/vaddr":6442646088,"@id":"??_C@_1BK@EBJGPGNI@?$AA?$CF?$AAd?$AAx?$AA?$CF?$AAd?$AAx?$AA?$CF?$AAd?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?$AA@"}
+{"/rva":203208,"/size":0,"/vaddr":6442654152,"@id":"??_C@_1CC@HGEAENAI@?$AAp?$AAs?$AAz?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAT?$AAi?$AAt?$AAl?$AAe?$AAW?$AA?$AA@"}
+{"/rva":25024,"/size":0,"/vaddr":6442475968,"@id":"?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
+{"/rva":72896,"/size":0,"/vaddr":6442523840,"@id":"?endElement@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"}
+{"/rva":112112,"/size":32,"/vaddr":6442563056,"@id":"AssocIsDangerous"}
+{"/procedure_size":167,"/rva":98232,"/size":167,"/vaddr":6442549176,"@id":"CaseConvertPathExceptDBCS#1"}
+{"/rva":45840,"/size":304,"/vaddr":6442496784,"@id":"ConnectToConnectionPoint"}
+{"/rva":87248,"/size":16,"/vaddr":6442538192,"@id":"IsCharXDigitWStub"}
+{"/rva":87856,"/size":16,"/vaddr":6442538800,"@id":"PathMatchSpecWStub"}
+{"/rva":42832,"/size":0,"/vaddr":6442493776,"@id":"QISearch"}
+{"/rva":97024,"/size":0,"/vaddr":6442547968,"@id":"SHCopyKeyW"}
+{"/rva":10992,"/size":496,"/vaddr":6442461936,"@id":"SHGetViewStatePropertyBag"}
+{"/procedure_size":195,"/rva":30136,"/size":195,"/vaddr":6442481080,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_InitializeHelper<<lambda_ba3db7aa6f4c4ff7c0aefa43081dccfe> >"}
+{"/rva":309824,"/size":0,"/vaddr":6442760768,"@id":"__hmod__msiltcfg_dll"}
+{"/rva":324824,"/size":0,"/vaddr":6442775768,"@id":"__imp_SHRegSetPathW"}
+{"/rva":324120,"/size":0,"/vaddr":6442775064,"@id":"__imp_SetupDiEnumDeviceInterfaces"}
+{"/rva":65504,"/size":32,"/vaddr":6442516448,"@id":"__imp_load_SHRegGetPathA"}
+{"/rva":184352,"/size":0,"/vaddr":6442635296,"@id":"USER32_NULL_THUNK_DATA"}
+{"/rva":325216,"/size":0,"/vaddr":6442776160,"@id":"ext-ms-win-advapi32-safer-l1-1-0_NULL_THUNK_DATA_DLA"}

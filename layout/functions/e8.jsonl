@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":54368,"/size":16,"@id":"IStream_Reset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124220,"/size":136,"@id":"StringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73776,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60800,"/size":32,"@id":"__imp_load_PSPropertyBag_WriteBSTR"}

@@ -1,0 +1,11 @@
+{"/rva":288092,"/size":0,"/vaddr":6442739036,"@id":"#ordinal439"}
+{"/rva":8992,"/size":24,"/vaddr":6442459936,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":72496,"/size":16,"/vaddr":6442523440,"@id":"?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/rva":130108,"/size":228,"/vaddr":6442581052,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
+{"/rva":162068,"/size":556,"/vaddr":6442613012,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
+{"/rva":310624,"/size":0,"/vaddr":6442761568,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":243472,"/size":0,"/vaddr":6442694416,"@id":"PKEY_LowKeywords"}
+{"/rva":97072,"/size":16,"/vaddr":6442548016,"@id":"SHDeleteEmptyKeyAStub"}
+{"/rva":167936,"/size":344,"/vaddr":6442618880,"@id":"ZoneConfigureW"}
+{"/rva":60064,"/size":32,"/vaddr":6442511008,"@id":"__imp_load_ShellExecuteExW"}
+{"/procedure_size":12,"/rva":4176,"/size":12,"/vaddr":6442455120,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
