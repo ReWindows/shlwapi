@@ -1,0 +1,10 @@
+{"/rva":13344,"/size":0,"/vaddr":6442464288,"@id":"#ordinal484"}
+{"/rva":12640,"/size":80,"/vaddr":6442463584,"@id":"IStream_ReadPidl_Forwarder"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHGetRestrictionPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsStrFormatByteSizeWPresent"}
+{"/rva":15600,"/size":80,"/vaddr":6442466544,"@id":"PathMakePrettyW_Forwarder"}
+{"/rva":46420,"/size":0,"/vaddr":6442497364,"@id":"PathQuoteSpacesA"}
+{"/rva":18208,"/size":80,"/vaddr":6442469152,"@id":"SHGetMenuFromID_Forwarder"}
+{"/rva":69808,"/size":0,"/vaddr":6442520752,"@id":"__imp_PathIsDirectoryEmptyW"}
+{"/rva":70264,"/size":0,"/vaddr":6442521208,"@id":"__imp_SHFreeDataBlockList"}
+{"/rva":69752,"/size":0,"/vaddr":6442520696,"@id":"__imp_StrRetToStrW"}

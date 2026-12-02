@@ -1,0 +1,5 @@
+{"/rva":22748,"/size":52,"/vaddr":6442473692,"@id":"DllMain"}
+{"/rva":52931,"/size":0,"/vaddr":6442503875,"@id":"SHRegQueryUSValueW"}
+{"/rva":54030,"/size":0,"/vaddr":6442504974,"@id":"ShellMessageBoxA"}
+{"/rva":7274,"/size":18,"/vaddr":6442458218,"@id":"__imp_load_SHGetIniStringW"}
+{"/rva":8151,"/size":18,"/vaddr":6442459095,"@id":"__imp_load_SKSetValueW"}

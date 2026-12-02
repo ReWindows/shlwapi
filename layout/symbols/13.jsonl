@@ -1,0 +1,5 @@
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHStringFromGUIDWPresent"}
+{"/rva":14784,"/size":96,"/vaddr":6442465728,"@id":"PathFileExistsDefExtAndAttributesW_Forwarder"}
+{"/rva":32644,"/size":0,"/vaddr":6442483588,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":70032,"/size":0,"/vaddr":6442520976,"@id":"__imp_PathFileExistsDefExtW"}
+{"/rva":70496,"/size":0,"/vaddr":6442521440,"@id":"__imp_SKSetValueW"}

@@ -1,0 +1,5 @@
+{"/rva":16640,"/size":112,"/vaddr":6442467584,"@id":"SHCreatePropertyBagOnRegKey_Forwarder"}
+{"/rva":8556,"/size":188,"/vaddr":6442459500,"@id":"StringCchVPrintfExA"}
+{"/rva":59400,"/size":0,"/vaddr":6442510344,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":69896,"/size":0,"/vaddr":6442520840,"@id":"__imp_SHInvokeCommandWithFlagsAndSite"}
+{"/rva":6685,"/size":18,"/vaddr":6442457629,"@id":"__imp_load_PathFileExistsDefExtAndAttributesW"}

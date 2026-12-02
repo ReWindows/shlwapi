@@ -1,0 +1,1 @@
+{"@id":"PathGetCharTypeA","confidence":"certain","coverage":"auto","exported":true,"forwarder":"DLLName { export: \"PathGetCharTypeA\", lib: \"api-ms-win-core-shlwapi-legacy-l1-1-0\" }","id":"PathGetCharTypeA","is_code":false,"kind":"c-func","library":false,"mangled":"PathGetCharTypeA","ordinal":68,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

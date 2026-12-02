@@ -1,0 +1,6 @@
+{"/rva":10256,"/size":0,"/vaddr":6442461200,"@id":"#ordinal381"}
+{"/rva":10256,"/size":80,"/vaddr":6442461200,"@id":"AssocCopyVerbs_Forwarder"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathFindOnPathExWPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHSendMessageBroadcastWPresent"}
+{"/rva":22064,"/size":112,"/vaddr":6442473008,"@id":"StrFormatByteSizeEx_Forwarder"}
+{"/rva":6397,"/size":18,"/vaddr":6442457341,"@id":"__imp_load_GetMenuPosFromID"}

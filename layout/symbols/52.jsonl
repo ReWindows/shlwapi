@@ -1,0 +1,8 @@
+{"/rva":13584,"/size":0,"/vaddr":6442464528,"@id":"#ordinal536"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathCompactPathWPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHGetPerScreenResNamePresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHSkipJunctionPresent"}
+{"/rva":44690,"/size":0,"/vaddr":6442495634,"@id":"PathIsLFNFileSpecW"}
+{"/rva":59200,"/size":0,"/vaddr":6442510144,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":70040,"/size":0,"/vaddr":6442520984,"@id":"__imp_PathCompactPathW"}
+{"/rva":70104,"/size":0,"/vaddr":6442521048,"@id":"__imp_StrFormatByteSizeW"}

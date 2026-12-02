@@ -1,0 +1,2 @@
+{"@id":"SHCreateWorkerWindowW","confidence":"certain","coverage":"auto","exported":true,"id":"SHCreateWorkerWindowW","is_code":true,"kind":"c-func","library":false,"mangled":"SHCreateWorkerWindowW","ordinal":143,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}
+{"@id":"__imp_SHWriteDataBlockList","confidence":"certain","coverage":"auto","exported":false,"id":"__imp_SHWriteDataBlockList","is_code":false,"kind":"c-func","library":false,"mangled":"__imp_SHWriteDataBlockList","provenance":"pdb","sig":{"is_const":false,"params":[],"parse_ok":false}}

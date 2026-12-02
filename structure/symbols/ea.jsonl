@@ -1,0 +1,1 @@
+{"@id":"UrlGetLocationA","confidence":"certain","coverage":"auto","exported":true,"forwarder":"DLLName { export: \"UrlGetLocationA\", lib: \"api-ms-win-core-url-l1-1-0\" }","id":"UrlGetLocationA","is_code":false,"kind":"c-func","library":false,"mangled":"UrlGetLocationA","ordinal":332,"provenance":"pe-export","sig":{"is_const":false,"params":[],"parse_ok":false}}

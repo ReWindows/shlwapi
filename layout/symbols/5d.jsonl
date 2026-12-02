@@ -1,0 +1,5 @@
+{"/rva":17728,"/size":80,"/vaddr":6442468672,"@id":"SHFreeDataBlockList_Forwarder"}
+{"/rva":55294,"/size":0,"/vaddr":6442506238,"@id":"StrCmpNA"}
+{"/rva":57233,"/size":0,"/vaddr":6442508177,"@id":"StrToInt64ExW"}
+{"/rva":6042,"/size":18,"/vaddr":6442456986,"@id":"__imp_load_SHWriteDataBlockList"}
+{"/rva":24592,"/size":4080,"/vaddr":6442475536,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}

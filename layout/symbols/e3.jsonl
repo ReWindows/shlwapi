@@ -1,0 +1,9 @@
+{"/rva":16640,"/size":0,"/vaddr":6442467584,"@id":"#ordinal471"}
+{"/rva":41469,"/size":0,"/vaddr":6442492413,"@id":"IUnknown_GetSite"}
+{"/rva":49021,"/size":0,"/vaddr":6442499965,"@id":"SHCreateStreamOnFileW"}
+{"/rva":20608,"/size":96,"/vaddr":6442471552,"@id":"SHSendMessageBroadcastW_Forwarder"}
+{"/rva":57103,"/size":0,"/vaddr":6442508047,"@id":"StrStrW"}
+{"/rva":57954,"/size":0,"/vaddr":6442508898,"@id":"UrlCombineW"}
+{"/rva":63064,"/size":0,"/vaddr":6442514008,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_2_1_dll"}
+{"/rva":70016,"/size":0,"/vaddr":6442520960,"@id":"__imp_SHLoadMenuPopup"}
+{"/rva":7760,"/size":18,"/vaddr":6442458704,"@id":"__imp_load_PathSetDlgItemPathW"}

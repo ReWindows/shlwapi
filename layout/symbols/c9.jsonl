@@ -1,0 +1,5 @@
+{"/rva":10336,"/size":96,"/vaddr":6442461280,"@id":"AssocCreate_Forwarder"}
+{"/rva":11424,"/size":80,"/vaddr":6442462368,"@id":"CharUpperNoDBCSW_Forwarder"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathFindOnPathWPresent"}
+{"/rva":15520,"/size":0,"/vaddr":6442466464,"@id":"PathIsDirectoryW"}
+{"/rva":48123,"/size":0,"/vaddr":6442499067,"@id":"PathUnExpandEnvStringsA"}
