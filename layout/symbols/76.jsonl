@@ -1,4 +1,10 @@
-{"/rva":21008,"/size":256,"/vaddr":6442471952,"@id":"IUnknown_GetWindow_Forwarder"}
-{"/rva":33296,"/size":304,"/vaddr":6442484240,"@id":"IUnknown_QueryServiceExec_Forwarder"}
-{"/rva":79202,"/size":0,"/vaddr":6442530146,"@id":"SHRegOpenUSKeyW"}
-{"/rva":85400,"/size":0,"/vaddr":6442536344,"@id":"UrlIsNoHistoryW"}
+{"/rva":297750,"/size":0,"/vaddr":6442748694,"@id":"#ordinal566"}
+{"/rva":293903,"/size":0,"/vaddr":6442744847,"@id":"#ordinal611"}
+{"/rva":111688,"/size":44,"/vaddr":6442562632,"@id":"?GetMsgBoxCheckRegPath@@YAPEBGXZ"}
+{"/rva":132640,"/size":0,"/vaddr":6442583584,"@id":"SHFreeShared"}
+{"/rva":62320,"/size":0,"/vaddr":6442513264,"@id":"SHRegOpenUSKeyW"}
+{"/rva":33072,"/size":0,"/vaddr":6442484016,"@id":"UrlIsNoHistoryW"}
+{"/rva":196176,"/size":0,"/vaddr":6442647120,"@id":"__imp_FindClose"}
+{"/rva":335872,"/size":0,"/vaddr":6442786816,"@id":"__imp_GetCurrentHwProfileW"}
+{"/rva":198832,"/size":0,"/vaddr":6442649776,"@id":"__imp_ParseURLA"}
+{"/rva":337720,"/size":0,"/vaddr":6442788664,"@id":"__imp_SHDeleteKeyW"}
