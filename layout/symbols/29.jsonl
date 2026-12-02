@@ -1,1 +1,11 @@
-{"/rva":18443,"/size":0,"/vaddr":6442469387,"@id":"PathIsUNCServerA"}
+{"/rva":197920,"/size":0,"/vaddr":6442648864,"@id":"??_C@_1M@IFMMOLJM@?$AA?4?$AAt?$AAi?$AAf?$AAf?$AA?$AA@"}
+{"/rva":163528,"/size":456,"/vaddr":6442614472,"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"}
+{"/rva":72864,"/size":16,"/vaddr":6442523808,"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"}
+{"/rva":196896,"/size":0,"/vaddr":6442647840,"@id":"IID_IPropertyNotifySink"}
+{"/rva":130528,"/size":400,"/vaddr":6442581472,"@id":"IUnknown_EnableModeless"}
+{"/rva":132128,"/size":32,"/vaddr":6442583072,"@id":"MLLoadLibraryW"}
+{"/rva":87696,"/size":0,"/vaddr":6442538640,"@id":"PathIsUNCServerA"}
+{"/rva":88096,"/size":16,"/vaddr":6442539040,"@id":"PathStripToRootAStub"}
+{"/procedure_size":450,"/rva":31072,"/size":450,"/vaddr":6442482016,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::Initialize"}
+{"/rva":308272,"/size":0,"/vaddr":6442759216,"@id":"__hmod__PROPSYS_dll"}
+{"/rva":195936,"/size":0,"/vaddr":6442646880,"@id":"__sz_OLEAUT32_dll"}

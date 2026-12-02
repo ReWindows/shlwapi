@@ -1,0 +1,7 @@
+{"@id":"??0CStrInW@@QEAA@PEBD@Z","symbol_ids":["??0CStrInW@@QEAA@PEBD@Z"]}
+{"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z","symbol_ids":["?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"]}
+{"@id":"SHGetValueW","symbol_ids":["SHGetValueW","SHGetValueWStub"]}
+{"@id":"SHMessageBoxCheckA","symbol_ids":["SHMessageBoxCheckA"]}
+{"@id":"Shlwapi_StrCatW","symbol_ids":["Shlwapi_StrCatW","StrCatW"]}
+{"@id":"StrToIntW","symbol_ids":["StrToIntW","StrToIntWStub"]}
+{"@id":"__imp_load_GUIDFromStringW","symbol_ids":["__imp_load_GUIDFromStringW"]}

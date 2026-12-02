@@ -1,3 +1,13 @@
-{"/rva":27607,"/size":0,"/vaddr":6442478551,"@id":"StrCmpIW"}
-{"/rva":31354,"/size":0,"/vaddr":6442482298,"@id":"UrlUnescapeA"}
-{"/rva":31468,"/size":0,"/vaddr":6442482412,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
+{"/rva":285908,"/size":0,"/vaddr":6442736852,"@id":"#ordinal356"}
+{"/rva":281374,"/size":0,"/vaddr":6442732318,"@id":"#ordinal368"}
+{"/rva":291303,"/size":0,"/vaddr":6442742247,"@id":"#ordinal502"}
+{"/rva":201216,"/size":0,"/vaddr":6442652160,"@id":"??_C@_19IAEPPMFF@?$AA?4?$AAd?$AAe?$AAr?$AA?$AA@"}
+{"/rva":200608,"/size":0,"/vaddr":6442651552,"@id":"??_C@_1BC@GACEDFOO@?$AA?$CF?$AA?$CF?$AA?$CF?$AAs?$AA?$CF?$AA?$CF?$AA?$CF?$AAs?$AA?$AA@"}
+{"/rva":247872,"/size":0,"/vaddr":6442698816,"@id":"??_C@_1GM@POKGHFGJ@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAL?$AAo?$AAw?$AA?5@"}
+{"/rva":199816,"/size":0,"/vaddr":6442650760,"@id":"CLSID_XMLPropertyStore"}
+{"/rva":151824,"/size":16,"/vaddr":6442602768,"@id":"SHPropertyBag_ReadLONG"}
+{"/rva":51824,"/size":0,"/vaddr":6442502768,"@id":"StrCmpIW"}
+{"/rva":89440,"/size":0,"/vaddr":6442540384,"@id":"UrlUnescapeA"}
+{"/rva":185064,"/size":0,"/vaddr":6442636008,"@id":"__imp_GetCurrentThread"}
+{"/rva":66848,"/size":32,"/vaddr":6442517792,"@id":"__imp_load_SHCreateStreamOnFileA"}
+{"/rva":196544,"/size":0,"/vaddr":6442647488,"@id":"__sz_msiltcfg_dll"}

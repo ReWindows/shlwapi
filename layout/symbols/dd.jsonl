@@ -1,2 +1,14 @@
-{"/rva":23233,"/size":0,"/vaddr":6442474177,"@id":"SHOpenRegStreamW"}
-{"/rva":26963,"/size":0,"/vaddr":6442477907,"@id":"StrCatChainW"}
+{"/rva":167936,"/size":0,"/vaddr":6442618880,"@id":"#ordinal383"}
+{"/rva":176744,"/size":0,"/vaddr":6442627688,"@id":"??_7CRegPropertyBag@@6BIPropertyBag2@@@"}
+{"/rva":198016,"/size":0,"/vaddr":6442648960,"@id":"??_C@_19KBBJNKOC@?$AA?4?$AAj?$AAp?$AAg?$AA?$AA@"}
+{"/rva":248928,"/size":0,"/vaddr":6442699872,"@id":"??_C@_1DK@JHHHCCDE@?$AAO?$AAn?$AAl?$AAy?$AAU?$AAs?$AAe?$AAA?$AAX?$AAI?$AAS?$AAf?$AAo?$AAr?$AAA?$AAc?$AAt?$AAi?$AAv?$AAe?$AAX?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AA?$AA@"}
+{"/rva":48096,"/size":144,"/vaddr":6442499040,"@id":"IUnknown_OnFocusChangeIS"}
+{"/rva":97280,"/size":0,"/vaddr":6442548224,"@id":"SHOpenRegStreamW"}
+{"/rva":88640,"/size":0,"/vaddr":6442539584,"@id":"StrCatChainW"}
+{"/rva":192600,"/size":0,"/vaddr":6442643544,"@id":"_GUID_d960050c_f4e1_4294_ac4b_598913605923"}
+{"/rva":184112,"/size":0,"/vaddr":6442635056,"@id":"__imp_EndDialog"}
+{"/rva":185408,"/size":0,"/vaddr":6442636352,"@id":"__imp_SHRegGetUSValueA"}
+{"/rva":68912,"/size":32,"/vaddr":6442519856,"@id":"__imp_load_CoTaskMemFree"}
+{"/rva":67392,"/size":32,"/vaddr":6442518336,"@id":"__imp_load_SHDeleteValueW"}
+{"/rva":71200,"/size":128,"/vaddr":6442522144,"@id":"__tailMerge_apphelp_dll"}
+{"/rva":271824,"/size":0,"/vaddr":6442722768,"@id":"api-ms-win-shcore-stream-l1-1-0_NULL_THUNK_DATA_DLB"}

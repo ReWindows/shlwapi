@@ -1,1 +1,13 @@
-{"/rva":31260,"/size":0,"/vaddr":6442482204,"@id":"UrlIsOpaqueW"}
+{"/rva":285138,"/size":0,"/vaddr":6442736082,"@id":"#ordinal412"}
+{"/rva":285880,"/size":0,"/vaddr":6442736824,"@id":"#ordinal552"}
+{"/rva":176808,"/size":0,"/vaddr":6442627752,"@id":"??_7CRegPropertyBag@@6BIDataProvider@@@"}
+{"/rva":8764,"/size":68,"/vaddr":6442459708,"@id":"?InternalRelease@?$ComPtr@VCXMLPropStoreSaxParser@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":72496,"/size":0,"/vaddr":6442523440,"@id":"?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z"}
+{"/procedure_size":62,"/rva":43300,"/size":62,"/vaddr":6442494244,"@id":"FreeViewStatePropertyBagCache"}
+{"/rva":146224,"/size":128,"/vaddr":6442597168,"@id":"IConnectionPoint_InvokeParamV"}
+{"/rva":152000,"/size":16,"/vaddr":6442602944,"@id":"SHPropertyBag_ReadUnknown"}
+{"/rva":89424,"/size":0,"/vaddr":6442540368,"@id":"UrlIsOpaqueW"}
+{"/rva":323936,"/size":0,"/vaddr":6442774880,"@id":"__imp_PSPropertyBag_WritePOINTL"}
+{"/rva":323744,"/size":0,"/vaddr":6442774688,"@id":"__imp_PSStrFormatByteSizeEx"}
+{"/rva":186048,"/size":0,"/vaddr":6442636992,"@id":"__imp_PathUnExpandEnvStringsW"}
+{"/rva":69680,"/size":32,"/vaddr":6442520624,"@id":"__imp_load_PropVariantCopy"}

@@ -1,1 +1,16 @@
-{"/rva":30258,"/size":0,"/vaddr":6442481202,"@id":"UrlCombineA"}
+{"/rva":285852,"/size":0,"/vaddr":6442736796,"@id":"#ordinal262"}
+{"/rva":142100,"/size":220,"/vaddr":6442593044,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
+{"/rva":200424,"/size":0,"/vaddr":6442651368,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDes@"}
+{"/rva":168280,"/size":316,"/vaddr":6442619224,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
+{"/rva":93960,"/size":80,"/vaddr":6442544904,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/rva":72896,"/size":0,"/vaddr":6442523840,"@id":"?endDocument@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/procedure_size":222,"/rva":17940,"/size":222,"/vaddr":6442468884,"@id":"CViewStatePropertyBag::s_GetRegKey"}
+{"/rva":45584,"/size":48,"/vaddr":6442496528,"@id":"QuerySourceCreateFromKey"}
+{"/rva":121024,"/size":528,"/vaddr":6442571968,"@id":"ShellMessageBoxW"}
+{"/rva":89184,"/size":0,"/vaddr":6442540128,"@id":"UrlCombineA"}
+{"/procedure_size":182,"/rva":35920,"/size":182,"/vaddr":6442486864,"@id":"_AddCachedViewStatePropertyBag"}
+{"/rva":64432,"/size":52,"/vaddr":6442515376,"@id":"_ValidateImageBase"}
+{"/rva":324080,"/size":0,"/vaddr":6442775024,"@id":"__imp_PSPropertyKeyFromString"}
+{"/rva":61152,"/size":32,"/vaddr":6442512096,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
+{"/rva":69584,"/size":32,"/vaddr":6442520528,"@id":"__imp_load_PropVariantClear"}
+{"/rva":187456,"/size":0,"/vaddr":6442638400,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

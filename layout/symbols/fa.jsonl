@@ -1,2 +1,14 @@
-{"/rva":8936,"/size":0,"/vaddr":6442459880,"@id":"??_C@_07FHMLGPEB@shlwapi?$AA@"}
-{"/rva":26458,"/size":0,"/vaddr":6442477402,"@id":"SHUnicodeToAnsi"}
+{"/rva":241128,"/size":0,"/vaddr":6442692072,"@id":"??_C@_1CK@NJCDOKAF@?$AAt?$AAa?$AAr?$AAg?$AAe?$AAt?$AAN?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe?$AA?$DN?$AA?$CC?$AA?$CF?$AAs?$AA?$CC?$AA?$AA@"}
+{"/rva":201808,"/size":0,"/vaddr":6442652752,"@id":"??_C@_1M@MNGJJFNI@?$AA?4?$AAm?$AAs?$AAh?$AA2?$AA?$AA@"}
+{"/rva":170836,"/size":428,"/vaddr":6442621780,"@id":"?DithScan24to8@@YAXPEAEPEBEPEBUtagRGBQUAD@@1PEAUERRBUF@@3III@Z"}
+{"/rva":58912,"/size":0,"/vaddr":6442509856,"@id":"?Read@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/rva":116928,"/size":48,"/vaddr":6442567872,"@id":"FixSlashesAndColonW"}
+{"/rva":49648,"/size":16,"/vaddr":6442500592,"@id":"PathAddBackslashWStub"}
+{"/procedure_size":111,"/rva":144156,"/size":111,"/vaddr":6442595100,"@id":"RtlpDetermineVersionResourceValueLengthInBytes"}
+{"/rva":97296,"/size":16,"/vaddr":6442548240,"@id":"SHQueryInfoKeyAStub"}
+{"/rva":54352,"/size":0,"/vaddr":6442505296,"@id":"SHUnicodeToAnsi"}
+{"/rva":89024,"/size":16,"/vaddr":6442539968,"@id":"StrStrAStub"}
+{"/rva":324928,"/size":0,"/vaddr":6442775872,"@id":"__imp_SHRegGetValueFromHKCUHKLM"}
+{"/rva":67616,"/size":32,"/vaddr":6442518560,"@id":"__imp_load_IStream_Copy"}
+{"/rva":64816,"/size":32,"/vaddr":6442515760,"@id":"__imp_load_SHRegGetValueFromHKCUHKLM"}
+{"/rva":196576,"/size":0,"/vaddr":6442647520,"@id":"__sz_MrmCoreR_dll"}

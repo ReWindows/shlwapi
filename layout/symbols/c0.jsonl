@@ -1,2 +1,12 @@
-{"/rva":4816,"/size":28,"/vaddr":6442455760,"@id":"PathIsNetworkPathW"}
-{"/rva":29957,"/size":0,"/vaddr":6442480901,"@id":"StrTrimW"}
+{"/rva":37984,"/size":0,"/vaddr":6442488928,"@id":"#ordinal267"}
+{"/rva":8832,"/size":128,"/vaddr":6442459776,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":99632,"/size":48,"/vaddr":6442550576,"@id":"CharUpperNoDBCSA"}
+{"/rva":41728,"/size":144,"/vaddr":6442492672,"@id":"IUnknown_UIActivateIO"}
+{"/rva":51296,"/size":0,"/vaddr":6442502240,"@id":"PathIsNetworkPathW"}
+{"/rva":50864,"/size":0,"/vaddr":6442501808,"@id":"StrTrimW"}
+{"/rva":324160,"/size":0,"/vaddr":6442775104,"@id":"__imp_SHRegGetCLSIDKey"}
+{"/rva":186232,"/size":0,"/vaddr":6442637176,"@id":"__imp_StrCatBuffA"}
+{"/rva":67648,"/size":32,"/vaddr":6442518592,"@id":"__imp_load_SHEnumValueA"}
+{"/rva":68368,"/size":32,"/vaddr":6442519312,"@id":"__imp_load_SHRegisterClassW"}
+{"/rva":71040,"/size":128,"/vaddr":6442521984,"@id":"__tailMerge_msiltcfg_dll"}
+{"/rva":64236,"/size":20,"/vaddr":6442515180,"@id":"_amsg_exit"}
