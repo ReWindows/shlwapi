@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":90052,"/size":16,"@id":"??$?0$00X@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70008,"/size":248,"@id":"?SHWindowsPolicyAllocValue@@YAJAEBU_GUID@@PEAPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98144,"/size":416,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132284,"/size":212,"@id":"ResourceCStrToStrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172796,"/size":172,"@id":"RtlpFindNamedVerChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175792,"/size":32,"@id":"SHAllocShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101216,"/size":32,"@id":"SHCreateThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84672,"/size":18,"@id":"__imp_load_SetupDiGetClassDevsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90068,"/size":16,"@id":"??$?0$00X@?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70024,"/size":248,"@id":"?SHWindowsPolicyAllocValue@@YAJAEBU_GUID@@PEAPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98160,"/size":416,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132364,"/size":212,"@id":"ResourceCStrToStrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172892,"/size":172,"@id":"RtlpFindNamedVerChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175888,"/size":32,"@id":"SHAllocShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101232,"/size":32,"@id":"SHCreateThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84688,"/size":18,"@id":"__imp_load_SetupDiGetClassDevsW"}

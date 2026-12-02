@@ -1,10 +1,10 @@
-{"/rva":48416,"/size":0,"/vaddr":6442499360,"@id":"#ordinal231"}
-{"/rva":356361,"/size":0,"/vaddr":6442807305,"@id":"#ordinal644"}
-{"/rva":152836,"/size":32,"/vaddr":6442603780,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnlockAndFreeResource@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":181216,"/size":0,"/vaddr":6442632160,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
-{"/rva":60928,"/size":960,"/vaddr":6442511872,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
-{"/rva":174384,"/size":32,"/vaddr":6442625328,"@id":"GetFileVersionInfoSizeWrapW"}
-{"/rva":45248,"/size":256,"/vaddr":6442496192,"@id":"IStream_ReadPidl"}
+{"/rva":48432,"/size":0,"/vaddr":6442499376,"@id":"#ordinal231"}
+{"/rva":356521,"/size":0,"/vaddr":6442807465,"@id":"#ordinal644"}
+{"/rva":152916,"/size":32,"/vaddr":6442603860,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnlockAndFreeResource@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/rva":181312,"/size":0,"/vaddr":6442632256,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
+{"/rva":60944,"/size":960,"/vaddr":6442511888,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
+{"/rva":174480,"/size":32,"/vaddr":6442625424,"@id":"GetFileVersionInfoSizeWrapW"}
+{"/rva":45264,"/size":256,"/vaddr":6442496208,"@id":"IStream_ReadPidl"}
 {"/rva":14752,"/size":544,"/vaddr":6442465696,"@id":"SHRestrictionLookup"}
 {"/rva":265104,"/size":0,"/vaddr":6442716048,"@id":"_GUID_22f55882_280b_11d0_a8a9_00a0c90c2004"}
 {"/rva":257232,"/size":0,"/vaddr":6442708176,"@id":"__imp_EtwUnregisterTraceGuids"}
@@ -12,5 +12,5 @@
 {"/rva":255136,"/size":0,"/vaddr":6442706080,"@id":"__imp_PathRenameExtensionA"}
 {"/rva":254616,"/size":0,"/vaddr":6442705560,"@id":"__imp_RegCloseKey"}
 {"/rva":256040,"/size":0,"/vaddr":6442706984,"@id":"__imp_StrCmpNIA"}
-{"/rva":85760,"/size":18,"/vaddr":6442536704,"@id":"__imp_load_GetSysColor"}
-{"/rva":80254,"/size":18,"/vaddr":6442531198,"@id":"__imp_load_SHCreateStreamOnFileW"}
+{"/rva":85776,"/size":18,"/vaddr":6442536720,"@id":"__imp_load_GetSysColor"}
+{"/rva":80270,"/size":18,"/vaddr":6442531214,"@id":"__imp_load_SHCreateStreamOnFileW"}

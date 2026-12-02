@@ -1,13 +1,13 @@
-{"/rva":365218,"/size":0,"/vaddr":6442816162,"@id":"#ordinal146"}
-{"/rva":361134,"/size":0,"/vaddr":6442812078,"@id":"#ordinal604"}
-{"/rva":199460,"/size":280,"/vaddr":6442650404,"@id":"??1CXMLPropStore@@MEAA@XZ"}
-{"/rva":181144,"/size":72,"/vaddr":6442632088,"@id":"??C?$tip_test@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@@tip2@@QEAA?AV?$test_data_control@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@@1@XZ"}
-{"/rva":310760,"/size":0,"/vaddr":6442761704,"@id":"??_C@_1BE@NHICNDFE@?$AAN?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe@"}
-{"/rva":65568,"/size":32,"/vaddr":6442516512,"@id":"SHEnumKeyExWStub"}
-{"/rva":62432,"/size":32,"/vaddr":6442513376,"@id":"SHRegGetValueWStub"}
-{"/rva":337040,"/size":0,"/vaddr":6442787984,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_registry_l1_1_1_dll"}
+{"/rva":365378,"/size":0,"/vaddr":6442816322,"@id":"#ordinal146"}
+{"/rva":361294,"/size":0,"/vaddr":6442812238,"@id":"#ordinal604"}
+{"/rva":199588,"/size":280,"/vaddr":6442650532,"@id":"??1CXMLPropStore@@MEAA@XZ"}
+{"/rva":181240,"/size":72,"/vaddr":6442632184,"@id":"??C?$tip_test@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@@tip2@@QEAA?AV?$test_data_control@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@@1@XZ"}
+{"/rva":310736,"/size":0,"/vaddr":6442761680,"@id":"??_C@_1BE@NHICNDFE@?$AAN?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe@"}
+{"/rva":65584,"/size":32,"/vaddr":6442516528,"@id":"SHEnumKeyExWStub"}
+{"/rva":62448,"/size":32,"/vaddr":6442513392,"@id":"SHRegGetValueWStub"}
+{"/rva":337200,"/size":0,"/vaddr":6442788144,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_registry_l1_1_1_dll"}
 {"/rva":255576,"/size":0,"/vaddr":6442706520,"@id":"__imp_PathGetCharTypeA"}
 {"/rva":406680,"/size":0,"/vaddr":6442857624,"@id":"__imp_SystemParametersInfoW"}
-{"/rva":83352,"/size":139,"/vaddr":6442534296,"@id":"__imp_load_MsiGetProductInfoW"}
-{"/rva":79629,"/size":18,"/vaddr":6442530573,"@id":"__imp_load_SHOpenRegStreamA"}
+{"/rva":83368,"/size":139,"/vaddr":6442534312,"@id":"__imp_load_MsiGetProductInfoW"}
+{"/rva":79645,"/size":18,"/vaddr":6442530589,"@id":"__imp_load_SHOpenRegStreamA"}
 {"/procedure_size":41,"/rva":7488,"/size":41,"/vaddr":6442458432,"@id":"`dynamic initializer for 'CViewStatePropertyBag::s_viewStateCachedNormalized''"}

@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":88848,"/size":32,"@id":"#ordinal399"}
-{"/cfg_edges":[],"/instructions":[],"/rva":175856,"/size":32,"@id":"#ordinal641"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121540,"/size":144,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77092,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100056,"/size":88,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57936,"/size":32,"@id":"PathCreateFromUrlW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71360,"/size":20,"@id":"PathFindExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":238172,"/size":92,"@id":"SHFusionLoadLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89616,"/size":32,"@id":"UrlCreateFromPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88864,"/size":32,"@id":"#ordinal399"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175952,"/size":32,"@id":"#ordinal641"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121556,"/size":144,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77108,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100072,"/size":88,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57952,"/size":32,"@id":"PathCreateFromUrlW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71376,"/size":20,"@id":"PathFindExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238300,"/size":92,"@id":"SHFusionLoadLibrary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89632,"/size":32,"@id":"UrlCreateFromPathA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31692,"/size":164,"@id":"WppInitUm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78342,"/size":12,"@id":"_malloc_base"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34752,"/size":72,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78358,"/size":12,"@id":"_malloc_base"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33952,"/size":86,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
