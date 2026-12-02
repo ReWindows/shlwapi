@@ -1,4 +1,1 @@
-{"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ","symbol_ids":["?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"]}
-{"@id":"PathSetDlgItemPathW","symbol_ids":["PathSetDlgItemPathW"]}
-{"@id":"SHRegEnumUSValueW","symbol_ids":["SHRegEnumUSValueW","SHRegEnumUSValueWStub"]}
-{"@id":"atexit","symbol_ids":["atexit"]}
+{"@id":"PathSetDlgItemPathW","symbol_ids":["PathSetDlgItemPathW","PathSetDlgItemPathW_Forwarder"]}

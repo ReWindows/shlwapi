@@ -1,8 +1,5 @@
-{"/rva":329296,"/size":0,"/vaddr":6442780240,"@id":"#ordinal314"}
-{"/rva":323068,"/size":0,"/vaddr":6442774012,"@id":"#ordinal68"}
-{"/rva":53472,"/size":212,"/vaddr":6442504416,"@id":"??0CStrSectionX@@QEAA@PEBG@Z"}
-{"/rva":280688,"/size":0,"/vaddr":6442731632,"@id":"??_C@_1CE@GBEGFIMD@?$AAI?$AAn?$AAd?$AAe?$AAx?$AAe?$AAd?$AA?2?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg@"}
-{"/rva":132320,"/size":208,"/vaddr":6442583264,"@id":"ColorAdjustLuma"}
-{"/rva":80608,"/size":0,"/vaddr":6442531552,"@id":"ParseURLA"}
-{"/rva":66864,"/size":0,"/vaddr":6442517808,"@id":"PathSearchAndQualifyW"}
-{"/rva":368888,"/size":0,"/vaddr":6442819832,"@id":"__imp_WNetGetResourceInformationW"}
+{"/rva":53456,"/size":0,"/vaddr":6442504400,"@id":"??_C@_1CK@KLNALPOA@?$AAS?$AAH?$AAM?$AAe?$AAs?$AAs?$AAa?$AAg?$AAe?$AAB?$AAo?$AAx?$AAC?$AAh?$AAe@"}
+{"/rva":12448,"/size":304,"/vaddr":6442463392,"@id":"AssocQueryStringByKeyW_Forwarder"}
+{"/rva":6108,"/size":0,"/vaddr":6442457052,"@id":"IsSHGetShellKeyExPresent"}
+{"/rva":73652,"/size":0,"/vaddr":6442524596,"@id":"ParseURLA"}
+{"/rva":79239,"/size":0,"/vaddr":6442530183,"@id":"PathSearchAndQualifyW"}
