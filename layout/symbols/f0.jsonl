@@ -1,22 +1,4 @@
-{"/rva":297632,"/size":0,"/vaddr":6442748576,"@id":"#ordinal161"}
-{"/rva":140768,"/size":0,"/vaddr":6442591712,"@id":"#ordinal520"}
-{"/rva":256864,"/size":0,"/vaddr":6442707808,"@id":"??_C@_0P@GAKABMOO@PropertySheetW?$AA@"}
-{"/rva":213872,"/size":0,"/vaddr":6442664816,"@id":"??_C@_1CI@FAFHBPFP@?$AA?$CF?$AAs?$AA?2?$AAs?$AAh?$AAe?$AAl?$AAl?$AA?2?$AA?$CF?$AAs?$AA?2?$AAc?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AA?$AA@"}
-{"/rva":262448,"/size":0,"/vaddr":6442713392,"@id":"??_C@_1EC@DNAALBNE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAm?$AAm?$AAe?$AAr?$AAs?$AAi?$AAv?$AAe?$AA?5?$AAB?$AAr?$AAo?$AAw?$AAs?$AAe?$AAr?$AA?2?$AAM?$AAa?$AAi?$AAn@"}
-{"/rva":145712,"/size":304,"/vaddr":6442596656,"@id":"?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"}
-{"/rva":146016,"/size":208,"/vaddr":6442596960,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
-{"/rva":94620,"/size":180,"/vaddr":6442545564,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
-{"/rva":58528,"/size":128,"/vaddr":6442509472,"@id":"?wil_details_NtQueryWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@Z"}
-{"/rva":119072,"/size":176,"/vaddr":6442570016,"@id":"IUnknown_QueryStatus"}
-{"/rva":29152,"/size":0,"/vaddr":6442480096,"@id":"IUnknown_Set"}
-{"/rva":16656,"/size":288,"/vaddr":6442467600,"@id":"McGenControlCallbackV2"}
-{"/rva":210352,"/size":0,"/vaddr":6442661296,"@id":"Microsoft_Windows_Shell_CoreKeywords"}
-{"/rva":31680,"/size":0,"/vaddr":6442482624,"@id":"PathRemoveFileSpecW"}
-{"/rva":69888,"/size":16,"/vaddr":6442520832,"@id":"PathStripPathAStub"}
-{"/rva":140704,"/size":32,"/vaddr":6442591648,"@id":"SHCreatePropertyBagOnMemory"}
-{"/rva":14208,"/size":896,"/vaddr":6442465152,"@id":"SHGetShellKeyEx"}
-{"/rva":38000,"/size":16,"/vaddr":6442488944,"@id":"SHSetValueWStub"}
-{"/rva":196824,"/size":0,"/vaddr":6442647768,"@id":"__imp_OutputDebugStringW"}
-{"/rva":340240,"/size":0,"/vaddr":6442791184,"@id":"__imp_PSGetPropertyKeyFromName"}
-{"/rva":199608,"/size":0,"/vaddr":6442650552,"@id":"__imp_UrlCompareA"}
-{"/procedure_size":25,"/rva":4288,"/size":25,"/vaddr":6442455232,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}
+{"/rva":63893,"/size":0,"/vaddr":6442514837,"@id":"IUnknown_Set"}
+{"/rva":70041,"/size":0,"/vaddr":6442520985,"@id":"PathRemoveFileSpecW"}
+{"/rva":10976,"/size":256,"/vaddr":6442461920,"@id":"SHLoadMenuPopup_Forwarder"}
+{"/rva":95000,"/size":0,"/vaddr":6442545944,"@id":"__imp_SHRestrictionLookup"}
