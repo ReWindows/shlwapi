@@ -1,4 +1,12 @@
-{"/rva":92312,"/size":0,"/vaddr":6442543256,"@id":"HotPatchSpareGlobal10"}
-{"/rva":38716,"/size":0,"/vaddr":6442489660,"@id":"IsIUnknown_ExecPresent"}
-{"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsSHGetIniStringWPresent"}
-{"/rva":4400,"/size":0,"/vaddr":6442455344,"@id":"SHUnicodeToAnsiCP"}
+{"/rva":294253,"/size":0,"/vaddr":6442745197,"@id":"#ordinal104"}
+{"/rva":258592,"/size":0,"/vaddr":6442709536,"@id":"??_C@_1HG@BEMFKIOF@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
+{"/rva":37776,"/size":0,"/vaddr":6442488720,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
+{"/rva":322320,"/size":0,"/vaddr":6442773264,"@id":"HotPatchSpareGlobal10"}
+{"/rva":118992,"/size":304,"/vaddr":6442569936,"@id":"SHMessageBoxCheckExA"}
+{"/rva":301014,"/size":0,"/vaddr":6442751958,"@id":"SHUnicodeToAnsiCP"}
+{"/rva":198560,"/size":0,"/vaddr":6442649504,"@id":"__imp_CreateEventExW"}
+{"/rva":197136,"/size":0,"/vaddr":6442648080,"@id":"__imp_PathIsUNCServerA"}
+{"/rva":50922,"/size":18,"/vaddr":6442501866,"@id":"__imp_load_CreateSolidBrush"}
+{"/rva":41866,"/size":18,"/vaddr":6442492810,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
+{"/rva":41938,"/size":18,"/vaddr":6442492882,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
+{"/rva":283984,"/size":0,"/vaddr":6442734928,"@id":"MrmCoreR_NULL_THUNK_DATA_DLB"}
