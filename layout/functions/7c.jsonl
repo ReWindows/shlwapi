@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38496,"/size":304,"@id":"#ordinal18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131104,"/size":144,"@id":"#ordinal538"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40168,"/size":232,"@id":"IConnectionPoint_InvokeIndirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47584,"/size":64,"@id":"PathRemoveArgsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68624,"/size":32,"@id":"__imp_load_SHGetSizeShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63264,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5456,"/size":36,"@id":"__security_check_cookie"}
