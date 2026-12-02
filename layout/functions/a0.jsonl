@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37664,"/size":272,"@id":"#ordinal21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36576,"/size":208,"@id":"#ordinal21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39408,"/size":240,"@id":"#ordinal456"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87252,"/size":40,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195956,"/size":268,"@id":"GetSafeSaveStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83888,"/size":32,"@id":"UrlCanonicalizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75093,"/size":18,"@id":"__imp_load_PathBuildRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119752,"/size":72,"@id":"wil_details_RtlUnregisterFeatureConfigurationChangeNotification"}
