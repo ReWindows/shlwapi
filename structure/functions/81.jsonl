@@ -1,5 +1,11 @@
-{"@id":"#ordinal17","symbol_ids":["#ordinal17","SHWriteDataBlockList_Forwarder"]}
-{"@id":"#ordinal32","symbol_ids":["#ordinal32","IsCharCntrlW_Forwarder"]}
-{"@id":"IUnknown_Exec","symbol_ids":["IUnknown_Exec","IUnknown_Exec_Forwarder"]}
-{"@id":"PathIsDirectoryEmptyW","symbol_ids":["PathIsDirectoryEmptyW","PathIsDirectoryEmptyW_Forwarder"]}
+{"@id":"#ordinal17","symbol_ids":["#ordinal17","SHWriteDataBlockList"]}
+{"@id":"#ordinal32","symbol_ids":["#ordinal32","IsCharCntrlWStub"]}
+{"@id":"#ordinal351","symbol_ids":["#ordinal351","GetFileVersionInfoWrapW"]}
+{"@id":"?FreeViewStatePropertyBagCache@@YAXXZ","symbol_ids":["?FreeViewStatePropertyBagCache@@YAXXZ"]}
+{"@id":"?Init@CViewStatePropertyBag@@QEAAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGK@Z","symbol_ids":["?Init@CViewStatePropertyBag@@QEAAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGK@Z"]}
+{"@id":"?IsSameBag@CViewStatePropertyBag@@QEAAHPEBU_ITEMIDLIST_ABSOLUTE@@PEBGK@Z","symbol_ids":["?IsSameBag@CViewStatePropertyBag@@QEAAHPEBU_ITEMIDLIST_ABSOLUTE@@PEBGK@Z"]}
+{"@id":"?_EnsureGlobalDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z","symbol_ids":["?_EnsureGlobalDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"]}
+{"@id":"IUnknown_Exec","symbol_ids":["IUnknown_Exec"]}
+{"@id":"PathIsDirectoryEmptyW","symbol_ids":["PathIsDirectoryEmptyW"]}
+{"@id":"RtlpGetNextVerSibling","symbol_ids":["RtlpGetNextVerSibling"]}
 {"@id":"_initterm","symbol_ids":["_initterm"]}

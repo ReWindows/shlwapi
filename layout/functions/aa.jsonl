@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7706,"/size":18,"@id":"__imp_load_SHAddDataBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176624,"/size":32,"@id":"#ordinal121"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71924,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175200,"/size":92,"@id":"RtlpUntrustedStringLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72497,"/size":139,"@id":"__imp_load_SHGetDataFromIDListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80480,"/size":18,"@id":"__imp_load_SHRegDuplicateHKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242862,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134184,"/size":244,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
