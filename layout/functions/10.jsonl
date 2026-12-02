@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":232,"@id":"_CRT_INIT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23126,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194320,"/size":32,"@id":"#ordinal529"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96732,"/size":48,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119664,"/size":268,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124304,"/size":112,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80352,"/size":16,"@id":"?_HandleError@_GsFailureOnError@__gshandler_internal@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185048,"/size":640,"@id":"?evaluate_and_report@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAX_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91376,"/size":32,"@id":"PathRenameExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169956,"/size":54,"@id":"RtlpCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89760,"/size":12,"@id":"__acrt_initialize"}

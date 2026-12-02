@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9856,"/size":112,"@id":"#ordinal459"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91632,"/size":32,"@id":"#ordinal459"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35872,"/size":16,"@id":"?GetFirstEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19724,"/size":84,"@id":"?_GetViewStateKey@CViewStatePropertyBag@@AEAAPEAUHKEY__@@KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185872,"/size":84,"@id":"?find_flags_match@details@tip2@@YAPEBUtest_requirement@2@AEBVtest_state@2@PEBU32@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190360,"/size":64,"@id":"?startNode@output_archive@tson@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90240,"/size":32,"@id":"PathAddExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89114,"/size":18,"@id":"__imp_load_SystemParametersInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89772,"/size":20,"@id":"__scrt_stub_for_is_c_termination_complete"}

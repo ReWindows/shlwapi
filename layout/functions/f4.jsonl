@@ -1,2 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20704,"/size":80,"@id":"#ordinal220"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12896,"/size":80,"@id":"#ordinal355"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160544,"/size":368,"@id":"#ordinal220"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154672,"/size":432,"@id":"#ordinal355"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192448,"/size":64,"@id":"??_ECIniPropertyBag@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58144,"/size":160,"@id":"?GetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103348,"/size":104,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86223,"/size":139,"@id":"__imp_load_CoUninitialize"}

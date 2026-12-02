@@ -1,2 +1,15 @@
-{"/rva":70232,"/size":0,"/vaddr":6442521176,"@id":"__imp_SHExpandEnvironmentStringsAlloc"}
-{"/rva":7220,"/size":18,"/vaddr":6442458164,"@id":"__imp_load_PathRemoveArgsW"}
+{"/rva":107520,"/size":0,"/vaddr":6442558464,"@id":"#ordinal453"}
+{"/rva":94628,"/size":176,"/vaddr":6442545572,"@id":"??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/rva":310512,"/size":0,"/vaddr":6442761456,"@id":"??_C@_03MGHMBJCF@log@"}
+{"/rva":61520,"/size":0,"/vaddr":6442512464,"@id":"??_ECViewStatePropertyBag@@EEAAPEAXI@Z"}
+{"/rva":215236,"/size":68,"/vaddr":6442666180,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
+{"/rva":55516,"/size":324,"/vaddr":6442506460,"@id":"?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z"}
+{"/rva":157072,"/size":16,"/vaddr":6442608016,"@id":"SHBoolSystemParametersInfo"}
+{"/rva":336040,"/size":0,"/vaddr":6442786984,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_stream_l1_1_0_dll"}
+{"/rva":382720,"/size":0,"/vaddr":6442833664,"@id":"__hmod__api_ms_win_shcore_path_l1_1_0_dll"}
+{"/rva":401472,"/size":0,"/vaddr":6442852416,"@id":"__imp_CreateDIBSection"}
+{"/rva":254816,"/size":0,"/vaddr":6442705760,"@id":"__imp_SHRegEnumUSValueA"}
+{"/rva":403672,"/size":0,"/vaddr":6442854616,"@id":"__imp_SHUnicodeToUnicode"}
+{"/rva":78340,"/size":28,"/vaddr":6442529284,"@id":"__imp_load_PropVariantToBSTR"}
+{"/rva":84764,"/size":20,"/vaddr":6442535708,"@id":"__imp_load_SHRegGetCLSIDKey"}
+{"/procedure_size":22,"/rva":34336,"/size":22,"/vaddr":6442485280,"@id":"`dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''"}

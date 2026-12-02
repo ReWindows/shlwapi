@@ -1,2 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":128,"@id":"#ordinal200"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5308,"/size":84,"@id":"IsAssocCopyVerbsPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173040,"/size":32,"@id":"#ordinal128"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156496,"/size":144,"@id":"#ordinal200"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113424,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197524,"/size":64,"@id":"??1?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109984,"/size":16,"@id":"PathFindOnPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112512,"/size":64,"@id":"PathRemoveArgsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161120,"/size":112,"@id":"SHStripMneumonicA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89548,"/size":18,"@id":"__imp_load_IsDlgButtonChecked"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88930,"/size":18,"@id":"__imp_load_SetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86151,"/size":18,"@id":"__imp_load_SysStringLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79460,"/size":60,"@id":"__scrt_dllmain_after_initialize_c"}

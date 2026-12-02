@@ -1,2 +1,12 @@
-{"/rva":53606,"/size":0,"/vaddr":6442504550,"@id":"SHSetValueA"}
-{"/rva":70336,"/size":0,"/vaddr":6442521280,"@id":"__imp_DupWideToAnsi"}
+{"/rva":195360,"/size":104,"/vaddr":6442646304,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
+{"/rva":320376,"/size":0,"/vaddr":6442771320,"@id":"??_C@_1BG@FAEHHMAB@?$AAT?$AAo?$AAt?$AAa?$AAl?$AAL?$AAi?$AAm?$AAi?$AAt@"}
+{"/rva":215576,"/size":172,"/vaddr":6442666520,"@id":"?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z"}
+{"/rva":57840,"/size":192,"/vaddr":6442508784,"@id":"AssocGetUrlAction"}
+{"/rva":8928,"/size":528,"/vaddr":6442459872,"@id":"PathFileExistsDefExtAndAttributesW"}
+{"/rva":105296,"/size":0,"/vaddr":6442556240,"@id":"SHSetValueA"}
+{"/rva":382896,"/size":0,"/vaddr":6442833840,"@id":"__hmod__ole32_dll"}
+{"/rva":403544,"/size":0,"/vaddr":6442854488,"@id":"__imp_SHCreateStreamOnFileA"}
+{"/rva":402208,"/size":0,"/vaddr":6442853152,"@id":"__imp_SHFreeShared"}
+{"/rva":255848,"/size":0,"/vaddr":6442706792,"@id":"__imp_StrStrNIW"}
+{"/rva":83561,"/size":18,"/vaddr":6442534505,"@id":"__imp_load_SHCreateThreadRef"}
+{"/rva":7040,"/size":192,"/vaddr":6442457984,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}

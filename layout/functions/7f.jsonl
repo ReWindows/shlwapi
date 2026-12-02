@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6343,"/size":18,"@id":"__imp_load_PathCompactPathExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7616,"/size":18,"@id":"__imp_load_SHGetRestriction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9216,"/size":80,"@id":"wvnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175244,"/size":120,"@id":"??$process@V?$nvp@AEAG@tson@@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAG@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93328,"/size":32,"@id":"StrToIntA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54800,"/size":32,"@id":"UrlEscapeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81156,"/size":68,"@id":"_RTC_Initialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88106,"/size":18,"@id":"__imp_load_ExtTextOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148944,"/size":72,"@id":"wvnsprintfW"}

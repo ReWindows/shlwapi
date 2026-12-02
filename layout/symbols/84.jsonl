@@ -1,5 +1,21 @@
-{"/rva":30704,"/size":0,"/vaddr":6442481648,"@id":"??_C@_1EA@COLNHJLA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl@"}
-{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathFileExistsDefExtAndAttributesWPresent"}
-{"/rva":43258,"/size":0,"/vaddr":6442494202,"@id":"PathCreateFromUrlW"}
-{"/rva":43463,"/size":0,"/vaddr":6442494407,"@id":"PathFindExtensionA"}
-{"/rva":58114,"/size":0,"/vaddr":6442509058,"@id":"UrlCreateFromPathA"}
+{"/rva":362951,"/size":0,"/vaddr":6442813895,"@id":"#ordinal138"}
+{"/rva":92816,"/size":0,"/vaddr":6442543760,"@id":"#ordinal399"}
+{"/rva":173200,"/size":0,"/vaddr":6442624144,"@id":"#ordinal641"}
+{"/rva":312392,"/size":0,"/vaddr":6442763336,"@id":"??_C@_0DH@MNBMFJDM@onecore?2internal?2shell?2inc?2priva@"}
+{"/rva":268672,"/size":0,"/vaddr":6442719616,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
+{"/rva":317360,"/size":0,"/vaddr":6442768304,"@id":"??_C@_1BK@FMEPAILI@?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr@"}
+{"/rva":270208,"/size":0,"/vaddr":6442721152,"@id":"??_C@_1CG@LPMEAPBE@?$AA?4?$AAs?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAc?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AA?9@"}
+{"/rva":317944,"/size":0,"/vaddr":6442768888,"@id":"??_C@_1DK@DICFICII@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AAS@"}
+{"/rva":270032,"/size":0,"/vaddr":6442720976,"@id":"??_C@_1M@LAJNLKJI@?$AA?4?$AAv?$AAh?$AAd?$AAx@"}
+{"/rva":123072,"/size":0,"/vaddr":6442574016,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
+{"/rva":81052,"/size":20,"/vaddr":6442531996,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
+{"/rva":103260,"/size":88,"/vaddr":6442554204,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
+{"/rva":56448,"/size":0,"/vaddr":6442507392,"@id":"PathCreateFromUrlW"}
+{"/rva":69840,"/size":0,"/vaddr":6442520784,"@id":"PathFindExtensionA"}
+{"/rva":235940,"/size":96,"/vaddr":6442686884,"@id":"SHFusionLoadLibrary"}
+{"/rva":93584,"/size":0,"/vaddr":6442544528,"@id":"UrlCreateFromPathA"}
+{"/rva":30892,"/size":172,"/vaddr":6442481836,"@id":"WppInitUm"}
+{"/rva":254040,"/size":0,"/vaddr":6442704984,"@id":"__imp_GlobalFree"}
+{"/rva":382576,"/size":0,"/vaddr":6442833520,"@id":"__scrt_native_startup_lock"}
+{"/rva":82166,"/size":0,"/vaddr":6442533110,"@id":"_malloc_base"}
+{"/procedure_size":86,"/rva":33280,"/size":86,"/vaddr":6442484224,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}

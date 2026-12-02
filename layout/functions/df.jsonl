@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":41600,"/size":676,"@id":"#ordinal548"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58304,"/size":820,"@id":"?_GetPathAndVarType@CXMLPropStore@@IEAAJAEBU_tagpropertykey@@PEAPEAGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156224,"/size":32,"@id":"MLLoadLibraryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93008,"/size":32,"@id":"StrRChrIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93104,"/size":32,"@id":"StrSpnA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77998,"/size":18,"@id":"__imp_load_PSPropertyBag_WritePOINTS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83291,"/size":18,"@id":"__imp_load_SHDeleteKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87926,"/size":18,"@id":"__imp_load_SelectObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7440,"/size":12,"@id":"`dynamic initializer for 'CViewStatePropertyBag::s_viewStateCachedOriginal''"}
