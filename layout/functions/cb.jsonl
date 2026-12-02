@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":124480,"/size":240,"@id":"#ordinal472"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67008,"/size":16,"@id":"PathBuildRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94880,"/size":144,"@id":"SHGetInverseCMAP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9312,"/size":78,"@id":"StringCopyWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45790,"/size":12,"@id":"__imp_load_ExpandEnvironmentStringsForUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56432,"/size":224,"@id":"#ordinal472"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44000,"/size":112,"@id":"IConnectionPoint_InvokeWithCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103520,"/size":12,"@id":"__imp_load_ExpandEnvironmentStringsForUserW"}

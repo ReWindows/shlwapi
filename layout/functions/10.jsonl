@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125168,"/size":16,"@id":"#ordinal529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59728,"/size":36,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57152,"/size":16,"@id":"PathRenameExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117016,"/size":52,"@id":"RtlpCheckBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40612,"/size":572,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99252,"/size":572,"@id":"_CRT_INIT"}

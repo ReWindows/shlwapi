@@ -1,21 +1,9 @@
-{"/rva":278924,"/size":0,"/vaddr":6442729868,"@id":"#ordinal117"}
-{"/rva":280466,"/size":0,"/vaddr":6442731410,"@id":"#ordinal247"}
-{"/rva":35088,"/size":0,"/vaddr":6442486032,"@id":"#ordinal269"}
-{"/rva":276073,"/size":0,"/vaddr":6442727017,"@id":"#ordinal303"}
-{"/rva":281050,"/size":0,"/vaddr":6442731994,"@id":"#ordinal627"}
-{"/rva":240320,"/size":0,"/vaddr":6442691264,"@id":"??_C@_1DC@IMPFCHPN@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAE?$AAn?$AAc?$AAl?$AAo?$AAs?$AAu?$AAr?$AAe?$AAD?$AAo?$AAw?$AAn?$AAl?$AAo?$AAa?$AAd?$AA?$AA@"}
-{"/rva":196288,"/size":0,"/vaddr":6442647232,"@id":"??_C@_1M@FNEBKBNN@?$AA?4?$AAp?$AAs?$AAm?$AA1?$AA?$AA@"}
-{"/rva":155652,"/size":176,"/vaddr":6442606596,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
-{"/rva":23048,"/size":0,"/vaddr":6442473992,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
-{"/rva":87200,"/size":48,"/vaddr":6442538144,"@id":"CharUpperNoDBCSW"}
-{"/rva":56224,"/size":16,"/vaddr":6442507168,"@id":"ChrCmpIAStub"}
-{"/rva":19520,"/size":144,"/vaddr":6442470464,"@id":"PathIsDirectoryW"}
-{"/rva":57280,"/size":0,"/vaddr":6442508224,"@id":"PathUnExpandEnvStringsA"}
-{"/rva":120176,"/size":16,"/vaddr":6442571120,"@id":"SHLockSharedExStub"}
-{"/rva":319920,"/size":0,"/vaddr":6442770864,"@id":"__imp_PSPropertyBag_ReadGUID"}
-{"/rva":181560,"/size":0,"/vaddr":6442632504,"@id":"__imp_PathCombineA"}
-{"/rva":181528,"/size":0,"/vaddr":6442632472,"@id":"__imp_PathQuoteSpacesA"}
-{"/rva":320496,"/size":0,"/vaddr":6442771440,"@id":"__imp_RegEnumKeyW"}
-{"/rva":182416,"/size":0,"/vaddr":6442633360,"@id":"__imp_StrStrIA"}
-{"/rva":319592,"/size":0,"/vaddr":6442770536,"@id":"__imp_VariantClear"}
-{"/procedure_size":5,"/rva":49504,"/size":5,"/vaddr":6442500448,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/rva":121520,"/size":0,"/vaddr":6442572464,"@id":"??_C@_1M@FNEBKBNN@?$AA?4?$AAp?$AAs?$AAm?$AA1?$AA?$AA@"}
+{"/rva":94248,"/size":176,"/vaddr":6442545192,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
+{"/rva":14208,"/size":64,"/vaddr":6442465152,"@id":"CharUpperNoDBCSW"}
+{"/rva":16016,"/size":256,"/vaddr":6442466960,"@id":"PathIsDirectoryW"}
+{"/rva":154366,"/size":0,"/vaddr":6442605310,"@id":"PathUnExpandEnvStringsA"}
+{"/rva":115344,"/size":0,"/vaddr":6442566288,"@id":"__imp_RegEnumKeyW"}
+{"/rva":188464,"/size":0,"/vaddr":6442639408,"@id":"__imp_VariantClear"}
+{"/procedure_size":94,"/rva":107744,"/size":94,"/vaddr":6442558688,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/rva":138488,"/size":0,"/vaddr":6442589432,"@id":"ext-ms-win-msiltcfg-msi-l1-1-0_NULL_THUNK_DATA_DLN"}

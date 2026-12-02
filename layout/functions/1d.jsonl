@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11152,"/size":48,"@id":"#ordinal544"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62360,"/size":324,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124720,"/size":192,"@id":"?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148876,"/size":176,"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67040,"/size":16,"@id":"SHAnsiToAnsi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58112,"/size":16,"@id":"StrPBrkA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43222,"/size":10,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45568,"/size":48,"@id":"#ordinal544"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28448,"/size":352,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56656,"/size":192,"@id":"?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83824,"/size":208,"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101862,"/size":10,"@id":"__C_specific_handler"}

@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10400,"/size":96,"@id":"#ordinal365"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133888,"/size":128,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67216,"/size":16,"@id":"SHDeleteValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93712,"/size":112,"@id":"StrFormatByteSize64A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87584,"/size":180,"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44464,"/size":224,"@id":"IShellFolder_GetDisplayNameOf"}

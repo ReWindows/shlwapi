@@ -1,6 +1,3 @@
-{"@id":"#ordinal125","symbol_ids":["#ordinal125","RegOpenKeyExWrapW"]}
-{"@id":"PathGetDriveNumberA","symbol_ids":["PathGetDriveNumberA","PathGetDriveNumberAStub"]}
-{"@id":"StrStrNW","symbol_ids":["StrStrNW","StrStrNWStub"]}
 {"@id":"__dllonexit","symbol_ids":["__dllonexit"]}
 {"@id":"__imp_load_CoGetMalloc","symbol_ids":["__imp_load_CoGetMalloc"]}
 {"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}

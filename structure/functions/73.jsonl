@@ -1,5 +1,1 @@
-{"@id":"PathRemoveBlanksA","symbol_ids":["PathRemoveBlanksA","PathRemoveBlanksAStub"]}
-{"@id":"StrCmpICW","symbol_ids":["StrCmpICW","StrCmpICWStub"]}
-{"@id":"StrFromTimeIntervalA","symbol_ids":["StrFromTimeIntervalA"]}
-{"@id":"UrlEscapeA","symbol_ids":["UrlEscapeA","UrlEscapeAStub"]}
-{"@id":"__imp_load_SHMapHandle","symbol_ids":["__imp_load_SHMapHandle"]}
+{"@id":"IShellFolder_ParseDisplayName","symbol_ids":["IShellFolder_ParseDisplayName"]}

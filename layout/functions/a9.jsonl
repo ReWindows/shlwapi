@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128240,"/size":40,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77480,"/size":156,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24040,"/size":144,"@id":"?_EnsurePidlBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84048,"/size":256,"@id":"AssocQueryKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56736,"/size":16,"@id":"PathIsPrefixA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74720,"/size":64,"@id":"PathUnmakeSystemFolderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40439,"/size":12,"@id":"__imp_load_PSPropertyBag_ReadPropertyKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5544,"/size":332,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8440,"/size":472,"@id":"AssocMakeShell"}

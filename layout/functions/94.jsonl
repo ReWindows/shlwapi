@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56288,"/size":16,"@id":"#ordinal30"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120464,"/size":32,"@id":"?ViewState_ReleaseBag@@YAHPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85064,"/size":376,"@id":"IsTypeInList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56944,"/size":16,"@id":"PathMatchSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57568,"/size":16,"@id":"SHRegOpenUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67616,"/size":8,"@id":"SHUnicodeToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93632,"/size":80,"@id":"Shlwapi_StrNCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34832,"/size":16,"@id":"StrRChrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4192,"/size":38,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49040,"/size":32,"@id":"?ViewState_ReleaseBag@@YAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6348,"/size":348,"@id":"IsTypeInList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4144,"/size":38,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

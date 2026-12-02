@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48544,"/size":16,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139032,"/size":112,"@id":"?_Concat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87520,"/size":848,"@id":"PathCompactPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47535,"/size":133,"@id":"__imp_load_CreateBindCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44199,"/size":12,"@id":"__imp_load_SHGetValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45422,"/size":12,"@id":"__imp_load_SHLockSharedEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91056,"/size":16,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88756,"/size":156,"@id":"?_Concat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16496,"/size":848,"@id":"PathCompactPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104502,"/size":134,"@id":"__imp_load_CreateBindCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104240,"/size":12,"@id":"__imp_load_GetMenuItemCount"}

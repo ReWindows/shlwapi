@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":78268,"/size":212,"@id":"?SHWindowsPolicyAllocValue@@YAJAEBU_GUID@@PEAPEAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65080,"/size":316,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76612,"/size":188,"@id":"ResourceCStrToStrA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120128,"/size":16,"@id":"SHAllocShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67152,"/size":16,"@id":"SHCreateThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47668,"/size":133,"@id":"__imp_load_SetupDiGetClassDevsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28800,"/size":504,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}

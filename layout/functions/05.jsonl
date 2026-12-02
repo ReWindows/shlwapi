@@ -1,11 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56384,"/size":16,"@id":"#ordinal562"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163748,"/size":424,"@id":"?DithScan8to8@@YAXPEAEPEBEPEBUtagRGBQUAD@@21PEAUERRBUF@@3III@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48464,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47848,"/size":48,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57648,"/size":16,"@id":"SHRegQueryUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76800,"/size":640,"@id":"ShellMessageBoxA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122664,"/size":328,"@id":"VariantChangeTypeForRead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44500,"/size":12,"@id":"__imp_load_SHCopyKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43414,"/size":12,"@id":"__imp_load_SHDeleteValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44572,"/size":12,"@id":"__imp_load_SHGetThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44981,"/size":12,"@id":"__imp_load_SHUnicodeToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90992,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96440,"/size":56,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47292,"/size":324,"@id":"VariantChangeTypeForRead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102690,"/size":12,"@id":"__imp_load_SHCopyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102798,"/size":12,"@id":"__imp_load_SHUnicodeToUnicode"}

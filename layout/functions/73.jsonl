@@ -1,5 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57104,"/size":16,"@id":"PathRemoveBlanksA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18512,"/size":16,"@id":"StrCmpICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95024,"/size":128,"@id":"StrFromTimeIntervalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58464,"/size":16,"@id":"UrlEscapeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45398,"/size":12,"@id":"__imp_load_SHMapHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44688,"/size":144,"@id":"IShellFolder_ParseDisplayName"}

@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from shlwapi.dll by Windissect. 57 member(s).
+// Reconstructed from shlwapi.dll by Windissect. 54 member(s).
 class CXMLPropStore {
 public:
     // Category: Refcount | Source: PDB Internal
     // Symbol: ?AddRef@CXMLPropStore@@UEAAKXZ
     virtual unsigned long AddRef();
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CXMLPropStore@@QEAA@XZ
-    CXMLPropStore();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Commit@CXMLPropStore@@UEAAJXZ
     virtual long Commit();
@@ -37,7 +34,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z
     virtual long GetValue(_tagpropertykey const &, tagPROPVARIANT *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?InitNew@CXMLPropStore@@UEAAJXZ
     virtual long InitNew();
     // Category: Method | Source: PDB Internal
@@ -90,14 +87,8 @@ protected:
     // Symbol: ?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ
     long _EnsurePropDSA();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?_EnsureXPathProps@CXMLPropStore@@IEAAJXZ
-    long _EnsureXPathProps();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?_GetAttributeFromNode@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGGPEAUtagVARIANT@@@Z
     long _GetAttributeFromNode(IXMLDOMNode *, unsigned short *, unsigned short, tagVARIANT *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?_GetDocument@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMDocument@@@Z
-    long _GetDocument(IXMLDOMDocument * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z
     long _GetGenericPropsNode(IXMLDOMNode * *);

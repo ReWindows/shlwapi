@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128188,"/size":52,"@id":"??4CComBSTR@ATL@@QEAAAEAV01@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20400,"/size":16,"@id":"ParseURLW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67552,"/size":16,"@id":"SHReleaseThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58000,"/size":16,"@id":"StrCmpNICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105632,"/size":133,"@id":"__imp_load_GetObjectW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105354,"/size":12,"@id":"__imp_load_SendNotifyMessageW"}

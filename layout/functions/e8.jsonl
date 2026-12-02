@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66896,"/size":16,"@id":"IStream_Reset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95408,"/size":148,"@id":"StringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49456,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40127,"/size":12,"@id":"__imp_load_PSPropertyBag_WriteBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24900,"/size":156,"@id":"StringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107680,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}

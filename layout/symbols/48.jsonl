@@ -1,15 +1,8 @@
-{"/rva":279276,"/size":0,"/vaddr":6442730220,"@id":"#ordinal188"}
-{"/rva":274663,"/size":0,"/vaddr":6442725607,"@id":"#ordinal70"}
-{"/rva":194496,"/size":0,"/vaddr":6442645440,"@id":"??_C@_0ED@GBPJBNO@Software?2Microsoft?2Windows?2Curre@"}
-{"/rva":233168,"/size":0,"/vaddr":6442684112,"@id":"??_C@_19FAEBCJLC@?$AAg?$AAu?$AAi?$AAd?$AA?$AA@"}
-{"/rva":195440,"/size":0,"/vaddr":6442646384,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp?$AA?$AA@"}
-{"/rva":11800,"/size":0,"/vaddr":6442462744,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
-{"/rva":23908,"/size":132,"/vaddr":6442474852,"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/procedure_size":695,"/rva":67624,"/size":695,"/vaddr":6442518568,"@id":"ApplyDefaultExts"}
-{"/rva":19712,"/size":16,"/vaddr":6442470656,"@id":"PathParseIconLocationWStub"}
-{"/rva":35216,"/size":16,"/vaddr":6442486160,"@id":"SHCreateStreamOnFileWStub"}
-{"/rva":57424,"/size":0,"/vaddr":6442508368,"@id":"SHRegDeleteUSValueA"}
-{"/procedure_size":126,"/rva":99672,"/size":126,"/vaddr":6442550616,"@id":"StringVPrintfWorkerW#1"}
-{"/rva":182776,"/size":0,"/vaddr":6442633720,"@id":"__imp_GetWindowsDirectoryW"}
-{"/rva":319600,"/size":0,"/vaddr":6442770544,"@id":"__imp_VariantChangeType"}
-{"/procedure_size":5,"/rva":49488,"/size":5,"/vaddr":6442500432,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":125144,"/size":0,"/vaddr":6442576088,"@id":"??_C@_19FAEBCJLC@?$AAg?$AAu?$AAi?$AAd?$AA?$AA@"}
+{"/rva":120608,"/size":0,"/vaddr":6442571552,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp?$AA?$AA@"}
+{"/rva":45756,"/size":452,"/vaddr":6442496700,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
+{"/procedure_size":735,"/rva":13320,"/size":735,"/vaddr":6442464264,"@id":"ApplyDefaultExts"}
+{"/rva":157652,"/size":0,"/vaddr":6442608596,"@id":"SHRegDeleteUSValueA"}
+{"/rva":115928,"/size":0,"/vaddr":6442566872,"@id":"__imp_GetWindowsDirectoryW"}
+{"/rva":188456,"/size":0,"/vaddr":6442639400,"@id":"__imp_VariantChangeType"}
+{"/procedure_size":26,"/rva":107712,"/size":26,"/vaddr":6442558656,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

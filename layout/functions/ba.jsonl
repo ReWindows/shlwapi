@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165912,"/size":796,"@id":"?IERegGetValueInternal@@YAJIPEAKPEAX00PEBG2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126200,"/size":312,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_b626e44a9f7c27fdfec6a5960c6d1b34> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66960,"/size":16,"@id":"IUnknown_AtomicRelease"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16672,"/size":16,"@id":"StrRetToStrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90184,"/size":377,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_b626e44a9f7c27fdfec6a5960c6d1b34> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103152,"/size":6,"@id":"StrRetToStrW"}

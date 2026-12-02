@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":80544,"/size":112,"@id":"?_AssocOpenRegKey@@YAJPEAUHKEY__@@PEBGKPEAPEAU1@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66912,"/size":16,"@id":"IStream_Size"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136856,"/size":113,"@id":"StringCopyWorkerW#2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43837,"/size":133,"@id":"__imp_load_SHAnsiToAnsi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45374,"/size":12,"@id":"__imp_load_SHGlobalCounterGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6696,"/size":120,"@id":"?_AssocOpenRegKey@@YAJPEAUHKEY__@@PEBGKPEAPEAU1@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103206,"/size":12,"@id":"__imp_load_SHGlobalCounterGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105270,"/size":12,"@id":"__imp_load_SetWindowTextW"}

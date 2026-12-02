@@ -2,6 +2,4 @@
 {"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","symbol_ids":["?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"]}
 {"@id":"?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z","symbol_ids":["?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"]}
 {"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z","symbol_ids":["?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"]}
-{"@id":"SHAnsiToAnsi","symbol_ids":["SHAnsiToAnsi","SHAnsiToAnsiStub"]}
-{"@id":"StrPBrkA","symbol_ids":["StrPBrkA","StrPBrkAStub"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}

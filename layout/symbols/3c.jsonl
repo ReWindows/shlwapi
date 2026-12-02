@@ -1,9 +1,4 @@
-{"/rva":280270,"/size":0,"/vaddr":6442731214,"@id":"#ordinal272"}
-{"/rva":279038,"/size":0,"/vaddr":6442729982,"@id":"#ordinal297"}
-{"/rva":242336,"/size":0,"/vaddr":6442693280,"@id":"??_C@_1BI@HBNFLGE@?$AAP?$AAr?$AAo?$AAx?$AAy?$AAB?$AAy?$AAP?$AAa?$AAs?$AAs?$AA?$AA@"}
-{"/rva":233104,"/size":0,"/vaddr":6442684048,"@id":"??_C@_1O@BAJDFEHJ@?$AAd?$AAo?$AAu?$AAb?$AAl?$AAe?$AA?$AA@"}
-{"/rva":128984,"/size":84,"/vaddr":6442579928,"@id":"?AtlComPtrAssign@ATL@@YAPEAUIUnknown@@PEAPEAU2@PEAU2@@Z"}
-{"/rva":4672,"/size":0,"/vaddr":6442455616,"@id":"PathIsFileSpecW"}
-{"/rva":67456,"/size":16,"/vaddr":6442518400,"@id":"SHRegGetIntWStub"}
-{"/rva":320312,"/size":0,"/vaddr":6442771256,"@id":"__imp_SHEvaluateSystemCommandTemplate"}
-{"/rva":44752,"/size":12,"/vaddr":6442495696,"@id":"__imp_load_SHDeleteKeyW"}
+{"/rva":125080,"/size":0,"/vaddr":6442576024,"@id":"??_C@_1O@BAJDFEHJ@?$AAd?$AAo?$AAu?$AAb?$AAl?$AAe?$AA?$AA@"}
+{"/rva":150612,"/size":0,"/vaddr":6442601556,"@id":"PathIsFileSpecW"}
+{"/rva":102750,"/size":12,"/vaddr":6442553694,"@id":"__imp_load_SHDeleteKeyW"}
+{"/rva":106091,"/size":0,"/vaddr":6442557035,"@id":"__tailMerge_ext_ms_win_rtcore_gdi_object_l1_1_0_dll"}
