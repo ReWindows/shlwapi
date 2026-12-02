@@ -1,3 +1,5 @@
-{"@id":"#ordinal173","symbol_ids":["#ordinal173","IUnknown_SetOwner_Forwarder"]}
-{"@id":"__imp_load_IStream_WritePidl","symbol_ids":["__imp_load_IStream_WritePidl"]}
-{"@id":"__imp_load_IUnknown_SetOwner","symbol_ids":["__imp_load_IUnknown_SetOwner"]}
+{"@id":"#ordinal173","symbol_ids":["#ordinal173","IUnknown_SetOwner"]}
+{"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ","symbol_ids":["?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"]}
+{"@id":"PathAddBackslashA","symbol_ids":["PathAddBackslashA","PathAddBackslashAStub"]}
+{"@id":"__imp_load_IStream_Write","symbol_ids":["__imp_load_IStream_Write"]}
+{"@id":"__imp_load_SysAllocStringByteLen","symbol_ids":["__imp_load_SysAllocStringByteLen"]}

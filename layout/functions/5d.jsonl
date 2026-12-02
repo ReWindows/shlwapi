@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39366,"/size":18,"@id":"__imp_load_SHWriteDataBlockList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60208,"/size":20,"@id":"?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100832,"/size":192,"@id":"PathIsContentTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82400,"/size":32,"@id":"StrCmpNA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83168,"/size":32,"@id":"StrToInt64ExW"}

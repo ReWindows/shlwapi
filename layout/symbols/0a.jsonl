@@ -1,3 +1,14 @@
-{"/rva":72498,"/size":0,"/vaddr":6442523442,"@id":"PathIsURLW"}
-{"/procedure_size":34,"/rva":42024,"/size":34,"/vaddr":6442492968,"@id":"__DllMainCRTStartup$filt$0"}
-{"/rva":47056,"/size":0,"/vaddr":6442498000,"@id":"__sz_ext_ms_win_shell_shlwapi_l1_1_2_dll"}
+{"/rva":325331,"/size":0,"/vaddr":6442776275,"@id":"#ordinal501"}
+{"/rva":232688,"/size":0,"/vaddr":6442683632,"@id":"??_C@_19IKIKPFEM@?$AA?4?$AAc?$AAe?$AAr@"}
+{"/rva":226688,"/size":0,"/vaddr":6442677632,"@id":"??_C@_1EK@OKIGLHIA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAt?$AAc?$AAo@"}
+{"/rva":55804,"/size":100,"/vaddr":6442506748,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
+{"/rva":29408,"/size":0,"/vaddr":6442480352,"@id":"PathIsURLW"}
+{"/rva":35648,"/size":44,"/vaddr":6442486592,"@id":"PathUnExpandEnvStringsForUserW"}
+{"/rva":158944,"/size":32,"/vaddr":6442609888,"@id":"SHPropertyBag_WriteRECTL"}
+{"/procedure_size":185,"/rva":131008,"/size":185,"/vaddr":6442581952,"@id":"StringExHandleOtherFlagsW"}
+{"/rva":230528,"/size":0,"/vaddr":6442681472,"@id":"_GUID_5ebc8d33_d04e_4576_ae40_0a8631f319e6"}
+{"/procedure_size":84,"/rva":72896,"/size":84,"/vaddr":6442523840,"@id":"__DllMainCRTStartup$filt$0"}
+{"/rva":218320,"/size":0,"/vaddr":6442669264,"@id":"__imp_PathCommonPrefixW"}
+{"/rva":362368,"/size":0,"/vaddr":6442813312,"@id":"__imp_SHRegDuplicateHKey"}
+{"/rva":51324,"/size":18,"/vaddr":6442502268,"@id":"__imp_load_DeleteDC"}
+{"/rva":227008,"/size":0,"/vaddr":6442677952,"@id":"__sz_ole32_dll"}
