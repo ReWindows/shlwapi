@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6276,"/size":84,"@id":"IsAssocQueryStringAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7419,"/size":18,"@id":"__imp_load_IntlStrEqWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164960,"/size":32,"@id":"#ordinal522"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165780,"/size":128,"@id":"??$_AllocStringWorker@VCTCoAllocPolicy@@@@YAJPEAXKPEBG_K2PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170112,"/size":48,"@id":"?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197944,"/size":84,"@id":"?SHTraceSQMCreateStringStreamEntry@@YAXPEAU_SHSQM_STREAM_ENTRY@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114380,"/size":268,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19744,"/size":104,"@id":"?_ReadGlobalDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52576,"/size":32,"@id":"IUnknown_QueryService"}
