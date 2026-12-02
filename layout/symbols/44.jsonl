@@ -1,3 +1,14 @@
-{"/rva":15520,"/size":256,"/vaddr":6442466464,"@id":"FixSlashesAndColonW_Forwarder"}
-{"/rva":23536,"/size":272,"/vaddr":6442474480,"@id":"PathFindSuffixArrayW_Forwarder"}
-{"/rva":79399,"/size":0,"/vaddr":6442530343,"@id":"PathSkipRootW"}
+{"/rva":179352,"/size":132,"/vaddr":6442630296,"@id":"??$?RV?$nvp@AEAU_tip_PidlNormalizationTest@@@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAU_tip_PidlNormalizationTest@@@1@@Z"}
+{"/rva":271568,"/size":0,"/vaddr":6442722512,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
+{"/rva":273032,"/size":0,"/vaddr":6442723976,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":321496,"/size":0,"/vaddr":6442772440,"@id":"??_C@_1BM@LBFDGIL@?$AAI?$AAE?$AAA?$AAK?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAU?$AAr?$AAl@"}
+{"/rva":323728,"/size":0,"/vaddr":6442774672,"@id":"??_C@_1GE@DLDFJPFM@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":187128,"/size":316,"/vaddr":6442638072,"@id":"?end_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ"}
+{"/rva":69728,"/size":32,"/vaddr":6442520672,"@id":"PathBuildRootWStub"}
+{"/rva":55808,"/size":32,"/vaddr":6442506752,"@id":"PathIsFileSpecWStub"}
+{"/rva":50784,"/size":32,"/vaddr":6442501728,"@id":"PathIsNetworkPathWStub"}
+{"/rva":50688,"/size":0,"/vaddr":6442501632,"@id":"PathSkipRootW"}
+{"/rva":87696,"/size":32,"/vaddr":6442538640,"@id":"UrlCompareWStub"}
+{"/rva":267816,"/size":0,"/vaddr":6442718760,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
+{"/rva":269216,"/size":0,"/vaddr":6442720160,"@id":"__sz_USERENV_dll"}
+{"/rva":79818,"/size":0,"/vaddr":6442530762,"@id":"__tailMerge_oleaut32_dll"}

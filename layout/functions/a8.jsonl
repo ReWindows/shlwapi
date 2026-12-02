@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7936,"/size":18,"@id":"__imp_load_PathRemoveArgsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113648,"/size":48,"@id":"#ordinal453"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88852,"/size":172,"@id":"??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48192,"/size":56,"@id":"??_ECViewStatePropertyBag@@EEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155360,"/size":268,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216912,"/size":56,"@id":"?_Free@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56012,"/size":324,"@id":"?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72192,"/size":32,"@id":"__imp_load_PropVariantToBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79052,"/size":20,"@id":"__imp_load_SHRegGetCLSIDKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34864,"/size":22,"@id":"`dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''"}

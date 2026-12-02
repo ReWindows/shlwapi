@@ -1,3 +1,14 @@
-{"/rva":12752,"/size":304,"/vaddr":6442463696,"@id":"AssocQueryStringW_Forwarder"}
-{"/rva":77100,"/size":0,"/vaddr":6442528044,"@id":"PathIsUNCServerA"}
-{"/rva":8903,"/size":18,"/vaddr":6442459847,"@id":"__imp_load_StrFromTimeIntervalW"}
+{"/rva":266504,"/size":0,"/vaddr":6442717448,"@id":"??_C@_1CE@HGFDMDMC@?$AA?$CF?$AAA?$AAL?$AAL?$AAU?$AAS?$AAE?$AAR?$AAS?$AAP?$AAR?$AAO?$AAF?$AAI?$AAL@"}
+{"/rva":313584,"/size":0,"/vaddr":6442764528,"@id":"??_C@_1HI@BLMFIFOK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":61940,"/size":508,"/vaddr":6442512884,"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"}
+{"/rva":208144,"/size":16,"/vaddr":6442659088,"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"}
+{"/rva":270416,"/size":0,"/vaddr":6442721360,"@id":"IID_IPropertyNotifySink"}
+{"/rva":159632,"/size":416,"/vaddr":6442610576,"@id":"IUnknown_EnableModeless"}
+{"/rva":161168,"/size":32,"/vaddr":6442612112,"@id":"MLLoadLibraryW"}
+{"/rva":85056,"/size":0,"/vaddr":6442536000,"@id":"PathIsUNCServerA"}
+{"/rva":85680,"/size":32,"/vaddr":6442536624,"@id":"PathStripToRootAStub"}
+{"/rva":147648,"/size":96,"/vaddr":6442598592,"@id":"ShellMessageBoxInternal"}
+{"/rva":386384,"/size":0,"/vaddr":6442837328,"@id":"__hmod__PROPSYS_dll"}
+{"/rva":269264,"/size":0,"/vaddr":6442720208,"@id":"__sz_OLEAUT32_dll"}
+{"/rva":76390,"/size":0,"/vaddr":6442527334,"@id":"_configure_narrow_argv"}
+{"/rva":411256,"/size":0,"/vaddr":6442862200,"@id":"api-ms-win-core-registry-l2-1-0_NULL_THUNK_DATA_DLA"}

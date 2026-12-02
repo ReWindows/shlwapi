@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26416,"/size":288,"@id":"#ordinal544"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9245,"/size":12,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7972,"/size":18,"@id":"__imp_load_SHForwardContextMenuMsg"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30912,"/size":48,"@id":"#ordinal544"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93220,"/size":392,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197152,"/size":196,"@id":"?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223748,"/size":180,"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99152,"/size":32,"@id":"SHAnsiToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87088,"/size":32,"@id":"StrPBrkA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76534,"/size":12,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73284,"/size":64,"@id":"__scrt_acquire_startup_lock"}
