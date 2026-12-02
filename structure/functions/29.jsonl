@@ -1,7 +1,4 @@
 {"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z","symbol_ids":["?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"]}
-{"@id":"?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?RecordFeatureUsageCallback@details@wil@@YAXIW4wil_details_ServiceReportingKind@@IPEAUwil_details_FeatureReportingCache@@PEAUwil_details_RecordUsageResult@@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfImpTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
 {"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z","symbol_ids":["?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"]}
 {"@id":"MLLoadLibraryW","symbol_ids":["MLLoadLibraryW"]}
 {"@id":"PathIsUNCServerA","symbol_ids":["PathIsUNCServerA","PathIsUNCServerAStub"]}
-{"@id":"ShellMessageBoxInternal","symbol_ids":["ShellMessageBoxInternal"]}

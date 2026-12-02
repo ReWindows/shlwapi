@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60288,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94684,"/size":184,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1081137464@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160804,"/size":284,"@id":"?Trim@ShStrW@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142636,"/size":380,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28500,"/size":52,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103984,"/size":32,"@id":"UrlApplySchemeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112316,"/size":276,"@id":"?Trim@ShStrW@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91200,"/size":380,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62512,"/size":32,"@id":"UrlApplySchemeW"}

@@ -1,13 +1,11 @@
-{"/rva":202720,"/size":0,"/vaddr":6442653664,"@id":"#ordinal120"}
-{"/rva":366308,"/size":0,"/vaddr":6442817252,"@id":"#ordinal37"}
-{"/rva":183872,"/size":0,"/vaddr":6442634816,"@id":"#ordinal436"}
-{"/rva":368788,"/size":0,"/vaddr":6442819732,"@id":"#ordinal96"}
-{"/rva":324304,"/size":0,"/vaddr":6442775248,"@id":"??_C@_1O@DGBBOFII@?$AAs?$AAt?$AAr?$AAi?$AAn?$AAg@"}
-{"/rva":88412,"/size":148,"/vaddr":6442539356,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":103504,"/size":32,"/vaddr":6442554448,"@id":"SHRegGetUSValueWStub"}
-{"/rva":398652,"/size":0,"/vaddr":6442849596,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUhsvooUoryUhvxfgroUlyquivUznwGEUkxsOlyq@secutil"}
-{"/rva":52630,"/size":18,"/vaddr":6442503574,"@id":"__imp_load_IStream_WriteStr"}
-{"/rva":52522,"/size":18,"/vaddr":6442503466,"@id":"__imp_load_SHRegGetIntW"}
-{"/rva":54137,"/size":18,"/vaddr":6442505081,"@id":"__imp_load_SysFreeString"}
-{"/rva":398272,"/size":0,"/vaddr":6442849216,"@id":"g_wil_details_realtimeFeatureUsageHook"}
+{"/rva":159456,"/size":0,"/vaddr":6442610400,"@id":"#ordinal120"}
+{"/rva":322938,"/size":0,"/vaddr":6442773882,"@id":"#ordinal37"}
+{"/rva":140208,"/size":0,"/vaddr":6442591152,"@id":"#ordinal436"}
+{"/rva":325418,"/size":0,"/vaddr":6442776362,"@id":"#ordinal96"}
+{"/rva":281360,"/size":0,"/vaddr":6442732304,"@id":"??_C@_1O@DGBBOFII@?$AAs?$AAt?$AAr?$AAi?$AAn?$AAg@"}
+{"/rva":62032,"/size":32,"/vaddr":6442512976,"@id":"SHRegGetUSValueWStub"}
+{"/rva":356564,"/size":0,"/vaddr":6442807508,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUhsvooUoryUhvxfgroUlyquivUznwGEUkxsOlyq@secutil"}
+{"/rva":52198,"/size":18,"/vaddr":6442503142,"@id":"__imp_load_IStream_WriteStr"}
+{"/rva":52090,"/size":18,"/vaddr":6442503034,"@id":"__imp_load_SHRegGetIntW"}
+{"/rva":53705,"/size":18,"/vaddr":6442504649,"@id":"__imp_load_SysFreeString"}
 {"/procedure_size":114,"/rva":4176,"/size":114,"/vaddr":6442455120,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

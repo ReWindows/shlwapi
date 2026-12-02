@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":63608,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":220152,"/size":56,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203828,"/size":112,"@id":"?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30528,"/size":272,"@id":"AssocQueryStringByKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4928,"/size":32,"@id":"SHEnumKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":55936,"/size":139,"@id":"__imp_load_GetCurrentHwProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176888,"/size":56,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160564,"/size":112,"@id":"?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107716,"/size":136,"@id":"?wil_details_RtlRegisterFeatureConfigurationChangeNotification@@YAJP6AXPEAX@Z0PEA_KPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30160,"/size":272,"@id":"AssocQueryStringByKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4832,"/size":32,"@id":"SHEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55504,"/size":139,"@id":"__imp_load_GetCurrentHwProfileW"}
