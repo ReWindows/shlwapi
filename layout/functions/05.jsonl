@@ -1,3 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35204,"/size":268,"@id":"DllMain"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39024,"/size":18,"@id":"__imp_load_SHGetIniStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39762,"/size":18,"@id":"__imp_load_SKSetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55520,"/size":16,"@id":"#ordinal562"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168424,"/size":448,"@id":"?DithScan8to8@@YAXPEAEPEBEPEBUtagRGBQUAD@@21PEAUERRBUF@@3III@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48560,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47980,"/size":52,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56752,"/size":16,"@id":"SHRegQueryUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76736,"/size":644,"@id":"ShellMessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124764,"/size":324,"@id":"VariantChangeTypeForRead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43984,"/size":18,"@id":"__imp_load_SHCopyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42597,"/size":139,"@id":"__imp_load_SHDeleteValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44092,"/size":18,"@id":"__imp_load_SHGetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44645,"/size":18,"@id":"__imp_load_SHUnicodeToUnicode"}

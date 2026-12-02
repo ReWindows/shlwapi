@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17840,"/size":224,"@id":"#ordinal448"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87264,"/size":48,"@id":"#ordinal448"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110768,"/size":112,"@id":"#ordinal518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35920,"/size":16,"@id":"PathFindNextComponentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72944,"/size":64,"@id":"PathIsSystemFolderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41888,"/size":80,"@id":"_FindPESection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47909,"/size":18,"@id":"__imp_load_SetupDiEnumDeviceInterfaces"}

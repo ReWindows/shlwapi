@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37810,"/size":18,"@id":"__imp_load_SHWriteDataBlockList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72304,"/size":176,"@id":"PathIsContentTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57056,"/size":16,"@id":"StrCmpNA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57424,"/size":16,"@id":"StrToInt64ExW"}

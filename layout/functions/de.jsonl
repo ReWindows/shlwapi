@@ -1,3 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38790,"/size":18,"@id":"__imp_load_AssocIsDangerous"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39492,"/size":18,"@id":"__imp_load_MayExecForward"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37846,"/size":18,"@id":"__imp_load_SHReadDataBlockList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116496,"/size":208,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165448,"/size":308,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62584,"/size":80,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93904,"/size":528,"@id":"ShellMessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57536,"/size":16,"@id":"UrlCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42064,"/size":52,"@id":"_ValidateImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38839,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45959,"/size":18,"@id":"__imp_load_PropVariantClear"}
