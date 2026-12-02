@@ -1,2 +1,15 @@
-{"/rva":18520,"/size":0,"/vaddr":6442469464,"@id":"PathIsUNCServerShareA"}
-{"/rva":21939,"/size":0,"/vaddr":6442472883,"@id":"SHCreateThread"}
+{"/rva":205880,"/size":0,"/vaddr":6442656824,"@id":"??_C@_0BK@NNJKNJNK@UseSystemForSystemFolders?$AA@"}
+{"/rva":251456,"/size":0,"/vaddr":6442702400,"@id":"??_C@_1BI@KEKGEAJC@?$AAA?$AAd?$AAv?$AAa?$AAn?$AAc?$AAe?$AAd?$AAT?$AAa?$AAb?$AA?$AA@"}
+{"/rva":36108,"/size":0,"/vaddr":6442487052,"@id":"?InternalRelease@?$ComPtr@UISAXXMLReader@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":15376,"/size":0,"/vaddr":6442466320,"@id":"?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/rva":109316,"/size":152,"/vaddr":6442560260,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/procedure_size":213,"/rva":12304,"/size":213,"/vaddr":6442463248,"@id":"CViewStatePropertyBag::_EnsureWriteBag"}
+{"/rva":87712,"/size":0,"/vaddr":6442538656,"@id":"PathIsUNCServerShareA"}
+{"/rva":52000,"/size":0,"/vaddr":6442502944,"@id":"SHCreateThread"}
+{"/rva":134144,"/size":64,"/vaddr":6442585088,"@id":"SHInvokeCommandOnContextMenu"}
+{"/rva":153360,"/size":16,"/vaddr":6442604304,"@id":"SHPropertyBag_ReadStream"}
+{"/rva":97440,"/size":16,"/vaddr":6442548384,"@id":"SHRegSetPathWStub"}
+{"/rva":126060,"/size":356,"/vaddr":6442577004,"@id":"_StrOutW"}
+{"/rva":313984,"/size":0,"/vaddr":6442764928,"@id":"__@@_PchSym_@00@hsvooUoryUhsufhrlmUmzgrevUlyquivUznwGEUhglxpOlyq@shfusion"}
+{"/rva":189104,"/size":0,"/vaddr":6442640048,"@id":"__imp_GetLocaleInfoW"}
+{"/rva":61888,"/size":32,"/vaddr":6442512832,"@id":"__imp_load_PSGetPropertyDescription"}

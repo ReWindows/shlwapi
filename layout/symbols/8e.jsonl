@@ -1,1 +1,14 @@
-{"/rva":27671,"/size":0,"/vaddr":6442478615,"@id":"StrCmpLogicalW"}
+{"/rva":105472,"/size":0,"/vaddr":6442556416,"@id":"#ordinal349"}
+{"/rva":290732,"/size":0,"/vaddr":6442741676,"@id":"#ordinal414"}
+{"/rva":141760,"/size":0,"/vaddr":6442592704,"@id":"#ordinal583"}
+{"/rva":35120,"/size":48,"/vaddr":6442486064,"@id":"??1CStubSaxParser2@CXMLPropStoreSaxParser@@UEAA@XZ"}
+{"/rva":250080,"/size":0,"/vaddr":6442701024,"@id":"??_C@_1CK@MLCGECOC@?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?5?$AAV?$AAi?$AAs?$AAi?$AAt?$AAe?$AAd?$AA?$AA@"}
+{"/rva":35796,"/size":124,"/vaddr":6442486740,"@id":"?_CoTaskMemSize@CTCoAllocPolicy@@CA_KPEAX@Z"}
+{"/rva":141760,"/size":704,"/vaddr":6442592704,"@id":"CreateSizedDIBSECTION"}
+{"/rva":36572,"/size":80,"/vaddr":6442487516,"@id":"DPA_Create"}
+{"/rva":88736,"/size":0,"/vaddr":6442539680,"@id":"StrCmpLogicalW"}
+{"/rva":328312,"/size":0,"/vaddr":6442779256,"@id":"__imp_SHWindowsPolicyGetValue"}
+{"/rva":188688,"/size":0,"/vaddr":6442639632,"@id":"__imp_SetFileAttributesW"}
+{"/rva":191216,"/size":0,"/vaddr":6442642160,"@id":"__imp_UrlCanonicalizeA"}
+{"/rva":72000,"/size":32,"/vaddr":6442522944,"@id":"__imp_load_SetupDiGetDeviceInterfaceDetailW"}
+{"/rva":270704,"/size":0,"/vaddr":6442721648,"@id":"MPR_NULL_THUNK_DATA_DLN"}

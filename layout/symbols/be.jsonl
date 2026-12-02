@@ -1,1 +1,10 @@
-{"/rva":8592,"/size":0,"/vaddr":6442459536,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":153200,"/size":0,"/vaddr":6442604144,"@id":"#ordinal505"}
+{"/rva":17088,"/size":0,"/vaddr":6442468032,"@id":"#ordinal635"}
+{"/rva":206200,"/size":0,"/vaddr":6442657144,"@id":"??_C@_07NFOFDCPJ@CutList?$AA@"}
+{"/rva":202464,"/size":0,"/vaddr":6442653408,"@id":"??_C@_19KHJEGLLB@?$AA?4?$AAd?$AAi?$AAb?$AA?$AA@"}
+{"/rva":72528,"/size":0,"/vaddr":6442523472,"@id":"?GetPropertyInfo@CBasePropertyBag@@UEAAJKKPEAUtagPROPBAG2@@PEAK@Z"}
+{"/rva":327936,"/size":0,"/vaddr":6442778880,"@id":"__imp_PSPropertyBag_WriteInt"}
+{"/rva":189864,"/size":0,"/vaddr":6442640808,"@id":"__imp_PathUnquoteSpacesW"}
+{"/rva":189544,"/size":0,"/vaddr":6442640488,"@id":"__imp_SHRegQueryUSValueW"}
+{"/rva":327800,"/size":0,"/vaddr":6442778744,"@id":"OLEAUT32_NULL_THUNK_DATA_DLA"}
+{"/rva":189304,"/size":0,"/vaddr":6442640248,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

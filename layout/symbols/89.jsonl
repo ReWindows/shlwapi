@@ -1,3 +1,11 @@
-{"/rva":15076,"/size":0,"/vaddr":6442466020,"@id":"IsCharSpaceA"}
-{"/rva":31628,"/size":0,"/vaddr":6442482572,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
-{"/rva":8464,"/size":0,"/vaddr":6442459408,"@id":"__imp_SetLastError"}
+{"/rva":8368,"/size":0,"/vaddr":6442459312,"@id":"#ordinal621"}
+{"/rva":285408,"/size":0,"/vaddr":6442736352,"@id":"#ordinal73"}
+{"/rva":154640,"/size":64,"/vaddr":6442605584,"@id":"??_GCStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z"}
+{"/procedure_size":704,"/rva":97520,"/size":704,"/vaddr":6442548464,"@id":"ApplyDefaultExts#1"}
+{"/rva":132432,"/size":224,"/vaddr":6442583376,"@id":"IWebBrowser_Navigate2"}
+{"/rva":87232,"/size":0,"/vaddr":6442538176,"@id":"IsCharSpaceA"}
+{"/rva":47696,"/size":16,"/vaddr":6442498640,"@id":"UrlCanonicalizeWStub"}
+{"/rva":270256,"/size":0,"/vaddr":6442721200,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_1_dll"}
+{"/rva":296100,"/size":0,"/vaddr":6442747044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":188856,"/size":0,"/vaddr":6442639800,"@id":"__imp_GlobalLock"}
+{"/rva":188632,"/size":0,"/vaddr":6442639576,"@id":"__imp_SetLastError"}

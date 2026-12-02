@@ -1,0 +1,12 @@
+{"/rva":148416,"/size":0,"/vaddr":6442599360,"@id":"#ordinal120"}
+{"/rva":283786,"/size":0,"/vaddr":6442734730,"@id":"#ordinal37"}
+{"/rva":131088,"/size":0,"/vaddr":6442582032,"@id":"#ordinal436"}
+{"/rva":286266,"/size":0,"/vaddr":6442737210,"@id":"#ordinal96"}
+{"/rva":203144,"/size":0,"/vaddr":6442654088,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd?$AA?$AA@"}
+{"/rva":251816,"/size":0,"/vaddr":6442702760,"@id":"??_C@_19GFDACHI@?$AAI?$AAn?$AAf?$AAo?$AA?$AA@"}
+{"/rva":204960,"/size":0,"/vaddr":6442655904,"@id":"??_C@_19LKKOIHJI@?$AA?4?$AAt?$AAm?$AAp?$AA?$AA@"}
+{"/rva":59472,"/size":16,"/vaddr":6442510416,"@id":"SHRegGetUSValueWStub"}
+{"/rva":67104,"/size":32,"/vaddr":6442518048,"@id":"__imp_load_IStream_WriteStr"}
+{"/rva":66944,"/size":32,"/vaddr":6442517888,"@id":"__imp_load_SHRegGetIntW"}
+{"/rva":69456,"/size":32,"/vaddr":6442520400,"@id":"__imp_load_SysFreeString"}
+{"/procedure_size":29,"/rva":4144,"/size":29,"/vaddr":6442455088,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4768,"/size":48,"@id":"PathIsDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111816,"/size":172,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44528,"/size":88,"@id":"AssocCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":92,"@id":"DPA_DestroyCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102800,"/size":256,"@id":"PathIsDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88048,"/size":16,"@id":"PathSkipRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46912,"/size":16,"@id":"StrRetToBufW"}

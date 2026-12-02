@@ -1,1 +1,16 @@
-{"/rva":14239,"/size":0,"/vaddr":6442465183,"@id":"HashData"}
+{"/rva":52272,"/size":0,"/vaddr":6442503216,"@id":"#ordinal266"}
+{"/rva":253312,"/size":0,"/vaddr":6442704256,"@id":"??_C@_1DM@PNDEDMLL@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAA?$AAx?$AAI?$AAn?$AAs?$AAt?$AAa?$AAl?$AAl?$AAe?$AAr?$AA?$AA@"}
+{"/rva":130256,"/size":404,"/vaddr":6442581200,"@id":"?MessageBoxCheckExDlgProc@@YA_JPEAUHWND__@@I_K_J@Z"}
+{"/rva":72304,"/size":12,"/vaddr":6442523248,"@id":"?RecordFailFast@details@wil@@YAHJ@Z"}
+{"/rva":11488,"/size":0,"/vaddr":6442462432,"@id":"?_GetCachedViewStatePropertyBag@@YAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGKAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":314464,"/size":0,"/vaddr":6442765408,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
+{"/rva":58720,"/size":0,"/vaddr":6442509664,"@id":"HashData"}
+{"/procedure_size":129,"/rva":37520,"/size":129,"/vaddr":6442488464,"@id":"InitPropVariantFromString"}
+{"/rva":153216,"/size":16,"/vaddr":6442604160,"@id":"SHPropertyBag_ReadInt"}
+{"/rva":52224,"/size":0,"/vaddr":6442503168,"@id":"StrRetToBSTR"}
+{"/rva":313848,"/size":0,"/vaddr":6442764792,"@id":"__hmod__api_ms_win_core_com_l1_1_1_dll"}
+{"/rva":188360,"/size":0,"/vaddr":6442639304,"@id":"__imp_CheckMenuItem"}
+{"/rva":188888,"/size":0,"/vaddr":6442639832,"@id":"__imp_DeviceIoControl"}
+{"/rva":191584,"/size":0,"/vaddr":6442642528,"@id":"__imp_GetFileVersionInfoSizeExA"}
+{"/rva":329352,"/size":0,"/vaddr":6442780296,"@id":"__imp_GetWindowLongW"}
+{"/rva":191944,"/size":0,"/vaddr":6442642888,"@id":"__imp_memcpy"}

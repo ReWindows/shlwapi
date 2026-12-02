@@ -1,4 +1,11 @@
-{"/rva":23430,"/size":0,"/vaddr":6442474374,"@id":"SHQueryValueExA"}
-{"/rva":25783,"/size":0,"/vaddr":6442476727,"@id":"SHRegSetUSValueA"}
-{"/rva":29225,"/size":0,"/vaddr":6442480169,"@id":"StrStrIA"}
-{"/rva":8752,"/size":0,"/vaddr":6442459696,"@id":"__xc_a"}
+{"/rva":202600,"/size":0,"/vaddr":6442653544,"@id":"??_C@_1M@HDJFFBAC@?$AA?4?$AAa?$AAi?$AAf?$AAc?$AA?$AA@"}
+{"/rva":25892,"/size":0,"/vaddr":6442476836,"@id":"?_AddEntryForOpenMetadata@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
+{"/procedure_size":64,"/rva":34048,"/size":64,"/vaddr":6442484992,"@id":"HrRegEnumKeyEx"}
+{"/rva":97328,"/size":0,"/vaddr":6442548272,"@id":"SHQueryValueExA"}
+{"/rva":88480,"/size":0,"/vaddr":6442539424,"@id":"SHRegSetUSValueA"}
+{"/rva":54416,"/size":0,"/vaddr":6442505360,"@id":"StrStrIA"}
+{"/rva":199096,"/size":0,"/vaddr":6442650040,"@id":"WPP_ThisDir_CTLGUID_ShellPerfTraceProvider"}
+{"/rva":168368,"/size":128,"/vaddr":6442619312,"@id":"ZoneCheckUrlA"}
+{"/rva":188288,"/size":0,"/vaddr":6442639232,"@id":"__imp_SetWindowTextW"}
+{"/rva":61056,"/size":32,"/vaddr":6442512000,"@id":"__imp_load_PSPropertyBag_WriteDWORD"}
+{"/rva":191984,"/size":0,"/vaddr":6442642928,"@id":"__xc_a"}

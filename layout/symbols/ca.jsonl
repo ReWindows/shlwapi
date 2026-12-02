@@ -1,1 +1,13 @@
-{"/procedure_size":37,"/rva":6560,"/size":37,"/vaddr":6442457504,"@id":"__DllMainCRTStartup$filt$4"}
+{"/rva":290704,"/size":0,"/vaddr":6442741648,"@id":"#ordinal224"}
+{"/rva":205968,"/size":0,"/vaddr":6442656912,"@id":"??_C@_0M@NNNKMEPA@desktop?4ini?$AA@"}
+{"/rva":196232,"/size":0,"/vaddr":6442647176,"@id":"??_C@_1BE@LLEILKPG@?$AA?$CF?$AAA?$AAP?$AAP?$AAD?$AAA?$AAT?$AAA?$AA?$CF?$AA?$AA@"}
+{"/rva":72340,"/size":24,"/vaddr":6442523284,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
+{"/rva":314136,"/size":0,"/vaddr":6442765080,"@id":"?moduleLock_@ModuleBase@Details@WRL@Microsoft@@0PEAXEA"}
+{"/procedure_size":421,"/rva":14672,"/size":421,"/vaddr":6442465616,"@id":"CRegPropertyBag::Write"}
+{"/rva":58672,"/size":16,"/vaddr":6442509616,"@id":"PathIsRelativeWStub"}
+{"/rva":46384,"/size":224,"/vaddr":6442497328,"@id":"SHSetParentHwnd"}
+{"/rva":314160,"/size":0,"/vaddr":6442765104,"@id":"WPP_MAIN_CB"}
+{"/procedure_size":84,"/rva":73270,"/size":84,"/vaddr":6442524214,"@id":"__DllMainCRTStartup$filt$4"}
+{"/rva":188992,"/size":0,"/vaddr":6442639936,"@id":"__imp_LoadLibraryExW"}
+{"/rva":190160,"/size":0,"/vaddr":6442641104,"@id":"__imp_PathIsPrefixW"}
+{"/rva":327744,"/size":0,"/vaddr":6442778688,"@id":"__imp_SysFreeString"}

@@ -1,1 +1,20 @@
-{"/rva":31708,"/size":0,"/vaddr":6442482652,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":294228,"/size":0,"/vaddr":6442745172,"@id":"#ordinal142"}
+{"/rva":290578,"/size":0,"/vaddr":6442741522,"@id":"#ordinal642"}
+{"/rva":205984,"/size":0,"/vaddr":6442656928,"@id":"??_C@_09CGIFMEEO@?$CFAPPDATA?$CF?$AA@"}
+{"/rva":197568,"/size":0,"/vaddr":6442648512,"@id":"??_C@_19FPOAHCMC@?$AAl?$AAa?$AAn?$AAg?$AA?$AA@"}
+{"/rva":204032,"/size":0,"/vaddr":6442654976,"@id":"??_C@_19KOPGNJIP@?$AA?4?$AAi?$AAn?$AAf?$AA?$AA@"}
+{"/rva":204136,"/size":0,"/vaddr":6442655080,"@id":"??_C@_19LDEELIIE@?$AA?4?$AAk?$AAs?$AAh?$AA?$AA@"}
+{"/rva":207624,"/size":0,"/vaddr":6442658568,"@id":"??_C@_1CA@NLGGCBOO@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr?$AA?$AA@"}
+{"/rva":154544,"/size":0,"/vaddr":6442605488,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@UISAXErrorHandler@@VNil@Details@23@V6723@V6723@V6723@V6723@V6723@V6723@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":35712,"/size":84,"/vaddr":6442486656,"@id":"?Alloc@CTCoAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
+{"/rva":10336,"/size":0,"/vaddr":6442461280,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/rva":49952,"/size":272,"/vaddr":6442500896,"@id":"FDSA_InsertItem"}
+{"/procedure_size":29,"/rva":41104,"/size":29,"/vaddr":6442492048,"@id":"InvokeWithCancelProc"}
+{"/rva":247856,"/size":0,"/vaddr":6442698800,"@id":"POLID_LowRiskFileTypes"}
+{"/rva":126452,"/size":180,"/vaddr":6442577396,"@id":"StringCchVPrintfExA"}
+{"/procedure_size":213,"/rva":30400,"/size":213,"/vaddr":6442481344,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_EnsureCapacity"}
+{"/rva":295960,"/size":0,"/vaddr":6442746904,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":296860,"/size":0,"/vaddr":6442747804,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":189024,"/size":0,"/vaddr":6442639968,"@id":"__imp_GetModuleFileNameA"}
+{"/rva":70464,"/size":32,"/vaddr":6442521408,"@id":"__imp_load_SetWindowLongW"}
+{"/rva":313992,"/size":0,"/vaddr":6442764936,"@id":"g_hinst"}
