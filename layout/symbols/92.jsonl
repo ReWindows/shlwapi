@@ -1,13 +1,2 @@
-{"/rva":299836,"/size":0,"/vaddr":6442750780,"@id":"#ordinal439"}
-{"/rva":212192,"/size":0,"/vaddr":6442663136,"@id":"??_C@_19LJBGDBGP@?$AA?4?$AAp?$AAr?$AAf@"}
-{"/rva":33440,"/size":32,"/vaddr":6442484384,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":33504,"/size":16,"/vaddr":6442484448,"@id":"?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
-{"/rva":113836,"/size":244,"/vaddr":6442564780,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
-{"/rva":166516,"/size":588,"/vaddr":6442617460,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
-{"/rva":323136,"/size":0,"/vaddr":6442774080,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":255528,"/size":0,"/vaddr":6442706472,"@id":"PKEY_LowKeywords"}
-{"/rva":74368,"/size":32,"/vaddr":6442525312,"@id":"SHDeleteEmptyKeyAStub"}
-{"/rva":178368,"/size":376,"/vaddr":6442629312,"@id":"ZoneConfigureW"}
-{"/rva":41151,"/size":18,"/vaddr":6442492095,"@id":"__imp_load_ShellExecuteExW"}
-{"/procedure_size":12,"/rva":4224,"/size":12,"/vaddr":6442455168,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
-{"/rva":337632,"/size":0,"/vaddr":6442788576,"@id":"api-ms-win-shcore-path-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":50552,"/size":0,"/vaddr":6442501496,"@id":"??_C@_1BI@CIKFNDJM@?$AAS?$AAK?$AAS?$AAe?$AAt?$AAV?$AAa?$AAl?$AAu?$AAe?$AAW@"}
+{"/rva":49496,"/size":0,"/vaddr":6442500440,"@id":"??_C@_1CI@NNCFKLAE@?$AAS?$AAt?$AAr?$AAF?$AAo?$AAr?$AAm?$AAa?$AAt?$AAB?$AAy?$AAt?$AAe?$AAS?$AAi@"}
