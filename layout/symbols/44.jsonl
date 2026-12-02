@@ -1,10 +1,10 @@
 {"/rva":240968,"/size":0,"/vaddr":6442691912,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE?$AA?$AA@"}
-{"/rva":86080,"/size":16,"/vaddr":6442537024,"@id":"PathBuildRootWStub"}
-{"/rva":53840,"/size":16,"/vaddr":6442504784,"@id":"PathIsFileSpecWStub"}
-{"/rva":52688,"/size":16,"/vaddr":6442503632,"@id":"PathIsNetworkPathWStub"}
-{"/rva":84608,"/size":0,"/vaddr":6442535552,"@id":"PathSkipRootW"}
-{"/procedure_size":149,"/rva":55480,"/size":149,"/vaddr":6442506424,"@id":"PrettifyFileDescription"}
-{"/rva":85760,"/size":16,"/vaddr":6442536704,"@id":"UrlCompareWStub"}
+{"/rva":86032,"/size":16,"/vaddr":6442536976,"@id":"PathBuildRootWStub"}
+{"/rva":53856,"/size":16,"/vaddr":6442504800,"@id":"PathIsFileSpecWStub"}
+{"/rva":52736,"/size":16,"/vaddr":6442503680,"@id":"PathIsNetworkPathWStub"}
+{"/rva":84560,"/size":0,"/vaddr":6442535504,"@id":"PathSkipRootW"}
+{"/procedure_size":149,"/rva":55496,"/size":149,"/vaddr":6442506440,"@id":"PrettifyFileDescription"}
+{"/rva":85712,"/size":16,"/vaddr":6442536656,"@id":"UrlCompareWStub"}
 {"/rva":184976,"/size":0,"/vaddr":6442635920,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
 {"/rva":185984,"/size":0,"/vaddr":6442636928,"@id":"__sz_USERENV_dll"}
 {"/rva":186000,"/size":0,"/vaddr":6442636944,"@id":"__sz_api_ms_win_core_com_l1_1_1_dll"}

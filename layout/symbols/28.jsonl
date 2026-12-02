@@ -1,9 +1,9 @@
-{"/rva":280388,"/size":0,"/vaddr":6442731332,"@id":"#ordinal119"}
-{"/rva":276642,"/size":0,"/vaddr":6442727586,"@id":"#ordinal490"}
-{"/rva":274750,"/size":0,"/vaddr":6442725694,"@id":"#ordinal55"}
-{"/rva":30496,"/size":204,"/vaddr":6442481440,"@id":"?_AddCachedViewStatePropertyBag@@YAXPEAVCViewStatePropertyBag@@@Z"}
-{"/procedure_size":219,"/rva":8204,"/size":219,"/vaddr":6442459148,"@id":"CXMLPropStore::~CXMLPropStore"}
-{"/rva":86144,"/size":16,"/vaddr":6442537088,"@id":"SHCopyKeyWStub"}
+{"/rva":280356,"/size":0,"/vaddr":6442731300,"@id":"#ordinal119"}
+{"/rva":276610,"/size":0,"/vaddr":6442727554,"@id":"#ordinal490"}
+{"/rva":274718,"/size":0,"/vaddr":6442725662,"@id":"#ordinal55"}
+{"/rva":30544,"/size":204,"/vaddr":6442481488,"@id":"?_AddCachedViewStatePropertyBag@@YAXPEAVCViewStatePropertyBag@@@Z"}
+{"/procedure_size":219,"/rva":8188,"/size":219,"/vaddr":6442459132,"@id":"CXMLPropStore::~CXMLPropStore"}
+{"/rva":86096,"/size":16,"/vaddr":6442537040,"@id":"SHCopyKeyWStub"}
 {"/rva":175624,"/size":0,"/vaddr":6442626568,"@id":"__imp_GetFileVersionInfoSizeExW"}
 {"/rva":172664,"/size":0,"/vaddr":6442623608,"@id":"__imp_GetMenuItemInfoA"}
 {"/rva":174736,"/size":0,"/vaddr":6442625680,"@id":"__imp_StrToIntExA"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57952,"/size":48,"@id":"#ordinal448"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125040,"/size":112,"@id":"#ordinal518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84032,"/size":16,"@id":"PathFindNextComponentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56752,"/size":64,"@id":"PathIsSystemFolderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62704,"/size":80,"@id":"_FindPESection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70448,"/size":32,"@id":"__imp_load_SetupDiEnumDeviceInterfaces"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57968,"/size":48,"@id":"#ordinal448"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124992,"/size":112,"@id":"#ordinal518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83984,"/size":16,"@id":"PathFindNextComponentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56768,"/size":64,"@id":"PathIsSystemFolderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62720,"/size":80,"@id":"_FindPESection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70464,"/size":32,"@id":"__imp_load_SetupDiEnumDeviceInterfaces"}

@@ -1,7 +1,7 @@
-{"/rva":280262,"/size":0,"/vaddr":6442731206,"@id":"#ordinal405"}
-{"/rva":51520,"/size":64,"/vaddr":6442502464,"@id":"FDSA_DeleteItem"}
-{"/rva":84400,"/size":0,"/vaddr":6442535344,"@id":"PathMatchSpecW"}
-{"/rva":86432,"/size":16,"/vaddr":6442537376,"@id":"SHQueryInfoKeyWStub"}
-{"/rva":48624,"/size":16,"/vaddr":6442499568,"@id":"StrCmpICWStub"}
+{"/rva":280230,"/size":0,"/vaddr":6442731174,"@id":"#ordinal405"}
+{"/rva":51568,"/size":64,"/vaddr":6442502512,"@id":"FDSA_DeleteItem"}
+{"/rva":84352,"/size":0,"/vaddr":6442535296,"@id":"PathMatchSpecW"}
+{"/rva":86384,"/size":16,"/vaddr":6442537328,"@id":"SHQueryInfoKeyWStub"}
+{"/rva":48672,"/size":16,"/vaddr":6442499616,"@id":"StrCmpICWStub"}
 {"/rva":319856,"/size":0,"/vaddr":6442770800,"@id":"__imp_PSPropertyBag_WriteULONGLONG"}
 {"/rva":174448,"/size":0,"/vaddr":6442625392,"@id":"__imp_PathMatchSpecExA"}

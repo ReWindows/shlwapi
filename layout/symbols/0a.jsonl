@@ -1,12 +1,12 @@
-{"/rva":286131,"/size":0,"/vaddr":6442737075,"@id":"#ordinal501"}
+{"/rva":286099,"/size":0,"/vaddr":6442737043,"@id":"#ordinal501"}
 {"/rva":193056,"/size":0,"/vaddr":6442644000,"@id":"??_C@_19EPFBBLOB@?$AA?4?$AAw?$AAs?$AAc?$AA?$AA@"}
 {"/rva":189264,"/size":0,"/vaddr":6442640208,"@id":"??_C@_19NAAHMDDH@?$AA?4?$AAp?$AAi?$AAf?$AA?$AA@"}
 {"/rva":237136,"/size":0,"/vaddr":6442688080,"@id":"??_C@_1BG@KMILHDAI@?$AAT?$AAe?$AAx?$AAt?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?$AA@"}
 {"/rva":236760,"/size":0,"/vaddr":6442687704,"@id":"??_C@_1BI@LKIHDJDG@?$AAU?$AAr?$AAl?$AAE?$AAn?$AAc?$AAo?$AAd?$AAi?$AAn?$AAg?$AA?$AA@"}
-{"/rva":48320,"/size":0,"/vaddr":6442499264,"@id":"PathIsURLW"}
-{"/rva":36000,"/size":44,"/vaddr":6442486944,"@id":"PathUnExpandEnvStringsForUserW"}
-{"/rva":137984,"/size":16,"/vaddr":6442588928,"@id":"SHPropertyBag_WriteRECTL"}
-{"/procedure_size":184,"/rva":115560,"/size":184,"/vaddr":6442566504,"@id":"StringExHandleOtherFlagsW"}
+{"/rva":48368,"/size":0,"/vaddr":6442499312,"@id":"PathIsURLW"}
+{"/rva":36048,"/size":44,"/vaddr":6442486992,"@id":"PathUnExpandEnvStringsForUserW"}
+{"/rva":137936,"/size":16,"/vaddr":6442588880,"@id":"SHPropertyBag_WriteRECTL"}
+{"/procedure_size":184,"/rva":115512,"/size":184,"/vaddr":6442566456,"@id":"StringExHandleOtherFlagsW"}
 {"/rva":189488,"/size":0,"/vaddr":6442640432,"@id":"_GUID_5ebc8d33_d04e_4576_ae40_0a8631f319e6"}
 {"/procedure_size":84,"/rva":71510,"/size":84,"/vaddr":6442522454,"@id":"__DllMainCRTStartup$filt$0"}
 {"/rva":174176,"/size":0,"/vaddr":6442625120,"@id":"__imp_PathCommonPrefixW"}

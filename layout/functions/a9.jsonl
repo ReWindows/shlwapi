@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168368,"/size":51,"@id":"<lambda_390c66c2908903922ef572b807d19e3b>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19508,"/size":48,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159408,"/size":160,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101440,"/size":256,"@id":"AssocQueryKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84144,"/size":16,"@id":"PathIsPrefixA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93792,"/size":68,"@id":"PathUnmakeSystemFolderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60080,"/size":32,"@id":"__imp_load_PSPropertyBag_ReadPropertyKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168432,"/size":51,"@id":"<lambda_390c66c2908903922ef572b807d19e3b>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19492,"/size":48,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159472,"/size":160,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101392,"/size":256,"@id":"AssocQueryKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84096,"/size":16,"@id":"PathIsPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93744,"/size":68,"@id":"PathUnmakeSystemFolderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60096,"/size":32,"@id":"__imp_load_PSPropertyBag_ReadPropertyKey"}

@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":45456,"/size":120,"@id":"?GetConnectionPointSink@@YAJPEAUIUnknown@@PEBU_GUID@@PEAPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89984,"/size":512,"@id":"PathCompactPathExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59376,"/size":32,"@id":"__imp_load_PSPropertyBag_WriteSHORT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64176,"/size":32,"@id":"__imp_load_SHCreateMemStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45504,"/size":120,"@id":"?GetConnectionPointSink@@YAJPEAUIUnknown@@PEBU_GUID@@PEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89936,"/size":512,"@id":"PathCompactPathExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59392,"/size":32,"@id":"__imp_load_PSPropertyBag_WriteSHORT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64192,"/size":32,"@id":"__imp_load_SHCreateMemStream"}

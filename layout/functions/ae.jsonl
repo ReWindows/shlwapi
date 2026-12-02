@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":133232,"/size":80,"@id":"#ordinal366"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41712,"/size":268,"@id":"?_ProcessDetach@@YAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83968,"/size":16,"@id":"PathCreateFromUrlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85248,"/size":16,"@id":"StrChrNIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85920,"/size":16,"@id":"UrlIsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133184,"/size":80,"@id":"#ordinal366"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41760,"/size":268,"@id":"?_ProcessDetach@@YAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83920,"/size":16,"@id":"PathCreateFromUrlAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85200,"/size":16,"@id":"StrChrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85872,"/size":16,"@id":"UrlIsA"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":56848,"/size":96,"@id":"#ordinal269"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147816,"/size":180,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24816,"/size":31,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":144,"@id":"PathIsDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84672,"/size":16,"@id":"PathUnExpandEnvStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56864,"/size":96,"@id":"#ordinal269"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147880,"/size":180,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24864,"/size":31,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51920,"/size":144,"@id":"PathIsDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84624,"/size":16,"@id":"PathUnExpandEnvStringsA"}

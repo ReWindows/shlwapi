@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":131432,"/size":56,"@id":"?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AV?$SyncLockT@USRWLockExclusiveTraits@HandleTraits@Wrappers@WRL@Microsoft@@@Details@234@PEAU_RTL_SRWLOCK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98028,"/size":120,"@id":"?_AssocOpenRegKey@@YAJPEAUHKEY__@@PEBGKPEAPEAU1@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21840,"/size":16,"@id":"IStream_Size"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64720,"/size":32,"@id":"__imp_load_SHAnsiToAnsi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66848,"/size":32,"@id":"__imp_load_SHGlobalCounterGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131384,"/size":56,"@id":"?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AV?$SyncLockT@USRWLockExclusiveTraits@HandleTraits@Wrappers@WRL@Microsoft@@@Details@234@PEAU_RTL_SRWLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97980,"/size":120,"@id":"?_AssocOpenRegKey@@YAJPEAUHKEY__@@PEBGKPEAPEAU1@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21888,"/size":16,"@id":"IStream_Size"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64736,"/size":32,"@id":"__imp_load_SHAnsiToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66864,"/size":32,"@id":"__imp_load_SHGlobalCounterGetValue"}

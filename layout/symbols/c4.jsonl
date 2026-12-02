@@ -1,7 +1,7 @@
 {"/rva":192944,"/size":0,"/vaddr":6442643888,"@id":"??_C@_19BLGIJNNO@?$AA?4?$AAv?$AAb?$AAs?$AA?$AA@"}
 {"/rva":235144,"/size":0,"/vaddr":6442686088,"@id":"??_C@_19FHBCDCCA@?$AAt?$AAy?$AAp?$AAe?$AA?$AA@"}
-{"/rva":56960,"/size":272,"/vaddr":6442507904,"@id":"AssocQueryStringW"}
+{"/rva":56976,"/size":272,"/vaddr":6442507920,"@id":"AssocQueryStringW"}
 {"/rva":186960,"/size":0,"/vaddr":6442637904,"@id":"BHID_SFObject"}
-{"/rva":40688,"/size":432,"/vaddr":6442491632,"@id":"SHReadDataBlockList"}
-{"/rva":84976,"/size":0,"/vaddr":6442535920,"@id":"SHRegQueryInfoUSKeyA"}
+{"/rva":40736,"/size":432,"/vaddr":6442491680,"@id":"SHReadDataBlockList"}
+{"/rva":84928,"/size":0,"/vaddr":6442535872,"@id":"SHRegQueryInfoUSKeyA"}
 {"/rva":320200,"/size":0,"/vaddr":6442771144,"@id":"__imp_SHLockSharedEx"}
