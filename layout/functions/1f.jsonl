@@ -1,3 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":13056,"/size":272,"@id":"#ordinal581"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13584,"/size":272,"@id":"ColorHLSToRGB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7275,"/size":18,"@id":"__imp_load_SHGetCurColorRes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195792,"/size":32,"@id":"#ordinal527"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157376,"/size":16,"@id":"#ordinal542"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32272,"/size":320,"@id":"#ordinal581"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180628,"/size":56,"@id":"??1?$test_data_control@V?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89988,"/size":36,"@id":"??1last_error_context@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91456,"/size":128,"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44928,"/size":32,"@id":"?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49184,"/size":364,"@id":"ColorHLSToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50656,"/size":32,"@id":"PathCanonicalizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84512,"/size":32,"@id":"PathCommonPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68316,"/size":188,"@id":"SHIsCurrentAppElevated"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119456,"/size":36,"@id":"wil_QueryFeatureState"}

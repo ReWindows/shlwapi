@@ -1,2 +1,10 @@
-{"@id":"#ordinal471","symbol_ids":["#ordinal471","SHCreatePropertyBagOnRegKey_Forwarder"]}
-{"@id":"__imp_load_PathSetDlgItemPathW","symbol_ids":["__imp_load_PathSetDlgItemPathW"]}
+{"@id":"#ordinal471","symbol_ids":["#ordinal471","SHCreatePropertyBagOnRegKey"]}
+{"@id":"??1?$out_param_t@V?$unique_ptr@U_ITEMIDLIST_ABSOLUTE@@U?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@@wistd@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$out_param_t@V?$unique_ptr@U_ITEMIDLIST_ABSOLUTE@@U?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@@wistd@@@details@wil@@QEAA@XZ"]}
+{"@id":"?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z","symbol_ids":["?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z"]}
+{"@id":"AssocQueryStringByKeyA","symbol_ids":["AssocQueryStringByKeyA"]}
+{"@id":"IUnknown_GetSite","symbol_ids":["IUnknown_GetSite","IUnknown_GetSiteStub"]}
+{"@id":"SHCreateStreamOnFileW","symbol_ids":["SHCreateStreamOnFileW","SHCreateStreamOnFileWStub"]}
+{"@id":"StrStrW","symbol_ids":["StrStrW","StrStrWStub"]}
+{"@id":"UrlCombineW","symbol_ids":["UrlCombineW","UrlCombineWStub"]}
+{"@id":"__imp_load_GetParent","symbol_ids":["__imp_load_GetParent"]}
+{"@id":"__std_type_info_destroy_list","symbol_ids":["__std_type_info_destroy_list","_o___std_type_info_destroy_list"]}

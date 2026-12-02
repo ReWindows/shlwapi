@@ -1,2 +1,6 @@
-{"@id":"#ordinal220","symbol_ids":["#ordinal220","SHSetDefaultDialogFont_Forwarder"]}
-{"@id":"#ordinal355","symbol_ids":["#ordinal355","IUnknown_EnableModeless_Forwarder"]}
+{"@id":"#ordinal220","symbol_ids":["#ordinal220","SHSetDefaultDialogFont"]}
+{"@id":"#ordinal355","symbol_ids":["#ordinal355","IUnknown_EnableModeless"]}
+{"@id":"??_ECIniPropertyBag@@EEAAPEAXI@Z","symbol_ids":["??_ECIniPropertyBag@@EEAAPEAXI@Z","??_GCIniPropertyBag@@EEAAPEAXI@Z"]}
+{"@id":"?GetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z","symbol_ids":["?GetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"]}
+{"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z","symbol_ids":["?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z"]}
+{"@id":"__imp_load_CoUninitialize","symbol_ids":["__imp_load_CoUninitialize"]}

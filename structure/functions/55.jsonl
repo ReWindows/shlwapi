@@ -1,0 +1,10 @@
+{"@id":"#ordinal120","symbol_ids":["#ordinal120","RegCreateKeyExWrapW"]}
+{"@id":"#ordinal436","symbol_ids":["#ordinal436","CLSIDFromStringWrap"]}
+{"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z","symbol_ids":["??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"]}
+{"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z","symbol_ids":["?reserve@write_buffer@tson@@AEAA_N_K@Z"]}
+{"@id":"__imp_load_IStream_WriteStr","symbol_ids":["__imp_load_IStream_WriteStr"]}
+{"@id":"__imp_load_SHRegGetIntW","symbol_ids":["__imp_load_SHRegGetIntW"]}
+{"@id":"__imp_load_SysFreeString","symbol_ids":["__imp_load_SysFreeString"]}
+{"@id":"__scrt_initialize_default_local_stdio_options","symbol_ids":["__scrt_initialize_default_local_stdio_options"]}
+{"@id":"memcpy_s","symbol_ids":["memcpy_s"]}
+{"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"]}

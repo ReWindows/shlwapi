@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30320,"/size":304,"@id":"#ordinal545"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26976,"/size":256,"@id":"SHAutoComplete"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5239,"/size":12,"@id":"_initterm_e"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63472,"/size":304,"@id":"#ordinal545"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179976,"/size":60,"@id":"??0CDesktopUpgradePropertyBag@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64224,"/size":16,"@id":"?GetObjectCount@ModuleBase@Details@WRL@Microsoft@@UEBAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202444,"/size":104,"@id":"?InitVariantFromString@@YAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190144,"/size":160,"@id":"?serialize@?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238276,"/size":100,"@id":"DSA_InsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98832,"/size":32,"@id":"IStream_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159472,"/size":448,"@id":"SHAutoComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76354,"/size":12,"@id":"_initterm_e"}

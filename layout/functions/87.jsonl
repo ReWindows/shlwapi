@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":23264,"/size":272,"@id":"PathFindOnPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231424,"/size":192,"@id":"#ordinal232"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161696,"/size":304,"@id":"#ordinal291"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61504,"/size":192,"@id":"#ordinal561"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89752,"/size":132,"@id":"??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68504,"/size":40,"@id":"?ResultFromWin32FromStatus@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187480,"/size":264,"@id":"?finishNode@output_archive@tson@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142032,"/size":16,"@id":"PathFindOnPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84736,"/size":32,"@id":"PathGetCharTypeW"}
