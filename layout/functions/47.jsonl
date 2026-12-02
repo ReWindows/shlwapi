@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":174080,"/size":372,"@id":"?Init@CStrIn@@IEAAXPEBGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144708,"/size":168,"@id":"?InitPropVariantFromString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77396,"/size":252,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167104,"/size":544,"@id":"?characters@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132736,"/size":32,"@id":"SHLockShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51591,"/size":25,"@id":"__imp_load_GetClientRect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47068,"/size":18,"@id":"__imp_load_IUnknown_GetSite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33632,"/size":16,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41673,"/size":18,"@id":"__imp_load_SHInvokeCommand"}
