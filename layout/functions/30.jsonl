@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":8448,"/size":1312,"@id":"#ordinal6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165632,"/size":32,"@id":"#ordinal636"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15984,"/size":256,"@id":"?Read@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211060,"/size":92,"@id":"DSA_Destroy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65088,"/size":464,"@id":"PathMakeSystemFolderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145856,"/size":416,"@id":"SHMessageBoxCheckW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89664,"/size":32,"@id":"SHRegSetPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54060,"/size":18,"@id":"__imp_load_CreateStreamOnHGlobal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52880,"/size":18,"@id":"__imp_load_SHWindowsPolicy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165600,"/size":32,"@id":"#ordinal636"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13568,"/size":256,"@id":"?Read@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211028,"/size":92,"@id":"DSA_Destroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65072,"/size":464,"@id":"PathMakeSystemFolderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146368,"/size":416,"@id":"SHMessageBoxCheckW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89648,"/size":32,"@id":"SHRegSetPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54044,"/size":18,"@id":"__imp_load_CreateStreamOnHGlobal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52864,"/size":18,"@id":"__imp_load_SHWindowsPolicy"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":211620,"/size":808,"@id":"?IERegGetValueInternal@@YAJIPEAKPEAX00PEBG2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19884,"/size":116,"@id":"?_LookupKnownTypeByType@@YAPEBUKNOWNTYPE@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38016,"/size":16,"@id":"?processingInstruction@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88800,"/size":32,"@id":"IUnknown_AtomicRelease"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32256,"/size":32,"@id":"StrRetToStrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211588,"/size":808,"@id":"?IERegGetValueInternal@@YAJIPEAKPEAX00PEBG2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17468,"/size":116,"@id":"?_LookupKnownTypeByType@@YAPEBUKNOWNTYPE@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38000,"/size":16,"@id":"?processingInstruction@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88784,"/size":32,"@id":"IUnknown_AtomicRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32240,"/size":32,"@id":"StrRetToStrW"}
