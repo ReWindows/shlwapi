@@ -1,6 +1,6 @@
 {"/rva":114720,"/size":0,"/vaddr":6442565664,"@id":"#ordinal190"}
 {"/rva":135920,"/size":0,"/vaddr":6442586864,"@id":"#ordinal549"}
-{"/rva":261920,"/size":0,"/vaddr":6442712864,"@id":"??_C@_1JK@LIADLGPF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
+{"/rva":261872,"/size":0,"/vaddr":6442712816,"@id":"??_C@_1JK@LIADLGPF@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
 {"/rva":142888,"/size":60,"/vaddr":6442593832,"@id":"?AppendPtr@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAAJPEAUPROPVALUERESULT@@PEAH@Z"}
 {"/rva":156428,"/size":188,"/vaddr":6442607372,"@id":"?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z"}
 {"/rva":322520,"/size":0,"/vaddr":6442773464,"@id":"?objectCount_@ModuleBase@Details@WRL@Microsoft@@1KC"}
@@ -8,12 +8,12 @@
 {"/rva":138192,"/size":32,"/vaddr":6442589136,"@id":"SHPropertyBag_ReadBSTR"}
 {"/rva":184040,"/size":116,"/vaddr":6442634984,"@id":"TaskDialogIndirect"}
 {"/rva":64560,"/size":20,"/vaddr":6442515504,"@id":"UrlUnescapeAStub"}
-{"/rva":204152,"/size":0,"/vaddr":6442655096,"@id":"WPP_ThisDir_CTLGUID_ShellTraceHomeGroupProvider"}
-{"/rva":198352,"/size":0,"/vaddr":6442649296,"@id":"__imp_CreateActCtxW"}
+{"/rva":204136,"/size":0,"/vaddr":6442655080,"@id":"WPP_ThisDir_CTLGUID_ShellTraceHomeGroupProvider"}
+{"/rva":198336,"/size":0,"/vaddr":6442649280,"@id":"__imp_CreateActCtxW"}
 {"/rva":337088,"/size":0,"/vaddr":6442788032,"@id":"__imp_GetSystemMetrics"}
 {"/rva":336816,"/size":0,"/vaddr":6442787760,"@id":"__imp_SHUnicodeToAnsiCP"}
-{"/rva":199200,"/size":0,"/vaddr":6442650144,"@id":"__imp__lock"}
+{"/rva":199184,"/size":0,"/vaddr":6442650128,"@id":"__imp__lock"}
 {"/rva":46726,"/size":18,"/vaddr":6442497670,"@id":"__imp_load_PathIsNetworkPathW"}
 {"/rva":41133,"/size":18,"/vaddr":6442492077,"@id":"__imp_load_SHEvaluateSystemCommandTemplate"}
-{"/rva":284064,"/size":0,"/vaddr":6442735008,"@id":"GDI32_NULL_THUNK_DATA_DLB"}
-{"/rva":283456,"/size":0,"/vaddr":6442734400,"@id":"SHCORE_NULL_THUNK_DATA_DLB"}
+{"/rva":284016,"/size":0,"/vaddr":6442734960,"@id":"GDI32_NULL_THUNK_DATA_DLB"}
+{"/rva":283408,"/size":0,"/vaddr":6442734352,"@id":"SHCORE_NULL_THUNK_DATA_DLB"}

@@ -1,11 +1,11 @@
-{"/rva":296796,"/size":0,"/vaddr":6442747740,"@id":"#ordinal117"}
-{"/rva":298338,"/size":0,"/vaddr":6442749282,"@id":"#ordinal247"}
+{"/rva":296748,"/size":0,"/vaddr":6442747692,"@id":"#ordinal117"}
+{"/rva":298290,"/size":0,"/vaddr":6442749234,"@id":"#ordinal247"}
 {"/rva":38448,"/size":0,"/vaddr":6442489392,"@id":"#ordinal269"}
-{"/rva":293945,"/size":0,"/vaddr":6442744889,"@id":"#ordinal303"}
-{"/rva":298922,"/size":0,"/vaddr":6442749866,"@id":"#ordinal627"}
+{"/rva":293897,"/size":0,"/vaddr":6442744841,"@id":"#ordinal303"}
+{"/rva":298874,"/size":0,"/vaddr":6442749818,"@id":"#ordinal627"}
 {"/rva":140476,"/size":216,"/vaddr":6442591420,"@id":"??$_InitializeHelper@V<lambda_fe718337787c493ce2d833414db25eba>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_fe718337787c493ce2d833414db25eba>@@@Z"}
-{"/rva":207928,"/size":0,"/vaddr":6442658872,"@id":"??_C@_19FEENMNMN@?$AA?4?$AAt?$AAi?$AAf@"}
-{"/rva":212104,"/size":0,"/vaddr":6442663048,"@id":"??_C@_19GPOEFJCE@?$AA?4?$AAm?$AAs?$AAt@"}
+{"/rva":207912,"/size":0,"/vaddr":6442658856,"@id":"??_C@_19FEENMNMN@?$AA?4?$AAt?$AAi?$AAf@"}
+{"/rva":212056,"/size":0,"/vaddr":6442663000,"@id":"??_C@_19GPOEFJCE@?$AA?4?$AAm?$AAs?$AAt@"}
 {"/rva":173360,"/size":208,"/vaddr":6442624304,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
 {"/rva":14088,"/size":0,"/vaddr":6442465032,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
 {"/rva":96848,"/size":48,"/vaddr":6442547792,"@id":"CharUpperNoDBCSW"}
@@ -14,9 +14,9 @@
 {"/rva":61712,"/size":0,"/vaddr":6442512656,"@id":"PathUnExpandEnvStringsA"}
 {"/rva":132704,"/size":32,"/vaddr":6442583648,"@id":"SHLockSharedExStub"}
 {"/rva":336304,"/size":0,"/vaddr":6442787248,"@id":"__imp_PSPropertyBag_ReadGUID"}
-{"/rva":197768,"/size":0,"/vaddr":6442648712,"@id":"__imp_PathCombineA"}
-{"/rva":197800,"/size":0,"/vaddr":6442648744,"@id":"__imp_PathQuoteSpacesA"}
+{"/rva":197752,"/size":0,"/vaddr":6442648696,"@id":"__imp_PathCombineA"}
+{"/rva":197784,"/size":0,"/vaddr":6442648728,"@id":"__imp_PathQuoteSpacesA"}
 {"/rva":337496,"/size":0,"/vaddr":6442788440,"@id":"__imp_RegEnumKeyW"}
-{"/rva":197936,"/size":0,"/vaddr":6442648880,"@id":"__imp_StrStrIA"}
+{"/rva":197920,"/size":0,"/vaddr":6442648864,"@id":"__imp_StrStrIA"}
 {"/rva":336208,"/size":0,"/vaddr":6442787152,"@id":"__imp_VariantClear"}
 {"/procedure_size":5,"/rva":54464,"/size":5,"/vaddr":6442505408,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

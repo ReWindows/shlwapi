@@ -1,5 +1,5 @@
-{"/rva":293968,"/size":0,"/vaddr":6442744912,"@id":"#ordinal98"}
-{"/rva":212632,"/size":0,"/vaddr":6442663576,"@id":"??_C@_1BA@DLCJLAIK@?$AA?4?$AAw?$AAe?$AAb?$AAp?$AAn?$AAp@"}
+{"/rva":293920,"/size":0,"/vaddr":6442744864,"@id":"#ordinal98"}
+{"/rva":212584,"/size":0,"/vaddr":6442663528,"@id":"??_C@_1BA@DLCJLAIK@?$AA?4?$AAw?$AAe?$AAb?$AAp?$AAn?$AAp@"}
 {"/rva":87464,"/size":244,"/vaddr":6442538408,"@id":"?SHWindowsPolicyAllocValue@@YAJAEBU_GUID@@PEAPEAXPEAK@Z"}
 {"/rva":71444,"/size":340,"/vaddr":6442522388,"@id":"?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z"}
 {"/rva":60112,"/size":32,"/vaddr":6442511056,"@id":"PathAddExtensionWStub"}
@@ -7,8 +7,8 @@
 {"/rva":132608,"/size":0,"/vaddr":6442583552,"@id":"SHAllocShared"}
 {"/rva":74336,"/size":0,"/vaddr":6442525280,"@id":"SHCreateThreadRef"}
 {"/rva":320520,"/size":0,"/vaddr":6442771464,"@id":"__hmod__SHELL32_dll"}
-{"/rva":198656,"/size":0,"/vaddr":6442649600,"@id":"__imp_GetWindowsDirectoryA"}
+{"/rva":198640,"/size":0,"/vaddr":6442649584,"@id":"__imp_GetWindowsDirectoryA"}
 {"/rva":337120,"/size":0,"/vaddr":6442788064,"@id":"__imp_SendNotifyMessageW"}
-{"/rva":198056,"/size":0,"/vaddr":6442649000,"@id":"__imp_StrSpnA"}
+{"/rva":198040,"/size":0,"/vaddr":6442648984,"@id":"__imp_StrSpnA"}
 {"/rva":51223,"/size":139,"/vaddr":6442502167,"@id":"__imp_load_SetupDiGetClassDevsW"}
 {"/rva":338240,"/size":0,"/vaddr":6442789184,"@id":"ext-ms-win-rtcore-gdi-devcaps-l1-1-0_NULL_THUNK_DATA_DLA"}

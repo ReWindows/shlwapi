@@ -1,6 +1,6 @@
-{"/rva":302959,"/size":0,"/vaddr":6442753903,"@id":"#ordinal149"}
+{"/rva":302911,"/size":0,"/vaddr":6442753855,"@id":"#ordinal149"}
 {"/rva":92640,"/size":0,"/vaddr":6442543584,"@id":"#ordinal407"}
-{"/rva":257056,"/size":0,"/vaddr":6442708000,"@id":"??_C@_1CE@PAICIEMF@?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AA_?$AAC?$AAh?$AAe?$AAc?$AAk?$AA_?$AAP?$AAa@"}
+{"/rva":257008,"/size":0,"/vaddr":6442707952,"@id":"??_C@_1CE@PAICIEMF@?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AA_?$AAC?$AAh?$AAe?$AAc?$AAk?$AA_?$AAP?$AAa@"}
 {"/rva":323088,"/size":0,"/vaddr":6442774032,"@id":"?g_pfnRaiseFailFastException@details@wil@@3P6AXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@ZEA"}
 {"/rva":130720,"/size":0,"/vaddr":6442581664,"@id":"CCDllGetVersion"}
 {"/rva":33008,"/size":32,"/vaddr":6442483952,"@id":"SHCreateThreadStub"}
@@ -9,6 +9,6 @@
 {"/rva":107196,"/size":264,"/vaddr":6442558140,"@id":"_StrFromTimeIntervalW"}
 {"/rva":337432,"/size":0,"/vaddr":6442788376,"@id":"__imp_CoUninitialize"}
 {"/rva":336040,"/size":0,"/vaddr":6442786984,"@id":"__imp_GetDIBits"}
-{"/rva":198784,"/size":0,"/vaddr":6442649728,"@id":"__imp_IsInternetESCEnabled"}
-{"/rva":198808,"/size":0,"/vaddr":6442649752,"@id":"__imp_UrlCombineW"}
-{"/rva":199160,"/size":0,"/vaddr":6442650104,"@id":"__imp___CxxFrameHandler3"}
+{"/rva":198768,"/size":0,"/vaddr":6442649712,"@id":"__imp_IsInternetESCEnabled"}
+{"/rva":198792,"/size":0,"/vaddr":6442649736,"@id":"__imp_UrlCombineW"}
+{"/rva":199144,"/size":0,"/vaddr":6442650088,"@id":"__imp___CxxFrameHandler3"}

@@ -1,7 +1,7 @@
-{"/rva":298394,"/size":0,"/vaddr":6442749338,"@id":"#ordinal245"}
+{"/rva":298346,"/size":0,"/vaddr":6442749290,"@id":"#ordinal245"}
 {"/rva":131504,"/size":0,"/vaddr":6442582448,"@id":"#ordinal286"}
-{"/rva":211392,"/size":0,"/vaddr":6442662336,"@id":"??_C@_19MFCGFKFD@?$AA?4?$AAc?$AAn?$AAt@"}
-{"/rva":260944,"/size":0,"/vaddr":6442711888,"@id":"??_C@_1DK@JHHHCCDE@?$AAO?$AAn?$AAl?$AAy?$AAU?$AAs?$AAe?$AAA?$AAX?$AAI?$AAS?$AAf?$AAo?$AAr?$AAA@"}
+{"/rva":211376,"/size":0,"/vaddr":6442662320,"@id":"??_C@_19MFCGFKFD@?$AA?4?$AAc?$AAn?$AAt@"}
+{"/rva":260896,"/size":0,"/vaddr":6442711840,"@id":"??_C@_1DK@JHHHCCDE@?$AAO?$AAn?$AAl?$AAy?$AAU?$AAs?$AAe?$AAA?$AAX?$AAI?$AAS?$AAf?$AAo?$AAr?$AAA@"}
 {"/rva":136368,"/size":276,"/vaddr":6442587312,"@id":"?Read@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
 {"/rva":150864,"/size":216,"/vaddr":6442601808,"@id":"?StringCchCopyNExW@@YAJPEAG_KPEBG1PEAPEAGPEA_KK@Z"}
 {"/rva":34000,"/size":144,"/vaddr":6442484944,"@id":"IUnknown_CPContainerOnChanged"}
@@ -10,10 +10,10 @@
 {"/rva":116896,"/size":32,"/vaddr":6442567840,"@id":"SHCheckMenuItem"}
 {"/rva":105184,"/size":32,"/vaddr":6442556128,"@id":"StrRetToBSTRStub"}
 {"/rva":64144,"/size":32,"/vaddr":6442515088,"@id":"UrlCreateFromPathAStub"}
-{"/rva":198528,"/size":0,"/vaddr":6442649472,"@id":"__imp_AcquireSRWLockExclusive"}
-{"/rva":197504,"/size":0,"/vaddr":6442648448,"@id":"__imp_PathAddExtensionW"}
-{"/rva":198872,"/size":0,"/vaddr":6442649816,"@id":"__imp_UrlIsW"}
+{"/rva":198512,"/size":0,"/vaddr":6442649456,"@id":"__imp_AcquireSRWLockExclusive"}
+{"/rva":197488,"/size":0,"/vaddr":6442648432,"@id":"__imp_PathAddExtensionW"}
+{"/rva":198856,"/size":0,"/vaddr":6442649800,"@id":"__imp_UrlIsW"}
 {"/rva":48605,"/size":0,"/vaddr":6442499549,"@id":"__tailMerge_api_ms_win_core_winrt_error_l1_1_0_dll"}
-{"/rva":196712,"/size":0,"/vaddr":6442647656,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":198408,"/size":0,"/vaddr":6442649352,"@id":"api-ms-win-core-string-l2-1-0_NULL_THUNK_DATA"}
-{"/rva":284016,"/size":0,"/vaddr":6442734960,"@id":"apphelp_NULL_THUNK_DATA_DLB"}
+{"/rva":196696,"/size":0,"/vaddr":6442647640,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":198392,"/size":0,"/vaddr":6442649336,"@id":"api-ms-win-core-string-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":283968,"/size":0,"/vaddr":6442734912,"@id":"apphelp_NULL_THUNK_DATA_DLB"}

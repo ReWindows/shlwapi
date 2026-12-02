@@ -1,6 +1,6 @@
-{"/rva":212208,"/size":0,"/vaddr":6442663152,"@id":"??_C@_19BKKFGAK@?$AA?4?$AAp?$AAr?$AAg@"}
-{"/rva":207752,"/size":0,"/vaddr":6442658696,"@id":"??_C@_1BC@OFMIOBLB@?$AAd?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt@"}
-{"/rva":254184,"/size":0,"/vaddr":6442705128,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ@"}
+{"/rva":212160,"/size":0,"/vaddr":6442663104,"@id":"??_C@_19BKKFGAK@?$AA?4?$AAp?$AAr?$AAg@"}
+{"/rva":207736,"/size":0,"/vaddr":6442658680,"@id":"??_C@_1BC@OFMIOBLB@?$AAd?$AAo?$AAc?$AAu?$AAm?$AAe?$AAn?$AAt@"}
+{"/rva":254136,"/size":0,"/vaddr":6442705080,"@id":"??_C@_1O@CEDCILHN@?$AA?$CI?$AAn?$AAu?$AAl?$AAl?$AA?$CJ@"}
 {"/rva":142256,"/size":48,"/vaddr":6442593200,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@UISAXErrorHandler@@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":174080,"/size":372,"/vaddr":6442625024,"@id":"?Init@CStrIn@@IEAAXPEBGH@Z"}
 {"/rva":144708,"/size":168,"/vaddr":6442595652,"@id":"?InitPropVariantFromString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
@@ -12,9 +12,9 @@
 {"/rva":63216,"/size":32,"/vaddr":6442514160,"@id":"StrCpyNWStub"}
 {"/rva":64176,"/size":32,"/vaddr":6442515120,"@id":"UrlCreateFromPathWStub"}
 {"/rva":64464,"/size":32,"/vaddr":6442515408,"@id":"UrlIsNoHistoryAStub"}
-{"/rva":197320,"/size":0,"/vaddr":6442648264,"@id":"__imp_PathSkipRootW"}
+{"/rva":197304,"/size":0,"/vaddr":6442648248,"@id":"__imp_PathSkipRootW"}
 {"/rva":51591,"/size":25,"/vaddr":6442502535,"@id":"__imp_load_GetClientRect"}
 {"/rva":47068,"/size":18,"/vaddr":6442498012,"@id":"__imp_load_IUnknown_GetSite"}
 {"/rva":33632,"/size":16,"/vaddr":6442484576,"@id":"_purecall"}
-{"/rva":199112,"/size":0,"/vaddr":6442650056,"@id":"api-ms-win-core-versionansi-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":276968,"/size":0,"/vaddr":6442727912,"@id":"api-ms-win-shcore-comhelpers-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":199096,"/size":0,"/vaddr":6442650040,"@id":"api-ms-win-core-versionansi-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":276920,"/size":0,"/vaddr":6442727864,"@id":"api-ms-win-shcore-comhelpers-l1-1-0_NULL_THUNK_DATA_DLN"}

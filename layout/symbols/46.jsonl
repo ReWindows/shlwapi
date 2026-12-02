@@ -1,9 +1,9 @@
-{"/rva":212656,"/size":0,"/vaddr":6442663600,"@id":"??_C@_19EPFBBLOB@?$AA?4?$AAw?$AAs?$AAc@"}
+{"/rva":212608,"/size":0,"/vaddr":6442663552,"@id":"??_C@_19EPFBBLOB@?$AA?4?$AAw?$AAs?$AAc@"}
 {"/rva":70156,"/size":32,"/vaddr":6442521100,"@id":"?RecordException@details@wil@@YAHJ@Z"}
 {"/rva":73856,"/size":32,"/vaddr":6442524800,"@id":"IStream_ResetStub"}
-{"/rva":299236,"/size":0,"/vaddr":6442750180,"@id":"SHDeleteOrphanKeyA"}
+{"/rva":299188,"/size":0,"/vaddr":6442750132,"@id":"SHDeleteOrphanKeyA"}
 {"/rva":121168,"/size":96,"/vaddr":6442572112,"@id":"SHUnregisterClassesA"}
 {"/rva":30208,"/size":0,"/vaddr":6442481152,"@id":"UrlCanonicalizeW"}
-{"/rva":197400,"/size":0,"/vaddr":6442648344,"@id":"__imp_PathMatchSpecExW"}
-{"/rva":197168,"/size":0,"/vaddr":6442648112,"@id":"__imp_PathUnExpandEnvStringsA"}
+{"/rva":197384,"/size":0,"/vaddr":6442648328,"@id":"__imp_PathMatchSpecExW"}
+{"/rva":197152,"/size":0,"/vaddr":6442648096,"@id":"__imp_PathUnExpandEnvStringsA"}
 {"/rva":41277,"/size":139,"/vaddr":6442492221,"@id":"__imp_load_PSFormatDateTimeW"}

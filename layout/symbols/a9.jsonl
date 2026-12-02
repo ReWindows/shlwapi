@@ -1,5 +1,5 @@
 {"/rva":142028,"/size":48,"/vaddr":6442592972,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
-{"/rva":249472,"/size":0,"/vaddr":6442700416,"@id":"??_C@_19FBAKEJHE@?$AAa?$AAs?$AAt?$AAr@"}
+{"/rva":249424,"/size":0,"/vaddr":6442700368,"@id":"??_C@_19FBAKEJHE@?$AAa?$AAs?$AAt?$AAr@"}
 {"/rva":86676,"/size":168,"/vaddr":6442537620,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
 {"/rva":12884,"/size":164,"/vaddr":6442463828,"@id":"?_EnsurePidlBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
 {"/rva":93216,"/size":512,"/vaddr":6442544160,"@id":"AssocMakeShell"}
@@ -9,8 +9,8 @@
 {"/rva":61520,"/size":32,"/vaddr":6442512464,"@id":"PathRenameExtensionWStub"}
 {"/rva":83264,"/size":80,"/vaddr":6442534208,"@id":"PathUnmakeSystemFolderA"}
 {"/rva":83716,"/size":128,"/vaddr":6442534660,"@id":"StringCchPrintfA"}
-{"/rva":204592,"/size":0,"/vaddr":6442655536,"@id":"_GUID_dfbc7e30_f9e5_455f_88f8_fa98c1e494ca"}
-{"/rva":196768,"/size":0,"/vaddr":6442647712,"@id":"__imp_GetCurrentProcess"}
+{"/rva":204576,"/size":0,"/vaddr":6442655520,"@id":"_GUID_dfbc7e30_f9e5_455f_88f8_fa98c1e494ca"}
+{"/rva":196752,"/size":0,"/vaddr":6442647696,"@id":"__imp_GetCurrentProcess"}
 {"/rva":336072,"/size":0,"/vaddr":6442787016,"@id":"__imp_GetGlyphIndicesA"}
 {"/rva":336856,"/size":0,"/vaddr":6442787800,"@id":"__imp_SHGetDesktopFolder"}
 {"/rva":336648,"/size":0,"/vaddr":6442787592,"@id":"__imp_SetupDiGetClassDevsW"}

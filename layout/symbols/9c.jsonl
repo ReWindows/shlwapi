@@ -1,10 +1,10 @@
 {"/rva":120384,"/size":0,"/vaddr":6442571328,"@id":"#ordinal198"}
-{"/rva":253688,"/size":0,"/vaddr":6442704632,"@id":"??_C@_1BI@IOJAJGMI@?$AAP?$AAr?$AAo?$AAh?$AAi?$AAb?$AAi?$AAt?$AAD?$AAT?$AAD@"}
-{"/rva":204664,"/size":0,"/vaddr":6442655608,"@id":"POLID_DefaultFileTypeRisk"}
+{"/rva":253640,"/size":0,"/vaddr":6442704584,"@id":"??_C@_1BI@IOJAJGMI@?$AAP?$AAr?$AAo?$AAh?$AAi?$AAb?$AAi?$AAt?$AAD?$AAT?$AAD@"}
+{"/rva":204648,"/size":0,"/vaddr":6442655592,"@id":"POLID_DefaultFileTypeRisk"}
 {"/rva":32784,"/size":32,"/vaddr":6442483728,"@id":"PathGetDriveNumberWStub"}
 {"/rva":29248,"/size":32,"/vaddr":6442480192,"@id":"PathIsURLWStub"}
 {"/rva":62544,"/size":0,"/vaddr":6442513488,"@id":"SHRegWriteUSValueA"}
-{"/rva":196520,"/size":0,"/vaddr":6442647464,"@id":"__imp_DisableThreadLibraryCalls"}
-{"/rva":197824,"/size":0,"/vaddr":6442648768,"@id":"__imp_IsCharXDigitW"}
-{"/rva":199368,"/size":0,"/vaddr":6442650312,"@id":"__imp_NtQueryInformationToken"}
-{"/rva":197984,"/size":0,"/vaddr":6442648928,"@id":"__imp_StrCmpW"}
+{"/rva":196504,"/size":0,"/vaddr":6442647448,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":197808,"/size":0,"/vaddr":6442648752,"@id":"__imp_IsCharXDigitW"}
+{"/rva":199352,"/size":0,"/vaddr":6442650296,"@id":"__imp_NtQueryInformationToken"}
+{"/rva":197968,"/size":0,"/vaddr":6442648912,"@id":"__imp_StrCmpW"}
