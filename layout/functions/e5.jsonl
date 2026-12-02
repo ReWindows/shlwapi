@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":123632,"/size":240,"@id":"#ordinal292"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158544,"/size":416,"@id":"?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185004,"/size":84,"@id":"DSA_Create"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81232,"/size":16,"@id":"SHRegDuplicateHKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44618,"/size":18,"@id":"__imp_load_SHRegGetPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108976,"/size":240,"@id":"#ordinal292"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143744,"/size":416,"@id":"?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169992,"/size":84,"@id":"DSA_Create"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66944,"/size":16,"@id":"SHRegDuplicateHKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44138,"/size":18,"@id":"__imp_load_SHRegGetPathW"}

@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":141760,"/size":16,"@id":"#ordinal535"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49948,"/size":340,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69680,"/size":16,"@id":"PathIsRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24928,"/size":56,"@id":"SHIsChildOrSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127168,"/size":16,"@id":"#ordinal535"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55856,"/size":16,"@id":"PathIsRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19216,"/size":64,"@id":"SHIsChildOrSelf"}

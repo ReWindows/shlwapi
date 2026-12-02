@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40093,"/size":12,"@id":"RtlWakeAllConditionVariable"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8672,"/size":16,"@id":"StrCmpIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71600,"/size":16,"@id":"UrlUnescapeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44708,"/size":18,"@id":"__imp_load_SHCreateStreamOnFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127992,"/size":328,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_3c597c234693fb915e2b87e16ce091e3> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39609,"/size":12,"@id":"RtlWakeAllConditionVariable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4944,"/size":16,"@id":"StrCmpIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57760,"/size":16,"@id":"UrlUnescapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44228,"/size":18,"@id":"__imp_load_SHCreateStreamOnFileA"}

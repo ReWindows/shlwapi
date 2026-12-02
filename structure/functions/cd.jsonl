@@ -1,6 +1,6 @@
 {"@id":"?Init@CStrInW@@IEAAXPEBDH@Z","symbol_ids":["?Init@CStrInW@@IEAAXPEBDH@Z"]}
-{"@id":"?_OpenKey@@YAPEAUHKEY__@@PEAU1@PEBGHK@Z","symbol_ids":["?_OpenKey@@YAPEAUHKEY__@@PEAU1@PEBGHK@Z","_OpenKey"]}
-{"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z"]}
+{"@id":"?_OpenKey@@YAPEAUHKEY__@@PEAU1@PEBGHK@Z","symbol_ids":["?_OpenKey@@YAPEAUHKEY__@@PEAU1@PEBGHK@Z"]}
+{"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","symbol_ids":["?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBGPEAGK@Z012I@Z","_PathUnExpandEnvStrings"]}
 {"@id":"PathIsSystemFolderW","symbol_ids":["PathIsSystemFolderW"]}
 {"@id":"PathIsValidCharA","symbol_ids":["PathIsValidCharA"]}
 {"@id":"PathStripPathA","symbol_ids":["PathStripPathA","PathStripPathAStub"]}

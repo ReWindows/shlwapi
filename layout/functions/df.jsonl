@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21792,"/size":688,"@id":"#ordinal548"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161116,"/size":804,"@id":"?_GetPathAndVarType@CXMLPropStore@@IEAAJAEBU_tagpropertykey@@PEAPEAGPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58656,"/size":148,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120368,"/size":32,"@id":"MLLoadLibraryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71056,"/size":16,"@id":"StrRChrIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71104,"/size":16,"@id":"StrSpnA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62759,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39477,"/size":18,"@id":"__imp_load_PSPropertyBag_WritePOINTS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43993,"/size":18,"@id":"__imp_load_SHDeleteKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21312,"/size":688,"@id":"#ordinal548"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146304,"/size":804,"@id":"?_GetPathAndVarType@CXMLPropStore@@IEAAJAEBU_tagpropertykey@@PEAPEAGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105968,"/size":32,"@id":"MLLoadLibraryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57232,"/size":16,"@id":"StrRChrIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57280,"/size":16,"@id":"StrSpnA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49319,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38993,"/size":18,"@id":"__imp_load_PSPropertyBag_WritePOINTS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43513,"/size":18,"@id":"__imp_load_SHDeleteKeyA"}

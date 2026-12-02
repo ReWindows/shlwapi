@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":136112,"/size":16,"@id":"#ordinal120"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118352,"/size":16,"@id":"#ordinal436"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49856,"/size":48,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44870,"/size":18,"@id":"__imp_load_IStream_WriteStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44762,"/size":18,"@id":"__imp_load_SHRegGetIntW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46377,"/size":18,"@id":"__imp_load_SysFreeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4144,"/size":71,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121488,"/size":16,"@id":"#ordinal120"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103952,"/size":16,"@id":"#ordinal436"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44390,"/size":18,"@id":"__imp_load_IStream_WriteStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44282,"/size":18,"@id":"__imp_load_SHRegGetIntW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45897,"/size":18,"@id":"__imp_load_SysFreeString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4144,"/size":57,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

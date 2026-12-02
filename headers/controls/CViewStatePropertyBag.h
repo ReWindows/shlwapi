@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from shlwapi.dll by Windissect. 21 member(s).
+// Reconstructed from shlwapi.dll by Windissect. 25 member(s).
 class CViewStatePropertyBag {
 public:
     // Category: Method | Source: PDB Internal
@@ -33,8 +33,20 @@ private:
     // Symbol: ?_EnsureFolderDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
     int _EnsureFolderDefaultsBag(unsigned long, _GUID const &);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?_EnsureGlobalDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
+    int _EnsureGlobalDefaultsBag(unsigned long, _GUID const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_EnsureInheritBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
+    int _EnsureInheritBag(unsigned long, _GUID const &);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
     int _EnsureReadBag(unsigned long, _GUID const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
+    int _EnsureUpgradeBag(unsigned long, _GUID const &);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_EnsureUserDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
+    int _EnsureUserDefaultsBag(unsigned long, _GUID const &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?_EnsureWriteBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
     int _EnsureWriteBag(unsigned long, _GUID const &);

@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":69824,"/size":16,"@id":"#ordinal455"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112848,"/size":36,"@id":"#ordinal504"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148312,"/size":16,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70608,"/size":16,"@id":"SHRegWriteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56000,"/size":16,"@id":"#ordinal455"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98304,"/size":36,"@id":"#ordinal504"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56784,"/size":16,"@id":"SHRegWriteUSValueW"}

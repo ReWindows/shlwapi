@@ -1,7 +1,6 @@
 {"@id":"#ordinal269","symbol_ids":["#ordinal269","GUIDFromStringA"]}
 {"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z","symbol_ids":["?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"]}
 {"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ","symbol_ids":["?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ","CViewStatePropertyBag::_CanAccessFolderDefaultsBag"]}
-{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"PathIsDirectoryW","symbol_ids":["PathIsDirectoryW"]}
 {"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA","PathUnExpandEnvStringsAStub"]}
 {"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}

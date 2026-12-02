@@ -1,13 +1,14 @@
-{"/rva":297766,"/size":0,"/vaddr":6442748710,"@id":"#ordinal492"}
-{"/rva":142080,"/size":0,"/vaddr":6442593024,"@id":"#ordinal508"}
-{"/rva":297334,"/size":0,"/vaddr":6442748278,"@id":"#ordinal576"}
-{"/rva":254912,"/size":0,"/vaddr":6442705856,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":109340,"/size":100,"/vaddr":6442560284,"@id":"DupAnsiToAnsi"}
-{"/rva":205496,"/size":0,"/vaddr":6442656440,"@id":"POLID_HighRiskFileTypes"}
-{"/rva":69376,"/size":0,"/vaddr":6442520320,"@id":"PathCanonicalizeA"}
-{"/rva":70384,"/size":0,"/vaddr":6442521328,"@id":"SHRegEnumUSValueA"}
-{"/rva":252376,"/size":0,"/vaddr":6442703320,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
-{"/rva":199112,"/size":0,"/vaddr":6442650056,"@id":"__imp_StrChrIA"}
-{"/rva":197520,"/size":0,"/vaddr":6442648464,"@id":"__imp_WritePrivateProfileStringW"}
-{"/procedure_size":32,"/rva":62935,"/size":32,"/vaddr":6442513879,"@id":"`operator new'::`1'::catch$0"}
-{"/rva":190240,"/size":0,"/vaddr":6442641184,"@id":"g_Feature_3049408824_63843955_FeatureDescriptorDetails"}
+{"/rva":283206,"/size":0,"/vaddr":6442734150,"@id":"#ordinal492"}
+{"/rva":127488,"/size":0,"/vaddr":6442578432,"@id":"#ordinal508"}
+{"/rva":282774,"/size":0,"/vaddr":6442733718,"@id":"#ordinal576"}
+{"/rva":198776,"/size":0,"/vaddr":6442649720,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDe@"}
+{"/rva":199616,"/size":0,"/vaddr":6442650560,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp@"}
+{"/rva":94796,"/size":100,"/vaddr":6442545740,"@id":"DupAnsiToAnsi"}
+{"/rva":192832,"/size":0,"/vaddr":6442643776,"@id":"POLID_HighRiskFileTypes"}
+{"/rva":55584,"/size":0,"/vaddr":6442506528,"@id":"PathCanonicalizeA"}
+{"/rva":56560,"/size":0,"/vaddr":6442507504,"@id":"SHRegEnumUSValueA"}
+{"/rva":239064,"/size":0,"/vaddr":6442690008,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
+{"/procedure_size":308,"/rva":33196,"/size":308,"/vaddr":6442484140,"@id":"_PathUnExpandEnvStrings"}
+{"/rva":186536,"/size":0,"/vaddr":6442637480,"@id":"__imp_StrChrIA"}
+{"/rva":185024,"/size":0,"/vaddr":6442635968,"@id":"__imp_WritePrivateProfileStringW"}
+{"/procedure_size":32,"/rva":49495,"/size":32,"/vaddr":6442500439,"@id":"`operator new'::`1'::catch$0"}
