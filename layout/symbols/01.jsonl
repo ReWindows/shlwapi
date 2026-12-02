@@ -1,17 +1,5 @@
-{"/rva":177104,"/size":0,"/vaddr":6442628048,"@id":"#ordinal235"}
-{"/rva":292895,"/size":0,"/vaddr":6442743839,"@id":"#ordinal79"}
-{"/rva":249960,"/size":0,"/vaddr":6442700904,"@id":"??_C@_1BA@LIACFDLB@?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":254328,"/size":0,"/vaddr":6442705272,"@id":"??_C@_1BC@KHBNKMMK@?$AAL?$AAa?$AAn?$AAg?$AAu?$AAa?$AAg?$AAe?$AA?$AA@"}
-{"/rva":211864,"/size":0,"/vaddr":6442662808,"@id":"??_C@_1BI@BNLANBPC@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAD?$AAr?$AAi?$AAv?$AAe?$AA?$AA@"}
-{"/rva":204152,"/size":0,"/vaddr":6442655096,"@id":"??_C@_1BI@IBKJFPKC@?$AAd?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AA?4?$AAi?$AAn?$AAi?$AA?$AA@"}
-{"/rva":257864,"/size":0,"/vaddr":6442708808,"@id":"??_C@_1CC@JPDCJBKA@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAA?$AAd?$AAd?$AAR?$AAe?$AAm?$AAo?$AAv?$AAe?$AA?$AA@"}
-{"/rva":61216,"/size":16,"/vaddr":6442512160,"@id":"?AddRef@CXMLPropStore@@WBI@EAAKXZ"}
-{"/rva":135072,"/size":16,"/vaddr":6442586016,"@id":"RegSetValueExWrapW"}
-{"/rva":69888,"/size":16,"/vaddr":6442520832,"@id":"SHRegSetUSValueWStub"}
-{"/rva":30976,"/size":16,"/vaddr":6442481920,"@id":"UrlCombineWStub"}
-{"/rva":304064,"/size":0,"/vaddr":6442755008,"@id":"__IMPORT_DESCRIPTOR_USER32"}
-{"/rva":196504,"/size":0,"/vaddr":6442647448,"@id":"__imp_DefWindowProcW"}
-{"/rva":341216,"/size":0,"/vaddr":6442792160,"@id":"__imp_SHRegGetValueW"}
-{"/rva":198648,"/size":0,"/vaddr":6442649592,"@id":"__imp_StrCmpNICW"}
-{"/rva":44299,"/size":18,"/vaddr":6442495243,"@id":"__imp_load_IUnknown_QueryService"}
-{"/procedure_size":95,"/rva":57712,"/size":95,"/vaddr":6442508656,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Do_call"}
+{"/rva":37244,"/size":0,"/vaddr":6442488188,"@id":"IsAssocIsDangerousPresent"}
+{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsIUnknown_CPContainerInvokeIndirectPresent"}
+{"/rva":4400,"/size":240,"/vaddr":6442455344,"@id":"SHUnicodeToAnsiCP_Forwarder"}
+{"/rva":95144,"/size":0,"/vaddr":6442546088,"@id":"__imp_SHInvokeCommand"}
+{"/rva":39726,"/size":18,"/vaddr":6442490670,"@id":"__imp_load_SHInvokeCommandOnContextMenuEx"}

@@ -1,4 +1,1 @@
-{"@id":"#ordinal516","symbol_ids":["#ordinal516","SKGetValueW"]}
-{"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z","symbol_ids":["?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"]}
-{"@id":"SHEnumKeyExA","symbol_ids":["SHEnumKeyExA","SHEnumKeyExAStub"]}
-{"@id":"SHRegGetBoolUSValueW","symbol_ids":["SHRegGetBoolUSValueW","SHRegGetBoolUSValueWStub"]}
+{"@id":"#ordinal516","symbol_ids":["#ordinal516","SKGetValueW_Forwarder"]}
