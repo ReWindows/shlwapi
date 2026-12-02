@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":29808,"/size":108,"@id":"#ordinal284"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125120,"/size":48,"@id":"#ordinal364"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63304,"/size":312,"@id":"??1CViewStatePropertyBag@@EEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178672,"/size":156,"@id":"??1test_state@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204496,"/size":16,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179696,"/size":16,"@id":"?QueryInterface@CBasePropertyBag@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41424,"/size":572,"@id":"?Write@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24256,"/size":128,"@id":"?s_ClearRegKey@CViewStatePropertyBag@@CAJPEAUHKEY__@@KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189956,"/size":32,"@id":"?top@?$stack@W4node_type@output_archive@tson@@@details@tson@@QEAAAEAW4node_type@output_archive@3@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101824,"/size":32,"@id":"SHOpenRegStreamA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90096,"/size":32,"@id":"UrlIsNoHistoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240957,"/size":51,"@id":"memmove"}

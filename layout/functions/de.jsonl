@@ -1,3 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7040,"/size":18,"@id":"__imp_load_AssocIsDangerous"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7742,"/size":18,"@id":"__imp_load_MayExecForward"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6078,"/size":18,"@id":"__imp_load_SHReadDataBlockList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173932,"/size":96,"@id":"??$?RAEAUansistring_tag@tson@@@output_archive@tson@@QEAAAEAV01@AEAUansistring_tag@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168128,"/size":208,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178300,"/size":48,"@id":"??1?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233104,"/size":276,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96952,"/size":84,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67280,"/size":688,"@id":"ShellMessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89680,"/size":32,"@id":"UrlCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73182,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82217,"/size":18,"@id":"__imp_load_PropVariantClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241520,"/size":31,"@id":"`dynamic atexit destructor for 'CViewStatePropertyBag::s_viewStateCachedOriginal''"}

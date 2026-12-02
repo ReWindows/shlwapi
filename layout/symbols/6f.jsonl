@@ -1,4 +1,13 @@
-{"/rva":52307,"/size":0,"/vaddr":6442503251,"@id":"SHRegGetValueA"}
-{"/rva":55657,"/size":0,"/vaddr":6442506601,"@id":"StrCmpNIW"}
-{"/rva":55943,"/size":0,"/vaddr":6442506887,"@id":"StrDupW"}
-{"/rva":69664,"/size":0,"/vaddr":6442520608,"@id":"__imp_PathIsDirectoryW"}
+{"/rva":311272,"/size":0,"/vaddr":6442762216,"@id":"??_C@_15NAIFCNED@?$AAV?$AAT@"}
+{"/rva":192288,"/size":208,"/vaddr":6442643232,"@id":"?SHGetCachedPrivateProfile@@YAJPEBGW4CACHEDPRIVATEPROFILEFLAGS@@PEAPEAUICachedPrivateProfile@@@Z"}
+{"/rva":103716,"/size":140,"/vaddr":6442554660,"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z"}
+{"/rva":86048,"/size":32,"/vaddr":6442536992,"@id":"GetAcceptLanguagesWStub"}
+{"/rva":193952,"/size":32,"/vaddr":6442644896,"@id":"SHPropertyBag_ReadPOINTS"}
+{"/rva":102112,"/size":0,"/vaddr":6442553056,"@id":"SHRegGetValueA"}
+{"/rva":160752,"/size":112,"/vaddr":6442611696,"@id":"SHRemoveAllSubMenus"}
+{"/rva":46208,"/size":128,"/vaddr":6442497152,"@id":"SHSetWindowBits"}
+{"/rva":40400,"/size":0,"/vaddr":6442491344,"@id":"StrCmpNIW"}
+{"/rva":52672,"/size":0,"/vaddr":6442503616,"@id":"StrDupW"}
+{"/rva":257272,"/size":0,"/vaddr":6442708216,"@id":"__imp_NtClose"}
+{"/rva":406168,"/size":0,"/vaddr":6442857112,"@id":"__imp_PSPropertyBag_ReadType"}
+{"/rva":84424,"/size":18,"/vaddr":6442535368,"@id":"__imp_load_GetStockObject"}

@@ -1,3 +1,15 @@
-{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHGetFileDescriptionWPresent"}
-{"/rva":42642,"/size":0,"/vaddr":6442493586,"@id":"PathCanonicalizeA"}
-{"/rva":51638,"/size":0,"/vaddr":6442502582,"@id":"SHRegEnumUSValueA"}
+{"/rva":360304,"/size":0,"/vaddr":6442811248,"@id":"#ordinal492"}
+{"/rva":194336,"/size":0,"/vaddr":6442645280,"@id":"#ordinal508"}
+{"/rva":359872,"/size":0,"/vaddr":6442810816,"@id":"#ordinal576"}
+{"/rva":269448,"/size":0,"/vaddr":6442720392,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDe@"}
+{"/rva":268400,"/size":0,"/vaddr":6442719344,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
+{"/rva":263728,"/size":0,"/vaddr":6442714672,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp@"}
+{"/rva":384336,"/size":0,"/vaddr":6442835280,"@id":"?wil_details_ntdllModuleHandle@?1??wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ@4PEAU2@EA"}
+{"/rva":145736,"/size":120,"/vaddr":6442596680,"@id":"DupAnsiToAnsi"}
+{"/rva":265456,"/size":0,"/vaddr":6442716400,"@id":"POLID_HighRiskFileTypes"}
+{"/rva":86496,"/size":0,"/vaddr":6442537440,"@id":"PathCanonicalizeA"}
+{"/rva":88112,"/size":0,"/vaddr":6442539056,"@id":"SHRegEnumUSValueA"}
+{"/rva":309328,"/size":0,"/vaddr":6442760272,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
+{"/rva":255768,"/size":0,"/vaddr":6442706712,"@id":"__imp_StrChrIA"}
+{"/rva":254408,"/size":0,"/vaddr":6442705352,"@id":"__imp_WritePrivateProfileStringW"}
+{"/procedure_size":27,"/rva":241254,"/size":27,"/vaddr":6442692198,"@id":"`operator new'::`1'::catch$0"}

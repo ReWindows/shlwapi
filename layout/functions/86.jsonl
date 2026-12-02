@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6505,"/size":18,"@id":"__imp_load_SHGetPerScreenResName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196676,"/size":56,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86592,"/size":32,"@id":"PathCreateFromUrlA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109648,"/size":368,"@id":"PathSetDlgItemPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88336,"/size":32,"@id":"SHRegQueryUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80306,"/size":18,"@id":"__imp_load_SHQueryValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63216,"/size":12,"@id":"`dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}

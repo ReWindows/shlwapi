@@ -1,2 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10592,"/size":96,"@id":"#ordinal409"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7148,"/size":18,"@id":"__imp_load_SHGetShellKeyEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137312,"/size":688,"@id":"#ordinal409"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144372,"/size":76,"@id":"??1CStrOutW@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98184,"/size":40,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240933,"/size":12,"@id":"memcmp"}
