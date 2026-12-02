@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42024,"/size":34,"@id":"__DllMainCRTStartup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29248,"/size":32,"@id":"PathIsURLW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111056,"/size":185,"@id":"StringExHandleOtherFlagsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53584,"/size":84,"@id":"__DllMainCRTStartup$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50796,"/size":18,"@id":"__imp_load_DeleteDC"}
