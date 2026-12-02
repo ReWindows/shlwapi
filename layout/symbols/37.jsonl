@@ -3,7 +3,7 @@
 {"/rva":160432,"/size":80,"/vaddr":6442611376,"@id":"??_GCDesktopUpgradePropertyBag@@EEAAPEAXI@Z"}
 {"/rva":58816,"/size":32,"/vaddr":6442509760,"@id":"?Release@CBasePropertyBag@@WBA@EAAKXZ"}
 {"/rva":38712,"/size":48,"/vaddr":6442489656,"@id":"?SHCreateSkipBindCtx@@YAJPEAUIUnknown@@PEAPEAUIBindCtx@@@Z"}
-{"/rva":356104,"/size":0,"/vaddr":6442807048,"@id":"?wrapper@?1??Instance@FeatureLogging@details@wil@@KAPEAV234@XZ@4V?$static_lazy@VFeatureLogging@details@wil@@@34@A"}
+{"/rva":356096,"/size":0,"/vaddr":6442807040,"@id":"?wrapper@?1??Instance@FeatureLogging@details@wil@@KAPEAV234@XZ@4V?$static_lazy@VFeatureLogging@details@wil@@@34@A"}
 {"/rva":235552,"/size":0,"/vaddr":6442686496,"@id":"CLSID_DOMDocument60"}
 {"/rva":158752,"/size":144,"/vaddr":6442609696,"@id":"IUnknown_CPContainerInvokeParam"}
 {"/rva":141888,"/size":208,"/vaddr":6442592832,"@id":"IsQSForward"}

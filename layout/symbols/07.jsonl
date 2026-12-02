@@ -6,6 +6,6 @@
 {"/rva":42112,"/size":160,"/vaddr":6442493056,"@id":"SHGetMenuFromID"}
 {"/rva":89344,"/size":32,"/vaddr":6442540288,"@id":"SHOpenRegStreamAStub"}
 {"/procedure_size":90,"/rva":8336,"/size":90,"/vaddr":6442459280,"@id":"StringCchCopyW#1"}
-{"/rva":355760,"/size":0,"/vaddr":6442806704,"@id":"WPP_REGISTRATION_GUIDS"}
+{"/rva":355536,"/size":0,"/vaddr":6442806480,"@id":"WPP_REGISTRATION_GUIDS"}
 {"/rva":373112,"/size":0,"/vaddr":6442824056,"@id":"__imp_PSPropertyBag_ReadRECTL"}
 {"/rva":46705,"/size":18,"/vaddr":6442497649,"@id":"__imp_load_PSPropertyBag_WriteStr"}

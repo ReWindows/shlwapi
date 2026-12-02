@@ -15,5 +15,5 @@
 {"/rva":225352,"/size":0,"/vaddr":6442676296,"@id":"__imp_GetModuleFileNameA"}
 {"/rva":54654,"/size":18,"/vaddr":6442505598,"@id":"__imp_load_SetWindowLongW"}
 {"/rva":235536,"/size":0,"/vaddr":6442686480,"@id":"__sz_GDI32_dll"}
-{"/rva":355416,"/size":0,"/vaddr":6442806360,"@id":"g_hinst"}
+{"/rva":355424,"/size":0,"/vaddr":6442806368,"@id":"g_hinst"}
 {"/rva":225560,"/size":0,"/vaddr":6442676504,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}
