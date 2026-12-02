@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":202288,"/size":32,"@id":"#ordinal120"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183440,"/size":32,"@id":"#ordinal436"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88464,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202800,"/size":32,"@id":"#ordinal120"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183952,"/size":32,"@id":"#ordinal436"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88424,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52630,"/size":18,"@id":"__imp_load_IStream_WriteStr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52522,"/size":18,"@id":"__imp_load_SHRegGetIntW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54137,"/size":18,"@id":"__imp_load_SysFreeString"}

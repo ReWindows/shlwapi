@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":209324,"/size":128,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229348,"/size":204,"@id":"?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104048,"/size":32,"@id":"SHSetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209836,"/size":128,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229860,"/size":204,"@id":"?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104512,"/size":32,"@id":"SHSetValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52023,"/size":18,"@id":"__imp_load_SHCreateThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156932,"/size":204,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157444,"/size":204,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}

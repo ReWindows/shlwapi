@@ -1,8 +1,8 @@
 {"/rva":38560,"/size":0,"/vaddr":6442489504,"@id":"#ordinal348"}
-{"/rva":285864,"/size":0,"/vaddr":6442736808,"@id":"??_C@_19MOLOCKB@?$AA?4?$AAm?$AAa?$AAm@"}
+{"/rva":282176,"/size":0,"/vaddr":6442733120,"@id":"??_C@_19MOLOCKB@?$AA?4?$AAm?$AAa?$AAm@"}
 {"/rva":55140,"/size":0,"/vaddr":6442506084,"@id":"IsUnregisterClassAPresent"}
 {"/rva":44592,"/size":32,"/vaddr":6442495536,"@id":"PathAddBackslashAStub"}
-{"/rva":102752,"/size":0,"/vaddr":6442553696,"@id":"PathIsUNCServerW"}
-{"/rva":247296,"/size":288,"/vaddr":6442698240,"@id":"SHRegisterValidateTemplate"}
-{"/rva":174400,"/size":80,"/vaddr":6442625344,"@id":"StrNCatW"}
-{"/rva":266896,"/size":0,"/vaddr":6442717840,"@id":"__imp_SHRegQueryInfoUSKeyW"}
+{"/rva":103216,"/size":0,"/vaddr":6442554160,"@id":"PathIsUNCServerW"}
+{"/rva":247808,"/size":288,"/vaddr":6442698752,"@id":"SHRegisterValidateTemplate"}
+{"/rva":174912,"/size":80,"/vaddr":6442625856,"@id":"StrNCatW"}
+{"/rva":267712,"/size":0,"/vaddr":6442718656,"@id":"__imp_SHRegQueryInfoUSKeyW"}
