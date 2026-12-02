@@ -1,4 +1,7 @@
-{"@id":"#ordinal438","symbol_ids":["#ordinal438","SHLoadRegUIStringA"]}
-{"@id":"IsSaferiIsExecutableFileTypePresent","symbol_ids":["IsSaferiIsExecutableFileTypePresent"]}
-{"@id":"PathGetCharTypeA","symbol_ids":["PathGetCharTypeA","PathGetCharTypeAStub"]}
-{"@id":"__raise_securityfailure","symbol_ids":["__raise_securityfailure"]}
+{"@id":"#ordinal438","symbol_ids":["#ordinal438"]}
+{"@id":"PathGetCharTypeA","symbol_ids":["PathGetCharTypeA"]}
+{"@id":"sub_00001B00","symbol_ids":["sub_00001B00"]}
+{"@id":"sub_0002ABB0","symbol_ids":["sub_0002ABB0"]}
+{"@id":"sub_0002C630","symbol_ids":["sub_0002C630"]}
+{"@id":"sub_00039D7C","symbol_ids":["sub_00039D7C"]}
+{"@id":"sub_0003B536","symbol_ids":["sub_0003B536"]}

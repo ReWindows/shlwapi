@@ -1,8 +1,3 @@
-{"@id":"#ordinal537","symbol_ids":["#ordinal537","SHBoolSystemParametersInfo"]}
-{"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ","symbol_ids":["?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"]}
-{"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
-{"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z","symbol_ids":["?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z"]}
-{"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
-{"@id":"?reset@?$com_ptr_t@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ","symbol_ids":["?reset@?$com_ptr_t@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ"]}
-{"@id":"`dllmain_crt_process_detach'::`1'::fin$1","symbol_ids":["`dllmain_crt_process_detach'::`1'::fin$1"]}
+{"@id":"#ordinal537","symbol_ids":["#ordinal537"]}
+{"@id":"sub_0002BAC8","symbol_ids":["sub_0002BAC8"]}
+{"@id":"sub_000315C0","symbol_ids":["sub_000315C0"]}

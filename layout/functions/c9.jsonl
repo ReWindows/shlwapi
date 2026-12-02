@@ -1,9 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149200,"/size":112,"@id":"#ordinal269"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200200,"/size":200,"@id":"??$_InitializeHelper@V<lambda_fe718337787c493ce2d833414db25eba>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_fe718337787c493ce2d833414db25eba>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180484,"/size":156,"@id":"??$save_nothrow@AEAU_tip_BagsComparisonTest@@@tson@@YAXAEAVoutput_archive@0@AEAV?$nvp@AEAU_tip_BagsComparisonTest@@@0@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62768,"/size":208,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98032,"/size":168,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26512,"/size":44,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35472,"/size":288,"@id":"PathIsDirectoryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87808,"/size":32,"@id":"PathUnExpandEnvStringsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243232,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148960,"/size":93,"@id":"#ordinal269"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35488,"/size":278,"@id":"PathIsDirectoryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87952,"/size":7,"@id":"PathUnExpandEnvStringsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49364,"/size":52,"@id":"sub_0000C0D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98660,"/size":22,"@id":"sub_00018164"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128692,"/size":30,"@id":"sub_0001F6B4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148844,"/size":87,"@id":"sub_0002456C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204148,"/size":150,"@id":"sub_00031D74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":221456,"/size":491,"@id":"sub_00036110"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240096,"/size":69,"@id":"sub_0003A9E0"}

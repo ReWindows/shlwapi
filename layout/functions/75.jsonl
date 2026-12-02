@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128368,"/size":16,"@id":"?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136092,"/size":276,"@id":"?Trim@ShStrW@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114868,"/size":380,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89664,"/size":32,"@id":"UrlApplySchemeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89808,"/size":7,"@id":"UrlApplySchemeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7392,"/size":12,"@id":"sub_00001CE0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78822,"/size":119,"@id":"sub_000133E6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206800,"/size":9,"@id":"sub_000327D0"}

@@ -1,5 +1,7 @@
-{"@id":"#ordinal365","symbol_ids":["#ordinal365","DoesStringRoundTripW"]}
-{"@id":"??0last_error_context@wil@@QEAA@XZ","symbol_ids":["??0last_error_context@wil@@QEAA@XZ"]}
-{"@id":"??1?$com_ptr_t@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAA@XZ","symbol_ids":["??1?$com_ptr_t@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAA@XZ"]}
-{"@id":"SHDeleteValueA","symbol_ids":["SHDeleteValueA","SHDeleteValueAStub"]}
+{"@id":"#ordinal365","symbol_ids":["#ordinal365"]}
+{"@id":"SHDeleteValueA","symbol_ids":["SHDeleteValueA"]}
 {"@id":"StrFormatByteSize64A","symbol_ids":["StrFormatByteSize64A"]}
+{"@id":"sub_0000B2C8","symbol_ids":["sub_0000B2C8"]}
+{"@id":"sub_0001E62C","symbol_ids":["sub_0001E62C"]}
+{"@id":"sub_00029F30","symbol_ids":["sub_00029F30"]}
+{"@id":"sub_0003B3F6","symbol_ids":["sub_0003B3F6"]}

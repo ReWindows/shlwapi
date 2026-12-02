@@ -1,6 +1,6 @@
-{"@id":"#ordinal533","symbol_ids":["#ordinal533","SHGetPerScreenResName"]}
-{"@id":"?AddRef@CXMLPropStore@@WCA@EAAKXZ","symbol_ids":["?AddRef@CXMLPropStore@@WCA@EAAKXZ"]}
-{"@id":"?IsBogusHRESULT@@YAHJ@Z","symbol_ids":["?IsBogusHRESULT@@YAHJ@Z"]}
-{"@id":"StrCmpNCA","symbol_ids":["StrCmpNCA","StrCmpNCAStub"]}
+{"@id":"#ordinal533","symbol_ids":["#ordinal533"]}
+{"@id":"StrCmpNCA","symbol_ids":["StrCmpNCA"]}
 {"@id":"StrFormatKBSizeW","symbol_ids":["StrFormatKBSizeW"]}
-{"@id":"__imp_load_SelectPalette","symbol_ids":["__imp_load_SelectPalette"]}
+{"@id":"sub_000185D0","symbol_ids":["sub_000185D0"]}
+{"@id":"sub_0001DBD4","symbol_ids":["sub_0001DBD4"]}
+{"@id":"sub_00032114","symbol_ids":["sub_00032114"]}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235732,"/size":276,"@id":"?Dith16to8@@YAXPEAEPEBGHHPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4IIIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":215772,"/size":48,"@id":"?_EnsureCount@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43584,"/size":32,"@id":"PathIsPrefixW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88864,"/size":32,"@id":"StrChrNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81270,"/size":18,"@id":"__imp_load_SHLoadRegUIStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43680,"/size":7,"@id":"PathIsPrefixW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89008,"/size":7,"@id":"StrChrNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71952,"/size":63,"@id":"sub_00011910"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84897,"/size":119,"@id":"sub_00014BA1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113024,"/size":48,"@id":"sub_0001B980"}

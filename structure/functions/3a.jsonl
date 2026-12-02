@@ -1,8 +1,5 @@
-{"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z","symbol_ids":["?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"]}
-{"@id":"?Provider@FeatureLogging@details@wil@@SAPEBU_tlgProvider_t@@XZ","symbol_ids":["?Provider@FeatureLogging@details@wil@@SAPEBU_tlgProvider_t@@XZ"]}
-{"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z","symbol_ids":["?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"]}
-{"@id":"CaseConvertPathExceptDBCS","symbol_ids":["CaseConvertPathExceptDBCS"]}
-{"@id":"SHCreateMemStream","symbol_ids":["SHCreateMemStream","SHCreateMemStreamStub"]}
-{"@id":"StrCmpCW","symbol_ids":["StrCmpCW","StrCmpCWStub"]}
-{"@id":"__imp_load_DialogBoxParamW","symbol_ids":["__imp_load_DialogBoxParamW"]}
-{"@id":"__imp_load_ExpandEnvironmentStringsForUserA","symbol_ids":["__imp_load_ExpandEnvironmentStringsForUserA"]}
+{"@id":"SHCreateMemStream","symbol_ids":["SHCreateMemStream"]}
+{"@id":"StrCmpCW","symbol_ids":["StrCmpCW"]}
+{"@id":"sub_00016188","symbol_ids":["sub_00016188"]}
+{"@id":"sub_0002C8D0","symbol_ids":["sub_0002C8D0"]}
+{"@id":"sub_00031528","symbol_ids":["sub_00031528"]}

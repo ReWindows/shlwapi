@@ -1,12 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":89056,"/size":32,"@id":"#ordinal399"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177216,"/size":32,"@id":"#ordinal641"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126240,"/size":156,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77052,"/size":20,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100828,"/size":88,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57744,"/size":32,"@id":"PathCreateFromUrlW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71312,"/size":20,"@id":"PathFindExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240160,"/size":96,"@id":"SHFusionLoadLibrary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89824,"/size":32,"@id":"UrlCreateFromPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31596,"/size":172,"@id":"WppInitUm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78550,"/size":12,"@id":"_malloc_base"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7392,"/size":72,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89200,"/size":7,"@id":"#ordinal399"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177040,"/size":7,"@id":"#ordinal641"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57712,"/size":7,"@id":"PathCreateFromUrlW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71456,"/size":7,"@id":"PathFindExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89968,"/size":7,"@id":"UrlCreateFromPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50068,"/size":577,"@id":"sub_0000C394"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101532,"/size":150,"@id":"sub_00018C9C"}

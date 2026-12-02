@@ -1,6 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200440,"/size":56,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86640,"/size":32,"@id":"PathCreateFromUrlA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121472,"/size":368,"@id":"PathSetDlgItemPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88384,"/size":32,"@id":"SHRegQueryUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80498,"/size":18,"@id":"__imp_load_SHQueryValueExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62976,"/size":12,"@id":"`dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86784,"/size":7,"@id":"PathCreateFromUrlA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110432,"/size":351,"@id":"PathSetDlgItemPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88528,"/size":7,"@id":"SHRegQueryUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78598,"/size":6,"@id":"sub_00013306"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85296,"/size":12,"@id":"sub_00014D30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129684,"/size":263,"@id":"sub_0001FA94"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181904,"/size":47,"@id":"sub_0002C690"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229248,"/size":266,"@id":"sub_00037F80"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242576,"/size":96,"@id":"sub_0003B390"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242908,"/size":54,"@id":"sub_0003B4DC"}

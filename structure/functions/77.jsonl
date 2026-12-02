@@ -1,5 +1,5 @@
-{"@id":"#ordinal407","symbol_ids":["#ordinal407","AssocMakeProgid"]}
-{"@id":"?_ShellMessageBoxImpl@@YAHPEAUHINSTANCE__@@PEAUHWND__@@W4SHELL_MESSAGE_BOX_INTERNAL_FLAGS@@PEBG3IPEAPEAD@Z","symbol_ids":["?_ShellMessageBoxImpl@@YAHPEAUHINSTANCE__@@PEAUHWND__@@W4SHELL_MESSAGE_BOX_INTERNAL_FLAGS@@PEBG3IPEAPEAD@Z"]}
-{"@id":"CCDllGetVersion","symbol_ids":["CCDllGetVersion","DllGetVersion"]}
-{"@id":"StrCmpW","symbol_ids":["StrCmpW","StrCmpWStub"]}
-{"@id":"_StrFromTimeIntervalW","symbol_ids":["_StrFromTimeIntervalW"]}
+{"@id":"#ordinal407","symbol_ids":["#ordinal407"]}
+{"@id":"StrCmpW","symbol_ids":["StrCmpW"]}
+{"@id":"sub_0001B230","symbol_ids":["sub_0001B230"]}
+{"@id":"sub_0002C488","symbol_ids":["sub_0002C488"]}
+{"@id":"sub_0002CCBC","symbol_ids":["sub_0002CCBC"]}

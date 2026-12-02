@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":181456,"/size":104,"@id":"??0CViewStatePropertyBag@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106028,"/size":100,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52464,"/size":32,"@id":"PathIsURLW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153972,"/size":185,"@id":"StringExHandleOtherFlagsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84332,"/size":18,"@id":"__imp_load_DeleteDC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74792,"/size":104,"@id":"__scrt_dllmain_exception_filter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52432,"/size":7,"@id":"PathIsURLW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39772,"/size":288,"@id":"sub_00009B5C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119316,"/size":80,"@id":"sub_0001D214"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131168,"/size":157,"@id":"sub_00020060"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192908,"/size":435,"@id":"sub_0002F18C"}

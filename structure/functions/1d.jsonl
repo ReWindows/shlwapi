@@ -1,9 +1,7 @@
-{"@id":"#ordinal544","symbol_ids":["#ordinal544","QuerySourceCreateFromKey"]}
-{"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","symbol_ids":["?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"]}
-{"@id":"?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z","symbol_ids":["?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"]}
-{"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z","symbol_ids":["?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"]}
-{"@id":"SHAnsiToAnsi","symbol_ids":["SHAnsiToAnsi","SHAnsiToAnsiStub"]}
-{"@id":"StrPBrkA","symbol_ids":["StrPBrkA","StrPBrkAStub"]}
-{"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}
-{"@id":"__scrt_acquire_startup_lock","symbol_ids":["__scrt_acquire_startup_lock"]}
-{"@id":"`dynamic initializer for 'CViewStatePropertyBag::s_mruCachedNormalized''","symbol_ids":["`dynamic initializer for 'CViewStatePropertyBag::s_mruCachedNormalized''"]}
+{"@id":"#ordinal544","symbol_ids":["#ordinal544"]}
+{"@id":"SHAnsiToAnsi","symbol_ids":["SHAnsiToAnsi"]}
+{"@id":"StrPBrkA","symbol_ids":["StrPBrkA"]}
+{"@id":"sub_000235A4","symbol_ids":["sub_000235A4"]}
+{"@id":"sub_0002AB50","symbol_ids":["sub_0002AB50"]}
+{"@id":"sub_0002B9D4","symbol_ids":["sub_0002B9D4"]}
+{"@id":"sub_00039834","symbol_ids":["sub_00039834"]}

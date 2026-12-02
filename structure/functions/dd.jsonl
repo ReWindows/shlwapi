@@ -1,8 +1,6 @@
-{"@id":"#ordinal383","symbol_ids":["#ordinal383","ZoneConfigureW"]}
-{"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ","symbol_ids":["?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"]}
-{"@id":"SHOpenRegStreamW","symbol_ids":["SHOpenRegStreamW","SHOpenRegStreamWStub"]}
-{"@id":"StrCatChainW","symbol_ids":["StrCatChainW","StrCatChainWStub"]}
-{"@id":"__imp_load_CoTaskMemFree","symbol_ids":["__imp_load_CoTaskMemFree"]}
-{"@id":"__imp_load_CreatePalette","symbol_ids":["__imp_load_CreatePalette"]}
-{"@id":"__imp_load_RoOriginateError","symbol_ids":["__imp_load_RoOriginateError"]}
-{"@id":"__imp_load_SHDeleteValueW","symbol_ids":["__imp_load_SHDeleteValueW"]}
+{"@id":"#ordinal383","symbol_ids":["#ordinal383"]}
+{"@id":"SHOpenRegStreamW","symbol_ids":["SHOpenRegStreamW"]}
+{"@id":"StrCatChainW","symbol_ids":["StrCatChainW"]}
+{"@id":"sub_0001B678","symbol_ids":["sub_0001B678"]}
+{"@id":"sub_0002ED90","symbol_ids":["sub_0002ED90"]}
+{"@id":"sub_0002FACC","symbol_ids":["sub_0002FACC"]}

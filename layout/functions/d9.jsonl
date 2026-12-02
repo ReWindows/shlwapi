@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46784,"/size":32,"@id":"PathIsUNCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87520,"/size":32,"@id":"PathRemoveBackslashA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11536,"/size":744,"@id":"SHPinDllOfCLSID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81902,"/size":139,"@id":"__imp_load_CoTaskMemAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80282,"/size":18,"@id":"__imp_load_SHOpenRegStreamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78466,"/size":12,"@id":"_crt_atexit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46752,"/size":7,"@id":"PathIsUNCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87664,"/size":7,"@id":"PathRemoveBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11424,"/size":735,"@id":"SHPinDllOfCLSID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36448,"/size":8,"@id":"sub_00008E60"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124932,"/size":218,"@id":"sub_0001E804"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181760,"/size":41,"@id":"sub_0002C600"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191640,"/size":239,"@id":"sub_0002EC98"}

@@ -1,5 +1,7 @@
-{"@id":"??0CIniPropertyBag@@QEAA@K@Z","symbol_ids":["??0CIniPropertyBag@@QEAA@K@Z"]}
-{"@id":"??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
-{"@id":"?Write@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z","symbol_ids":["?Write@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"]}
-{"@id":"?_GetSectionAndName@CIniPropertyBag@@AEAAJPEBGPEAGI1I@Z","symbol_ids":["?_GetSectionAndName@CIniPropertyBag@@AEAAJPEBGPEAGI1I@Z"]}
-{"@id":"SHCreateThreadWithHandle","symbol_ids":["SHCreateThreadWithHandle","SHCreateThreadWithHandleStub"]}
+{"@id":"SHCreateThreadWithHandle","symbol_ids":["SHCreateThreadWithHandle"]}
+{"@id":"sub_00001A30","symbol_ids":["sub_00001A30"]}
+{"@id":"sub_0000A0F0","symbol_ids":["sub_0000A0F0"]}
+{"@id":"sub_0001BD74","symbol_ids":["sub_0001BD74"]}
+{"@id":"sub_00026A28","symbol_ids":["sub_00026A28"]}
+{"@id":"sub_00029E14","symbol_ids":["sub_00029E14"]}
+{"@id":"sub_0002FB04","symbol_ids":["sub_0002FB04"]}

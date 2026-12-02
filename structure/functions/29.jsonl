@@ -1,7 +1,5 @@
-{"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z","symbol_ids":["?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"]}
-{"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z","symbol_ids":["?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"]}
 {"@id":"MLLoadLibraryW","symbol_ids":["MLLoadLibraryW"]}
-{"@id":"PathIsUNCServerA","symbol_ids":["PathIsUNCServerA","PathIsUNCServerAStub"]}
+{"@id":"PathIsUNCServerA","symbol_ids":["PathIsUNCServerA"]}
 {"@id":"ShellMessageBoxInternal","symbol_ids":["ShellMessageBoxInternal"]}
-{"@id":"__dyn_tls_init","symbol_ids":["__dyn_tls_init"]}
-{"@id":"_configure_narrow_argv","symbol_ids":["_configure_narrow_argv","_o__configure_narrow_argv"]}
+{"@id":"sub_00013FAB","symbol_ids":["sub_00013FAB"]}
+{"@id":"sub_0001E53C","symbol_ids":["sub_0001E53C"]}

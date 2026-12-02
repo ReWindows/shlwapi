@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197936,"/size":32,"@id":"#ordinal577"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204908,"/size":52,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101028,"/size":84,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87360,"/size":32,"@id":"PathParseIconLocationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85652,"/size":28,"@id":"__imp_load_DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197776,"/size":7,"@id":"#ordinal577"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87504,"/size":7,"@id":"PathParseIconLocationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47524,"/size":85,"@id":"sub_0000B9A4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90904,"/size":72,"@id":"sub_00016318"}

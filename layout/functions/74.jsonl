@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28032,"/size":64,"@id":"#ordinal22"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172648,"/size":1316,"@id":"?RtlGetVersionResource@@YAXPEAX_KKPEAU_RTL_VERSION_RESOURCE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99892,"/size":492,"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72942,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadLONG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80354,"/size":18,"@id":"__imp_load_SHCopyKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84934,"/size":139,"@id":"__imp_load_SetupDiDestroyDeviceInfoList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27920,"/size":8,"@id":"#ordinal22"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99540,"/size":243,"@id":"sub_000184D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156960,"/size":436,"@id":"sub_00026520"}

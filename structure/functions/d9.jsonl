@@ -1,6 +1,7 @@
-{"@id":"PathIsUNCW","symbol_ids":["PathIsUNCW","PathIsUNCWStub"]}
-{"@id":"PathRemoveBackslashA","symbol_ids":["PathRemoveBackslashA","PathRemoveBackslashAStub"]}
+{"@id":"PathIsUNCW","symbol_ids":["PathIsUNCW"]}
+{"@id":"PathRemoveBackslashA","symbol_ids":["PathRemoveBackslashA"]}
 {"@id":"SHPinDllOfCLSID","symbol_ids":["SHPinDllOfCLSID"]}
-{"@id":"__imp_load_CoTaskMemAlloc","symbol_ids":["__imp_load_CoTaskMemAlloc"]}
-{"@id":"__imp_load_SHOpenRegStreamW","symbol_ids":["__imp_load_SHOpenRegStreamW"]}
-{"@id":"_crt_atexit","symbol_ids":["_crt_atexit","_o__crt_atexit"]}
+{"@id":"sub_00008E60","symbol_ids":["sub_00008E60"]}
+{"@id":"sub_0001E804","symbol_ids":["sub_0001E804"]}
+{"@id":"sub_0002C600","symbol_ids":["sub_0002C600"]}
+{"@id":"sub_0002EC98","symbol_ids":["sub_0002EC98"]}

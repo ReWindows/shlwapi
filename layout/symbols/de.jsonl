@@ -1,17 +1,6 @@
-{"/rva":364310,"/size":0,"/vaddr":6442815254,"@id":"#ordinal262"}
-{"/rva":177552,"/size":96,"/vaddr":6442628496,"@id":"??$?RAEAUansistring_tag@tson@@@output_archive@tson@@QEAAAEAV01@AEAUansistring_tag@1@@Z"}
-{"/rva":171716,"/size":220,"/vaddr":6442622660,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
-{"/rva":181888,"/size":48,"/vaddr":6442632832,"@id":"??1?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@QEAA@XZ"}
-{"/rva":268296,"/size":0,"/vaddr":6442719240,"@id":"??_C@_19JBOIBMDE@?$AA?4?$AAm?$AAd?$AAz@"}
-{"/rva":274136,"/size":0,"/vaddr":6442725080,"@id":"??_C@_1DM@EGLCEBFC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
-{"/rva":234912,"/size":240,"/vaddr":6442685856,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
-{"/rva":97580,"/size":84,"/vaddr":6442548524,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/rva":162672,"/size":0,"/vaddr":6442613616,"@id":"?endDocument@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJXZ"}
-{"/rva":32352,"/size":48,"/vaddr":6442483296,"@id":"QuerySourceCreateFromKey"}
-{"/rva":67088,"/size":688,"/vaddr":6442518032,"@id":"ShellMessageBoxW"}
-{"/rva":89728,"/size":0,"/vaddr":6442540672,"@id":"UrlCombineA"}
-{"/rva":370420,"/size":0,"/vaddr":6442821364,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
-{"/rva":410104,"/size":0,"/vaddr":6442861048,"@id":"__imp_PSPropertyKeyFromString"}
-{"/rva":73050,"/size":18,"/vaddr":6442523994,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
-{"/rva":82270,"/size":18,"/vaddr":6442533214,"@id":"__imp_load_PropVariantClear"}
-{"/procedure_size":31,"/rva":243552,"/size":31,"/vaddr":6442694496,"@id":"`dynamic atexit destructor for 'CViewStatePropertyBag::s_viewStateCachedOriginal''"}
+{"/rva":364598,"/size":0,"/vaddr":6442815542,"@id":"#ordinal262"}
+{"/procedure_size":680,"/rva":67136,"/size":680,"/vaddr":6442518080,"@id":"ShellMessageBoxW"}
+{"/rva":89872,"/size":7,"/vaddr":6442540816,"@id":"UrlCombineA"}
+{"/procedure_size":78,"/rva":83360,"/size":78,"/vaddr":6442534304,"@id":"sub_000145A0"}
+{"/procedure_size":132,"/rva":98692,"/size":132,"/vaddr":6442549636,"@id":"sub_00018184"}
+{"/procedure_size":117,"/rva":189864,"/size":117,"/vaddr":6442640808,"@id":"sub_0002E5A8"}

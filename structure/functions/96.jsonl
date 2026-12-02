@@ -1,8 +1,9 @@
-{"@id":"??$process@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@2@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z","symbol_ids":["??$process@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@2@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z"]}
-{"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
-{"@id":"?evaluate@?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@EEAAXXZ","symbol_ids":["?evaluate@?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@EEAAXXZ"]}
-{"@id":"BindCtx_SetMode","symbol_ids":["BindCtx_SetMode"]}
-{"@id":"SHDeleteEmptyKeyW","symbol_ids":["SHDeleteEmptyKeyW","SHDeleteEmptyKeyWStub"]}
-{"@id":"SHRegDeleteEmptyUSKeyA","symbol_ids":["SHRegDeleteEmptyUSKeyA","SHRegDeleteEmptyUSKeyAStub"]}
+{"@id":"SHDeleteEmptyKeyW","symbol_ids":["SHDeleteEmptyKeyW"]}
+{"@id":"SHRegDeleteEmptyUSKeyA","symbol_ids":["SHRegDeleteEmptyUSKeyA"]}
 {"@id":"SHRegGetBoolValueFromHKCUHKLM","symbol_ids":["SHRegGetBoolValueFromHKCUHKLM"]}
-{"@id":"__imp_load_ApphelpCheckShellObject","symbol_ids":["__imp_load_ApphelpCheckShellObject"]}
+{"@id":"sub_00001484","symbol_ids":["sub_00001484"]}
+{"@id":"sub_0000743C","symbol_ids":["sub_0000743C"]}
+{"@id":"sub_00010FC4","symbol_ids":["sub_00010FC4"]}
+{"@id":"sub_00011BCD","symbol_ids":["sub_00011BCD"]}
+{"@id":"sub_0002E768","symbol_ids":["sub_0002E768"]}
+{"@id":"sub_00036920","symbol_ids":["sub_00036920"]}

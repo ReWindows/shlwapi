@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":180024,"/size":260,"@id":"??$process@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@2@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98436,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187520,"/size":32,"@id":"?evaluate@?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@EEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63676,"/size":171,"@id":"BindCtx_SetMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102112,"/size":32,"@id":"SHDeleteEmptyKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87968,"/size":32,"@id":"SHRegDeleteEmptyUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80976,"/size":133,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83699,"/size":139,"@id":"__imp_load_ApphelpCheckShellObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102304,"/size":7,"@id":"SHDeleteEmptyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88112,"/size":7,"@id":"SHRegDeleteEmptyUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81120,"/size":6,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5252,"/size":684,"@id":"sub_00001484"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29756,"/size":465,"@id":"sub_0000743C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69572,"/size":207,"@id":"sub_00010FC4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72653,"/size":119,"@id":"sub_00011BCD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190312,"/size":36,"@id":"sub_0002E768"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223520,"/size":27,"@id":"sub_00036920"}

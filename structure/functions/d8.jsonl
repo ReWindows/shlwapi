@@ -1,5 +1,9 @@
-{"@id":"#ordinal508","symbol_ids":["#ordinal508","SHPropertyBag_WriteDWORD"]}
-{"@id":"DupAnsiToAnsi","symbol_ids":["DupAnsiToAnsi"]}
-{"@id":"PathCanonicalizeA","symbol_ids":["PathCanonicalizeA","PathCanonicalizeAStub"]}
-{"@id":"SHRegEnumUSValueA","symbol_ids":["SHRegEnumUSValueA","SHRegEnumUSValueAStub"]}
-{"@id":"`operator new'::`1'::catch$0","symbol_ids":["`operator new'::`1'::catch$0"]}
+{"@id":"#ordinal508","symbol_ids":["#ordinal508"]}
+{"@id":"PathCanonicalizeA","symbol_ids":["PathCanonicalizeA"]}
+{"@id":"SHRegEnumUSValueA","symbol_ids":["SHRegEnumUSValueA"]}
+{"@id":"sub_00001BAC","symbol_ids":["sub_00001BAC"]}
+{"@id":"sub_00007BA8","symbol_ids":["sub_00007BA8"]}
+{"@id":"sub_00016EF4","symbol_ids":["sub_00016EF4"]}
+{"@id":"sub_0001F6D8","symbol_ids":["sub_0001F6D8"]}
+{"@id":"sub_000310B4","symbol_ids":["sub_000310B4"]}
+{"@id":"sub_000331A0","symbol_ids":["sub_000331A0"]}

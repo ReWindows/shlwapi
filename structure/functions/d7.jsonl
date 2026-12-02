@@ -1,9 +1,8 @@
-{"@id":"#ordinal382","symbol_ids":["#ordinal382","ZoneComputePaneSize"]}
-{"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z"]}
-{"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z","symbol_ids":["?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"]}
-{"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
+{"@id":"#ordinal382","symbol_ids":["#ordinal382"]}
 {"@id":"PathFileExistsAndAttributesW","symbol_ids":["PathFileExistsAndAttributesW"]}
-{"@id":"SHEnumValueW","symbol_ids":["SHEnumValueW","SHEnumValueWStub"]}
-{"@id":"__imp_load_IUnknown_Set","symbol_ids":["__imp_load_IUnknown_Set"]}
-{"@id":"__imp_load_SHLockShared","symbol_ids":["__imp_load_SHLockShared"]}
-{"@id":"wil_StagingConfig_LogStagedFeatureUsage","symbol_ids":["wil_StagingConfig_LogStagedFeatureUsage"]}
+{"@id":"SHEnumValueW","symbol_ids":["SHEnumValueW"]}
+{"@id":"StrNCatA","symbol_ids":["StrNCatA"]}
+{"@id":"sub_00020DD8","symbol_ids":["sub_00020DD8"]}
+{"@id":"sub_00030120","symbol_ids":["sub_00030120"]}
+{"@id":"sub_00034A3C","symbol_ids":["sub_00034A3C"]}
+{"@id":"sub_00036960","symbol_ids":["sub_00036960"]}

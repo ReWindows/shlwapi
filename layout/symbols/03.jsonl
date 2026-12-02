@@ -1,18 +1,5 @@
-{"/rva":176848,"/size":0,"/vaddr":6442627792,"@id":"#ordinal125"}
-{"/rva":365080,"/size":0,"/vaddr":6442816024,"@id":"#ordinal248"}
-{"/rva":311432,"/size":0,"/vaddr":6442762376,"@id":"??_C@_19LKDNPCHH@?$AAb?$AAs?$AAt?$AAr@"}
-{"/rva":275688,"/size":0,"/vaddr":6442726632,"@id":"??_C@_1CA@NLGGCBOO@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr@"}
-{"/rva":312864,"/size":0,"/vaddr":6442763808,"@id":"??_C@_1EC@CCFPCECA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":143684,"/size":208,"/vaddr":6442594628,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_55070915@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":187488,"/size":32,"/vaddr":6442638432,"@id":"?evaluate@?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@EEAAXXZ"}
-{"/rva":86864,"/size":0,"/vaddr":6442537808,"@id":"PathGetDriveNumberA"}
-{"/rva":87152,"/size":32,"/vaddr":6442538096,"@id":"PathIsUNCServerAStub"}
-{"/rva":89472,"/size":0,"/vaddr":6442540416,"@id":"StrStrNW"}
-{"/rva":257976,"/size":0,"/vaddr":6442708920,"@id":"__imp_CreateFileA"}
-{"/rva":410032,"/size":0,"/vaddr":6442860976,"@id":"__imp_PSPropertyBag_Delete"}
-{"/rva":259640,"/size":0,"/vaddr":6442710584,"@id":"__imp_PathIsFileSpecW"}
-{"/rva":409896,"/size":0,"/vaddr":6442860840,"@id":"__imp_SysAllocStringLen"}
-{"/rva":81836,"/size":18,"/vaddr":6442532780,"@id":"__imp_load_CoGetMalloc"}
-{"/rva":75820,"/size":28,"/vaddr":6442526764,"@id":"__report_rangecheckfailure"}
-{"/procedure_size":153,"/rva":156056,"/size":153,"/vaddr":6442607000,"@id":"`anonymous namespace'::GetTextScaleFactor"}
-{"/rva":343400,"/size":0,"/vaddr":6442794344,"@id":"USER32_NULL_THUNK_DATA_DLN"}
+{"/rva":176672,"/size":7,"/vaddr":6442627616,"@id":"#ordinal125"}
+{"/rva":365368,"/size":0,"/vaddr":6442816312,"@id":"#ordinal248"}
+{"/rva":87008,"/size":7,"/vaddr":6442537952,"@id":"PathGetDriveNumberA"}
+{"/rva":89616,"/size":7,"/vaddr":6442540560,"@id":"StrStrNW"}
+{"/procedure_size":35,"/rva":193352,"/size":35,"/vaddr":6442644296,"@id":"sub_0002F348"}

@@ -1,7 +1,7 @@
-{"@id":"#ordinal229","symbol_ids":["#ordinal229","ZoneCheckUrlW"]}
-{"@id":"#ordinal271","symbol_ids":["#ordinal271","SHGetRestriction"]}
-{"@id":"#ordinal575","symbol_ids":["#ordinal575","IWebBrowser_Navigate2"]}
-{"@id":"??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z"]}
-{"@id":"??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z","symbol_ids":["??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110JW4FailureFlags@1@@Z"]}
-{"@id":"?GetSharpenedBITMAPINFO@CThumbnailMaker@@QEAAJIPEAPEAUtagBITMAPINFO@@PEAK@Z","symbol_ids":["?GetSharpenedBITMAPINFO@CThumbnailMaker@@QEAAJIPEAPEAUtagBITMAPINFO@@PEAK@Z"]}
-{"@id":"SHRegSetPathA","symbol_ids":["SHRegSetPathA","SHRegSetPathAStub"]}
+{"@id":"#ordinal229","symbol_ids":["#ordinal229"]}
+{"@id":"#ordinal271","symbol_ids":["#ordinal271"]}
+{"@id":"#ordinal575","symbol_ids":["#ordinal575"]}
+{"@id":"SHRegSetPathA","symbol_ids":["SHRegSetPathA"]}
+{"@id":"sub_0000DCE0","symbol_ids":["sub_0000DCE0"]}
+{"@id":"sub_00031E70","symbol_ids":["sub_00031E70"]}
+{"@id":"sub_00036CE0","symbol_ids":["sub_00036CE0"]}

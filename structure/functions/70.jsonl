@@ -1,8 +1,6 @@
-{"@id":"#ordinal179","symbol_ids":["#ordinal179","SHMenuIndexFromID"]}
-{"@id":"#ordinal23","symbol_ids":["#ordinal23","SHStringFromGUIDA"]}
-{"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ","symbol_ids":["?GetCurrentModuleName@details@wil@@YAPEBDXZ"]}
-{"@id":"?_NodeFromXPath@CXMLPropStore@@IEAAJPEBGAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?_NodeFromXPath@CXMLPropStore@@IEAAJPEBGAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"#ordinal179","symbol_ids":["#ordinal179"]}
+{"@id":"#ordinal23","symbol_ids":["#ordinal23"]}
 {"@id":"IUnknown_GetWindow","symbol_ids":["IUnknown_GetWindow"]}
-{"@id":"__imp_load_CLSIDFromProgID","symbol_ids":["__imp_load_CLSIDFromProgID"]}
-{"@id":"__imp_load_CLSIDFromString","symbol_ids":["__imp_load_CLSIDFromString"]}
-{"@id":"__imp_load_SHUnicodeToAnsi","symbol_ids":["__imp_load_SHUnicodeToAnsi"]}
+{"@id":"sub_0001415D","symbol_ids":["sub_0001415D"]}
+{"@id":"sub_000175B4","symbol_ids":["sub_000175B4"]}
+{"@id":"sub_0002DB54","symbol_ids":["sub_0002DB54"]}

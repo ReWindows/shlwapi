@@ -1,13 +1,4 @@
-{"/rva":251728,"/size":0,"/vaddr":6442702672,"@id":"??_7?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
-{"/rva":272864,"/size":0,"/vaddr":6442723808,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData@"}
-{"/rva":269080,"/size":0,"/vaddr":6442720024,"@id":"??_C@_19EPFBBLOB@?$AA?4?$AAw?$AAs?$AAc@"}
-{"/rva":104544,"/size":0,"/vaddr":6442555488,"@id":"??_G?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
-{"/rva":98376,"/size":40,"/vaddr":6442549320,"@id":"?RecordException@details@wil@@YAHJ@Z"}
-{"/rva":389760,"/size":0,"/vaddr":6442840704,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_EnableViewStatePidlNormalization_55063784@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_EnableViewStatePidlNormalization_55063784@@@details@3@XZ@4V453@A"}
-{"/rva":101600,"/size":32,"/vaddr":6442552544,"@id":"IStream_ResetStub"}
-{"/rva":365950,"/size":0,"/vaddr":6442816894,"@id":"SHDeleteOrphanKeyA"}
-{"/rva":165600,"/size":96,"/vaddr":6442616544,"@id":"SHUnregisterClassesA"}
-{"/rva":57040,"/size":0,"/vaddr":6442507984,"@id":"UrlCanonicalizeW"}
-{"/rva":259080,"/size":0,"/vaddr":6442710024,"@id":"__imp_PathMatchSpecExW"}
-{"/rva":259344,"/size":0,"/vaddr":6442710288,"@id":"__imp_PathUnExpandEnvStringsA"}
-{"/rva":72636,"/size":18,"/vaddr":6442523580,"@id":"__imp_load_PSFormatDateTimeW"}
+{"/rva":366238,"/size":0,"/vaddr":6442817182,"@id":"SHDeleteOrphanKeyA"}
+{"/rva":57008,"/size":7,"/vaddr":6442507952,"@id":"UrlCanonicalizeW"}
+{"/procedure_size":43,"/rva":70484,"/size":43,"/vaddr":6442521428,"@id":"sub_00011354"}
+{"/procedure_size":48,"/rva":201904,"/size":48,"/vaddr":6442652848,"@id":"sub_000314B0"}

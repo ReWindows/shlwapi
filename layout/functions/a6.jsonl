@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":162304,"/size":64,"@id":"#ordinal541"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207856,"/size":56,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":212916,"/size":428,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176096,"/size":136,"@id":"IStream_WritePidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144960,"/size":84,"@id":"PathUnmakeSystemFolderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73540,"/size":16,"@id":"__local_stdio_printf_options"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162128,"/size":58,"@id":"#ordinal541"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175920,"/size":128,"@id":"IStream_WritePidl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144720,"/size":76,"@id":"PathUnmakeSystemFolderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35280,"/size":56,"@id":"sub_000089D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82866,"/size":119,"@id":"sub_000143B2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91176,"/size":169,"@id":"sub_00016428"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111376,"/size":106,"@id":"sub_0001B310"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239672,"/size":32,"@id":"sub_0003A838"}

@@ -1,6 +1,10 @@
-{"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z","symbol_ids":["??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"]}
-{"@id":"PathCreateFromUrlA","symbol_ids":["PathCreateFromUrlA","PathCreateFromUrlAStub"]}
+{"@id":"PathCreateFromUrlA","symbol_ids":["PathCreateFromUrlA"]}
 {"@id":"PathSetDlgItemPathA","symbol_ids":["PathSetDlgItemPathA"]}
-{"@id":"SHRegQueryUSValueA","symbol_ids":["SHRegQueryUSValueA","SHRegQueryUSValueAStub"]}
-{"@id":"__imp_load_SHQueryValueExW","symbol_ids":["__imp_load_SHQueryValueExW"]}
-{"@id":"`dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''","symbol_ids":["`dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"]}
+{"@id":"SHRegQueryUSValueA","symbol_ids":["SHRegQueryUSValueA"]}
+{"@id":"sub_00013306","symbol_ids":["sub_00013306"]}
+{"@id":"sub_00014D30","symbol_ids":["sub_00014D30"]}
+{"@id":"sub_0001FA94","symbol_ids":["sub_0001FA94"]}
+{"@id":"sub_0002C690","symbol_ids":["sub_0002C690"]}
+{"@id":"sub_00037F80","symbol_ids":["sub_00037F80"]}
+{"@id":"sub_0003B390","symbol_ids":["sub_0003B390"]}
+{"@id":"sub_0003B4DC","symbol_ids":["sub_0003B4DC"]}

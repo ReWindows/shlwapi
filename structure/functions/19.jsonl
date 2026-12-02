@@ -1,10 +1,9 @@
-{"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z","symbol_ids":["?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"]}
-{"@id":"GetMIMETypeStringValueW","symbol_ids":["GetMIMETypeStringValueW"]}
-{"@id":"IStream_Read","symbol_ids":["IStream_Read","IStream_ReadStub"]}
-{"@id":"IUnknown_SetSite","symbol_ids":["IUnknown_SetSite","IUnknown_SetSiteStub"]}
-{"@id":"StrChrIW","symbol_ids":["StrChrIW","StrChrIWStub"]}
+{"@id":"IStream_Read","symbol_ids":["IStream_Read"]}
+{"@id":"IUnknown_SetSite","symbol_ids":["IUnknown_SetSite"]}
+{"@id":"StrChrIW","symbol_ids":["StrChrIW"]}
 {"@id":"StrFormatByteSizeEx","symbol_ids":["StrFormatByteSizeEx"]}
 {"@id":"StrRetToBufA","symbol_ids":["StrRetToBufA"]}
-{"@id":"__imp_load_PSPropertyBag_WriteUnknown","symbol_ids":["__imp_load_PSPropertyBag_WriteUnknown"]}
-{"@id":"__imp_load_SHStrDupA","symbol_ids":["__imp_load_SHStrDupA"]}
-{"@id":"__scrt_dllmain_crt_thread_attach","symbol_ids":["__scrt_dllmain_crt_thread_attach"]}
+{"@id":"sub_00012FF8","symbol_ids":["sub_00012FF8"]}
+{"@id":"sub_000133AE","symbol_ids":["sub_000133AE"]}
+{"@id":"sub_0002AAA8","symbol_ids":["sub_0002AAA8"]}
+{"@id":"sub_00034F08","symbol_ids":["sub_00034F08"]}

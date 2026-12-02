@@ -1,6 +1,5 @@
-{"@id":"?GetLock@ModuleBase@Details@WRL@Microsoft@@UEBAPEAU_RTL_SRWLOCK@@XZ","symbol_ids":["?GetLock@ModuleBase@Details@WRL@Microsoft@@UEBAPEAU_RTL_SRWLOCK@@XZ"]}
-{"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z","symbol_ids":["?StringCchCatW@@YAJPEAG_KPEBG@Z"]}
-{"@id":"?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z","symbol_ids":["?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z"]}
-{"@id":"?_ReadFlags@CDesktopUpgradePropertyBag@@AEAAJPEAUtagVARIANT@@@Z","symbol_ids":["?_ReadFlags@CDesktopUpgradePropertyBag@@AEAAJPEAUtagVARIANT@@@Z"]}
 {"@id":"PathUndecorateW","symbol_ids":["PathUndecorateW"]}
-{"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}
+{"@id":"sub_0000F638","symbol_ids":["sub_0000F638"]}
+{"@id":"sub_00018A70","symbol_ids":["sub_00018A70"]}
+{"@id":"sub_0001BCA8","symbol_ids":["sub_0001BCA8"]}
+{"@id":"sub_00030D68","symbol_ids":["sub_00030D68"]}

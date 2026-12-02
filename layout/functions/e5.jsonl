@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":163504,"/size":352,"@id":"#ordinal292"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182672,"/size":252,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableViewStatePidlNormalization_55063784@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214644,"/size":464,"@id":"?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240504,"/size":84,"@id":"DSA_Create"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102592,"/size":32,"@id":"SHRegDuplicateHKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80300,"/size":18,"@id":"__imp_load_SHRegGetPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123332,"/size":108,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163328,"/size":342,"@id":"#ordinal292"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102784,"/size":7,"@id":"SHRegDuplicateHKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125156,"/size":91,"@id":"sub_0001E8E4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132164,"/size":861,"@id":"sub_00020444"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177376,"/size":88,"@id":"sub_0002B4E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217284,"/size":643,"@id":"sub_000350C4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226992,"/size":50,"@id":"sub_000376B0"}

@@ -1,6 +1,4 @@
-{"@id":"#ordinal640","symbol_ids":["#ordinal640","SHInvokeCommandsOnContextMenuEx"]}
-{"@id":"?Release@CXMLPropStore@@WBA@EAAKXZ","symbol_ids":["?Release@CXMLPropStore@@WBA@EAAKXZ"]}
-{"@id":"?_PruneMRUTree@CViewStatePropertyBag@@AEAAXXZ","symbol_ids":["?_PruneMRUTree@CViewStatePropertyBag@@AEAAXXZ"]}
-{"@id":"SHDeleteValueW","symbol_ids":["SHDeleteValueW","SHDeleteValueWStub"]}
-{"@id":"__imp_load_PSPropertyBag_WriteLONG","symbol_ids":["__imp_load_PSPropertyBag_WriteLONG"]}
-{"@id":"__imp_load_SHRegSetPathA","symbol_ids":["__imp_load_SHRegSetPathA"]}
+{"@id":"#ordinal640","symbol_ids":["#ordinal640"]}
+{"@id":"SHDeleteValueW","symbol_ids":["SHDeleteValueW"]}
+{"@id":"sub_00010F28","symbol_ids":["sub_00010F28"]}
+{"@id":"sub_00032B50","symbol_ids":["sub_00032B50"]}

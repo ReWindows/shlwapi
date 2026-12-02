@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40288,"/size":128,"@id":"#ordinal197"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43616,"/size":152,"@id":"#ordinal638"}
-{"/cfg_edges":[],"/instructions":[],"/rva":199496,"/size":340,"@id":"??$_ExecuteForAllSubkeys@V<lambda_7231eddedfda81c4fc45d67c49edc006>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_7231eddedfda81c4fc45d67c49edc006>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93892,"/size":268,"@id":"?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232064,"/size":40,"@id":"?_ZoneAddPropSheetPage@@YAHPEAU_PSP@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78526,"/size":12,"@id":"_initialize_onexit_table"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78538,"/size":12,"@id":"_invalid_parameter_noinfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243017,"/size":25,"@id":"`dllmain_crt_process_detach'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40384,"/size":115,"@id":"#ordinal197"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43712,"/size":144,"@id":"#ordinal638"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79674,"/size":119,"@id":"sub_0001373A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185520,"/size":19,"@id":"sub_0002D4B0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198496,"/size":98,"@id":"sub_00030760"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206816,"/size":9,"@id":"sub_000327E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214484,"/size":458,"@id":"sub_000345D4"}

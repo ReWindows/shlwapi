@@ -1,9 +1,8 @@
-{"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ","symbol_ids":["?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"]}
-{"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
-{"@id":"?_LookupKnownTypeByExt@@YAPEBUKNOWNTYPE@@PEBG@Z","symbol_ids":["?_LookupKnownTypeByExt@@YAPEBUKNOWNTYPE@@PEBG@Z"]}
-{"@id":"ApiSetQueryApiSetPresence","symbol_ids":["ApiSetQueryApiSetPresence"]}
-{"@id":"RtlpFindVersionResource","symbol_ids":["RtlpFindVersionResource"]}
-{"@id":"StrCSpnIA","symbol_ids":["StrCSpnIA","StrCSpnIAStub"]}
-{"@id":"UninitializeShellKeys","symbol_ids":["UninitializeShellKeys"]}
-{"@id":"__imp_load_ILGetSize","symbol_ids":["__imp_load_ILGetSize"]}
-{"@id":"__imp_load_IsChild","symbol_ids":["__imp_load_IsChild"]}
+{"@id":"StrCSpnIA","symbol_ids":["StrCSpnIA"]}
+{"@id":"sub_00001D20","symbol_ids":["sub_00001D20"]}
+{"@id":"sub_00008E30","symbol_ids":["sub_00008E30"]}
+{"@id":"sub_00011FD4","symbol_ids":["sub_00011FD4"]}
+{"@id":"sub_0001C55C","symbol_ids":["sub_0001C55C"]}
+{"@id":"sub_00021140","symbol_ids":["sub_00021140"]}
+{"@id":"sub_0002CC74","symbol_ids":["sub_0002CC74"]}
+{"@id":"sub_000315E0","symbol_ids":["sub_000315E0"]}

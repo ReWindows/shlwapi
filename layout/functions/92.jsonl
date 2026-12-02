@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":172528,"/size":24,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158460,"/size":236,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223976,"/size":664,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77604,"/size":68,"@id":"_RTC_Terminate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72371,"/size":18,"@id":"__imp_load_ShellExecuteExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39632,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39272,"/size":43,"@id":"sub_00009968"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100992,"/size":20,"@id":"sub_00018A80"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113588,"/size":94,"@id":"sub_0001BBB4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115208,"/size":377,"@id":"sub_0001C208"}

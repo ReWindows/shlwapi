@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":108780,"/size":248,"@id":"?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186188,"/size":44,"@id":"?complete@?$shared_data@$0A@$0A@$0A@@details@tip2@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227504,"/size":1904,"@id":"?startElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0HPEAUISAXAttributes@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86704,"/size":32,"@id":"PathFindNextComponentA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82625,"/size":19,"@id":"__imp_load_RegEnumKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75192,"/size":160,"@id":"__scrt_is_nonwritable_in_current_image"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78562,"/size":12,"@id":"_o__register_onexit_function"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86848,"/size":7,"@id":"PathFindNextComponentA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14336,"/size":248,"@id":"sub_00003800"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127744,"/size":87,"@id":"sub_0001F300"}

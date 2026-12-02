@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34548,"/size":236,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107068,"/size":52,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57392,"/size":64,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113152,"/size":244,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186576,"/size":48,"@id":"?deserialize@?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84458,"/size":18,"@id":"__imp_load_CreateSolidBrush"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73104,"/size":18,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73176,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74764,"/size":28,"@id":"__scrt_dllmain_crt_thread_detach"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7312,"/size":12,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25420,"/size":155,"@id":"sub_0000634C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97772,"/size":75,"@id":"sub_00017DEC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200240,"/size":11,"@id":"sub_00030E30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236424,"/size":494,"@id":"sub_00039B88"}

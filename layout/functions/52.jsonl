@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50688,"/size":160,"@id":"#ordinal536"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123520,"/size":128,"@id":"?<lambda_invoker_cdecl>@<lambda_120d0c6b51dc644cb63ed5c7fc62f6c3>@@CA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33584,"/size":64,"@id":"?StringCbLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227152,"/size":64,"@id":"?s_PropVariantResultClear@CXMLPropStoreSaxParser@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144176,"/size":192,"@id":"PathIsContentTypeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86960,"/size":32,"@id":"PathIsLFNFileSpecW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85188,"/size":18,"@id":"__imp_load_GetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72780,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50656,"/size":150,"@id":"#ordinal536"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143936,"/size":172,"@id":"PathIsContentTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87104,"/size":7,"@id":"PathIsLFNFileSpecW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53524,"/size":76,"@id":"sub_0000D114"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69976,"/size":34,"@id":"sub_00011158"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92488,"/size":41,"@id":"sub_00016948"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138808,"/size":350,"@id":"sub_00021E38"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196304,"/size":165,"@id":"sub_0002FED0"}

@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42988,"/size":68,"@id":"??2@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146300,"/size":132,"@id":"?GetDockedState@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189768,"/size":44,"@id":"?on_destroy@?$shared_data@$0A@$0A@$0A@@details@tip2@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85680,"/size":18,"@id":"__imp_load_DefWindowProcA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243456,"/size":31,"@id":"`dynamic atexit destructor for 'CViewStatePropertyBag::s_mruCachedOriginal''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70712,"/size":133,"@id":"sub_00011438"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116404,"/size":215,"@id":"sub_0001C6B4"}

@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":201044,"/size":284,"@id":"??1CXMLPropStore@@MEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182484,"/size":60,"@id":"??C?$tip_test@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@@tip2@@QEAA?AV?$test_data_control@V?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@@1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83560,"/size":139,"@id":"__imp_load_MsiGetProductInfoW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79837,"/size":18,"@id":"__imp_load_SHOpenRegStreamA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7568,"/size":12,"@id":"`dynamic initializer for 'CViewStatePropertyBag::s_viewStateCachedNormalized''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40128,"/size":23,"@id":"sub_00009CC0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93788,"/size":32,"@id":"sub_00016E5C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113080,"/size":371,"@id":"sub_0001B9B8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146756,"/size":729,"@id":"sub_00023D44"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175424,"/size":149,"@id":"sub_0002AD40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":242702,"/size":6,"@id":"sub_0003B40E"}

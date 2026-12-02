@@ -1,3 +1,7 @@
-{"@id":"IStream_Reset","symbol_ids":["IStream_Reset","IStream_ResetStub"]}
-{"@id":"StringCchCatW","symbol_ids":["StringCchCatW"]}
-{"@id":"__imp_load_PSPropertyBag_WriteBSTR","symbol_ids":["__imp_load_PSPropertyBag_WriteBSTR"]}
+{"@id":"IStream_Reset","symbol_ids":["IStream_Reset"]}
+{"@id":"sub_000085E0","symbol_ids":["sub_000085E0"]}
+{"@id":"sub_0000B1A0","symbol_ids":["sub_0000B1A0"]}
+{"@id":"sub_00014704","symbol_ids":["sub_00014704"]}
+{"@id":"sub_00018240","symbol_ids":["sub_00018240"]}
+{"@id":"sub_0001E310","symbol_ids":["sub_0001E310"]}
+{"@id":"sub_0002F154","symbol_ids":["sub_0002F154"]}

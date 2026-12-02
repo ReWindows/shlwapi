@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62260,"/size":508,"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208080,"/size":16,"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160592,"/size":32,"@id":"MLLoadLibraryW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87152,"/size":32,"@id":"PathIsUNCServerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147744,"/size":96,"@id":"ShellMessageBoxInternal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76384,"/size":116,"@id":"__dyn_tls_init"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78454,"/size":12,"@id":"_configure_narrow_argv"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160416,"/size":12,"@id":"MLLoadLibraryW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87296,"/size":7,"@id":"PathIsUNCServerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147504,"/size":90,"@id":"ShellMessageBoxInternal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81835,"/size":119,"@id":"sub_00013FAB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124220,"/size":233,"@id":"sub_0001E53C"}

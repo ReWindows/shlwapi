@@ -1,7 +1,6 @@
-{"@id":"?_AddEntryForOpenMetadata@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z","symbol_ids":["?_AddEntryForOpenMetadata@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"]}
-{"@id":"?make_string_tag@tson@@YA?AUansistring_tag@1@PEBD@Z","symbol_ids":["?make_string_tag@tson@@YA?AUansistring_tag@1@PEBD@Z"]}
-{"@id":"?reset@?$com_ptr_t@V?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ","symbol_ids":["?reset@?$com_ptr_t@V?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ"]}
-{"@id":"SHQueryValueExA","symbol_ids":["SHQueryValueExA","SHQueryValueExAStub"]}
-{"@id":"SHRegSetUSValueA","symbol_ids":["SHRegSetUSValueA","SHRegSetUSValueAStub"]}
-{"@id":"StrStrIA","symbol_ids":["StrStrIA","StrStrIAStub"]}
-{"@id":"__imp_load_PSPropertyBag_WriteDWORD","symbol_ids":["__imp_load_PSPropertyBag_WriteDWORD"]}
+{"@id":"SHQueryValueExA","symbol_ids":["SHQueryValueExA"]}
+{"@id":"SHRegSetUSValueA","symbol_ids":["SHRegSetUSValueA"]}
+{"@id":"StrStrIA","symbol_ids":["StrStrIA"]}
+{"@id":"sub_0001DD70","symbol_ids":["sub_0001DD70"]}
+{"@id":"sub_0001E174","symbol_ids":["sub_0001E174"]}
+{"@id":"sub_0003B5B0","symbol_ids":["sub_0003B5B0"]}

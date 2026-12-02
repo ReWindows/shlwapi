@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176592,"/size":32,"@id":"#ordinal120"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158800,"/size":32,"@id":"#ordinal436"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104368,"/size":64,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190180,"/size":212,"@id":"?reserve@write_buffer@tson@@AEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80552,"/size":18,"@id":"__imp_load_IStream_WriteStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80444,"/size":18,"@id":"__imp_load_SHRegGetIntW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82059,"/size":18,"@id":"__imp_load_SysFreeString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77092,"/size":36,"@id":"__scrt_initialize_default_local_stdio_options"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101340,"/size":150,"@id":"memcpy_s"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56208,"/size":100,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176416,"/size":7,"@id":"#ordinal120"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158624,"/size":7,"@id":"#ordinal436"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12168,"/size":87,"@id":"sub_00002F88"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73776,"/size":80,"@id":"sub_00012030"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74936,"/size":95,"@id":"sub_000124B8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96120,"/size":390,"@id":"sub_00017778"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117920,"/size":99,"@id":"sub_0001CCA0"}

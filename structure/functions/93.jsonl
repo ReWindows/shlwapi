@@ -1,5 +1,6 @@
-{"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z","symbol_ids":["??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"]}
-{"@id":"?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z","symbol_ids":["?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z"]}
-{"@id":"SHSetValueA","symbol_ids":["SHSetValueA","SHSetValueAStub"]}
-{"@id":"__imp_load_SHCreateThreadRef","symbol_ids":["__imp_load_SHCreateThreadRef"]}
-{"@id":"_tlgWriteTransfer_EtwEventWriteTransfer","symbol_ids":["_tlgWriteTransfer_EtwEventWriteTransfer"]}
+{"@id":"SHSetValueA","symbol_ids":["SHSetValueA"]}
+{"@id":"sub_00008FE0","symbol_ids":["sub_00008FE0"]}
+{"@id":"sub_0001CDE4","symbol_ids":["sub_0001CDE4"]}
+{"@id":"sub_0002DE40","symbol_ids":["sub_0002DE40"]}
+{"@id":"sub_0002E15C","symbol_ids":["sub_0002E15C"]}
+{"@id":"sub_0003384C","symbol_ids":["sub_0003384C"]}

@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36784,"/size":32,"@id":"?AddRef@CBasePropertyBag@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182640,"/size":16,"@id":"?AddRef@CBasePropertyBag@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168756,"/size":428,"@id":"?Scale@CThumbnailMaker@@QEBAJPEAY02EIHPEAY02$$CBEIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":25800,"/size":104,"@id":"?_ReadFolderDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192624,"/size":388,"@id":"?serialize_data@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAPEBDAEAVwrite_buffer@tson@@W4serialize_options@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74000,"/size":131,"@id":"dllmain_crt_process_detach"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71888,"/size":56,"@id":"sub_000118D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111956,"/size":38,"@id":"sub_0001B554"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124884,"/size":25,"@id":"sub_0001E7D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181712,"/size":41,"@id":"sub_0002C5D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211696,"/size":237,"@id":"sub_00033AF0"}
