@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":107376,"/size":16,"@id":"#ordinal537"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131232,"/size":12,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60224,"/size":68,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133600,"/size":160,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136352,"/size":112,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64864,"/size":76,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39240,"/size":18,"@id":"__imp_load_SHMessageBoxCheckExW"}

@@ -1,14 +1,3 @@
-{"/rva":289395,"/size":0,"/vaddr":6442740339,"@id":"#ordinal501"}
-{"/rva":200624,"/size":0,"/vaddr":6442651568,"@id":"??_C@_19EPFBBLOB@?$AA?4?$AAw?$AAs?$AAc?$AA?$AA@"}
-{"/rva":197016,"/size":0,"/vaddr":6442647960,"@id":"??_C@_19NAAHMDDH@?$AA?4?$AAp?$AAi?$AAf?$AA?$AA@"}
-{"/rva":245728,"/size":0,"/vaddr":6442696672,"@id":"??_C@_1BG@KMILHDAI@?$AAT?$AAe?$AAx?$AAt?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr?$AA?$AA@"}
-{"/rva":245352,"/size":0,"/vaddr":6442696296,"@id":"??_C@_1BI@LKIHDJDG@?$AAU?$AAr?$AAl?$AAE?$AAn?$AAc?$AAo?$AAd?$AAi?$AAn?$AAg?$AA?$AA@"}
-{"/rva":28800,"/size":0,"/vaddr":6442479744,"@id":"PathIsURLW"}
-{"/rva":90480,"/size":48,"/vaddr":6442541424,"@id":"PathUnExpandEnvStringsForUserW"}
-{"/rva":127776,"/size":16,"/vaddr":6442578720,"@id":"SHPropertyBag_WriteRECTL"}
-{"/procedure_size":184,"/rva":101916,"/size":184,"/vaddr":6442552860,"@id":"StringExHandleOtherFlagsW"}
-{"/rva":197240,"/size":0,"/vaddr":6442648184,"@id":"_GUID_5ebc8d33_d04e_4576_ae40_0a8631f319e6"}
-{"/procedure_size":84,"/rva":48976,"/size":84,"/vaddr":6442499920,"@id":"__DllMainCRTStartup$filt$0"}
-{"/rva":185512,"/size":0,"/vaddr":6442636456,"@id":"__imp_PathCommonPrefixW"}
-{"/rva":324864,"/size":0,"/vaddr":6442775808,"@id":"__imp_SHRegDuplicateHKey"}
-{"/rva":194288,"/size":0,"/vaddr":6442645232,"@id":"__sz_ole32_dll"}
+{"/rva":68491,"/size":0,"/vaddr":6442519435,"@id":"PathIsURLW"}
+{"/procedure_size":34,"/rva":40328,"/size":34,"/vaddr":6442491272,"@id":"__DllMainCRTStartup$filt$0"}
+{"/rva":42832,"/size":0,"/vaddr":6442493776,"@id":"__sz_ext_ms_win_shell_shlwapi_l1_1_2_dll"}

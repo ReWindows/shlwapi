@@ -1,4 +1,3 @@
-{"@id":"RtlWakeAllConditionVariable","symbol_ids":["RtlWakeAllConditionVariable"]}
-{"@id":"StrCmpIW","symbol_ids":["StrCmpIW","StrCmpIWStub"]}
-{"@id":"UrlUnescapeA","symbol_ids":["UrlUnescapeA","UrlUnescapeAStub"]}
-{"@id":"__imp_load_SHCreateStreamOnFileA","symbol_ids":["__imp_load_SHCreateStreamOnFileA"]}
+{"@id":"IsAssocCreatePresent","symbol_ids":["IsAssocCreatePresent","IsAssocGetPerceivedTypePresent","IsAssocIsDangerousPresent","IsIUnknown_ExecPresent","IsPathIsDirectoryAPresent","IsPathIsDirectoryEmptyAPresent","IsPathIsDirectoryEmptyWPresent","IsPathUndecorateWPresent","IsSHGetShellKeyExPresent","IsSHLoadFromPropertyBagPresent","IsSHQueueUserWorkItemPresent","IsSHWeakReleaseInterfacePresent","IsStrRetToBufWPresent","IsStrRetToStrWPresent"]}
+{"@id":"__imp_load_MayQSForward","symbol_ids":["__imp_load_MayQSForward"]}
+{"@id":"__imp_load_SHIsExpandableFolder","symbol_ids":["__imp_load_SHIsExpandableFolder"]}
