@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164384,"/size":32,"@id":"#ordinal529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86880,"/size":48,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110788,"/size":284,"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115776,"/size":112,"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81808,"/size":32,"@id":"PathRenameExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156008,"/size":54,"@id":"RtlpCheckBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70124,"/size":580,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4416,"/size":224,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44950,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}

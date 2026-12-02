@@ -1,16 +1,5 @@
-{"/rva":332013,"/size":0,"/vaddr":6442782957,"@id":"#ordinal138"}
-{"/rva":83248,"/size":0,"/vaddr":6442534192,"@id":"#ordinal399"}
-{"/rva":159264,"/size":0,"/vaddr":6442610208,"@id":"#ordinal641"}
-{"/rva":234432,"/size":0,"/vaddr":6442685376,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
-{"/rva":287168,"/size":0,"/vaddr":6442738112,"@id":"??_C@_1BK@FMEPAILI@?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr@"}
-{"/rva":286040,"/size":0,"/vaddr":6442736984,"@id":"??_C@_1CK@GOKGLOFO@?$AAB?$AAa?$AAc?$AAk?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAS?$AAy?$AAn?$AAc?$AAS@"}
-{"/rva":235784,"/size":0,"/vaddr":6442686728,"@id":"??_C@_1M@LAJNLKJI@?$AA?4?$AAv?$AAh?$AAd?$AAx@"}
-{"/rva":114868,"/size":0,"/vaddr":6442565812,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/rva":94408,"/size":88,"/vaddr":6442545352,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/rva":57824,"/size":0,"/vaddr":6442508768,"@id":"PathCreateFromUrlW"}
-{"/rva":67936,"/size":0,"/vaddr":6442518880,"@id":"PathFindExtensionA"}
-{"/rva":206556,"/size":92,"/vaddr":6442657500,"@id":"SHFusionLoadLibrary"}
-{"/rva":84016,"/size":0,"/vaddr":6442534960,"@id":"UrlCreateFromPathA"}
-{"/rva":32396,"/size":164,"/vaddr":6442483340,"@id":"WppInitUm"}
-{"/rva":225160,"/size":0,"/vaddr":6442676104,"@id":"__imp_GlobalFree"}
-{"/procedure_size":44,"/rva":39168,"/size":44,"/vaddr":6442490112,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/rva":51104,"/size":0,"/vaddr":6442502048,"@id":"??_C@_1EA@COLNHJLA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl@"}
+{"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsPathFileExistsDefExtAndAttributesWPresent"}
+{"/rva":74890,"/size":0,"/vaddr":6442525834,"@id":"PathCreateFromUrlW"}
+{"/rva":75095,"/size":0,"/vaddr":6442526039,"@id":"PathFindExtensionA"}
+{"/rva":89746,"/size":0,"/vaddr":6442540690,"@id":"UrlCreateFromPathA"}
