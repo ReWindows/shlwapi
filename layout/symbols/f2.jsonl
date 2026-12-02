@@ -1,3 +1,7 @@
-{"/rva":16608,"/size":240,"/vaddr":6442467552,"@id":"AssocMakeApplicationByKeyW_Forwarder"}
-{"/rva":10208,"/size":240,"/vaddr":6442461152,"@id":"IUnknown_CPContainerInvokeIndirect_Forwarder"}
-{"/rva":37954,"/size":18,"/vaddr":6442488898,"@id":"__imp_load_FDSA_InsertItem"}
+{"/rva":56016,"/size":0,"/vaddr":6442506960,"@id":"#ordinal33"}
+{"/rva":283862,"/size":0,"/vaddr":6442734806,"@id":"#ordinal565"}
+{"/rva":310088,"/size":0,"/vaddr":6442761032,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
+{"/rva":56400,"/size":16,"/vaddr":6442507344,"@id":"PathIsFileSpecAStub"}
+{"/rva":46325,"/size":18,"/vaddr":6442497269,"@id":"__imp_load_CoInitializeEx"}
+{"/rva":264184,"/size":0,"/vaddr":6442715128,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
+{"/rva":187840,"/size":0,"/vaddr":6442638784,"@id":"ntdll_NULL_THUNK_DATA"}

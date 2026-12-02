@@ -1,0 +1,14 @@
+{"/rva":284898,"/size":0,"/vaddr":6442735842,"@id":"#ordinal227"}
+{"/rva":283750,"/size":0,"/vaddr":6442734694,"@id":"#ordinal274"}
+{"/rva":284422,"/size":0,"/vaddr":6442735366,"@id":"#ordinal343"}
+{"/rva":281002,"/size":0,"/vaddr":6442731946,"@id":"#ordinal401"}
+{"/rva":277904,"/size":0,"/vaddr":6442728848,"@id":"#ordinal54"}
+{"/rva":130816,"/size":0,"/vaddr":6442581760,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":59564,"/size":644,"/vaddr":6442510508,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
+{"/rva":32336,"/size":0,"/vaddr":6442483280,"@id":"?LoadObject@CBasePropertyBag@@UEAAJPEBGKPEAUIUnknown@@PEAUIErrorLog@@@Z"}
+{"/rva":36144,"/size":16,"/vaddr":6442487088,"@id":"SHRegGetBoolUSValueWStub"}
+{"/rva":86576,"/size":484,"/vaddr":6442537520,"@id":"SHRunIndirectRegClientCommand"}
+{"/rva":289656,"/size":0,"/vaddr":6442740600,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":184176,"/size":0,"/vaddr":6442635120,"@id":"__imp_RemoveMenu"}
+{"/rva":187656,"/size":0,"/vaddr":6442638600,"@id":"__imp_RtlReleaseSRWLockExclusive"}
+{"/rva":44067,"/size":139,"/vaddr":6442495011,"@id":"__imp_load_SHStrDupW"}
