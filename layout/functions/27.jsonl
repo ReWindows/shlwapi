@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50256,"/size":80,"@id":"#ordinal231"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56576,"/size":80,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18208,"/size":922,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47744,"/size":204,"@id":"IStream_ReadPidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65952,"/size":32,"@id":"__imp_load_SHCreateStreamOnFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72368,"/size":12,"@id":"`dynamic atexit destructor for 'g_tziCache''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50944,"/size":80,"@id":"#ordinal231"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57616,"/size":80,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":1042,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50032,"/size":204,"@id":"IStream_ReadPidl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67696,"/size":32,"@id":"__imp_load_SHCreateStreamOnFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74144,"/size":12,"@id":"`dynamic atexit destructor for 'g_tziCache''"}

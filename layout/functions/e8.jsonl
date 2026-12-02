@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21840,"/size":16,"@id":"IStream_Reset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34916,"/size":208,"@id":"StringCchCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72320,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59264,"/size":32,"@id":"__imp_load_PSPropertyBag_WriteBSTR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4176,"/size":12,"@id":"`dynamic initializer for 'g_tziCache''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21456,"/size":16,"@id":"IStream_Reset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36804,"/size":208,"@id":"StringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74080,"/size":32,"@id":"_IsNonwritableInCurrentImage$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61008,"/size":32,"@id":"__imp_load_PSPropertyBag_WriteBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4240,"/size":12,"@id":"`dynamic initializer for 'g_tziCache''"}

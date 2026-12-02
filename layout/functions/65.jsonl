@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":137984,"/size":16,"@id":"#ordinal532"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87756,"/size":88,"@id":"?IsTrailByte@@YAHPEBD0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53696,"/size":16,"@id":"PathIsRelativeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33532,"/size":32,"@id":"SHDeactivateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141792,"/size":16,"@id":"#ordinal532"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47920,"/size":221,"@id":"?CalcAspectScaledRect@@YAXPEBUtagSIZE@@HPEAUtagRECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91484,"/size":88,"@id":"?IsTrailByte@@YAHPEBD0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58640,"/size":16,"@id":"PathIsRelativeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21968,"/size":32,"@id":"SHDeactivateContext"}

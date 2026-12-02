@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":137600,"/size":16,"@id":"#ordinal529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168620,"/size":20,"@id":"?InternalAddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84480,"/size":16,"@id":"PathRenameExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157804,"/size":52,"@id":"RtlpCheckBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60412,"/size":612,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141408,"/size":16,"@id":"#ordinal529"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88240,"/size":16,"@id":"PathRenameExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159852,"/size":52,"@id":"RtlpCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62156,"/size":612,"@id":"_CRT_INIT"}

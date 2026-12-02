@@ -1,13 +1,13 @@
-{"/rva":274097,"/size":0,"/vaddr":6442725041,"@id":"#ordinal39"}
-{"/rva":31464,"/size":0,"/vaddr":6442482408,"@id":"??3@YAXPEAX@Z"}
-{"/rva":190608,"/size":0,"/vaddr":6442641552,"@id":"??_C@_02FNAGIBCP@?4?$CK?$AA@"}
-{"/rva":180024,"/size":0,"/vaddr":6442630968,"@id":"??_C@_1BK@BMIINOIF@?$AAO?$AAp?$AAe?$AAn?$AAM?$AAe?$AAt?$AAa?$AAd?$AAa?$AAt?$AAa?$AA?$AA@"}
-{"/rva":191520,"/size":0,"/vaddr":6442642464,"@id":"??_C@_1CC@HAPJLFNK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAc?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?$AA@"}
-{"/rva":51632,"/size":0,"/vaddr":6442502576,"@id":"?PropagateCallback@@YAHPEAUHWND__@@_J@Z"}
-{"/rva":23684,"/size":0,"/vaddr":6442474628,"@id":"?_EnsureWriteBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/rva":150100,"/size":620,"/vaddr":6442601044,"@id":"?_ZoneComputePaneStringSize@@YAHPEAUHWND__@@PEAUHFONT__@@@Z"}
-{"/rva":45856,"/size":288,"/vaddr":6442496800,"@id":"CalculateAspectRatio"}
-{"/rva":122432,"/size":224,"/vaddr":6442573376,"@id":"SHIsExpandableFolder"}
-{"/procedure_size":135,"/rva":17516,"/size":135,"/vaddr":6442468460,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::InitializeFormat"}
-{"/rva":173104,"/size":0,"/vaddr":6442624048,"@id":"__imp_GetProcAddress"}
-{"/rva":267752,"/size":0,"/vaddr":6442718696,"@id":"ole32_NULL_THUNK_DATA_DLB"}
+{"/rva":278705,"/size":0,"/vaddr":6442729649,"@id":"#ordinal39"}
+{"/rva":24872,"/size":0,"/vaddr":6442475816,"@id":"??3@YAXPEAX@Z"}
+{"/rva":194560,"/size":0,"/vaddr":6442645504,"@id":"??_C@_02FNAGIBCP@?4?$CK?$AA@"}
+{"/rva":188640,"/size":0,"/vaddr":6442639584,"@id":"??_C@_1BK@BMIINOIF@?$AAO?$AAp?$AAe?$AAn?$AAM?$AAe?$AAt?$AAa?$AAd?$AAa?$AAt?$AAa?$AA?$AA@"}
+{"/rva":195456,"/size":0,"/vaddr":6442646400,"@id":"??_C@_1CC@HAPJLFNK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAc?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs?$AA?$AA@"}
+{"/rva":53312,"/size":0,"/vaddr":6442504256,"@id":"?PropagateCallback@@YAHPEAUHWND__@@_J@Z"}
+{"/rva":27396,"/size":172,"/vaddr":6442478340,"@id":"?_EnsureWriteBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/rva":152148,"/size":620,"/vaddr":6442603092,"@id":"?_ZoneComputePaneStringSize@@YAHPEAUHWND__@@PEAUHFONT__@@@Z"}
+{"/rva":47856,"/size":64,"/vaddr":6442498800,"@id":"CalculateAspectRatio"}
+{"/rva":126224,"/size":224,"/vaddr":6442577168,"@id":"SHIsExpandableFolder"}
+{"/procedure_size":135,"/rva":18208,"/size":135,"/vaddr":6442469152,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::InitializeFormat"}
+{"/rva":177184,"/size":0,"/vaddr":6442628128,"@id":"__imp_GetProcAddress"}
+{"/rva":272368,"/size":0,"/vaddr":6442723312,"@id":"ole32_NULL_THUNK_DATA_DLB"}

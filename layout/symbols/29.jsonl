@@ -1,11 +1,11 @@
-{"/rva":188552,"/size":0,"/vaddr":6442639496,"@id":"??_C@_1M@IFMMOLJM@?$AA?4?$AAt?$AAi?$AAf?$AAf?$AA?$AA@"}
-{"/rva":148060,"/size":456,"/vaddr":6442599004,"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"}
-{"/rva":71424,"/size":16,"/vaddr":6442522368,"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"}
-{"/rva":187072,"/size":0,"/vaddr":6442638016,"@id":"IID_IPropertyNotifySink"}
-{"/rva":117968,"/size":496,"/vaddr":6442568912,"@id":"IUnknown_EnableModeless"}
-{"/rva":119952,"/size":32,"/vaddr":6442570896,"@id":"MLLoadLibraryW"}
-{"/rva":84192,"/size":0,"/vaddr":6442535136,"@id":"PathIsUNCServerA"}
-{"/rva":84608,"/size":16,"/vaddr":6442535552,"@id":"PathStripToRootAStub"}
-{"/procedure_size":466,"/rva":16480,"/size":466,"/vaddr":6442467424,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::Initialize"}
-{"/rva":304160,"/size":0,"/vaddr":6442755104,"@id":"__hmod__PROPSYS_dll"}
-{"/rva":186032,"/size":0,"/vaddr":6442636976,"@id":"__sz_OLEAUT32_dll"}
+{"/rva":192488,"/size":0,"/vaddr":6442643432,"@id":"??_C@_1M@IFMMOLJM@?$AA?4?$AAt?$AAi?$AAf?$AAf?$AA?$AA@"}
+{"/rva":150108,"/size":456,"/vaddr":6442601052,"@id":"?GetPrivateProfileStringMultiW@@YAKPEBG0PEAG1K0@Z"}
+{"/rva":73168,"/size":16,"/vaddr":6442524112,"@id":"?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"}
+{"/rva":184832,"/size":0,"/vaddr":6442635776,"@id":"IID_IPropertyNotifySink"}
+{"/rva":121584,"/size":496,"/vaddr":6442572528,"@id":"IUnknown_EnableModeless"}
+{"/rva":123744,"/size":32,"/vaddr":6442574688,"@id":"MLLoadLibraryW"}
+{"/rva":87936,"/size":0,"/vaddr":6442538880,"@id":"PathIsUNCServerA"}
+{"/rva":88352,"/size":16,"/vaddr":6442539296,"@id":"PathStripToRootAStub"}
+{"/procedure_size":450,"/rva":18416,"/size":450,"/vaddr":6442469360,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::Initialize"}
+{"/rva":308256,"/size":0,"/vaddr":6442759200,"@id":"__hmod__PROPSYS_dll"}
+{"/rva":190320,"/size":0,"/vaddr":6442641264,"@id":"__sz_OLEAUT32_dll"}

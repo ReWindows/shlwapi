@@ -3,3 +3,4 @@
 {"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ","symbol_ids":["?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ","CViewStatePropertyBag::_CanAccessFolderDefaultsBag"]}
 {"@id":"PathIsDirectoryW","symbol_ids":["PathIsDirectoryW"]}
 {"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA","PathUnExpandEnvStringsAStub"]}
+{"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}

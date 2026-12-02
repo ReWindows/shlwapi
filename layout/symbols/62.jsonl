@@ -1,14 +1,14 @@
-{"/rva":52752,"/size":0,"/vaddr":6442503696,"@id":"#ordinal173"}
-{"/rva":240992,"/size":0,"/vaddr":6442691936,"@id":"??_C@_17FGJJPDOI@?$AAY?$AAE?$AAS?$AA?$AA@"}
-{"/rva":192584,"/size":0,"/vaddr":6442643528,"@id":"??_C@_19OAIGMOHD@?$AA?4?$AAm?$AAs?$AAp?$AA?$AA@"}
-{"/rva":181768,"/size":0,"/vaddr":6442632712,"@id":"CLSID_SAXXMLReader60"}
-{"/procedure_size":599,"/rva":26976,"/size":599,"/vaddr":6442477920,"@id":"CRegPropertyBag::Read"}
-{"/rva":44320,"/size":48,"/vaddr":6442495264,"@id":"IConnectionPoint_OnChanged"}
-{"/procedure_size":236,"/rva":41456,"/size":236,"/vaddr":6442492400,"@id":"IsValidDataBlock"}
-{"/rva":83792,"/size":0,"/vaddr":6442534736,"@id":"PathAddBackslashA"}
-{"/rva":133056,"/size":32,"/vaddr":6442584000,"@id":"RegDeleteKeyWrapW"}
-{"/rva":173144,"/size":0,"/vaddr":6442624088,"@id":"__imp_GetModuleHandleExW"}
-{"/rva":319832,"/size":0,"/vaddr":6442770776,"@id":"__imp_PSPropertyBag_ReadDWORD"}
-{"/rva":66016,"/size":32,"/vaddr":6442516960,"@id":"__imp_load_IStream_Write"}
-{"/rva":68016,"/size":32,"/vaddr":6442518960,"@id":"__imp_load_SysAllocStringByteLen"}
-{"/procedure_size":43,"/rva":4128,"/size":43,"/vaddr":6442455072,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeDesktopFamily''"}
+{"/rva":54128,"/size":0,"/vaddr":6442505072,"@id":"#ordinal173"}
+{"/rva":244896,"/size":0,"/vaddr":6442695840,"@id":"??_C@_17FGJJPDOI@?$AAY?$AAE?$AAS?$AA?$AA@"}
+{"/rva":196488,"/size":0,"/vaddr":6442647432,"@id":"??_C@_19OAIGMOHD@?$AA?4?$AAm?$AAs?$AAp?$AA?$AA@"}
+{"/rva":187216,"/size":0,"/vaddr":6442638160,"@id":"CLSID_SAXXMLReader60"}
+{"/procedure_size":599,"/rva":31408,"/size":599,"/vaddr":6442482352,"@id":"CRegPropertyBag::Read"}
+{"/rva":23184,"/size":48,"/vaddr":6442474128,"@id":"IConnectionPoint_OnChanged"}
+{"/procedure_size":212,"/rva":45328,"/size":212,"/vaddr":6442496272,"@id":"IsValidDataBlock"}
+{"/rva":87536,"/size":0,"/vaddr":6442538480,"@id":"PathAddBackslashA"}
+{"/rva":136864,"/size":32,"/vaddr":6442587808,"@id":"RegDeleteKeyWrapW"}
+{"/rva":177160,"/size":0,"/vaddr":6442628104,"@id":"__imp_GetModuleHandleExW"}
+{"/rva":323928,"/size":0,"/vaddr":6442774872,"@id":"__imp_PSPropertyBag_ReadDWORD"}
+{"/rva":67760,"/size":32,"/vaddr":6442518704,"@id":"__imp_load_IStream_Write"}
+{"/rva":69760,"/size":32,"/vaddr":6442520704,"@id":"__imp_load_SysAllocStringByteLen"}
+{"/procedure_size":43,"/rva":4144,"/size":43,"/vaddr":6442455088,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeDesktopFamily''"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":130924,"/size":460,"@id":"?GetCacheEntry@Details@WRL@Microsoft@@YAJPEAVModuleBase@123@PEAIAEBU_GUID@@PEBUCreatorMap@123@PEAPEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84256,"/size":16,"@id":"PathIsURLA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85008,"/size":16,"@id":"SHRegSetUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57856,"/size":16,"@id":"SHSetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56848,"/size":16,"@id":"StrToIntExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113280,"/size":116,"@id":"StringVPrintfWorkerA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134716,"/size":460,"@id":"?GetCacheEntry@Details@WRL@Microsoft@@YAJPEAVModuleBase@123@PEAIAEBU_GUID@@PEBUCreatorMap@123@PEAPEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88000,"/size":16,"@id":"PathIsURLA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88768,"/size":16,"@id":"SHRegSetUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58576,"/size":16,"@id":"SHSetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55184,"/size":16,"@id":"StrToIntExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117056,"/size":116,"@id":"StringVPrintfWorkerA"}

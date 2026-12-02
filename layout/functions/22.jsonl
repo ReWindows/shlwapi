@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":133616,"/size":32,"@id":"#ordinal265"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44176,"/size":144,"@id":"#ordinal287"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108000,"/size":100,"@id":"#ordinal413"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8900,"/size":245,"@id":"??1CXMLPropStoreSaxParser@@EEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13524,"/size":211,"@id":"?_LoadResourceString@CXMLPropStoreSaxParser@@AEAAJPEBG0PEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48880,"/size":16,"@id":"PathRemoveBackslashW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137424,"/size":32,"@id":"#ordinal265"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23040,"/size":144,"@id":"#ordinal287"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111776,"/size":100,"@id":"#ordinal413"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9096,"/size":245,"@id":"??1CXMLPropStoreSaxParser@@EEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13180,"/size":120,"@id":"?_LoadResourceString@CXMLPropStoreSaxParser@@AEAAJPEBG0PEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50000,"/size":16,"@id":"PathRemoveBackslashW"}

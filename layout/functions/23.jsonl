@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53216,"/size":144,"@id":"#ordinal178"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118656,"/size":176,"@id":"#ordinal481"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71024,"/size":16,"@id":"?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65312,"/size":32,"@id":"__imp_load_SHEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67184,"/size":32,"@id":"__imp_load_SHWindowsPolicyGetValue"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54672,"/size":144,"@id":"#ordinal178"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122272,"/size":176,"@id":"#ordinal481"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72768,"/size":16,"@id":"?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135176,"/size":48,"@id":"?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AVSyncLockExclusive@Details@234@PEAU_RTL_SRWLOCK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67056,"/size":32,"@id":"__imp_load_SHEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68928,"/size":32,"@id":"__imp_load_SHWindowsPolicyGetValue"}

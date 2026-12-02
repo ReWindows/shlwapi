@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121200,"/size":336,"@id":"#ordinal545"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43712,"/size":16,"@id":"?GetObjectCount@ModuleBase@Details@WRL@Microsoft@@UEBAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139976,"/size":104,"@id":"?InitVariantFromString@@YAJPEBGPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19136,"/size":116,"@id":"DSA_InsertItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53184,"/size":16,"@id":"IStream_ReadStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120352,"/size":352,"@id":"SHAutoComplete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124992,"/size":336,"@id":"#ordinal545"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45872,"/size":16,"@id":"?GetObjectCount@ModuleBase@Details@WRL@Microsoft@@UEBAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143608,"/size":104,"@id":"?InitVariantFromString@@YAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4264,"/size":92,"@id":"DSA_InsertItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54032,"/size":16,"@id":"IStream_ReadStr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124144,"/size":352,"@id":"SHAutoComplete"}

@@ -1,7 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16480,"/size":466,"@id":"?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEAUHKEY__@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140244,"/size":60,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57740,"/size":116,"@id":"?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54192,"/size":384,"@id":"AssocQueryStringByKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70592,"/size":16,"@id":"PostMessageW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86224,"/size":16,"@id":"SHEnumKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69984,"/size":32,"@id":"__imp_load_GetCurrentHwProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18416,"/size":450,"@id":"?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEAUHKEY__@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58268,"/size":104,"@id":"?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46432,"/size":384,"@id":"AssocQueryStringByKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72336,"/size":16,"@id":"PostMessageW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89952,"/size":16,"@id":"SHEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71728,"/size":32,"@id":"__imp_load_GetCurrentHwProfileW"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":133088,"/size":16,"@id":"#ordinal347"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84000,"/size":16,"@id":"PathGetArgsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84112,"/size":16,"@id":"PathIsRelativeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70752,"/size":106,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68336,"/size":32,"@id":"__imp_load_CoWaitForMultipleHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66576,"/size":32,"@id":"__imp_load_SHUnicodeToAnsiCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136896,"/size":16,"@id":"#ordinal347"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87744,"/size":16,"@id":"PathGetArgsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87856,"/size":16,"@id":"PathIsRelativeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72496,"/size":106,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70080,"/size":32,"@id":"__imp_load_CoWaitForMultipleHandles"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68320,"/size":32,"@id":"__imp_load_SHUnicodeToAnsiCP"}
