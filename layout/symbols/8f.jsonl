@@ -1,23 +1,2 @@
-{"/rva":106544,"/size":0,"/vaddr":6442557488,"@id":"#ordinal170"}
-{"/rva":8096,"/size":0,"/vaddr":6442459040,"@id":"#ordinal464"}
-{"/rva":201496,"/size":0,"/vaddr":6442652440,"@id":"??_C@_19JBOIBMDE@?$AA?4?$AAm?$AAd?$AAz?$AA?$AA@"}
-{"/rva":201240,"/size":0,"/vaddr":6442652184,"@id":"??_C@_19NLOKGFKA@?$AA?4?$AAm?$AAa?$AAf?$AA?$AA@"}
-{"/rva":195272,"/size":0,"/vaddr":6442646216,"@id":"??_C@_1BK@EBJGPGNI@?$AA?$CF?$AAd?$AAx?$AA?$CF?$AAd?$AAx?$AA?$CF?$AAd?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?$AA@"}
-{"/rva":202968,"/size":0,"/vaddr":6442653912,"@id":"??_C@_1CC@HGEAENAI@?$AAp?$AAs?$AAz?$AAD?$AAe?$AAs?$AAk?$AAt?$AAo?$AAp?$AAT?$AAi?$AAt?$AAl?$AAe?$AAW?$AA?$AA@"}
-{"/rva":26208,"/size":0,"/vaddr":6442477152,"@id":"?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
-{"/rva":72880,"/size":0,"/vaddr":6442523824,"@id":"?endElement@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"}
-{"/rva":112128,"/size":32,"/vaddr":6442563072,"@id":"AssocIsDangerous"}
-{"/procedure_size":167,"/rva":98376,"/size":167,"/vaddr":6442549320,"@id":"CaseConvertPathExceptDBCS#1"}
-{"/rva":45856,"/size":304,"/vaddr":6442496800,"@id":"ConnectToConnectionPoint"}
-{"/rva":87280,"/size":16,"/vaddr":6442538224,"@id":"IsCharXDigitWStub"}
-{"/rva":87888,"/size":16,"/vaddr":6442538832,"@id":"PathMatchSpecWStub"}
-{"/rva":42848,"/size":0,"/vaddr":6442493792,"@id":"QISearch"}
-{"/rva":97168,"/size":0,"/vaddr":6442548112,"@id":"SHCopyKeyW"}
-{"/rva":12176,"/size":496,"/vaddr":6442463120,"@id":"SHGetViewStatePropertyBag"}
-{"/procedure_size":195,"/rva":31320,"/size":195,"/vaddr":6442482264,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_InitializeHelper<<lambda_ba3db7aa6f4c4ff7c0aefa43081dccfe> >"}
-{"/rva":309824,"/size":0,"/vaddr":6442760768,"@id":"__hmod__msiltcfg_dll"}
-{"/rva":324824,"/size":0,"/vaddr":6442775768,"@id":"__imp_SHRegSetPathW"}
-{"/rva":324120,"/size":0,"/vaddr":6442775064,"@id":"__imp_SetupDiEnumDeviceInterfaces"}
-{"/rva":65472,"/size":32,"/vaddr":6442516416,"@id":"__imp_load_SHRegGetPathA"}
-{"/rva":184336,"/size":0,"/vaddr":6442635280,"@id":"USER32_NULL_THUNK_DATA"}
-{"/rva":325216,"/size":0,"/vaddr":6442776160,"@id":"ext-ms-win-advapi32-safer-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":21333,"/size":0,"/vaddr":6442472277,"@id":"QISearch"}
+{"/rva":21581,"/size":0,"/vaddr":6442472525,"@id":"SHCopyKeyW"}

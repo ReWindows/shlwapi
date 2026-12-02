@@ -1,7 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":167392,"/size":432,"@id":"#ordinal382"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94596,"/size":44,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129956,"/size":184,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7120,"/size":192,"@id":"PathFileExistsAndAttributesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97328,"/size":16,"@id":"SHEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65888,"/size":32,"@id":"__imp_load_IUnknown_Set"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68560,"/size":32,"@id":"__imp_load_SHLockShared"}

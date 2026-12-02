@@ -1,8 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42144,"/size":192,"@id":"#ordinal517"}
-{"/cfg_edges":[],"/instructions":[],"/rva":169460,"/size":296,"@id":"?Dith8to8@@YAXPEAEPEBEHHPEBUtagRGBQUAD@@21PEAUERRBUF@@3IIIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156700,"/size":388,"@id":"?TextToBinary@@YAJW4BINARY_TEXT_ENCODE_SCHEME@@PEBGPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51808,"/size":16,"@id":"IsOS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97520,"/size":16,"@id":"SHRegGetPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59440,"/size":16,"@id":"SHRegGetUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123996,"/size":128,"@id":"StringCchCatA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60448,"/size":32,"@id":"__imp_load_PSStrFormatByteSizeEx"}

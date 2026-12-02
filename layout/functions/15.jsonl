@@ -1,6 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":90160,"/size":472,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87712,"/size":16,"@id":"PathIsUNCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54368,"/size":16,"@id":"SHAnsiToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88272,"/size":16,"@id":"SHRegDeleteEmptyUSKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68624,"/size":32,"@id":"__imp_load_SHUnlockShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67712,"/size":128,"@id":"__tailMerge_SHCORE_dll"}

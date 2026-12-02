@@ -1,8 +1,2 @@
-{"/rva":285008,"/size":0,"/vaddr":6442735952,"@id":"#ordinal118"}
-{"/rva":120512,"/size":0,"/vaddr":6442571456,"@id":"#ordinal438"}
-{"/rva":202016,"/size":0,"/vaddr":6442652960,"@id":"??_C@_1O@ONFOOAAF@?$AA?4?$AAt?$AAh?$AAe?$AAm?$AAe?$AA?$AA@"}
-{"/rva":70020,"/size":92,"/vaddr":6442520964,"@id":"IsSaferiIsExecutableFileTypePresent"}
-{"/rva":87552,"/size":0,"/vaddr":6442538496,"@id":"PathGetCharTypeA"}
-{"/rva":133936,"/size":96,"/vaddr":6442584880,"@id":"SHLoadMenuPopup"}
-{"/rva":187280,"/size":0,"/vaddr":6442638224,"@id":"__imp_UrlUnescapeW"}
-{"/rva":63268,"/size":60,"/vaddr":6442514212,"@id":"__raise_securityfailure"}
+{"/rva":17197,"/size":0,"/vaddr":6442468141,"@id":"PathGetCharTypeA"}
+{"/rva":5788,"/size":68,"/vaddr":6442456732,"@id":"__raise_securityfailure"}

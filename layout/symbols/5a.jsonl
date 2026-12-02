@@ -1,14 +1,1 @@
-{"/rva":151760,"/size":0,"/vaddr":6442602704,"@id":"#ordinal535"}
-{"/rva":197704,"/size":0,"/vaddr":6442648648,"@id":"??_C@_19BEHMAPDG@?$AA?4?$AAl?$AAn?$AAk?$AA?$AA@"}
-{"/rva":192504,"/size":0,"/vaddr":6442643448,"@id":"??_C@_1BI@JDCCLPMD@?$AA?$CF?$AAs?$AA?1?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt?$AAy?$AA?$AA@"}
-{"/rva":193024,"/size":0,"/vaddr":6442643968,"@id":"IID_IPropertyBag"}
-{"/rva":87664,"/size":0,"/vaddr":6442538608,"@id":"PathIsRootA"}
-{"/rva":87792,"/size":16,"/vaddr":6442538736,"@id":"PathIsURLAStub"}
-{"/rva":42864,"/size":64,"/vaddr":6442493808,"@id":"SHIsChildOrSelf"}
-{"/rva":152016,"/size":16,"/vaddr":6442602960,"@id":"SHPropertyBag_ReadULONGLONG"}
-{"/rva":152176,"/size":16,"/vaddr":6442603120,"@id":"SHPropertyBag_WritePropertyKey"}
-{"/rva":88624,"/size":16,"/vaddr":6442539568,"@id":"StrCSpnIWStub"}
-{"/rva":192760,"/size":0,"/vaddr":6442643704,"@id":"_GUID_2fb499a3_cfce_480f_a5f3_2453db7a2b7a"}
-{"/rva":193560,"/size":0,"/vaddr":6442644504,"@id":"_GUID_a4f96ed0_f829_476e_81c0_cdc7bd2a0802"}
-{"/rva":187424,"/size":0,"/vaddr":6442638368,"@id":"__imp_GetTokenInformation"}
-{"/rva":195952,"/size":0,"/vaddr":6442646896,"@id":"__sz_api_ms_win_shcore_sysinfo_l1_1_0_dll"}
+{"/rva":18114,"/size":0,"/vaddr":6442469058,"@id":"PathIsRootA"}
