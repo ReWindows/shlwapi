@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40160,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32208,"/size":16,"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48208,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119032,"/size":595,"@id":"RtlpFindVersionResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57472,"/size":16,"@id":"StrCSpnIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38454,"/size":18,"@id":"__imp_load_ILGetSize"}

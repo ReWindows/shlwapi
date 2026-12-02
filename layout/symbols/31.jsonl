@@ -1,4 +1,8 @@
-{"/rva":12000,"/size":0,"/vaddr":6442462944,"@id":"#ordinal365"}
-{"/rva":72325,"/size":0,"/vaddr":6442523269,"@id":"SHDeleteValueA"}
-{"/rva":14720,"/size":272,"/vaddr":6442465664,"@id":"SHGetIniStringW_Forwarder"}
-{"/rva":94768,"/size":0,"/vaddr":6442545712,"@id":"__imp_SHGetFileDescriptionW"}
+{"/rva":16448,"/size":0,"/vaddr":6442467392,"@id":"#ordinal365"}
+{"/rva":284022,"/size":0,"/vaddr":6442734966,"@id":"#ordinal563"}
+{"/rva":19280,"/size":144,"/vaddr":6442470224,"@id":"IShellFolder_GetDisplayNameOf"}
+{"/rva":67440,"/size":0,"/vaddr":6442518384,"@id":"SHDeleteValueA"}
+{"/rva":96016,"/size":112,"/vaddr":6442546960,"@id":"StrFormatByteSize64A"}
+{"/rva":184736,"/size":0,"/vaddr":6442635680,"@id":"__imp_GlobalUnlock"}
+{"/rva":185688,"/size":0,"/vaddr":6442636632,"@id":"__imp_PathParseIconLocationA"}
+{"/rva":185328,"/size":0,"/vaddr":6442636272,"@id":"__imp_SHRegWriteUSValueA"}
