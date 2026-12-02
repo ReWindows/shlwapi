@@ -1,18 +1,4 @@
-{"/rva":319452,"/size":0,"/vaddr":6442770396,"@id":"#ordinal188"}
-{"/rva":314839,"/size":0,"/vaddr":6442765783,"@id":"#ordinal70"}
-{"/rva":232472,"/size":0,"/vaddr":6442683416,"@id":"??_C@_13COJANIEC@?$AA0@"}
-{"/rva":272424,"/size":0,"/vaddr":6442723368,"@id":"??_C@_1BI@HCCAONKE@?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
-{"/rva":281008,"/size":0,"/vaddr":6442731952,"@id":"??_C@_1GO@CNDLDCGB@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
-{"/rva":234448,"/size":0,"/vaddr":6442685392,"@id":"??_C@_1IG@IMIHJMPD@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":22476,"/size":0,"/vaddr":6442473420,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
-{"/rva":13936,"/size":156,"/vaddr":6442464880,"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/procedure_size":735,"/rva":95204,"/size":735,"/vaddr":6442546148,"@id":"ApplyDefaultExts"}
-{"/rva":32336,"/size":32,"/vaddr":6442483280,"@id":"PathParseIconLocationWStub"}
-{"/rva":94128,"/size":32,"/vaddr":6442545072,"@id":"SHCreateStreamOnFileWStub"}
-{"/rva":81344,"/size":0,"/vaddr":6442532288,"@id":"SHRegDeleteUSValueA"}
-{"/procedure_size":94,"/rva":91928,"/size":94,"/vaddr":6442542872,"@id":"StringVPrintfWorkerW#1"}
-{"/rva":219272,"/size":0,"/vaddr":6442670216,"@id":"__imp_GetWindowsDirectoryW"}
-{"/rva":360736,"/size":0,"/vaddr":6442811680,"@id":"__imp_VariantChangeType"}
-{"/rva":344264,"/size":0,"/vaddr":6442795208,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
-{"/procedure_size":5,"/rva":73808,"/size":5,"/vaddr":6442524752,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":5,"/rva":73760,"/size":5,"/vaddr":6442524704,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":47832,"/size":0,"/vaddr":6442498776,"@id":"??_C@_1CM@EKNEGJDC@?$AAP?$AAa?$AAt?$AAh?$AAI?$AAs?$AAD?$AAi?$AAr?$AAe?$AAc?$AAt?$AAo?$AAr?$AAy@"}
+{"/rva":20480,"/size":272,"/vaddr":6442471424,"@id":"PathFindOnPathW_Forwarder"}
+{"/rva":77852,"/size":0,"/vaddr":6442528796,"@id":"SHRegDeleteUSValueA"}
+{"/rva":98848,"/size":0,"/vaddr":6442549792,"@id":"__imp_MIME_GetExtensionW"}

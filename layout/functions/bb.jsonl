@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197376,"/size":176,"@id":"#ordinal230"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53392,"/size":118,"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165152,"/size":48,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53028,"/size":124,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205960,"/size":533,"@id":"IERegGetBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39696,"/size":32,"@id":"SHCreateWorkerWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47416,"/size":18,"@id":"__imp_load_SHQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5184,"/size":304,"@id":"SHCreateWorkerWindowW"}

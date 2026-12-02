@@ -1,7 +1,1 @@
-{"@id":"#ordinal230","symbol_ids":["#ordinal230","ZoneCheckUrlExA"]}
-{"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"]}
-{"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z","symbol_ids":["?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"]}
-{"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z","symbol_ids":["?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"]}
-{"@id":"IERegGetBool","symbol_ids":["IERegGetBool"]}
-{"@id":"SHCreateWorkerWindowW","symbol_ids":["SHCreateWorkerWindowW","SHCreateWorkerWindowWStub"]}
-{"@id":"__imp_load_SHQueryInfoKeyW","symbol_ids":["__imp_load_SHQueryInfoKeyW"]}
+{"@id":"SHCreateWorkerWindowW","symbol_ids":["SHCreateWorkerWindowW","SHCreateWorkerWindowW_Forwarder"]}
