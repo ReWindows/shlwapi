@@ -1,9 +1,4 @@
-{"/rva":361345,"/size":0,"/vaddr":6442812289,"@id":"#ordinal309"}
-{"/procedure_size":58,"/rva":162128,"/size":58,"/vaddr":6442613072,"@id":"#ordinal541"}
-{"/procedure_size":128,"/rva":175920,"/size":128,"/vaddr":6442626864,"@id":"IStream_WritePidl"}
-{"/procedure_size":76,"/rva":144720,"/size":76,"/vaddr":6442595664,"@id":"PathUnmakeSystemFolderW"}
-{"/procedure_size":56,"/rva":35280,"/size":56,"/vaddr":6442486224,"@id":"sub_000089D0"}
-{"/procedure_size":119,"/rva":82866,"/size":119,"/vaddr":6442533810,"@id":"sub_000143B2"}
-{"/procedure_size":169,"/rva":91176,"/size":169,"/vaddr":6442542120,"@id":"sub_00016428"}
-{"/procedure_size":106,"/rva":111376,"/size":106,"/vaddr":6442562320,"@id":"sub_0001B310"}
-{"/procedure_size":32,"/rva":239672,"/size":32,"/vaddr":6442690616,"@id":"sub_0003A838"}
+{"/rva":12720,"/size":0,"/vaddr":6442463664,"@id":"IStream_WritePidl"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHFormatDateTimeWPresent"}
+{"/rva":69816,"/size":0,"/vaddr":6442520760,"@id":"__imp_SHWeakReleaseInterface"}
+{"/rva":7436,"/size":18,"/vaddr":6442458380,"@id":"__imp_load_IUnknown_HasFocusIO"}

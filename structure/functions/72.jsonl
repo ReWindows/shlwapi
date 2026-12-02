@@ -1,7 +1,3 @@
-{"@id":"#ordinal279","symbol_ids":["#ordinal279"]}
-{"@id":"UrlFixupW","symbol_ids":["UrlFixupW"]}
-{"@id":"sub_00006458","symbol_ids":["sub_00006458"]}
-{"@id":"sub_0001B604","symbol_ids":["sub_0001B604"]}
-{"@id":"sub_0002BB74","symbol_ids":["sub_0002BB74"]}
-{"@id":"sub_0002D9A8","symbol_ids":["sub_0002D9A8"]}
-{"@id":"sub_00032C30","symbol_ids":["sub_00032C30"]}
+{"@id":"#ordinal260","symbol_ids":["#ordinal260","SHQueueUserWorkItem_Forwarder"]}
+{"@id":"#ordinal279","symbol_ids":["#ordinal279","SHInvokeDefaultCommand_Forwarder"]}
+{"@id":"__imp_load_SHStripMneumonicW","symbol_ids":["__imp_load_SHStripMneumonicW"]}

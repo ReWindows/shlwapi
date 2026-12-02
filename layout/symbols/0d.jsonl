@@ -1,7 +1,4 @@
-{"/procedure_size":101,"/rva":164480,"/size":101,"/vaddr":6442615424,"@id":"#ordinal384"}
-{"/rva":365060,"/size":0,"/vaddr":6442816004,"@id":"#ordinal386"}
-{"/rva":81312,"/size":6,"/vaddr":6442532256,"@id":"#ordinal631"}
-{"/rva":102688,"/size":7,"/vaddr":6442553632,"@id":"SHQueryInfoKeyA"}
-{"/procedure_size":124,"/rva":149728,"/size":124,"/vaddr":6442600672,"@id":"StrFromTimeIntervalW"}
-{"/rva":89776,"/size":7,"/vaddr":6442540720,"@id":"UrlApplySchemeA"}
-{"/procedure_size":76,"/rva":117624,"/size":76,"/vaddr":6442568568,"@id":"sub_0001CB78"}
+{"/rva":50564,"/size":0,"/vaddr":6442501508,"@id":"SHQueryInfoKeyA"}
+{"/rva":22288,"/size":0,"/vaddr":6442473232,"@id":"StrFromTimeIntervalW"}
+{"/rva":57667,"/size":0,"/vaddr":6442508611,"@id":"UrlApplySchemeA"}
+{"/rva":59240,"/size":0,"/vaddr":6442510184,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}

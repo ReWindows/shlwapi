@@ -1,8 +1,7 @@
-{"/rva":358205,"/size":0,"/vaddr":6442809149,"@id":"#ordinal159"}
-{"/procedure_size":40,"/rva":32240,"/size":40,"/vaddr":6442483184,"@id":"#ordinal544"}
-{"/rva":102048,"/size":7,"/vaddr":6442552992,"@id":"SHAnsiToAnsi"}
-{"/rva":89328,"/size":7,"/vaddr":6442540272,"@id":"StrPBrkA"}
-{"/procedure_size":161,"/rva":144804,"/size":161,"/vaddr":6442595748,"@id":"sub_000235A4"}
-{"/procedure_size":88,"/rva":174928,"/size":88,"/vaddr":6442625872,"@id":"sub_0002AB50"}
-{"/procedure_size":112,"/rva":178644,"/size":112,"/vaddr":6442629588,"@id":"sub_0002B9D4"}
-{"/procedure_size":268,"/rva":235572,"/size":268,"/vaddr":6442686516,"@id":"sub_00039834"}
+{"/rva":16144,"/size":0,"/vaddr":6442467088,"@id":"#ordinal544"}
+{"/rva":48510,"/size":0,"/vaddr":6442499454,"@id":"SHAnsiToAnsi"}
+{"/rva":21232,"/size":96,"/vaddr":6442472176,"@id":"SHStringFromGUIDW_Forwarder"}
+{"/rva":22288,"/size":112,"/vaddr":6442473232,"@id":"StrFromTimeIntervalW_Forwarder"}
+{"/rva":56204,"/size":0,"/vaddr":6442507148,"@id":"StrPBrkA"}
+{"/rva":8529,"/size":12,"/vaddr":6442459473,"@id":"__C_specific_handler"}
+{"/rva":7256,"/size":18,"/vaddr":6442458200,"@id":"__imp_load_SHForwardContextMenuMsg"}

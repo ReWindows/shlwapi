@@ -1,7 +1,4 @@
-{"/rva":361494,"/size":0,"/vaddr":6442812438,"@id":"#ordinal485"}
-{"/procedure_size":228,"/rva":108512,"/size":228,"/vaddr":6442559456,"@id":"PathFindSuffixArrayA"}
-{"/procedure_size":264,"/rva":119540,"/size":264,"/vaddr":6442570484,"@id":"sub_0001D2F4"}
-{"/procedure_size":516,"/rva":119812,"/size":516,"/vaddr":6442570756,"@id":"sub_0001D404"}
-{"/procedure_size":115,"/rva":130424,"/size":115,"/vaddr":6442581368,"@id":"sub_0001FD78"}
-{"/procedure_size":54,"/rva":133032,"/size":54,"/vaddr":6442583976,"@id":"sub_000207A8"}
-{"/procedure_size":164,"/rva":168408,"/size":164,"/vaddr":6442619352,"@id":"sub_000291D8"}
+{"/rva":30576,"/size":0,"/vaddr":6442481520,"@id":"??_C@_1EA@LCIHNBLN@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl@"}
+{"/rva":29312,"/size":0,"/vaddr":6442480256,"@id":"__imp_PathIsValidCharA"}
+{"/rva":69800,"/size":0,"/vaddr":6442520744,"@id":"__imp_SHLoadFromPropertyBag"}
+{"/rva":22928,"/size":48,"/vaddr":6442473872,"@id":"_guard_dispatch_icall"}

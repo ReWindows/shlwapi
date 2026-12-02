@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":101760,"/size":7,"@id":"IStream_Read"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101952,"/size":7,"@id":"IUnknown_SetSite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88944,"/size":7,"@id":"StrChrIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148320,"/size":7,"@id":"StrFormatByteSizeEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148512,"/size":173,"@id":"StrRetToBufA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77816,"/size":661,"@id":"sub_00012FF8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78766,"/size":6,"@id":"sub_000133AE"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174760,"/size":160,"@id":"sub_0002AAA8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":216840,"/size":234,"@id":"sub_00034F08"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22064,"/size":112,"@id":"StrFormatByteSizeEx"}

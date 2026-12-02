@@ -1,9 +1,3 @@
-{"@id":"#ordinal20","symbol_ids":["#ordinal20"]}
-{"@id":"#ordinal344","symbol_ids":["#ordinal344"]}
-{"@id":"#ordinal4","symbol_ids":["#ordinal4"]}
-{"@id":"PathMakePrettyW","symbol_ids":["PathMakePrettyW"]}
-{"@id":"sub_0000B1E0","symbol_ids":["sub_0000B1E0"]}
-{"@id":"sub_00012F70","symbol_ids":["sub_00012F70"]}
-{"@id":"sub_00016208","symbol_ids":["sub_00016208"]}
-{"@id":"sub_0001E73C","symbol_ids":["sub_0001E73C"]}
-{"@id":"sub_000394F0","symbol_ids":["sub_000394F0"]}
+{"@id":"#ordinal20","symbol_ids":["#ordinal20","SHAddDataBlock_Forwarder"]}
+{"@id":"#ordinal4","symbol_ids":["#ordinal4","PathFileExistsDefExtW_Forwarder"]}
+{"@id":"PathMakePrettyW","symbol_ids":["PathMakePrettyW","PathMakePrettyW_Forwarder"]}

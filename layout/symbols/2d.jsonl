@@ -1,9 +1,5 @@
-{"/rva":359464,"/size":0,"/vaddr":6442810408,"@id":"#ordinal111"}
-{"/rva":364892,"/size":0,"/vaddr":6442815836,"@id":"#ordinal223"}
-{"/rva":364864,"/size":0,"/vaddr":6442815808,"@id":"#ordinal423"}
-{"/rva":64000,"/size":7,"/vaddr":6442514944,"@id":"PathGetArgsW"}
-{"/rva":52528,"/size":7,"/vaddr":6442503472,"@id":"PathIsRootW"}
-{"/rva":40720,"/size":7,"/vaddr":6442491664,"@id":"PathStripToRootW"}
-{"/procedure_size":26,"/rva":118028,"/size":26,"/vaddr":6442568972,"@id":"sub_0001CD0C"}
-{"/procedure_size":54,"/rva":181844,"/size":54,"/vaddr":6442632788,"@id":"sub_0002C654"}
-{"/procedure_size":360,"/rva":213692,"/size":360,"/vaddr":6442664636,"@id":"sub_000342BC"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathUnExpandEnvStringsForUserWPresent"}
+{"/rva":44026,"/size":0,"/vaddr":6442494970,"@id":"PathGetArgsW"}
+{"/rva":45201,"/size":0,"/vaddr":6442496145,"@id":"PathIsRootW"}
+{"/rva":48044,"/size":0,"/vaddr":6442498988,"@id":"PathStripToRootW"}
+{"/rva":8385,"/size":18,"/vaddr":6442459329,"@id":"__imp_load_PathIsDirectoryW"}

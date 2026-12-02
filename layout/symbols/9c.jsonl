@@ -1,9 +1,6 @@
-{"/rva":164592,"/size":28,"/vaddr":6442615536,"@id":"#ordinal198"}
-{"/rva":88656,"/size":7,"/vaddr":6442539600,"@id":"SHRegWriteUSValueA"}
-{"/rva":19964,"/size":73,"/vaddr":6442470908,"@id":"sub_00004DFC"}
-{"/procedure_size":222,"/rva":25792,"/size":222,"/vaddr":6442476736,"@id":"sub_000064C0"}
-{"/procedure_size":119,"/rva":84758,"/size":119,"/vaddr":6442535702,"@id":"sub_00014B16"}
-{"/procedure_size":670,"/rva":91352,"/size":670,"/vaddr":6442542296,"@id":"sub_000164D8"}
-{"/rva":132124,"/size":30,"/vaddr":6442583068,"@id":"sub_0002041C"}
-{"/procedure_size":418,"/rva":214060,"/size":418,"/vaddr":6442665004,"@id":"sub_0003442C"}
-{"/procedure_size":370,"/rva":230412,"/size":370,"/vaddr":6442681356,"@id":"sub_0003840C"}
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsPathIsDirectoryEmptyWPresent"}
+{"/rva":53293,"/size":0,"/vaddr":6442504237,"@id":"SHRegWriteUSValueA"}
+{"/rva":29256,"/size":0,"/vaddr":6442480200,"@id":"__imp_DisableThreadLibraryCalls"}
+{"/rva":29368,"/size":0,"/vaddr":6442480312,"@id":"__imp_IsCharXDigitW"}
+{"/rva":69992,"/size":0,"/vaddr":6442520936,"@id":"__imp_SHSetWindowBits"}
+{"/rva":70608,"/size":0,"/vaddr":6442521552,"@id":"__imp_SHSimulateDrop"}

@@ -1,5 +1,5 @@
-{"/rva":176672,"/size":7,"/vaddr":6442627616,"@id":"#ordinal125"}
-{"/rva":365368,"/size":0,"/vaddr":6442816312,"@id":"#ordinal248"}
-{"/rva":87008,"/size":7,"/vaddr":6442537952,"@id":"PathGetDriveNumberA"}
-{"/rva":89616,"/size":7,"/vaddr":6442540560,"@id":"StrStrNW"}
-{"/procedure_size":35,"/rva":193352,"/size":35,"/vaddr":6442644296,"@id":"sub_0002F348"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsFDSA_DeleteItemPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathFileExistsDefExtWPresent"}
+{"/rva":44241,"/size":0,"/vaddr":6442495185,"@id":"PathGetDriveNumberA"}
+{"/rva":57046,"/size":0,"/vaddr":6442507990,"@id":"StrStrNW"}
+{"/rva":70304,"/size":0,"/vaddr":6442521248,"@id":"__imp_SHGetRestriction"}

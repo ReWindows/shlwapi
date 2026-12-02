@@ -1,8 +1,2 @@
-{"@id":"#ordinal541","symbol_ids":["#ordinal541"]}
-{"@id":"IStream_WritePidl","symbol_ids":["IStream_WritePidl"]}
-{"@id":"PathUnmakeSystemFolderW","symbol_ids":["PathUnmakeSystemFolderW"]}
-{"@id":"sub_000089D0","symbol_ids":["sub_000089D0"]}
-{"@id":"sub_000143B2","symbol_ids":["sub_000143B2"]}
-{"@id":"sub_00016428","symbol_ids":["sub_00016428"]}
-{"@id":"sub_0001B310","symbol_ids":["sub_0001B310"]}
-{"@id":"sub_0003A838","symbol_ids":["sub_0003A838"]}
+{"@id":"IStream_WritePidl","symbol_ids":["IStream_WritePidl","IStream_WritePidl_Forwarder"]}
+{"@id":"__imp_load_IUnknown_HasFocusIO","symbol_ids":["__imp_load_IUnknown_HasFocusIO"]}

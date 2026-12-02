@@ -1,5 +1,3 @@
-{"@id":"ShellMessageBoxW","symbol_ids":["ShellMessageBoxW"]}
-{"@id":"UrlCombineA","symbol_ids":["UrlCombineA"]}
-{"@id":"sub_000145A0","symbol_ids":["sub_000145A0"]}
-{"@id":"sub_00018184","symbol_ids":["sub_00018184"]}
-{"@id":"sub_0002E5A8","symbol_ids":["sub_0002E5A8"]}
+{"@id":"__imp_load_AssocIsDangerous","symbol_ids":["__imp_load_AssocIsDangerous"]}
+{"@id":"__imp_load_MayExecForward","symbol_ids":["__imp_load_MayExecForward"]}
+{"@id":"__imp_load_SHReadDataBlockList","symbol_ids":["__imp_load_SHReadDataBlockList"]}

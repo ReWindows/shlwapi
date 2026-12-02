@@ -1,6 +1,4 @@
-{"/rva":359442,"/size":0,"/vaddr":6442810386,"@id":"#ordinal110"}
-{"/procedure_size":65,"/rva":63856,"/size":65,"/vaddr":6442514800,"@id":"PathIsSystemFolderW"}
-{"/rva":87888,"/size":7,"/vaddr":6442538832,"@id":"PathStripPathA"}
-{"/rva":45600,"/size":7,"/vaddr":6442496544,"@id":"PathStripPathW"}
-{"/procedure_size":78,"/rva":64500,"/size":78,"/vaddr":6442515444,"@id":"sub_0000FBF4"}
-{"/procedure_size":130,"/rva":70576,"/size":130,"/vaddr":6442521520,"@id":"sub_000113B0"}
+{"/rva":47834,"/size":0,"/vaddr":6442498778,"@id":"PathStripPathA"}
+{"/rva":47902,"/size":0,"/vaddr":6442498846,"@id":"PathStripPathW"}
+{"/rva":29272,"/size":0,"/vaddr":6442480216,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":35456,"/size":0,"/vaddr":6442486400,"@id":"ext-ms-win-shell-shlwapi-l1-2-1_NULL_THUNK_DATA_DLB"}

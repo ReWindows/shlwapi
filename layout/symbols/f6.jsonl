@@ -1,8 +1,3 @@
-{"/rva":360223,"/size":0,"/vaddr":6442811167,"@id":"#ordinal361"}
-{"/rva":64432,"/size":2,"/vaddr":6442515376,"@id":"#ordinal448"}
-{"/procedure_size":105,"/rva":165520,"/size":105,"/vaddr":6442616464,"@id":"#ordinal518"}
-{"/rva":86880,"/size":7,"/vaddr":6442537824,"@id":"PathFindNextComponentW"}
-{"/procedure_size":64,"/rva":109504,"/size":64,"/vaddr":6442560448,"@id":"PathIsSystemFolderA"}
-{"/procedure_size":95,"/rva":25584,"/size":95,"/vaddr":6442476528,"@id":"sub_000063F0"}
-{"/procedure_size":32,"/rva":93748,"/size":32,"/vaddr":6442544692,"@id":"sub_00016E34"}
-{"/procedure_size":923,"/rva":215660,"/size":923,"/vaddr":6442666604,"@id":"sub_00034A6C"}
+{"/rva":12224,"/size":0,"/vaddr":6442463168,"@id":"#ordinal448"}
+{"/rva":43851,"/size":0,"/vaddr":6442494795,"@id":"PathFindNextComponentW"}
+{"/rva":59340,"/size":0,"/vaddr":6442510284,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}

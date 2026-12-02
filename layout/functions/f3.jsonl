@@ -1,9 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87328,"/size":7,"@id":"PathIsUNCServerShareA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102208,"/size":7,"@id":"SHCreateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23080,"/size":1004,"@id":"sub_00005A28"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78658,"/size":6,"@id":"sub_00013342"}
-{"/cfg_edges":[],"/instructions":[],"/rva":133316,"/size":202,"@id":"sub_000208C4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177768,"/size":135,"@id":"sub_0002B668"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187528,"/size":198,"@id":"sub_0002DC88"}
-{"/cfg_edges":[],"/instructions":[],"/rva":218364,"/size":746,"@id":"sub_000354FC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":234752,"/size":231,"@id":"sub_00039500"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6433,"/size":18,"@id":"__imp_load_PathUndecorateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7382,"/size":18,"@id":"__imp_load_SHGetFileDescriptionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6613,"/size":18,"@id":"__imp_load_SHQueueUserWorkItem"}

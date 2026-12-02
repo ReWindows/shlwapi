@@ -1,6 +1,2 @@
-{"@id":"#ordinal124","symbol_ids":["#ordinal124"]}
-{"@id":"UrlCreateFromPathW","symbol_ids":["UrlCreateFromPathW"]}
-{"@id":"sub_0000FBC1","symbol_ids":["sub_0000FBC1"]}
-{"@id":"sub_0001B8A4","symbol_ids":["sub_0001B8A4"]}
-{"@id":"sub_0001D89C","symbol_ids":["sub_0001D89C"]}
-{"@id":"sub_000314F0","symbol_ids":["sub_000314F0"]}
+{"@id":"__imp_load_PathFindOnPathW","symbol_ids":["__imp_load_PathFindOnPathW"]}
+{"@id":"__imp_load_PathIsDirectoryA","symbol_ids":["__imp_load_PathIsDirectoryA"]}

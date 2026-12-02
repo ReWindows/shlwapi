@@ -1,7 +1,6 @@
-{"/rva":197392,"/size":7,"/vaddr":6442648336,"@id":"#ordinal505"}
-{"/procedure_size":946,"/rva":22128,"/size":946,"/vaddr":6442473072,"@id":"#ordinal635"}
-{"/procedure_size":57,"/rva":74708,"/size":57,"/vaddr":6442525652,"@id":"sub_000123D4"}
-{"/procedure_size":36,"/rva":75496,"/size":36,"/vaddr":6442526440,"@id":"sub_000126E8"}
-{"/procedure_size":62,"/rva":115592,"/size":62,"/vaddr":6442566536,"@id":"sub_0001C388"}
-{"/procedure_size":38,"/rva":165648,"/size":38,"/vaddr":6442616592,"@id":"sub_00028710"}
-{"/procedure_size":112,"/rva":179220,"/size":112,"/vaddr":6442630164,"@id":"sub_0002BC14"}
+{"/rva":18496,"/size":0,"/vaddr":6442469440,"@id":"#ordinal635"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsCharUpperNoDBCSWPresent"}
+{"/rva":5644,"/size":0,"/vaddr":6442456588,"@id":"IsSHIsChildOrSelfPresent"}
+{"/rva":16864,"/size":80,"/vaddr":6442467808,"@id":"SHCreateShellPalette_Forwarder"}
+{"/rva":70568,"/size":0,"/vaddr":6442521512,"@id":"__imp_AssocCopyVerbs"}
+{"/rva":29304,"/size":0,"/vaddr":6442480248,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

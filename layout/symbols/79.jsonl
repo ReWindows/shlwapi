@@ -1,6 +1,5 @@
-{"/rva":361107,"/size":0,"/vaddr":6442812051,"@id":"#ordinal27"}
-{"/rva":358229,"/size":0,"/vaddr":6442809173,"@id":"#ordinal45"}
-{"/rva":71424,"/size":7,"/vaddr":6442522368,"@id":"StrCatBuffA"}
-{"/procedure_size":376,"/rva":134860,"/size":376,"/vaddr":6442585804,"@id":"sub_00020ECC"}
-{"/procedure_size":124,"/rva":194924,"/size":124,"/vaddr":6442645868,"@id":"sub_0002F96C"}
-{"/procedure_size":48,"/rva":200280,"/size":48,"/vaddr":6442651224,"@id":"sub_00030E58"}
+{"/rva":10944,"/size":128,"/vaddr":6442461888,"@id":"AssocQueryStringA_Forwarder"}
+{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsSHExpandEnvironmentStringsWPresent"}
+{"/rva":18384,"/size":112,"/vaddr":6442469328,"@id":"SHGetRestriction_Forwarder"}
+{"/rva":54393,"/size":0,"/vaddr":6442505337,"@id":"StrCatBuffA"}
+{"/rva":7202,"/size":18,"/vaddr":6442458146,"@id":"__imp_load_SHIsChildOrSelf"}

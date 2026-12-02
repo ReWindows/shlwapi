@@ -1,8 +1,3 @@
-{"@id":"#ordinal562","symbol_ids":["#ordinal562","IsInternetESCEnabled"]}
-{"@id":"SHIsLowMemoryMachine","symbol_ids":["SHIsLowMemoryMachine"]}
-{"@id":"SHRegQueryUSValueW","symbol_ids":["SHRegQueryUSValueW"]}
-{"@id":"ShellMessageBoxA","symbol_ids":["ShellMessageBoxA"]}
-{"@id":"sub_00013312","symbol_ids":["sub_00013312"]}
-{"@id":"sub_0002C054","symbol_ids":["sub_0002C054"]}
-{"@id":"sub_0002FBD0","symbol_ids":["sub_0002FBD0"]}
-{"@id":"sub_0003B41A","symbol_ids":["sub_0003B41A"]}
+{"@id":"DllMain","symbol_ids":["DllMain"]}
+{"@id":"__imp_load_SHGetIniStringW","symbol_ids":["__imp_load_SHGetIniStringW"]}
+{"@id":"__imp_load_SKSetValueW","symbol_ids":["__imp_load_SKSetValueW"]}

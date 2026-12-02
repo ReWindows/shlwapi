@@ -1,9 +1,5 @@
-{"/rva":359143,"/size":0,"/vaddr":6442810087,"@id":"#ordinal306"}
-{"/rva":366732,"/size":0,"/vaddr":6442817676,"@id":"#ordinal634"}
-{"/rva":102240,"/size":7,"/vaddr":6442553184,"@id":"SHCreateThreadWithHandle"}
-{"/procedure_size":189,"/rva":6704,"/size":189,"/vaddr":6442457648,"@id":"sub_00001A30"}
-{"/procedure_size":578,"/rva":41200,"/size":578,"/vaddr":6442492144,"@id":"sub_0000A0F0"}
-{"/procedure_size":49,"/rva":114036,"/size":49,"/vaddr":6442564980,"@id":"sub_0001BD74"}
-{"/procedure_size":27,"/rva":158248,"/size":27,"/vaddr":6442609192,"@id":"sub_00026A28"}
-{"/procedure_size":201,"/rva":171540,"/size":201,"/vaddr":6442622484,"@id":"sub_00029E14"}
-{"/procedure_size":125,"/rva":195332,"/size":125,"/vaddr":6442646276,"@id":"sub_0002FB04"}
+{"/rva":49230,"/size":0,"/vaddr":6442500174,"@id":"SHCreateThreadWithHandle"}
+{"/rva":70520,"/size":0,"/vaddr":6442521464,"@id":"__imp_PathFindSuffixArrayW"}
+{"/rva":6379,"/size":18,"/vaddr":6442457323,"@id":"__imp_load_SHSetWindowBits"}
+{"/rva":6787,"/size":0,"/vaddr":6442457731,"@id":"__tailMerge_ext_ms_win_shell_shlwapi_l1_1_0_dll"}
+{"/rva":29288,"/size":0,"/vaddr":6442480232,"@id":"api-ms-win-core-processthreads-l1-1-0_NULL_THUNK_DATA"}

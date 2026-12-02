@@ -1,8 +1,3 @@
-{"/rva":365256,"/size":0,"/vaddr":6442816200,"@id":"#ordinal254"}
-{"/rva":175664,"/size":7,"/vaddr":6442626608,"@id":"#ordinal352"}
-{"/procedure_size":184,"/rva":46256,"/size":184,"/vaddr":6442497200,"@id":"GetMenuPosFromID"}
-{"/rva":78706,"/size":6,"/vaddr":6442529650,"@id":"sub_00013372"}
-{"/rva":90420,"/size":8,"/vaddr":6442541364,"@id":"sub_00016134"}
-{"/rva":90492,"/size":5,"/vaddr":6442541436,"@id":"sub_0001617C"}
-{"/procedure_size":161,"/rva":98224,"/size":161,"/vaddr":6442549168,"@id":"sub_00017FB0"}
-{"/rva":124848,"/size":29,"/vaddr":6442575792,"@id":"sub_0001E7B0"}
+{"/rva":12304,"/size":0,"/vaddr":6442463248,"@id":"GetMenuPosFromID"}
+{"/rva":12896,"/size":80,"/vaddr":6442463840,"@id":"IUnknown_EnableModeless_Forwarder"}
+{"/rva":34656,"/size":0,"/vaddr":6442485600,"@id":"ext-ms-win-shell-shlwapi-l1-2-0_NULL_THUNK_DATA_DLB"}

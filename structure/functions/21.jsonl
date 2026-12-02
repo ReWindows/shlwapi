@@ -1,9 +1,6 @@
-{"@id":"#ordinal211","symbol_ids":["#ordinal211"]}
-{"@id":"#ordinal31","symbol_ids":["#ordinal31"]}
-{"@id":"#ordinal316","symbol_ids":["#ordinal316"]}
-{"@id":"#ordinal460","symbol_ids":["#ordinal460"]}
-{"@id":"SHRegGetUSValueA","symbol_ids":["SHRegGetUSValueA"]}
-{"@id":"sub_00029F48","symbol_ids":["sub_00029F48"]}
-{"@id":"sub_0002E2D8","symbol_ids":["sub_0002E2D8"]}
-{"@id":"sub_0002F918","symbol_ids":["sub_0002F918"]}
-{"@id":"sub_000316D4","symbol_ids":["sub_000316D4"]}
+{"@id":"#ordinal211","symbol_ids":["#ordinal211","FDSA_DeleteItem_Forwarder"]}
+{"@id":"#ordinal31","symbol_ids":["#ordinal31","IsCharPunctW_Forwarder"]}
+{"@id":"#ordinal316","symbol_ids":["#ordinal316","IShellFolder_GetDisplayNameOf_Forwarder"]}
+{"@id":"#ordinal460","symbol_ids":["#ordinal460","SHExpandEnvironmentStringsW_Forwarder"]}
+{"@id":"__imp_load_IUnknown_Exec","symbol_ids":["__imp_load_IUnknown_Exec"]}
+{"@id":"__imp_load_SHFreeDataBlockList","symbol_ids":["__imp_load_SHFreeDataBlockList"]}

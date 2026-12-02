@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":102240,"/size":7,"@id":"SHCreateThreadWithHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6704,"/size":189,"@id":"sub_00001A30"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41200,"/size":578,"@id":"sub_0000A0F0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114036,"/size":49,"@id":"sub_0001BD74"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158248,"/size":27,"@id":"sub_00026A28"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171540,"/size":201,"@id":"sub_00029E14"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195332,"/size":125,"@id":"sub_0002FB04"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6379,"/size":18,"@id":"__imp_load_SHSetWindowBits"}

@@ -1,6 +1,4 @@
-{"/procedure_size":242,"/rva":141264,"/size":242,"/vaddr":6442592208,"@id":"AssocQueryKeyA"}
-{"/rva":87136,"/size":7,"/vaddr":6442538080,"@id":"PathIsPrefixA"}
-{"/procedure_size":74,"/rva":111072,"/size":74,"/vaddr":6442562016,"@id":"PathUnmakeSystemFolderA"}
-{"/procedure_size":263,"/rva":128868,"/size":263,"/vaddr":6442579812,"@id":"sub_0001F764"}
-{"/procedure_size":126,"/rva":142296,"/size":126,"/vaddr":6442593240,"@id":"sub_00022BD8"}
-{"/procedure_size":57,"/rva":207752,"/size":57,"/vaddr":6442658696,"@id":"sub_00032B88"}
+{"/rva":9376,"/size":80,"/vaddr":6442460320,"@id":"IsCharCntrlW_Forwarder"}
+{"/rva":44869,"/size":0,"/vaddr":6442495813,"@id":"PathIsPrefixA"}
+{"/rva":15840,"/size":96,"/vaddr":6442466784,"@id":"PathSetDlgItemPathW_Forwarder"}
+{"/rva":70392,"/size":0,"/vaddr":6442521336,"@id":"__imp_SHInvokeCommandOnContextMenu"}

@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197328,"/size":7,"@id":"#ordinal520"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45056,"/size":170,"@id":"IUnknown_QueryStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64832,"/size":7,"@id":"IUnknown_Set"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":7,"@id":"PathRemoveFileSpecW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75540,"/size":41,"@id":"sub_00012714"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77288,"/size":11,"@id":"sub_00012DE8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":113688,"/size":138,"@id":"sub_0001BC18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151160,"/size":340,"@id":"sub_00024E78"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6986,"/size":18,"@id":"__imp_load_SHAutoComplete"}

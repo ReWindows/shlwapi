@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":48208,"/size":70,"@id":"#ordinal231"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47616,"/size":255,"@id":"IStream_ReadPidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52228,"/size":100,"@id":"sub_0000CC04"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75096,"/size":20,"@id":"sub_00012558"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185556,"/size":51,"@id":"sub_0002D4D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22608,"/size":140,"@id":"#ordinal231"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12640,"/size":80,"@id":"IStream_ReadPidl"}

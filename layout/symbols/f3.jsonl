@@ -1,9 +1,5 @@
-{"/rva":87328,"/size":7,"/vaddr":6442538272,"@id":"PathIsUNCServerShareA"}
-{"/rva":102208,"/size":7,"/vaddr":6442553152,"@id":"SHCreateThread"}
-{"/procedure_size":1004,"/rva":23080,"/size":1004,"/vaddr":6442474024,"@id":"sub_00005A28"}
-{"/rva":78658,"/size":6,"/vaddr":6442529602,"@id":"sub_00013342"}
-{"/procedure_size":202,"/rva":133316,"/size":202,"/vaddr":6442584260,"@id":"sub_000208C4"}
-{"/procedure_size":135,"/rva":177768,"/size":135,"/vaddr":6442628712,"@id":"sub_0002B668"}
-{"/procedure_size":198,"/rva":187528,"/size":198,"/vaddr":6442638472,"@id":"sub_0002DC88"}
-{"/procedure_size":746,"/rva":218364,"/size":746,"/vaddr":6442669308,"@id":"sub_000354FC"}
-{"/procedure_size":231,"/rva":234752,"/size":231,"/vaddr":6442685696,"@id":"sub_00039500"}
+{"/rva":45545,"/size":0,"/vaddr":6442496489,"@id":"PathIsUNCServerShareA"}
+{"/rva":49090,"/size":0,"/vaddr":6442500034,"@id":"SHCreateThread"}
+{"/rva":6433,"/size":18,"/vaddr":6442457377,"@id":"__imp_load_PathUndecorateW"}
+{"/rva":7382,"/size":18,"/vaddr":6442458326,"@id":"__imp_load_SHGetFileDescriptionW"}
+{"/rva":6613,"/size":18,"/vaddr":6442457557,"@id":"__imp_load_SHQueueUserWorkItem"}

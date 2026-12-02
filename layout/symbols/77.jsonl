@@ -1,6 +1,6 @@
-{"/rva":369985,"/size":0,"/vaddr":6442820929,"@id":"#ordinal149"}
-{"/procedure_size":632,"/rva":140096,"/size":632,"/vaddr":6442591040,"@id":"#ordinal407"}
-{"/rva":40784,"/size":7,"/vaddr":6442491728,"@id":"StrCmpW"}
-{"/procedure_size":119,"/rva":111152,"/size":119,"/vaddr":6442562096,"@id":"sub_0001B230"}
-{"/procedure_size":171,"/rva":181384,"/size":171,"/vaddr":6442632328,"@id":"sub_0002C488"}
-{"/procedure_size":63,"/rva":183484,"/size":63,"/vaddr":6442634428,"@id":"sub_0002CCBC"}
+{"/rva":10720,"/size":0,"/vaddr":6442461664,"@id":"#ordinal407"}
+{"/rva":18720,"/size":144,"/vaddr":6442469664,"@id":"SHInvokeCommandOnContextMenuEx_Forwarder"}
+{"/rva":21520,"/size":80,"/vaddr":6442472464,"@id":"SHWeakReleaseInterface_Forwarder"}
+{"/rva":55773,"/size":0,"/vaddr":6442506717,"@id":"StrCmpW"}
+{"/rva":70360,"/size":0,"/vaddr":6442521304,"@id":"__imp_MayExecForward"}
+{"/rva":70480,"/size":0,"/vaddr":6442521424,"@id":"__imp_SHInvokeCommandOnContextMenuEx"}

@@ -1,11 +1,4 @@
-{"/procedure_size":76,"/rva":107552,"/size":76,"/vaddr":6442558496,"@id":"#ordinal3"}
-{"/procedure_size":280,"/rva":159632,"/size":280,"/vaddr":6442610576,"@id":"#ordinal539"}
-{"/rva":89424,"/size":7,"/vaddr":6442540368,"@id":"StrRStrIA"}
-{"/rva":78528,"/size":3,"/vaddr":6442529472,"@id":"sub_000132C0"}
-{"/rva":78562,"/size":6,"/vaddr":6442529506,"@id":"sub_000132E2"}
-{"/rva":85408,"/size":12,"/vaddr":6442536352,"@id":"sub_00014DA0"}
-{"/procedure_size":86,"/rva":117068,"/size":86,"/vaddr":6442568012,"@id":"sub_0001C94C"}
-{"/rva":209516,"/size":21,"/vaddr":6442660460,"@id":"sub_0003326C"}
-{"/procedure_size":300,"/rva":222168,"/size":300,"/vaddr":6442673112,"@id":"sub_000363D8"}
-{"/procedure_size":174,"/rva":223636,"/size":174,"/vaddr":6442674580,"@id":"sub_00036994"}
-{"/procedure_size":105,"/rva":239560,"/size":105,"/vaddr":6442690504,"@id":"sub_0003A7C8"}
+{"/rva":9456,"/size":80,"/vaddr":6442460400,"@id":"IsCharDigitW_Forwarder"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHInvokeDefaultCommandPresent"}
+{"/rva":56557,"/size":0,"/vaddr":6442507501,"@id":"StrRStrIA"}
+{"/rva":61504,"/size":0,"/vaddr":6442512448,"@id":"__security_cookie_complement"}

@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32240,"/size":40,"@id":"#ordinal544"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102048,"/size":7,"@id":"SHAnsiToAnsi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89328,"/size":7,"@id":"StrPBrkA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144804,"/size":161,"@id":"sub_000235A4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174928,"/size":88,"@id":"sub_0002AB50"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178644,"/size":112,"@id":"sub_0002B9D4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235572,"/size":268,"@id":"sub_00039834"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16144,"/size":112,"@id":"#ordinal544"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8529,"/size":12,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7256,"/size":18,"@id":"__imp_load_SHForwardContextMenuMsg"}

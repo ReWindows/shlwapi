@@ -1,7 +1,3 @@
-{"/rva":359932,"/size":0,"/vaddr":6442810876,"@id":"#ordinal80"}
-{"/rva":70464,"/size":7,"/vaddr":6442521408,"@id":"PathIsUNCServerShareW"}
-{"/rva":33472,"/size":64,"/vaddr":6442484416,"@id":"sub_000082C0"}
-{"/procedure_size":359,"/rva":151720,"/size":359,"/vaddr":6442602664,"@id":"sub_000250A8"}
-{"/rva":167340,"/size":49,"/vaddr":6442618284,"@id":"sub_00028DAC"}
-{"/procedure_size":249,"/rva":196048,"/size":249,"/vaddr":6442646992,"@id":"sub_0002FDD0"}
-{"/procedure_size":38,"/rva":243072,"/size":38,"/vaddr":6442694016,"@id":"sub_0003B580"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_SetOwnerPresent"}
+{"/rva":14448,"/size":128,"/vaddr":6442465392,"@id":"PathCompactPathExW_Forwarder"}
+{"/rva":45627,"/size":0,"/vaddr":6442496571,"@id":"PathIsUNCServerShareW"}

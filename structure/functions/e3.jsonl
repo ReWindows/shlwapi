@@ -1,8 +1,2 @@
-{"@id":"#ordinal471","symbol_ids":["#ordinal471"]}
-{"@id":"AssocQueryStringByKeyA","symbol_ids":["AssocQueryStringByKeyA"]}
-{"@id":"IUnknown_GetSite","symbol_ids":["IUnknown_GetSite"]}
-{"@id":"SHCreateStreamOnFileW","symbol_ids":["SHCreateStreamOnFileW"]}
-{"@id":"StrStrW","symbol_ids":["StrStrW"]}
-{"@id":"UrlCombineW","symbol_ids":["UrlCombineW"]}
-{"@id":"sub_0001F278","symbol_ids":["sub_0001F278"]}
-{"@id":"sub_0002DBC0","symbol_ids":["sub_0002DBC0"]}
+{"@id":"#ordinal471","symbol_ids":["#ordinal471","SHCreatePropertyBagOnRegKey_Forwarder"]}
+{"@id":"__imp_load_PathSetDlgItemPathW","symbol_ids":["__imp_load_PathSetDlgItemPathW"]}

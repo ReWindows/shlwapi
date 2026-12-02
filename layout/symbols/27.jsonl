@@ -1,6 +1,4 @@
-{"/procedure_size":70,"/rva":48208,"/size":70,"/vaddr":6442499152,"@id":"#ordinal231"}
-{"/rva":360665,"/size":0,"/vaddr":6442811609,"@id":"#ordinal644"}
-{"/procedure_size":255,"/rva":47616,"/size":255,"/vaddr":6442498560,"@id":"IStream_ReadPidl"}
-{"/procedure_size":100,"/rva":52228,"/size":100,"/vaddr":6442503172,"@id":"sub_0000CC04"}
-{"/procedure_size":20,"/rva":75096,"/size":20,"/vaddr":6442526040,"@id":"sub_00012558"}
-{"/procedure_size":51,"/rva":185556,"/size":51,"/vaddr":6442636500,"@id":"sub_0002D4D4"}
+{"/rva":22608,"/size":0,"/vaddr":6442473552,"@id":"#ordinal231"}
+{"/rva":12640,"/size":0,"/vaddr":6442463584,"@id":"IStream_ReadPidl"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsFDSA_InsertItemPresent"}
+{"/rva":69696,"/size":0,"/vaddr":6442520640,"@id":"__imp_AssocQueryStringA"}

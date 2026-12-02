@@ -1,6 +1,4 @@
-{"/rva":365018,"/size":0,"/vaddr":6442815962,"@id":"#ordinal290"}
-{"/procedure_size":1028,"/rva":66096,"/size":1028,"/vaddr":6442517040,"@id":"PathCompactPathW"}
-{"/procedure_size":79,"/rva":46664,"/size":79,"/vaddr":6442497608,"@id":"sub_0000B648"}
-{"/procedure_size":189,"/rva":137916,"/size":189,"/vaddr":6442588860,"@id":"sub_00021ABC"}
-{"/procedure_size":256,"/rva":156320,"/size":256,"/vaddr":6442607264,"@id":"sub_000262A0"}
-{"/procedure_size":135,"/rva":240704,"/size":135,"/vaddr":6442691648,"@id":"sub_0003AC40"}
+{"/rva":14576,"/size":0,"/vaddr":6442465520,"@id":"PathCompactPathW"}
+{"/rva":21680,"/size":128,"/vaddr":6442472624,"@id":"SKAllocValueW_Forwarder"}
+{"/rva":29200,"/size":0,"/vaddr":6442480144,"@id":"__imp_ResolveDelayLoadedAPI"}
+{"/rva":7724,"/size":18,"/vaddr":6442458668,"@id":"__imp_load_IUnknown_TranslateAcceleratorIO"}

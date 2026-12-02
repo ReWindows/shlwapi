@@ -1,8 +1,8 @@
-{"/rva":361384,"/size":0,"/vaddr":6442812328,"@id":"#ordinal107"}
-{"/rva":359091,"/size":0,"/vaddr":6442810035,"@id":"#ordinal62"}
-{"/rva":87360,"/size":7,"/vaddr":6442538304,"@id":"PathIsURLA"}
-{"/rva":88624,"/size":7,"/vaddr":6442539568,"@id":"SHRegSetUSValueW"}
-{"/rva":65856,"/size":7,"/vaddr":6442516800,"@id":"SHSetValueW"}
-{"/rva":62208,"/size":7,"/vaddr":6442513152,"@id":"StrToIntExW"}
-{"/procedure_size":28,"/rva":76488,"/size":28,"/vaddr":6442527432,"@id":"sub_00012AC8"}
-{"/procedure_size":263,"/rva":129412,"/size":263,"/vaddr":6442580356,"@id":"sub_0001F984"}
+{"/rva":45830,"/size":0,"/vaddr":6442496774,"@id":"PathIsURLA"}
+{"/rva":53213,"/size":0,"/vaddr":6442504157,"@id":"SHRegSetUSValueW"}
+{"/rva":53664,"/size":0,"/vaddr":6442504608,"@id":"SHSetValueW"}
+{"/rva":57423,"/size":0,"/vaddr":6442508367,"@id":"StrToIntExW"}
+{"/rva":70424,"/size":0,"/vaddr":6442521368,"@id":"__imp_SHFillRectClr"}
+{"/rva":29144,"/size":0,"/vaddr":6442480088,"@id":"__imp___C_specific_handler"}
+{"/rva":29416,"/size":0,"/vaddr":6442480360,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":33704,"/size":0,"/vaddr":6442484648,"@id":"ext-ms-win-shell-shlwapi-l1-2-1_NULL_THUNK_DATA_DLN"}

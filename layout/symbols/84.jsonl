@@ -1,8 +1,5 @@
-{"/rva":368295,"/size":0,"/vaddr":6442819239,"@id":"#ordinal138"}
-{"/rva":89200,"/size":7,"/vaddr":6442540144,"@id":"#ordinal399"}
-{"/rva":177040,"/size":7,"/vaddr":6442627984,"@id":"#ordinal641"}
-{"/rva":57712,"/size":7,"/vaddr":6442508656,"@id":"PathCreateFromUrlW"}
-{"/rva":71456,"/size":7,"/vaddr":6442522400,"@id":"PathFindExtensionA"}
-{"/rva":89968,"/size":7,"/vaddr":6442540912,"@id":"UrlCreateFromPathA"}
-{"/procedure_size":577,"/rva":50068,"/size":577,"/vaddr":6442501012,"@id":"sub_0000C394"}
-{"/procedure_size":150,"/rva":101532,"/size":150,"/vaddr":6442552476,"@id":"sub_00018C9C"}
+{"/rva":30704,"/size":0,"/vaddr":6442481648,"@id":"??_C@_1EA@COLNHJLA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl@"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathFileExistsDefExtAndAttributesWPresent"}
+{"/rva":43258,"/size":0,"/vaddr":6442494202,"@id":"PathCreateFromUrlW"}
+{"/rva":43463,"/size":0,"/vaddr":6442494407,"@id":"PathFindExtensionA"}
+{"/rva":58114,"/size":0,"/vaddr":6442509058,"@id":"UrlCreateFromPathA"}

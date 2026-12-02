@@ -1,7 +1,7 @@
-{"/procedure_size":342,"/rva":163328,"/size":342,"/vaddr":6442614272,"@id":"#ordinal292"}
-{"/rva":102784,"/size":7,"/vaddr":6442553728,"@id":"SHRegDuplicateHKey"}
-{"/procedure_size":91,"/rva":125156,"/size":91,"/vaddr":6442576100,"@id":"sub_0001E8E4"}
-{"/procedure_size":861,"/rva":132164,"/size":861,"/vaddr":6442583108,"@id":"sub_00020444"}
-{"/procedure_size":88,"/rva":177376,"/size":88,"/vaddr":6442628320,"@id":"sub_0002B4E0"}
-{"/procedure_size":643,"/rva":217284,"/size":643,"/vaddr":6442668228,"@id":"sub_000350C4"}
-{"/procedure_size":50,"/rva":226992,"/size":50,"/vaddr":6442677936,"@id":"sub_000376B0"}
+{"/rva":19744,"/size":0,"/vaddr":6442470688,"@id":"#ordinal292"}
+{"/rva":51415,"/size":0,"/vaddr":6442502359,"@id":"SHRegDuplicateHKey"}
+{"/rva":70504,"/size":0,"/vaddr":6442521448,"@id":"__imp_DoesStringRoundTripW"}
+{"/rva":29376,"/size":0,"/vaddr":6442480320,"@id":"__imp_IsCharPunctW"}
+{"/rva":6523,"/size":18,"/vaddr":6442457467,"@id":"__imp_load_AssocMakeProgid"}
+{"/rva":6649,"/size":18,"/vaddr":6442457593,"@id":"__imp_load_IUnknown_EnableModeless"}
+{"/rva":7544,"/size":18,"/vaddr":6442458488,"@id":"__imp_load_SHInvokeDefaultCommand"}

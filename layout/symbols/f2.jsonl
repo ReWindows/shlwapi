@@ -1,5 +1,4 @@
-{"/rva":86368,"/size":7,"/vaddr":6442537312,"@id":"#ordinal33"}
-{"/rva":364528,"/size":0,"/vaddr":6442815472,"@id":"#ordinal565"}
-{"/procedure_size":302,"/rva":193580,"/size":302,"/vaddr":6442644524,"@id":"sub_0002F42C"}
-{"/procedure_size":59,"/rva":216772,"/size":59,"/vaddr":6442667716,"@id":"sub_00034EC4"}
-{"/procedure_size":163,"/rva":217112,"/size":163,"/vaddr":6442668056,"@id":"sub_00035018"}
+{"/rva":9456,"/size":0,"/vaddr":6442460400,"@id":"#ordinal33"}
+{"/rva":10624,"/size":96,"/vaddr":6442461568,"@id":"AssocMakeApplicationByKeyW_Forwarder"}
+{"/rva":12800,"/size":96,"/vaddr":6442463744,"@id":"IUnknown_CPContainerInvokeIndirect_Forwarder"}
+{"/rva":6186,"/size":139,"/vaddr":6442457130,"@id":"__imp_load_FDSA_InsertItem"}

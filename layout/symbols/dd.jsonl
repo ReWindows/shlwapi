@@ -1,6 +1,7 @@
-{"/procedure_size":406,"/rva":234304,"/size":406,"/vaddr":6442685248,"@id":"#ordinal383"}
-{"/rva":102656,"/size":7,"/vaddr":6442553600,"@id":"SHOpenRegStreamW"}
-{"/rva":88880,"/size":7,"/vaddr":6442539824,"@id":"StrCatChainW"}
-{"/procedure_size":45,"/rva":112248,"/size":45,"/vaddr":6442563192,"@id":"sub_0001B678"}
-{"/procedure_size":144,"/rva":191888,"/size":144,"/vaddr":6442642832,"@id":"sub_0002ED90"}
-{"/procedure_size":50,"/rva":195276,"/size":50,"/vaddr":6442646220,"@id":"sub_0002FACC"}
+{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsSHExpandEnvironmentStringsAPresent"}
+{"/rva":50483,"/size":0,"/vaddr":6442501427,"@id":"SHOpenRegStreamW"}
+{"/rva":54522,"/size":0,"/vaddr":6442505466,"@id":"StrCatChainW"}
+{"/rva":70624,"/size":0,"/vaddr":6442521568,"@id":"__imp_IUnknown_QueryServicePropertyBag"}
+{"/rva":70000,"/size":0,"/vaddr":6442520944,"@id":"__imp_SHCreatePropertyBagOnRegKey"}
+{"/rva":29192,"/size":0,"/vaddr":6442480136,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":34680,"/size":0,"/vaddr":6442485624,"@id":"ext-ms-win-shell-shlwapi-l1-1-1_NULL_THUNK_DATA_DLB"}

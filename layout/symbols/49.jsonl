@@ -1,7 +1,2 @@
-{"/rva":365200,"/size":0,"/vaddr":6442816144,"@id":"#ordinal417"}
-{"/rva":358505,"/size":0,"/vaddr":6442809449,"@id":"#ordinal52"}
-{"/rva":101824,"/size":7,"/vaddr":6442552768,"@id":"IStream_Size"}
-{"/procedure_size":100,"/rva":20708,"/size":100,"/vaddr":6442471652,"@id":"sub_000050E4"}
-{"/procedure_size":54,"/rva":33920,"/size":54,"/vaddr":6442484864,"@id":"sub_00008480"}
-{"/procedure_size":23,"/rva":92700,"/size":23,"/vaddr":6442543644,"@id":"sub_00016A1C"}
-{"/procedure_size":98,"/rva":192360,"/size":98,"/vaddr":6442643304,"@id":"sub_0002EF68"}
+{"/rva":41167,"/size":0,"/vaddr":6442492111,"@id":"IStream_Size"}
+{"/rva":29556,"/size":0,"/vaddr":6442480500,"@id":"__guard_fids_table"}

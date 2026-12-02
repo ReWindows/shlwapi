@@ -1,5 +1,5 @@
-{"/procedure_size":181,"/rva":232976,"/size":181,"/vaddr":6442683920,"@id":"#ordinal235"}
-{"/rva":359913,"/size":0,"/vaddr":6442810857,"@id":"#ordinal79"}
-{"/procedure_size":27,"/rva":77236,"/size":27,"/vaddr":6442528180,"@id":"sub_00012DB4"}
-{"/procedure_size":148,"/rva":136368,"/size":148,"/vaddr":6442587312,"@id":"sub_000214B0"}
-{"/rva":172336,"/size":8,"/vaddr":6442623280,"@id":"sub_0002A130"}
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsAssocIsDangerousPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_CPContainerInvokeIndirectPresent"}
+{"/rva":10160,"/size":96,"/vaddr":6442461104,"@id":"SHUnicodeToAnsiCP_Forwarder"}
+{"/rva":70592,"/size":0,"/vaddr":6442521536,"@id":"__imp_SHInvokeCommand"}
+{"/rva":8115,"/size":18,"/vaddr":6442459059,"@id":"__imp_load_SHInvokeCommandOnContextMenuEx"}

@@ -1,5 +1,5 @@
-{"/rva":365186,"/size":0,"/vaddr":6442816130,"@id":"#ordinal196"}
-{"/rva":364542,"/size":0,"/vaddr":6442815486,"@id":"#ordinal564"}
-{"/rva":78754,"/size":6,"/vaddr":6442529698,"@id":"sub_000133A2"}
-{"/rva":111504,"/size":5,"/vaddr":6442562448,"@id":"sub_0001B390"}
-{"/procedure_size":48,"/rva":207056,"/size":48,"/vaddr":6442658000,"@id":"sub_000328D0"}
+{"/rva":70448,"/size":0,"/vaddr":6442521392,"@id":"__imp_PathMakeSystemFolderW"}
+{"/rva":70024,"/size":0,"/vaddr":6442520968,"@id":"__imp_SHAutoComplete"}
+{"/rva":69880,"/size":0,"/vaddr":6442520824,"@id":"__imp_SHGetCurColorRes"}
+{"/rva":29360,"/size":0,"/vaddr":6442480304,"@id":"__imp_SHTruncateString"}
+{"/rva":30768,"/size":0,"/vaddr":6442481712,"@id":"__sz_ext_ms_win_shell_shlwapi_l1_2_0_dll"}

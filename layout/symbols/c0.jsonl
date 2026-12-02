@@ -1,4 +1,7 @@
-{"/procedure_size":111,"/rva":26608,"/size":111,"/vaddr":6442477552,"@id":"#ordinal267"}
-{"/rva":51104,"/size":7,"/vaddr":6442502048,"@id":"PathIsNetworkPathW"}
-{"/rva":55952,"/size":7,"/vaddr":6442506896,"@id":"StrTrimW"}
-{"/procedure_size":371,"/rva":92808,"/size":371,"/vaddr":6442543752,"@id":"sub_00016A88"}
+{"/rva":21408,"/size":0,"/vaddr":6442472352,"@id":"#ordinal267"}
+{"/rva":10432,"/size":112,"/vaddr":6442461376,"@id":"AssocGetPerceivedType_Forwarder"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHFindDataBlockPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsStrFormatByteSizeExPresent"}
+{"/rva":44820,"/size":0,"/vaddr":6442495764,"@id":"PathIsNetworkPathW"}
+{"/rva":57602,"/size":0,"/vaddr":6442508546,"@id":"StrTrimW"}
+{"/rva":6469,"/size":18,"/vaddr":6442457413,"@id":"__imp_load_SHRegisterClassW"}

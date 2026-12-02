@@ -1,6 +1,1 @@
-{"@id":"#ordinal266","symbol_ids":["#ordinal266"]}
-{"@id":"HashData","symbol_ids":["HashData"]}
-{"@id":"StrRetToBSTR","symbol_ids":["StrRetToBSTR"]}
-{"@id":"sub_000176B0","symbol_ids":["sub_000176B0"]}
-{"@id":"sub_000198B4","symbol_ids":["sub_000198B4"]}
-{"@id":"sub_0002F3D4","symbol_ids":["sub_0002F3D4"]}
+{"@id":"#ordinal266","symbol_ids":["#ordinal266","SHRestrictionLookup_Forwarder"]}

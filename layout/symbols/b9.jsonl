@@ -1,8 +1,5 @@
-{"/rva":359850,"/size":0,"/vaddr":6442810794,"@id":"#ordinal302"}
-{"/rva":360422,"/size":0,"/vaddr":6442811366,"@id":"#ordinal310"}
-{"/procedure_size":181,"/rva":139200,"/size":181,"/vaddr":6442590144,"@id":"#ordinal410"}
-{"/rva":86464,"/size":7,"/vaddr":6442537408,"@id":"IsCharSpaceW"}
-{"/procedure_size":446,"/rva":109904,"/size":446,"/vaddr":6442560848,"@id":"PathMakeSystemFolderA"}
-{"/procedure_size":37,"/rva":164640,"/size":37,"/vaddr":6442615584,"@id":"SHSendMessageBroadcastA"}
-{"/procedure_size":267,"/rva":28400,"/size":267,"/vaddr":6442479344,"@id":"sub_00006EF0"}
-{"/procedure_size":235,"/rva":122780,"/size":235,"/vaddr":6442573724,"@id":"sub_0001DF9C"}
+{"/rva":41847,"/size":0,"/vaddr":6442492791,"@id":"IsCharSpaceW"}
+{"/rva":16528,"/size":112,"/vaddr":6442467472,"@id":"SHCreatePropertyBagOnProfileSection_Forwarder"}
+{"/rva":18976,"/size":144,"/vaddr":6442469920,"@id":"SHInvokeCommandWithFlagsAndSite_Forwarder"}
+{"/rva":69744,"/size":0,"/vaddr":6442520688,"@id":"__imp_IUnknown_Exec"}
+{"/rva":70376,"/size":0,"/vaddr":6442521320,"@id":"__imp_SHReadDataBlockList"}

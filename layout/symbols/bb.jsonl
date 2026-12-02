@@ -1,4 +1,2 @@
-{"/procedure_size":171,"/rva":233344,"/size":171,"/vaddr":6442684288,"@id":"#ordinal230"}
-{"/rva":70368,"/size":7,"/vaddr":6442521312,"@id":"SHCreateWorkerWindowW"}
-{"/procedure_size":30,"/rva":92772,"/size":30,"/vaddr":6442543716,"@id":"sub_00016A64"}
-{"/procedure_size":42,"/rva":98832,"/size":42,"/vaddr":6442549776,"@id":"sub_00018210"}
+{"/rva":16944,"/size":0,"/vaddr":6442467888,"@id":"SHCreateWorkerWindowW"}
+{"/rva":70408,"/size":0,"/vaddr":6442521352,"@id":"__imp_SHWriteDataBlockList"}

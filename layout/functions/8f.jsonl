@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":128624,"/size":24,"@id":"#ordinal170"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14160,"/size":169,"@id":"#ordinal464"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61744,"/size":27,"@id":"AssocIsDangerous"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43328,"/size":340,"@id":"ConnectToConnectionPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28368,"/size":7,"@id":"QISearch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102112,"/size":7,"@id":"SHCopyKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67824,"/size":1465,"@id":"SHGetViewStatePropertyBag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85760,"/size":12,"@id":"sub_00014F00"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200336,"/size":173,"@id":"sub_00030E90"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225008,"/size":17,"@id":"sub_00036EF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17168,"/size":128,"@id":"#ordinal464"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10544,"/size":80,"@id":"AssocIsDangerous"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18608,"/size":112,"@id":"SHGetViewStatePropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7580,"/size":18,"@id":"__imp_load_SHClearViewStatePropertyBag"}

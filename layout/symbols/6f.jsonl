@@ -1,8 +1,4 @@
-{"/rva":102912,"/size":7,"/vaddr":6442553856,"@id":"SHRegGetValueA"}
-{"/rva":40352,"/size":7,"/vaddr":6442491296,"@id":"StrCmpNIW"}
-{"/rva":52464,"/size":7,"/vaddr":6442503408,"@id":"StrDupW"}
-{"/rva":26444,"/size":25,"/vaddr":6442477388,"@id":"sub_0000674C"}
-{"/rva":64912,"/size":8,"/vaddr":6442515856,"@id":"sub_0000FD90"}
-{"/procedure_size":364,"/rva":77308,"/size":364,"/vaddr":6442528252,"@id":"sub_00012DFC"}
-{"/procedure_size":146,"/rva":90752,"/size":146,"/vaddr":6442541696,"@id":"sub_00016280"}
-{"/rva":127288,"/size":33,"/vaddr":6442578232,"@id":"sub_0001F138"}
+{"/rva":52307,"/size":0,"/vaddr":6442503251,"@id":"SHRegGetValueA"}
+{"/rva":55657,"/size":0,"/vaddr":6442506601,"@id":"StrCmpNIW"}
+{"/rva":55943,"/size":0,"/vaddr":6442506887,"@id":"StrDupW"}
+{"/rva":69664,"/size":0,"/vaddr":6442520608,"@id":"__imp_PathIsDirectoryW"}

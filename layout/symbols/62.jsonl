@@ -1,7 +1,6 @@
-{"/procedure_size":140,"/rva":51904,"/size":140,"/vaddr":6442502848,"@id":"#ordinal173"}
-{"/rva":86592,"/size":7,"/vaddr":6442537536,"@id":"PathAddBackslashA"}
-{"/rva":24220,"/size":18,"/vaddr":6442475164,"@id":"sub_00005E9C"}
-{"/procedure_size":119,"/rva":83438,"/size":119,"/vaddr":6442534382,"@id":"sub_000145EE"}
-{"/procedure_size":119,"/rva":85090,"/size":119,"/vaddr":6442536034,"@id":"sub_00014C62"}
-{"/procedure_size":192,"/rva":207228,"/size":192,"/vaddr":6442658172,"@id":"sub_0003297C"}
-{"/procedure_size":154,"/rva":210860,"/size":154,"/vaddr":6442661804,"@id":"sub_000337AC"}
+{"/rva":13696,"/size":0,"/vaddr":6442464640,"@id":"#ordinal173"}
+{"/rva":42122,"/size":0,"/vaddr":6442493066,"@id":"PathAddBackslashA"}
+{"/rva":59380,"/size":0,"/vaddr":6442510324,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":63056,"/size":0,"/vaddr":6442514000,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_1_0_dll"}
+{"/rva":6739,"/size":18,"/vaddr":6442457683,"@id":"__imp_load_IStream_WritePidl"}
+{"/rva":7112,"/size":18,"/vaddr":6442458056,"@id":"__imp_load_IUnknown_SetOwner"}

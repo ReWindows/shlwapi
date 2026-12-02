@@ -1,5 +1,3 @@
-{"/rva":364906,"/size":0,"/vaddr":6442815850,"@id":"#ordinal224"}
-{"/procedure_size":87,"/rva":31956,"/size":87,"/vaddr":6442482900,"@id":"sub_00007CD4"}
-{"/procedure_size":75,"/rva":135404,"/size":75,"/vaddr":6442586348,"@id":"sub_000210EC"}
-{"/rva":202112,"/size":13,"/vaddr":6442653056,"@id":"sub_00031580"}
-{"/procedure_size":59,"/rva":203248,"/size":59,"/vaddr":6442654192,"@id":"sub_000319F0"}
+{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsPathIsValidCharWPresent"}
+{"/rva":14576,"/size":112,"/vaddr":6442465520,"@id":"PathCompactPathW_Forwarder"}
+{"/procedure_size":18,"/rva":23108,"/size":18,"/vaddr":6442474052,"@id":"__DllMainCRTStartup$filt$4"}

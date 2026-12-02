@@ -1,5 +1,5 @@
-{"/rva":365004,"/size":0,"/vaddr":6442815948,"@id":"#ordinal483"}
-{"/procedure_size":114,"/rva":109776,"/size":114,"/vaddr":6442560720,"@id":"PathMakePrettyA"}
-{"/rva":48176,"/size":7,"/vaddr":6442499120,"@id":"UrlGetPartW"}
-{"/procedure_size":23,"/rva":92668,"/size":23,"/vaddr":6442543612,"@id":"sub_000169FC"}
-{"/procedure_size":75,"/rva":194756,"/size":75,"/vaddr":6442645700,"@id":"sub_0002F8C4"}
+{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsPathIsValidCharAPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHIsExpandableFolderPresent"}
+{"/rva":17168,"/size":128,"/vaddr":6442468112,"@id":"SHExpandEnvironmentStringsForUserW_Forwarder"}
+{"/rva":58551,"/size":0,"/vaddr":6442509495,"@id":"UrlGetPartW"}
+{"/rva":32516,"/size":0,"/vaddr":6442483460,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell_shlwapi_l1_1_1_dll"}

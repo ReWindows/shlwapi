@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87696,"/size":7,"@id":"PathRemoveBlanksA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40752,"/size":7,"@id":"StrCmpICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149584,"/size":124,"@id":"StrFromTimeIntervalA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90032,"/size":7,"@id":"UrlEscapeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137540,"/size":234,"@id":"sub_00021944"}
-{"/cfg_edges":[],"/instructions":[],"/rva":184648,"/size":54,"@id":"sub_0002D148"}
-{"/cfg_edges":[],"/instructions":[],"/rva":191192,"/size":441,"@id":"sub_0002EAD8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200516,"/size":111,"@id":"sub_00030F44"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7832,"/size":18,"@id":"__imp_load_AssocGetPerceivedType"}

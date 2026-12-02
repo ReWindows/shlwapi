@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176480,"/size":7,"@id":"#ordinal347"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86912,"/size":7,"@id":"PathGetArgsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87168,"/size":7,"@id":"PathIsRelativeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5944,"/size":752,"@id":"sub_00001738"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112864,"/size":99,"@id":"sub_0001B8E0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183120,"/size":212,"@id":"sub_0002CB50"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201792,"/size":36,"@id":"sub_00031440"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5289,"/size":19,"@id":"__imp_load_SHUnicodeToAnsiCP"}

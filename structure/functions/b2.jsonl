@@ -1,6 +1,3 @@
-{"@id":"#ordinal288","symbol_ids":["#ordinal288"]}
-{"@id":"PathQuoteSpacesW","symbol_ids":["PathQuoteSpacesW"]}
-{"@id":"SHStripMneumonicW","symbol_ids":["SHStripMneumonicW"]}
-{"@id":"sub_00010160","symbol_ids":["sub_00010160"]}
-{"@id":"sub_0001508C","symbol_ids":["sub_0001508C"]}
-{"@id":"sub_0003A860","symbol_ids":["sub_0003A860"]}
+{"@id":"#ordinal288","symbol_ids":["#ordinal288","IUnknown_CPContainerInvokeIndirect_Forwarder"]}
+{"@id":"SHStripMneumonicW","symbol_ids":["SHStripMneumonicW","SHStripMneumonicW_Forwarder"]}
+{"@id":"__imp_load_AssocCreate","symbol_ids":["__imp_load_AssocCreate"]}

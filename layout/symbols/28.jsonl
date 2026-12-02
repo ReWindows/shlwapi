@@ -1,7 +1,2 @@
-{"/rva":364318,"/size":0,"/vaddr":6442815262,"@id":"#ordinal119"}
-{"/rva":360572,"/size":0,"/vaddr":6442811516,"@id":"#ordinal490"}
-{"/rva":358680,"/size":0,"/vaddr":6442809624,"@id":"#ordinal55"}
-{"/procedure_size":32,"/rva":34448,"/size":32,"/vaddr":6442485392,"@id":"sub_00008690"}
-{"/procedure_size":68,"/rva":70932,"/size":68,"/vaddr":6442521876,"@id":"sub_00011514"}
-{"/procedure_size":190,"/rva":180828,"/size":190,"/vaddr":6442631772,"@id":"sub_0002C25C"}
-{"/procedure_size":193,"/rva":215124,"/size":193,"/vaddr":6442666068,"@id":"sub_00034854"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSKSetValueWPresent"}
+{"/rva":32548,"/size":0,"/vaddr":6442483492,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell_shlwapi_l1_1_2_dll"}

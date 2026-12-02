@@ -1,9 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":175872,"/size":40,"@id":"#ordinal285"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197712,"/size":7,"@id":"#ordinal531"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10688,"/size":721,"@id":"PathCompactPathExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87472,"/size":7,"@id":"PathMatchSpecExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51040,"/size":7,"@id":"StrCmpNICW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32052,"/size":89,"@id":"sub_00007D34"}
-{"/cfg_edges":[],"/instructions":[],"/rva":189988,"/size":2,"@id":"sub_0002E624"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192208,"/size":144,"@id":"sub_0002EED0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242828,"/size":23,"@id":"sub_0003B48C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14448,"/size":128,"@id":"PathCompactPathExW"}

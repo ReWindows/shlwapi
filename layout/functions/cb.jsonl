@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196688,"/size":199,"@id":"#ordinal472"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71168,"/size":7,"@id":"PathBuildRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":149504,"/size":71,"@id":"SHGetInverseCMAP"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72100,"/size":23,"@id":"sub_000119A4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123424,"/size":102,"@id":"sub_0001E220"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128104,"/size":325,"@id":"sub_0001F468"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202604,"/size":52,"@id":"sub_0003176C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":112,"@id":"#ordinal472"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18128,"/size":80,"@id":"SHGetInverseCMAP"}

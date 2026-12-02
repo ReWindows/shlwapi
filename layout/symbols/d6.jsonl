@@ -1,4 +1,2 @@
-{"/rva":357784,"/size":0,"/vaddr":6442808728,"@id":"#ordinal36"}
-{"/rva":366607,"/size":0,"/vaddr":6442817551,"@id":"#ordinal444"}
-{"/procedure_size":133,"/rva":70712,"/size":133,"/vaddr":6442521656,"@id":"sub_00011438"}
-{"/procedure_size":215,"/rva":116404,"/size":215,"/vaddr":6442567348,"@id":"sub_0001C6B4"}
+{"/rva":7652,"/size":18,"/vaddr":6442458596,"@id":"__imp_load_CalculateAspectRatio"}
+{"/rva":7922,"/size":139,"/vaddr":6442458866,"@id":"__imp_load_ColorRGBToHLS"}

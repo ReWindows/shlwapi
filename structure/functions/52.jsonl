@@ -1,8 +1,1 @@
-{"@id":"#ordinal536","symbol_ids":["#ordinal536"]}
-{"@id":"PathIsContentTypeW","symbol_ids":["PathIsContentTypeW"]}
-{"@id":"PathIsLFNFileSpecW","symbol_ids":["PathIsLFNFileSpecW"]}
-{"@id":"sub_0000D114","symbol_ids":["sub_0000D114"]}
-{"@id":"sub_00011158","symbol_ids":["sub_00011158"]}
-{"@id":"sub_00016948","symbol_ids":["sub_00016948"]}
-{"@id":"sub_00021E38","symbol_ids":["sub_00021E38"]}
-{"@id":"sub_0002FED0","symbol_ids":["sub_0002FED0"]}
+{"@id":"#ordinal536","symbol_ids":["#ordinal536","IUnknown_QueryServicePropertyBag_Forwarder"]}

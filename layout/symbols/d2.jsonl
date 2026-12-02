@@ -1,11 +1,6 @@
-{"/procedure_size":152,"/rva":51408,"/size":152,"/vaddr":6442502352,"@id":"#ordinal192"}
-{"/procedure_size":84,"/rva":32432,"/size":84,"/vaddr":6442483376,"@id":"#ordinal239"}
-{"/procedure_size":29,"/rva":110800,"/size":29,"/vaddr":6442561744,"@id":"#ordinal465"}
-{"/rva":86176,"/size":7,"/vaddr":6442537120,"@id":"ChrCmpIA"}
-{"/rva":70272,"/size":7,"/vaddr":6442521216,"@id":"PathRemoveFileSpecA"}
-{"/rva":90128,"/size":7,"/vaddr":6442541072,"@id":"UrlGetLocationW"}
-{"/procedure_size":229,"/rva":41784,"/size":229,"/vaddr":6442492728,"@id":"sub_0000A338"}
-{"/procedure_size":119,"/rva":83577,"/size":119,"/vaddr":6442534521,"@id":"sub_00014679"}
-{"/procedure_size":228,"/rva":158284,"/size":228,"/vaddr":6442609228,"@id":"sub_00026A4C"}
-{"/procedure_size":54,"/rva":158520,"/size":54,"/vaddr":6442609464,"@id":"sub_00026B38"}
-{"/procedure_size":254,"/rva":179848,"/size":254,"/vaddr":6442630792,"@id":"sub_0002BE88"}
+{"/rva":18208,"/size":0,"/vaddr":6442469152,"@id":"#ordinal192"}
+{"/rva":5644,"/size":0,"/vaddr":6442456588,"@id":"IsSHCreateWorkerWindowWPresent"}
+{"/rva":47207,"/size":0,"/vaddr":6442498151,"@id":"PathRemoveFileSpecA"}
+{"/rva":58445,"/size":0,"/vaddr":6442509389,"@id":"UrlGetLocationW"}
+{"/rva":70272,"/size":0,"/vaddr":6442521216,"@id":"__imp_SHInvokeDefaultCommand"}
+{"/rva":8511,"/size":18,"/vaddr":6442459455,"@id":"__imp_load_SHGetViewStatePropertyBag"}

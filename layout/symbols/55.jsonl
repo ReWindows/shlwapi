@@ -1,9 +1,1 @@
-{"/rva":176416,"/size":7,"/vaddr":6442627360,"@id":"#ordinal120"}
-{"/rva":357988,"/size":0,"/vaddr":6442808932,"@id":"#ordinal37"}
-{"/rva":158624,"/size":7,"/vaddr":6442609568,"@id":"#ordinal436"}
-{"/rva":360468,"/size":0,"/vaddr":6442811412,"@id":"#ordinal96"}
-{"/rva":12168,"/size":87,"/vaddr":6442463112,"@id":"sub_00002F88"}
-{"/procedure_size":80,"/rva":73776,"/size":80,"/vaddr":6442524720,"@id":"sub_00012030"}
-{"/procedure_size":95,"/rva":74936,"/size":95,"/vaddr":6442525880,"@id":"sub_000124B8"}
-{"/procedure_size":390,"/rva":96120,"/size":390,"/vaddr":6442547064,"@id":"sub_00017778"}
-{"/procedure_size":99,"/rva":117920,"/size":99,"/vaddr":6442568864,"@id":"sub_0001CCA0"}
+{"/rva":70248,"/size":0,"/vaddr":6442521192,"@id":"__imp_SHMessageBoxCheckExW"}

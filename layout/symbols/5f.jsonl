@@ -1,8 +1,4 @@
-{"/rva":361602,"/size":0,"/vaddr":6442812546,"@id":"#ordinal114"}
-{"/rva":368607,"/size":0,"/vaddr":6442819551,"@id":"#ordinal144"}
-{"/rva":364248,"/size":0,"/vaddr":6442815192,"@id":"#ordinal396"}
-{"/rva":358125,"/size":0,"/vaddr":6442809069,"@id":"#ordinal43"}
-{"/rva":358778,"/size":0,"/vaddr":6442809722,"@id":"#ordinal56"}
-{"/rva":86848,"/size":7,"/vaddr":6442537792,"@id":"PathFindNextComponentA"}
-{"/procedure_size":248,"/rva":14336,"/size":248,"/vaddr":6442465280,"@id":"sub_00003800"}
-{"/procedure_size":87,"/rva":127744,"/size":87,"/vaddr":6442578688,"@id":"sub_0001F300"}
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsSHQueueUserWorkItemPresent"}
+{"/rva":43767,"/size":0,"/vaddr":6442494711,"@id":"PathFindNextComponentA"}
+{"/rva":29384,"/size":0,"/vaddr":6442480328,"@id":"__imp_PathIsValidCharW"}
+{"/rva":70544,"/size":0,"/vaddr":6442521488,"@id":"__imp_SHCreatePropertyStoreOnXML"}

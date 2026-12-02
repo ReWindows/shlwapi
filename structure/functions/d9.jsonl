@@ -1,7 +1,2 @@
-{"@id":"PathIsUNCW","symbol_ids":["PathIsUNCW"]}
-{"@id":"PathRemoveBackslashA","symbol_ids":["PathRemoveBackslashA"]}
-{"@id":"SHPinDllOfCLSID","symbol_ids":["SHPinDllOfCLSID"]}
-{"@id":"sub_00008E60","symbol_ids":["sub_00008E60"]}
-{"@id":"sub_0001E804","symbol_ids":["sub_0001E804"]}
-{"@id":"sub_0002C600","symbol_ids":["sub_0002C600"]}
-{"@id":"sub_0002EC98","symbol_ids":["sub_0002EC98"]}
+{"@id":"SHPinDllOfCLSID","symbol_ids":["SHPinDllOfCLSID","SHPinDllOfCLSID_Forwarder"]}
+{"@id":"__DllMainCRTStartup$filt$3","symbol_ids":["__DllMainCRTStartup$filt$3"]}

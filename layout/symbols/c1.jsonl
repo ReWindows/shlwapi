@@ -1,7 +1,5 @@
-{"/procedure_size":1517,"/rva":16592,"/size":1517,"/vaddr":6442467536,"@id":"#ordinal348"}
-{"/rva":65264,"/size":7,"/vaddr":6442516208,"@id":"PathIsUNCServerW"}
-{"/procedure_size":282,"/rva":232640,"/size":282,"/vaddr":6442683584,"@id":"SHRegisterValidateTemplate"}
-{"/procedure_size":63,"/rva":148096,"/size":63,"/vaddr":6442599040,"@id":"StrNCatW"}
-{"/rva":93728,"/size":7,"/vaddr":6442544672,"@id":"sub_00016E20"}
-{"/procedure_size":82,"/rva":101020,"/size":82,"/vaddr":6442551964,"@id":"sub_00018A9C"}
-{"/procedure_size":23,"/rva":200804,"/size":23,"/vaddr":6442651748,"@id":"sub_00031064"}
+{"/rva":17872,"/size":0,"/vaddr":6442468816,"@id":"#ordinal348"}
+{"/rva":45704,"/size":0,"/vaddr":6442496648,"@id":"PathIsUNCServerW"}
+{"/rva":70400,"/size":0,"/vaddr":6442521344,"@id":"__imp_IUnknown_UIActivateIO"}
+{"/rva":69824,"/size":0,"/vaddr":6442520768,"@id":"__imp_PathUndecorateW"}
+{"/rva":8259,"/size":18,"/vaddr":6442459203,"@id":"__imp_load_SHCreatePropertyStoreOnXML"}

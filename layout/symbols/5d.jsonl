@@ -1,9 +1,5 @@
-{"/rva":364500,"/size":0,"/vaddr":6442815444,"@id":"#ordinal374"}
-{"/rva":366392,"/size":0,"/vaddr":6442817336,"@id":"#ordinal419"}
-{"/rva":360154,"/size":0,"/vaddr":6442811098,"@id":"#ordinal86"}
-{"/procedure_size":171,"/rva":108752,"/size":171,"/vaddr":6442559696,"@id":"PathIsContentTypeA"}
-{"/rva":65824,"/size":7,"/vaddr":6442516768,"@id":"StrCmpNA"}
-{"/rva":89680,"/size":7,"/vaddr":6442540624,"@id":"StrToInt64ExW"}
-{"/procedure_size":94,"/rva":101388,"/size":94,"/vaddr":6442552332,"@id":"sub_00018C0C"}
-{"/rva":111516,"/size":10,"/vaddr":6442562460,"@id":"sub_0001B39C"}
-{"/procedure_size":30,"/rva":112388,"/size":30,"/vaddr":6442563332,"@id":"sub_0001B704"}
+{"/rva":17728,"/size":80,"/vaddr":6442468672,"@id":"SHFreeDataBlockList_Forwarder"}
+{"/rva":55294,"/size":0,"/vaddr":6442506238,"@id":"StrCmpNA"}
+{"/rva":57233,"/size":0,"/vaddr":6442508177,"@id":"StrToInt64ExW"}
+{"/rva":6042,"/size":18,"/vaddr":6442456986,"@id":"__imp_load_SHWriteDataBlockList"}
+{"/rva":24592,"/size":4080,"/vaddr":6442475536,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}

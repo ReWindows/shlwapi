@@ -1,8 +1,1 @@
-{"@id":"AssocQueryKeyW","symbol_ids":["AssocQueryKeyW"]}
-{"@id":"SHRegEnumUSKeyA","symbol_ids":["SHRegEnumUSKeyA"]}
-{"@id":"sub_0000F89C","symbol_ids":["sub_0000F89C"]}
-{"@id":"sub_0001F360","symbol_ids":["sub_0001F360"]}
-{"@id":"sub_0002B8C8","symbol_ids":["sub_0002B8C8"]}
-{"@id":"sub_0002BDB4","symbol_ids":["sub_0002BDB4"]}
-{"@id":"sub_00031F80","symbol_ids":["sub_00031F80"]}
-{"@id":"sub_00032930","symbol_ids":["sub_00032930"]}
+{"@id":"AssocQueryKeyW","symbol_ids":["AssocQueryKeyW","AssocQueryKeyW_Forwarder"]}

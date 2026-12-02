@@ -1,8 +1,4 @@
-{"/procedure_size":242,"/rva":161872,"/size":242,"/vaddr":6442612816,"@id":"#ordinal571"}
-{"/rva":360276,"/size":0,"/vaddr":6442811220,"@id":"#ordinal81"}
-{"/rva":71008,"/size":7,"/vaddr":6442521952,"@id":"PathAppendA"}
-{"/rva":89520,"/size":7,"/vaddr":6442540464,"@id":"StrSpnW"}
-{"/procedure_size":268,"/rva":186072,"/size":268,"/vaddr":6442637016,"@id":"sub_0002D6D8"}
-{"/procedure_size":205,"/rva":190020,"/size":205,"/vaddr":6442640964,"@id":"sub_0002E644"}
-{"/procedure_size":57,"/rva":193396,"/size":57,"/vaddr":6442644340,"@id":"sub_0002F374"}
-{"/procedure_size":606,"/rva":238348,"/size":606,"/vaddr":6442689292,"@id":"sub_0003A30C"}
+{"/rva":18976,"/size":0,"/vaddr":6442469920,"@id":"#ordinal571"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsAssocMakeProgidPresent"}
+{"/rva":42412,"/size":0,"/vaddr":6442493356,"@id":"PathAppendA"}
+{"/rva":56757,"/size":0,"/vaddr":6442507701,"@id":"StrSpnW"}

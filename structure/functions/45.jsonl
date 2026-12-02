@@ -1,10 +1,1 @@
-{"@id":"#ordinal572","symbol_ids":["#ordinal572"]}
-{"@id":"PathMatchSpecExA","symbol_ids":["PathMatchSpecExA"]}
-{"@id":"SHCreateStreamOnFileEx","symbol_ids":["SHCreateStreamOnFileEx"]}
-{"@id":"sub_0000CC70","symbol_ids":["sub_0000CC70"]}
-{"@id":"sub_0000E390","symbol_ids":["sub_0000E390"]}
-{"@id":"sub_00013CE6","symbol_ids":["sub_00013CE6"]}
-{"@id":"sub_00018634","symbol_ids":["sub_00018634"]}
-{"@id":"sub_00018940","symbol_ids":["sub_00018940"]}
-{"@id":"sub_0002154C","symbol_ids":["sub_0002154C"]}
-{"@id":"sub_0002C420","symbol_ids":["sub_0002C420"]}
+{"@id":"#ordinal572","symbol_ids":["#ordinal572","SHExpandEnvironmentStringsAlloc_Forwarder"]}

@@ -1,7 +1,5 @@
-{"/rva":360970,"/size":0,"/vaddr":6442811914,"@id":"#ordinal98"}
-{"/rva":176976,"/size":7,"/vaddr":6442627920,"@id":"SHAllocShared"}
-{"/rva":102176,"/size":7,"/vaddr":6442553120,"@id":"SHCreateThreadRef"}
-{"/procedure_size":32,"/rva":70536,"/size":32,"/vaddr":6442521480,"@id":"sub_00011388"}
-{"/rva":86130,"/size":6,"/vaddr":6442537074,"@id":"sub_00015072"}
-{"/procedure_size":92,"/rva":90984,"/size":92,"/vaddr":6442541928,"@id":"sub_00016368"}
-{"/procedure_size":98,"/rva":206480,"/size":98,"/vaddr":6442657424,"@id":"sub_00032690"}
+{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsIsCharBlankWPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsMIME_GetExtensionWPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHWeakQueryInterfacePresent"}
+{"/rva":49155,"/size":0,"/vaddr":6442500099,"@id":"SHCreateThreadRef"}
+{"/rva":70560,"/size":0,"/vaddr":6442521504,"@id":"__imp_IUnknown_QueryServiceForWebBrowserApp"}

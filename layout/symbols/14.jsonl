@@ -1,7 +1,7 @@
-{"/procedure_size":198,"/rva":165104,"/size":198,"/vaddr":6442616048,"@id":"#ordinal186"}
-{"/rva":359493,"/size":0,"/vaddr":6442810437,"@id":"#ordinal315"}
-{"/rva":102080,"/size":7,"/vaddr":6442553024,"@id":"SHCopyKeyA"}
-{"/rva":71136,"/size":7,"/vaddr":6442522080,"@id":"SHQueryValueExW"}
-{"/rva":88048,"/size":7,"/vaddr":6442538992,"@id":"SHRegCreateUSKeyA"}
-{"/rva":89936,"/size":7,"/vaddr":6442540880,"@id":"UrlCompareW"}
-{"/rva":242690,"/size":6,"/vaddr":6442693634,"@id":"sub_0003B402"}
+{"/rva":21024,"/size":0,"/vaddr":6442471968,"@id":"#ordinal186"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_QueryServiceForWebBrowserAppPresent"}
+{"/rva":48655,"/size":0,"/vaddr":6442499599,"@id":"SHCopyKeyA"}
+{"/rva":50762,"/size":0,"/vaddr":6442501706,"@id":"SHQueryValueExW"}
+{"/rva":50906,"/size":0,"/vaddr":6442501850,"@id":"SHRegCreateUSKeyA"}
+{"/rva":58056,"/size":0,"/vaddr":6442509000,"@id":"UrlCompareW"}
+{"/rva":8493,"/size":18,"/vaddr":6442459437,"@id":"__imp_load_StrRetToStrW"}

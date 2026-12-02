@@ -1,10 +1,4 @@
-{"/rva":365656,"/size":0,"/vaddr":6442816600,"@id":"#ordinal133"}
-{"/rva":359558,"/size":0,"/vaddr":6442810502,"@id":"#ordinal71"}
-{"/procedure_size":366,"/rva":144128,"/size":366,"/vaddr":6442595072,"@id":"PathSetDlgItemPathW"}
-{"/rva":88336,"/size":7,"/vaddr":6442539280,"@id":"SHRegEnumUSValueW"}
-{"/procedure_size":48,"/rva":62976,"/size":48,"/vaddr":6442513920,"@id":"sub_0000F600"}
-{"/procedure_size":58,"/rva":75124,"/size":58,"/vaddr":6442526068,"@id":"sub_00012574"}
-{"/procedure_size":124,"/rva":92536,"/size":124,"/vaddr":6442543480,"@id":"sub_00016978"}
-{"/procedure_size":69,"/rva":113512,"/size":69,"/vaddr":6442564456,"@id":"sub_0001BB68"}
-{"/procedure_size":110,"/rva":123536,"/size":110,"/vaddr":6442574480,"@id":"sub_0001E290"}
-{"/rva":183584,"/size":9,"/vaddr":6442634528,"@id":"sub_0002CD20"}
+{"/rva":15840,"/size":0,"/vaddr":6442466784,"@id":"PathSetDlgItemPathW"}
+{"/rva":51718,"/size":0,"/vaddr":6442502662,"@id":"SHRegEnumUSValueW"}
+{"/rva":63000,"/size":0,"/vaddr":6442513944,"@id":"__hmod__ext_ms_onecore_shlwapi_l1_1_0_dll"}
+{"/rva":69840,"/size":0,"/vaddr":6442520784,"@id":"ext-ms-win-shell-shlwapi-l1-1-2_NULL_THUNK_DATA_DLA"}

@@ -1,8 +1,3 @@
-{"/rva":361060,"/size":0,"/vaddr":6442812004,"@id":"#ordinal28"}
-{"/rva":363844,"/size":0,"/vaddr":6442814788,"@id":"#ordinal402"}
-{"/procedure_size":695,"/rva":139392,"/size":695,"/vaddr":6442590336,"@id":"#ordinal409"}
-{"/rva":364962,"/size":0,"/vaddr":6442815906,"@id":"#ordinal421"}
-{"/procedure_size":373,"/rva":31104,"/size":373,"/vaddr":6442482048,"@id":"sub_00007980"}
-{"/procedure_size":79,"/rva":123968,"/size":79,"/vaddr":6442574912,"@id":"sub_0001E440"}
-{"/procedure_size":307,"/rva":131808,"/size":307,"/vaddr":6442582752,"@id":"sub_000202E0"}
-{"/procedure_size":165,"/rva":219852,"/size":165,"/vaddr":6442670796,"@id":"sub_00035ACC"}
+{"/rva":10624,"/size":0,"/vaddr":6442461568,"@id":"#ordinal409"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHFillRectClrPresent"}
+{"/rva":7148,"/size":18,"/vaddr":6442458092,"@id":"__imp_load_SHGetShellKeyEx"}

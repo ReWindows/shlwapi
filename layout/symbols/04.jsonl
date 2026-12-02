@@ -1,6 +1,4 @@
-{"/rva":365494,"/size":0,"/vaddr":6442816438,"@id":"#ordinal322"}
-{"/rva":364514,"/size":0,"/vaddr":6442815458,"@id":"#ordinal375"}
-{"/procedure_size":55,"/rva":161808,"/size":55,"/vaddr":6442612752,"@id":"#ordinal639"}
-{"/procedure_size":164,"/rva":31484,"/size":164,"/vaddr":6442482428,"@id":"sub_00007AFC"}
-{"/rva":64896,"/size":7,"/vaddr":6442515840,"@id":"sub_0000FD80"}
-{"/procedure_size":542,"/rva":135752,"/size":542,"/vaddr":6442586696,"@id":"sub_00021248"}
+{"/rva":18720,"/size":0,"/vaddr":6442469664,"@id":"#ordinal639"}
+{"/procedure_size":18,"/rva":23054,"/size":18,"/vaddr":6442473998,"@id":"__DllMainCRTStartup$filt$1"}
+{"/rva":69856,"/size":0,"/vaddr":6442520800,"@id":"__imp_SHGetPerScreenResName"}
+{"/rva":7670,"/size":18,"/vaddr":6442458614,"@id":"__imp_load_IShellFolder_ParseDisplayName"}

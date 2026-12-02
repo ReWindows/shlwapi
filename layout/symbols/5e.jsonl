@@ -1,5 +1,2 @@
-{"/rva":365508,"/size":0,"/vaddr":6442816452,"@id":"#ordinal323"}
-{"/rva":197360,"/size":7,"/vaddr":6442648304,"@id":"#ordinal507"}
-{"/procedure_size":102,"/rva":189036,"/size":102,"/vaddr":6442639980,"@id":"sub_0002E26C"}
-{"/procedure_size":144,"/rva":192048,"/size":144,"/vaddr":6442642992,"@id":"sub_0002EE30"}
-{"/rva":210580,"/size":60,"/vaddr":6442661524,"@id":"sub_00033694"}
+{"/rva":70224,"/size":0,"/vaddr":6442521168,"@id":"__imp_IUnknown_HasFocusIO"}
+{"/rva":70600,"/size":0,"/vaddr":6442521544,"@id":"__imp_PathUnExpandEnvStringsForUserW"}

@@ -1,5 +1,1 @@
-{"/rva":358011,"/size":0,"/vaddr":6442808955,"@id":"#ordinal39"}
-{"/procedure_size":138,"/rva":76156,"/size":138,"/vaddr":6442527100,"@id":"sub_0001297C"}
-{"/rva":85824,"/size":12,"/vaddr":6442536768,"@id":"sub_00014F40"}
-{"/procedure_size":77,"/rva":101220,"/size":77,"/vaddr":6442552164,"@id":"sub_00018B64"}
-{"/procedure_size":351,"/rva":121348,"/size":351,"/vaddr":6442572292,"@id":"sub_0001DA04"}
+{"/rva":21408,"/size":112,"/vaddr":6442472352,"@id":"SHWeakQueryInterface_Forwarder"}

@@ -1,10 +1,1 @@
-{"@id":"#ordinal209","symbol_ids":["#ordinal209"]}
-{"@id":"SHSendMessageBroadcastW","symbol_ids":["SHSendMessageBroadcastW"]}
-{"@id":"sub_0000A044","symbol_ids":["sub_0000A044"]}
-{"@id":"sub_0000BE70","symbol_ids":["sub_0000BE70"]}
-{"@id":"sub_0001DC64","symbol_ids":["sub_0001DC64"]}
-{"@id":"sub_00029EF0","symbol_ids":["sub_00029EF0"]}
-{"@id":"sub_0002D3D0","symbol_ids":["sub_0002D3D0"]}
-{"@id":"sub_0002DF04","symbol_ids":["sub_0002DF04"]}
-{"@id":"sub_000322E4","symbol_ids":["sub_000322E4"]}
-{"@id":"sub_00037810","symbol_ids":["sub_00037810"]}
+{"@id":"SHSendMessageBroadcastW","symbol_ids":["SHSendMessageBroadcastW","SHSendMessageBroadcastW_Forwarder"]}

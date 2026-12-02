@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8064,"/size":878,"@id":"#ordinal6"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197808,"/size":7,"@id":"#ordinal636"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54400,"/size":447,"@id":"PathMakeSystemFolderW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163680,"/size":413,"@id":"SHMessageBoxCheckW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102976,"/size":7,"@id":"SHRegSetPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64928,"/size":15,"@id":"sub_0000FDA0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70016,"/size":242,"@id":"sub_00011180"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85728,"/size":12,"@id":"sub_00014EE0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14960,"/size":112,"@id":"#ordinal6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15680,"/size":80,"@id":"PathMakeSystemFolderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7076,"/size":18,"@id":"__imp_load_SHCreatePropertyBagOnProfileSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6932,"/size":18,"@id":"__imp_load_SHCreatePropertyBagOnRegKey"}

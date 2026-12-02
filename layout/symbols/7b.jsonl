@@ -1,8 +1,4 @@
-{"/procedure_size":172,"/rva":159264,"/size":172,"/vaddr":6442610208,"@id":"#ordinal190"}
-{"/procedure_size":149,"/rva":195120,"/size":149,"/vaddr":6442646064,"@id":"#ordinal549"}
-{"/rva":101856,"/size":7,"/vaddr":6442552800,"@id":"IStream_WriteStr"}
-{"/rva":78778,"/size":6,"/vaddr":6442529722,"@id":"sub_000133BA"}
-{"/procedure_size":143,"/rva":182936,"/size":143,"/vaddr":6442633880,"@id":"sub_0002CA98"}
-{"/procedure_size":643,"/rva":223816,"/size":643,"/vaddr":6442674760,"@id":"sub_00036A48"}
-{"/procedure_size":512,"/rva":229520,"/size":512,"/vaddr":6442680464,"@id":"sub_00038090"}
-{"/procedure_size":129,"/rva":239308,"/size":129,"/vaddr":6442690252,"@id":"sub_0003A6CC"}
+{"/rva":41307,"/size":0,"/vaddr":6442492251,"@id":"IStream_WriteStr"}
+{"/rva":16256,"/size":96,"/vaddr":6442467200,"@id":"SHAddDataBlock_Forwarder"}
+{"/rva":70352,"/size":0,"/vaddr":6442521296,"@id":"__imp_IUnknown_TranslateAcceleratorIO"}
+{"/rva":69632,"/size":0,"/vaddr":6442520576,"@id":"__imp_SHUnicodeToAnsiCP"}

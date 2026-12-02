@@ -1,7 +1,2 @@
-{"/rva":176448,"/size":13,"/vaddr":6442627392,"@id":"#ordinal121"}
-{"/rva":365686,"/size":0,"/vaddr":6442816630,"@id":"#ordinal360"}
-{"/rva":358733,"/size":0,"/vaddr":6442809677,"@id":"#ordinal371"}
-{"/rva":366037,"/size":0,"/vaddr":6442816981,"@id":"SHCreateStreamWrapper"}
-{"/procedure_size":50,"/rva":39716,"/size":50,"/vaddr":6442490660,"@id":"sub_00009B24"}
-{"/procedure_size":95,"/rva":112496,"/size":95,"/vaddr":6442563440,"@id":"sub_0001B770"}
-{"/procedure_size":83,"/rva":202512,"/size":83,"/vaddr":6442653456,"@id":"sub_00031710"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsMayQSForwardPresent"}
+{"/rva":7706,"/size":18,"/vaddr":6442458650,"@id":"__imp_load_SHAddDataBlock"}

@@ -1,7 +1,4 @@
-{"/rva":361321,"/size":0,"/vaddr":6442812265,"@id":"#ordinal105"}
-{"/rva":198192,"/size":7,"/vaddr":6442649136,"@id":"#ordinal495"}
-{"/procedure_size":723,"/rva":4104,"/size":723,"/vaddr":6442455048,"@id":"sub_00001008"}
-{"/rva":78586,"/size":6,"/vaddr":6442529530,"@id":"sub_000132FA"}
-{"/procedure_size":117,"/rva":104504,"/size":117,"/vaddr":6442555448,"@id":"sub_00019838"}
-{"/procedure_size":96,"/rva":187116,"/size":96,"/vaddr":6442638060,"@id":"sub_0002DAEC"}
-{"/procedure_size":124,"/rva":197092,"/size":124,"/vaddr":6442648036,"@id":"sub_000301E4"}
+{"/rva":13856,"/size":96,"/vaddr":6442464800,"@id":"IUnknown_UIActivateIO_Forwarder"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHWriteDataBlockListPresent"}
+{"/rva":15760,"/size":80,"/vaddr":6442466704,"@id":"PathRemoveArgsW_Forwarder"}
+{"/rva":29320,"/size":0,"/vaddr":6442480264,"@id":"__imp_SHExpandEnvironmentStringsW"}

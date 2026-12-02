@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24336,"/size":383,"@id":"#ordinal471"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141952,"/size":335,"@id":"AssocQueryStringByKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71328,"/size":7,"@id":"IUnknown_GetSite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70400,"/size":7,"@id":"SHCreateStreamOnFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71232,"/size":7,"@id":"StrStrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65456,"/size":7,"@id":"UrlCombineW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127608,"/size":120,"@id":"sub_0001F278"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187328,"/size":12,"@id":"sub_0002DBC0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16640,"/size":112,"@id":"#ordinal471"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":18,"@id":"__imp_load_PathSetDlgItemPathW"}

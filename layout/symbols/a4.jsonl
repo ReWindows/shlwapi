@@ -1,10 +1,5 @@
-{"/rva":359287,"/size":0,"/vaddr":6442810231,"@id":"#ordinal66"}
-{"/rva":57808,"/size":7,"/vaddr":6442508752,"@id":"PathCommonPrefixW"}
-{"/procedure_size":236,"/rva":51648,"/size":236,"/vaddr":6442502592,"@id":"SHPackDispParamsV"}
-{"/rva":98608,"/size":12,"/vaddr":6442549552,"@id":"sub_00018130"}
-{"/procedure_size":69,"/rva":177692,"/size":69,"/vaddr":6442628636,"@id":"sub_0002B61C"}
-{"/procedure_size":129,"/rva":178240,"/size":129,"/vaddr":6442629184,"@id":"sub_0002B840"}
-{"/procedure_size":61,"/rva":182368,"/size":61,"/vaddr":6442633312,"@id":"sub_0002C860"}
-{"/procedure_size":154,"/rva":227184,"/size":154,"/vaddr":6442678128,"@id":"sub_00037770"}
-{"/procedure_size":27,"/rva":243031,"/size":27,"/vaddr":6442693975,"@id":"sub_0003B557"}
-{"/rva":243248,"/size":31,"/vaddr":6442694192,"@id":"sub_0003B630"}
+{"/rva":14176,"/size":144,"/vaddr":6442465120,"@id":"MayExecForward_Forwarder"}
+{"/rva":42992,"/size":0,"/vaddr":6442493936,"@id":"PathCommonPrefixW"}
+{"/rva":19744,"/size":160,"/vaddr":6442470688,"@id":"SHMessageBoxCheckExW_Forwarder"}
+{"/rva":63032,"/size":0,"/vaddr":6442513976,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_2_0_dll"}
+{"/rva":6168,"/size":18,"/vaddr":6442457112,"@id":"__imp_load_CharUpperNoDBCSW"}

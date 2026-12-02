@@ -1,3 +1,8 @@
-{"/rva":177104,"/size":7,"/vaddr":6442628048,"@id":"SHLockShared"}
-{"/procedure_size":21,"/rva":74832,"/size":21,"/vaddr":6442525776,"@id":"sub_00012450"}
-{"/procedure_size":101,"/rva":147896,"/size":101,"/vaddr":6442598840,"@id":"sub_000241B8"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIShellFolder_ParseDisplayNamePresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_EnableModelessPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_HasFocusIOPresent"}
+{"/rva":5644,"/size":0,"/vaddr":6442456588,"@id":"IsPathIsDirectoryWPresent"}
+{"/rva":69760,"/size":0,"/vaddr":6442520704,"@id":"__imp_AssocCreate"}
+{"/rva":69920,"/size":0,"/vaddr":6442520864,"@id":"__imp_IUnknown_EnableModeless"}
+{"/rva":8367,"/size":18,"/vaddr":6442459311,"@id":"__imp_load_SHInvokeCommand"}
+{"/rva":32688,"/size":0,"/vaddr":6442483632,"@id":"ext-ms-onecore-shlwapi-l1-1-0_NULL_THUNK_DATA_DLN"}

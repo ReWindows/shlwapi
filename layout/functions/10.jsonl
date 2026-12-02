@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197456,"/size":7,"@id":"#ordinal529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87760,"/size":7,"@id":"PathRenameExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58104,"/size":110,"@id":"sub_0000E2F8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104116,"/size":288,"@id":"sub_000196B4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181664,"/size":41,"@id":"sub_0002C5A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200260,"/size":11,"@id":"sub_00030E44"}
-{"/cfg_edges":[],"/instructions":[],"/rva":221232,"/size":217,"@id":"sub_00036030"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":232,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23126,"/size":16,"@id":"__DllMainCRTStartup$fin$5"}

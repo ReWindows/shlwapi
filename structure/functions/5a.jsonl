@@ -1,7 +1,2 @@
-{"@id":"#ordinal535","symbol_ids":["#ordinal535"]}
-{"@id":"PathIsRootA","symbol_ids":["PathIsRootA"]}
-{"@id":"SHIsChildOrSelf","symbol_ids":["SHIsChildOrSelf"]}
-{"@id":"sub_0001B74C","symbol_ids":["sub_0001B74C"]}
-{"@id":"sub_000313D4","symbol_ids":["sub_000313D4"]}
-{"@id":"sub_000347A4","symbol_ids":["sub_000347A4"]}
-{"@id":"sub_00036634","symbol_ids":["sub_00036634"]}
+{"@id":"SHIsChildOrSelf","symbol_ids":["SHIsChildOrSelf","SHIsChildOrSelf_Forwarder"]}
+{"@id":"__imp_load_PathMakeSystemFolderW","symbol_ids":["__imp_load_PathMakeSystemFolderW"]}

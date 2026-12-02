@@ -1,5 +1,5 @@
-{"/rva":87792,"/size":7,"/vaddr":6442538736,"@id":"PathRenameExtensionW"}
-{"/procedure_size":119,"/rva":72123,"/size":119,"/vaddr":6442523067,"@id":"sub_000119BB"}
-{"/procedure_size":86,"/rva":104412,"/size":86,"/vaddr":6442555356,"@id":"sub_000197DC"}
-{"/procedure_size":177,"/rva":210224,"/size":177,"/vaddr":6442661168,"@id":"sub_00033530"}
-{"/procedure_size":6,"/rva":242752,"/size":6,"/vaddr":6442693696,"@id":"sub_0003B440"}
+{"/rva":47444,"/size":0,"/vaddr":6442498388,"@id":"PathRenameExtensionW"}
+{"/rva":29488,"/size":0,"/vaddr":6442480432,"@id":"__castguard_check_failure_os_handled_fptr"}
+{"/rva":7796,"/size":18,"/vaddr":6442458740,"@id":"__imp_load_IShellFolder_GetDisplayNameOf"}
+{"/rva":7886,"/size":18,"/vaddr":6442458830,"@id":"__imp_load_SHFillRectClr"}
+{"/rva":29512,"/size":0,"/vaddr":6442480456,"@id":"__xi_a"}

@@ -1,8 +1,5 @@
-{"/rva":177136,"/size":7,"/vaddr":6442628080,"@id":"#ordinal11"}
-{"/rva":364444,"/size":0,"/vaddr":6442815388,"@id":"#ordinal321"}
-{"/rva":364976,"/size":0,"/vaddr":6442815920,"@id":"#ordinal385"}
-{"/rva":365074,"/size":0,"/vaddr":6442816018,"@id":"#ordinal387"}
-{"/procedure_size":198,"/rva":175136,"/size":198,"/vaddr":6442626080,"@id":"DllGetVersion"}
-{"/rva":43296,"/size":7,"/vaddr":6442494240,"@id":"UrlIsW"}
-{"/rva":14712,"/size":82,"/vaddr":6442465656,"@id":"sub_00003978"}
-{"/rva":111488,"/size":8,"/vaddr":6442562432,"@id":"sub_0001B380"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHInvokeCommandOnContextMenuPresent"}
+{"/rva":58952,"/size":0,"/vaddr":6442509896,"@id":"UrlIsW"}
+{"/rva":70120,"/size":0,"/vaddr":6442521064,"@id":"__imp_CharUpperNoDBCSW"}
+{"/rva":70464,"/size":0,"/vaddr":6442521408,"@id":"__imp_ColorHLSToRGB"}
+{"/rva":7598,"/size":18,"/vaddr":6442458542,"@id":"__imp_load_SHSetDefaultDialogFont"}

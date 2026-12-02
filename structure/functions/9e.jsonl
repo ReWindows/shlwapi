@@ -1,7 +1,1 @@
-{"@id":"#ordinal352","symbol_ids":["#ordinal352"]}
-{"@id":"GetMenuPosFromID","symbol_ids":["GetMenuPosFromID"]}
-{"@id":"sub_00013372","symbol_ids":["sub_00013372"]}
-{"@id":"sub_00016134","symbol_ids":["sub_00016134"]}
-{"@id":"sub_0001617C","symbol_ids":["sub_0001617C"]}
-{"@id":"sub_00017FB0","symbol_ids":["sub_00017FB0"]}
-{"@id":"sub_0001E7B0","symbol_ids":["sub_0001E7B0"]}
+{"@id":"GetMenuPosFromID","symbol_ids":["GetMenuPosFromID","GetMenuPosFromID_Forwarder"]}

@@ -1,10 +1,3 @@
-{"@id":"#ordinal221","symbol_ids":["#ordinal221"]}
-{"@id":"#ordinal463","symbol_ids":["#ordinal463"]}
-{"@id":"#ordinal582","symbol_ids":["#ordinal582"]}
-{"@id":"AssocGetPerceivedType","symbol_ids":["AssocGetPerceivedType"]}
-{"@id":"sub_0000D29C","symbol_ids":["sub_0000D29C"]}
-{"@id":"sub_000128D8","symbol_ids":["sub_000128D8"]}
-{"@id":"sub_00020CE4","symbol_ids":["sub_00020CE4"]}
-{"@id":"sub_0002C320","symbol_ids":["sub_0002C320"]}
-{"@id":"sub_00030AA8","symbol_ids":["sub_00030AA8"]}
-{"@id":"sub_00038584","symbol_ids":["sub_00038584"]}
+{"@id":"#ordinal221","symbol_ids":["#ordinal221","SHRemoveDefaultDialogFont_Forwarder"]}
+{"@id":"AssocGetPerceivedType","symbol_ids":["AssocGetPerceivedType","AssocGetPerceivedType_Forwarder"]}
+{"@id":"__imp_load_SHPinDllOfCLSID","symbol_ids":["__imp_load_SHPinDllOfCLSID"]}

@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197744,"/size":7,"@id":"#ordinal493"}
-{"/cfg_edges":[],"/instructions":[],"/rva":194128,"/size":622,"@id":"#ordinal616"}
-{"/cfg_edges":[],"/instructions":[],"/rva":177168,"/size":7,"@id":"SHUnlockShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39184,"/size":7,"@id":"StrChrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14592,"/size":114,"@id":"sub_00003900"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82016,"/size":6,"@id":"sub_00014060"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153960,"/size":23,"@id":"sub_00025968"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16432,"/size":96,"@id":"#ordinal616"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6132,"/size":18,"@id":"__imp_load_MIME_GetExtensionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7130,"/size":18,"@id":"__imp_load_QuerySourceCreateFromKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4712,"/size":229,"@id":"__security_init_cookie"}

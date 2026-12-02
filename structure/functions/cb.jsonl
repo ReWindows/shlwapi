@@ -1,7 +1,2 @@
-{"@id":"#ordinal472","symbol_ids":["#ordinal472"]}
-{"@id":"PathBuildRootW","symbol_ids":["PathBuildRootW"]}
-{"@id":"SHGetInverseCMAP","symbol_ids":["SHGetInverseCMAP"]}
-{"@id":"sub_000119A4","symbol_ids":["sub_000119A4"]}
-{"@id":"sub_0001E220","symbol_ids":["sub_0001E220"]}
-{"@id":"sub_0001F468","symbol_ids":["sub_0001F468"]}
-{"@id":"sub_0003176C","symbol_ids":["sub_0003176C"]}
+{"@id":"#ordinal472","symbol_ids":["#ordinal472","SHCreatePropertyBagOnProfileSection_Forwarder"]}
+{"@id":"SHGetInverseCMAP","symbol_ids":["SHGetInverseCMAP","SHGetInverseCMAP_Forwarder"]}

@@ -1,11 +1,2 @@
-{"@id":"PathUnExpandEnvStringsW","symbol_ids":["PathUnExpandEnvStringsW"]}
-{"@id":"SHRegGetValueW","symbol_ids":["SHRegGetValueW"]}
-{"@id":"StrCatBuffW","symbol_ids":["StrCatBuffW"]}
-{"@id":"StrTrimA","symbol_ids":["StrTrimA"]}
-{"@id":"sub_000060D0","symbol_ids":["sub_000060D0"]}
-{"@id":"sub_00006990","symbol_ids":["sub_00006990"]}
-{"@id":"sub_00012FB4","symbol_ids":["sub_00012FB4"]}
-{"@id":"sub_0001FBA4","symbol_ids":["sub_0001FBA4"]}
-{"@id":"sub_0002A790","symbol_ids":["sub_0002A790"]}
-{"@id":"sub_0002E718","symbol_ids":["sub_0002E718"]}
-{"@id":"sub_000315D0","symbol_ids":["sub_000315D0"]}
+{"@id":"IsAssocQueryStringWPresent","symbol_ids":["IsAssocQueryStringWPresent","IsPathIsDirectoryWPresent","IsSHCreateWorkerWindowWPresent","IsSHIsChildOrSelfPresent","IsSHPinDllOfCLSIDPresent"]}
+{"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}

@@ -1,7 +1,2 @@
-{"/rva":364192,"/size":0,"/vaddr":6442815136,"@id":"#ordinal405"}
-{"/rva":54272,"/size":7,"/vaddr":6442505216,"@id":"PathMatchSpecW"}
-{"/procedure_size":37,"/rva":93992,"/size":37,"/vaddr":6442544936,"@id":"sub_00016F28"}
-{"/procedure_size":126,"/rva":112000,"/size":126,"/vaddr":6442562944,"@id":"sub_0001B580"}
-{"/procedure_size":24,"/rva":175696,"/size":24,"/vaddr":6442626640,"@id":"sub_0002AE50"}
-{"/procedure_size":33,"/rva":203200,"/size":33,"/vaddr":6442654144,"@id":"sub_000319C0"}
-{"/rva":234716,"/size":5,"/vaddr":6442685660,"@id":"sub_000394DC"}
+{"/rva":46182,"/size":0,"/vaddr":6442497126,"@id":"PathMatchSpecW"}
+{"/rva":18608,"/size":112,"/vaddr":6442469552,"@id":"SHGetViewStatePropertyBag_Forwarder"}

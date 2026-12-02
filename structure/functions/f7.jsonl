@@ -1,8 +1,2 @@
-{"@id":"#ordinal162","symbol_ids":["#ordinal162"]}
-{"@id":"#ordinal201","symbol_ids":["#ordinal201"]}
-{"@id":"#ordinal534","symbol_ids":["#ordinal534"]}
-{"@id":"sub_00012648","symbol_ids":["sub_00012648"]}
-{"@id":"sub_00016C04","symbol_ids":["sub_00016C04"]}
-{"@id":"sub_0001B2B0","symbol_ids":["sub_0001B2B0"]}
-{"@id":"sub_0001C9B0","symbol_ids":["sub_0001C9B0"]}
-{"@id":"sub_000316A8","symbol_ids":["sub_000316A8"]}
+{"@id":"#ordinal162","symbol_ids":["#ordinal162","SHTruncateString_Forwarder"]}
+{"@id":"#ordinal201","symbol_ids":["#ordinal201","MayExecForward_Forwarder"]}

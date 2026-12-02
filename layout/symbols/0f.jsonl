@@ -1,9 +1,5 @@
-{"/rva":88752,"/size":7,"/vaddr":6442539696,"@id":"StrCSpnIA"}
-{"/rva":89296,"/size":7,"/vaddr":6442540240,"@id":"StrIsIntlEqualA"}
-{"/rva":7456,"/size":12,"/vaddr":6442458400,"@id":"sub_00001D20"}
-{"/rva":36400,"/size":27,"/vaddr":6442487344,"@id":"sub_00008E30"}
-{"/rva":73684,"/size":8,"/vaddr":6442524628,"@id":"sub_00011FD4"}
-{"/procedure_size":337,"/rva":116060,"/size":337,"/vaddr":6442567004,"@id":"sub_0001C55C"}
-{"/procedure_size":257,"/rva":135488,"/size":257,"/vaddr":6442586432,"@id":"sub_00021140"}
-{"/procedure_size":63,"/rva":183412,"/size":63,"/vaddr":6442634356,"@id":"sub_0002CC74"}
-{"/rva":202208,"/size":9,"/vaddr":6442653152,"@id":"sub_000315E0"}
+{"/rva":8541,"/size":15,"/vaddr":6442459485,"@id":"ApiSetQueryApiSetPresence"}
+{"/rva":54213,"/size":0,"/vaddr":6442505157,"@id":"StrCSpnIA"}
+{"/rva":56067,"/size":0,"/vaddr":6442507011,"@id":"StrIsIntlEqualA"}
+{"/rva":69672,"/size":0,"/vaddr":6442520616,"@id":"__imp_AssocQueryStringW"}
+{"/rva":70576,"/size":0,"/vaddr":6442521520,"@id":"__imp_ZoneCheckUrlExW"}

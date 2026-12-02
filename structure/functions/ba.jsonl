@@ -1,9 +1,3 @@
-{"@id":"IUnknown_AtomicRelease","symbol_ids":["IUnknown_AtomicRelease"]}
-{"@id":"StrRetToStrW","symbol_ids":["StrRetToStrW"]}
-{"@id":"sub_00007D94","symbol_ids":["sub_00007D94"]}
-{"@id":"sub_0000DAF0","symbol_ids":["sub_0000DAF0"]}
-{"@id":"sub_000186F4","symbol_ids":["sub_000186F4"]}
-{"@id":"sub_0002FB90","symbol_ids":["sub_0002FB90"]}
-{"@id":"sub_00032860","symbol_ids":["sub_00032860"]}
-{"@id":"sub_00035B78","symbol_ids":["sub_00035B78"]}
-{"@id":"sub_0003B4A9","symbol_ids":["sub_0003B4A9"]}
+{"@id":"StrRetToStrW","symbol_ids":["StrRetToStrW","StrRetToStrW_Forwarder"]}
+{"@id":"__imp_load_SHRemoveDefaultDialogFont","symbol_ids":["__imp_load_SHRemoveDefaultDialogFont"]}
+{"@id":"__imp_load_ZoneCheckUrlExW","symbol_ids":["__imp_load_ZoneCheckUrlExW"]}

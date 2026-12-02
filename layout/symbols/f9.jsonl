@@ -1,5 +1,4 @@
-{"/procedure_size":425,"/rva":48288,"/size":425,"/vaddr":6442499232,"@id":"#ordinal233"}
-{"/rva":158592,"/size":7,"/vaddr":6442609536,"@id":"#ordinal435"}
-{"/procedure_size":162,"/rva":65616,"/size":162,"/vaddr":6442516560,"@id":"PathFindSuffixArrayW"}
-{"/procedure_size":630,"/rva":12884,"/size":630,"/vaddr":6442463828,"@id":"sub_00003254"}
-{"/procedure_size":41,"/rva":112300,"/size":41,"/vaddr":6442563244,"@id":"sub_0001B6AC"}
+{"/rva":15168,"/size":0,"/vaddr":6442466112,"@id":"PathFindSuffixArrayW"}
+{"/rva":17472,"/size":128,"/vaddr":6442468416,"@id":"SHFormatDateTimeW_Forwarder"}
+{"/rva":69968,"/size":0,"/vaddr":6442520912,"@id":"__imp_MayQSForward"}
+{"/rva":23024,"/size":12,"/vaddr":6442473968,"@id":"_guard_xfg_dispatch_icall_nop"}

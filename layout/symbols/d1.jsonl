@@ -1,4 +1,2 @@
-{"/rva":364948,"/size":0,"/vaddr":6442815892,"@id":"#ordinal171"}
-{"/procedure_size":49,"/rva":31900,"/size":49,"/vaddr":6442482844,"@id":"sub_00007C9C"}
-{"/procedure_size":51,"/rva":117008,"/size":51,"/vaddr":6442567952,"@id":"sub_0001C910"}
-{"/procedure_size":85,"/rva":201408,"/size":85,"/vaddr":6442652352,"@id":"sub_000312C0"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathFileExistsAndAttributesAPresent"}
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsPathIsDirectoryAPresent"}

@@ -1,7 +1,2 @@
-{"/procedure_size":280,"/rva":149216,"/size":280,"/vaddr":6442600160,"@id":"#ordinal35"}
-{"/rva":365032,"/size":0,"/vaddr":6442815976,"@id":"#ordinal420"}
-{"/rva":364164,"/size":0,"/vaddr":6442815108,"@id":"#ordinal574"}
-{"/rva":360353,"/size":0,"/vaddr":6442811297,"@id":"#ordinal91"}
-{"/procedure_size":812,"/rva":59224,"/size":812,"/vaddr":6442510168,"@id":"sub_0000E758"}
-{"/procedure_size":112,"/rva":69296,"/size":112,"/vaddr":6442520240,"@id":"sub_00010EB0"}
-{"/rva":86144,"/size":3,"/vaddr":6442537088,"@id":"sub_00015080"}
+{"/rva":14688,"/size":96,"/vaddr":6442465632,"@id":"PathFileExistsAndAttributesA_Forwarder"}
+{"/rva":29296,"/size":0,"/vaddr":6442480240,"@id":"__imp_QueryPerformanceCounter"}

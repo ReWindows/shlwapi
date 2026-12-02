@@ -1,9 +1,1 @@
-{"@id":"#ordinal580","symbol_ids":["#ordinal580"]}
-{"@id":"PathIsSameRootA","symbol_ids":["PathIsSameRootA"]}
-{"@id":"SHGetThreadRef","symbol_ids":["SHGetThreadRef"]}
-{"@id":"SHRegGetIntW","symbol_ids":["SHRegGetIntW"]}
-{"@id":"StrCmpNIA","symbol_ids":["StrCmpNIA"]}
-{"@id":"sub_000062B0","symbol_ids":["sub_000062B0"]}
-{"@id":"sub_00006654","symbol_ids":["sub_00006654"]}
-{"@id":"sub_00018264","symbol_ids":["sub_00018264"]}
-{"@id":"sub_00026218","symbol_ids":["sub_00026218"]}
+{"@id":"__imp_load_IUnknown_QueryServiceForWebBrowserApp","symbol_ids":["__imp_load_IUnknown_QueryServiceForWebBrowserApp"]}

@@ -1,8 +1,2 @@
-{"/rva":358703,"/size":0,"/vaddr":6442809647,"@id":"#ordinal372"}
-{"/rva":102016,"/size":7,"/vaddr":6442552960,"@id":"PathIsNetworkPathA"}
-{"/procedure_size":48,"/rva":52884,"/size":48,"/vaddr":6442503828,"@id":"sub_0000CE94"}
-{"/rva":56176,"/size":99,"/vaddr":6442507120,"@id":"sub_0000DB70"}
-{"/rva":78742,"/size":6,"/vaddr":6442529686,"@id":"sub_00013396"}
-{"/procedure_size":76,"/rva":119232,"/size":76,"/vaddr":6442570176,"@id":"sub_0001D1C0"}
-{"/rva":149860,"/size":142,"/vaddr":6442600804,"@id":"sub_00024964"}
-{"/procedure_size":110,"/rva":187412,"/size":110,"/vaddr":6442638356,"@id":"sub_0002DC14"}
+{"/rva":44766,"/size":0,"/vaddr":6442495710,"@id":"PathIsNetworkPathA"}
+{"/rva":18496,"/size":112,"/vaddr":6442469440,"@id":"SHGetShellKeyEx_Forwarder"}

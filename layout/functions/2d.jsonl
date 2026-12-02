@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64000,"/size":7,"@id":"PathGetArgsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52528,"/size":7,"@id":"PathIsRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40720,"/size":7,"@id":"PathStripToRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118028,"/size":26,"@id":"sub_0001CD0C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181844,"/size":54,"@id":"sub_0002C654"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213692,"/size":360,"@id":"sub_000342BC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8385,"/size":18,"@id":"__imp_load_PathIsDirectoryW"}

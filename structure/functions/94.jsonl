@@ -1,8 +1,1 @@
-{"@id":"#ordinal30","symbol_ids":["#ordinal30"]}
-{"@id":"PathMatchSpecA","symbol_ids":["PathMatchSpecA"]}
-{"@id":"SHRegOpenUSKeyA","symbol_ids":["SHRegOpenUSKeyA"]}
-{"@id":"SHUnicodeToUnicode","symbol_ids":["SHUnicodeToUnicode"]}
-{"@id":"StrRChrW","symbol_ids":["StrRChrW"]}
-{"@id":"sub_0000F5E0","symbol_ids":["sub_0000F5E0"]}
-{"@id":"sub_0002CB40","symbol_ids":["sub_0002CB40"]}
-{"@id":"sub_0003B480","symbol_ids":["sub_0003B480"]}
+{"@id":"#ordinal30","symbol_ids":["#ordinal30","IsCharBlankW_Forwarder"]}

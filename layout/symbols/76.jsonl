@@ -1,8 +1,4 @@
-{"/rva":364752,"/size":0,"/vaddr":6442815696,"@id":"#ordinal566"}
-{"/rva":360905,"/size":0,"/vaddr":6442811849,"@id":"#ordinal611"}
-{"/rva":177008,"/size":7,"/vaddr":6442627952,"@id":"SHFreeShared"}
-{"/rva":65232,"/size":7,"/vaddr":6442516176,"@id":"SHRegOpenUSKeyW"}
-{"/rva":64800,"/size":7,"/vaddr":6442515744,"@id":"UrlIsNoHistoryW"}
-{"/procedure_size":52,"/rva":74772,"/size":52,"/vaddr":6442525716,"@id":"sub_00012414"}
-{"/procedure_size":32,"/rva":124804,"/size":32,"/vaddr":6442575748,"@id":"sub_0001E784"}
-{"/rva":135244,"/size":73,"/vaddr":6442586188,"@id":"sub_0002104C"}
+{"/rva":13104,"/size":80,"/vaddr":6442464048,"@id":"IUnknown_GetWindow_Forwarder"}
+{"/rva":13344,"/size":144,"/vaddr":6442464288,"@id":"IUnknown_QueryServiceExec_Forwarder"}
+{"/rva":52598,"/size":0,"/vaddr":6442503542,"@id":"SHRegOpenUSKeyW"}
+{"/rva":58796,"/size":0,"/vaddr":6442509740,"@id":"UrlIsNoHistoryW"}

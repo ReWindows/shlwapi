@@ -1,6 +1,2 @@
-{"@id":"#ordinal186","symbol_ids":["#ordinal186"]}
-{"@id":"SHCopyKeyA","symbol_ids":["SHCopyKeyA"]}
-{"@id":"SHQueryValueExW","symbol_ids":["SHQueryValueExW"]}
-{"@id":"SHRegCreateUSKeyA","symbol_ids":["SHRegCreateUSKeyA"]}
-{"@id":"UrlCompareW","symbol_ids":["UrlCompareW"]}
-{"@id":"sub_0003B402","symbol_ids":["sub_0003B402"]}
+{"@id":"#ordinal186","symbol_ids":["#ordinal186","SHSimulateDrop_Forwarder"]}
+{"@id":"__imp_load_StrRetToStrW","symbol_ids":["__imp_load_StrRetToStrW"]}

@@ -1,7 +1,2 @@
-{"@id":"#ordinal363","symbol_ids":["#ordinal363"]}
-{"@id":"#ordinal526","symbol_ids":["#ordinal526"]}
-{"@id":"sub_00005328","symbol_ids":["sub_00005328"]}
-{"@id":"sub_0001393F","symbol_ids":["sub_0001393F"]}
-{"@id":"sub_0001B4B8","symbol_ids":["sub_0001B4B8"]}
-{"@id":"sub_00025EF8","symbol_ids":["sub_00025EF8"]}
-{"@id":"sub_0002E430","symbol_ids":["sub_0002E430"]}
+{"@id":"#ordinal363","symbol_ids":["#ordinal363","SHInvokeCommand_Forwarder"]}
+{"@id":"__imp_load_PathFileExistsAndAttributesA","symbol_ids":["__imp_load_PathFileExistsAndAttributesA"]}
