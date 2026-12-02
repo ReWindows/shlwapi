@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":243712,"/size":280,"@id":"#ordinal621"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132068,"/size":735,"@id":"ApplyDefaultExts#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114768,"/size":32,"@id":"IsCharSpaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244320,"/size":280,"@id":"#ordinal621"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94868,"/size":156,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_1081137464@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132676,"/size":735,"@id":"ApplyDefaultExts#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115376,"/size":32,"@id":"IsCharSpaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57730,"/size":18,"@id":"__imp_load_EnumChildWindows"}

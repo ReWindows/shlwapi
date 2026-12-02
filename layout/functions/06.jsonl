@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":212560,"/size":48,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121392,"/size":624,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213168,"/size":48,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122000,"/size":624,"@id":"?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37808,"/size":16,"@id":"?LoadObject@CBasePropertyBag@@UEAAJPEBGKPEAUIUnknown@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166592,"/size":532,"@id":"SHRunIndirectRegClientCommand"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167200,"/size":532,"@id":"SHRunIndirectRegClientCommand"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52131,"/size":139,"@id":"__imp_load_SHStrDupW"}

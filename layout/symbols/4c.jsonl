@@ -1,16 +1,16 @@
-{"/rva":202624,"/size":0,"/vaddr":6442653568,"@id":"#ordinal127"}
-{"/rva":377425,"/size":0,"/vaddr":6442828369,"@id":"#ordinal298"}
-{"/rva":146096,"/size":0,"/vaddr":6442597040,"@id":"#ordinal5"}
-{"/rva":287552,"/size":0,"/vaddr":6442738496,"@id":"??_C@_1FC@LJBODJDM@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":203232,"/size":0,"/vaddr":6442654176,"@id":"#ordinal127"}
+{"/rva":378321,"/size":0,"/vaddr":6442829265,"@id":"#ordinal298"}
+{"/rva":146704,"/size":0,"/vaddr":6442597648,"@id":"#ordinal5"}
+{"/rva":288432,"/size":0,"/vaddr":6442739376,"@id":"??_C@_1FC@LJBODJDM@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
 {"/rva":396272,"/size":0,"/vaddr":6442847216,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@_EEA"}
 {"/rva":396400,"/size":0,"/vaddr":6442847344,"@id":"?g_tbCanAccessHKCULS@@3W4TRIBIT@@A"}
-{"/rva":102912,"/size":0,"/vaddr":6442553856,"@id":"PathUnquoteSpacesW"}
-{"/rva":117568,"/size":0,"/vaddr":6442568512,"@id":"StrToIntExA"}
-{"/rva":268440,"/size":0,"/vaddr":6442719384,"@id":"__imp_InitializeCriticalSectionEx"}
+{"/rva":103472,"/size":0,"/vaddr":6442554416,"@id":"PathUnquoteSpacesW"}
+{"/rva":118176,"/size":0,"/vaddr":6442569120,"@id":"StrToIntExA"}
+{"/rva":269256,"/size":0,"/vaddr":6442720200,"@id":"__imp_InitializeCriticalSectionEx"}
 {"/rva":419600,"/size":0,"/vaddr":6442870544,"@id":"__imp_SHRegSetPathA"}
-{"/rva":268240,"/size":0,"/vaddr":6442719184,"@id":"__imp_StrTrimW"}
+{"/rva":269056,"/size":0,"/vaddr":6442720000,"@id":"__imp_StrTrimW"}
 {"/rva":49280,"/size":376,"/vaddr":6442500224,"@id":"__report_gsfailure"}
-{"/rva":269632,"/size":0,"/vaddr":6442720576,"@id":"__xc_z"}
+{"/rva":270448,"/size":0,"/vaddr":6442721392,"@id":"__xc_z"}
 {"/rva":50662,"/size":12,"/vaddr":6442501606,"@id":"_lock"}
 {"/procedure_size":44,"/rva":4112,"/size":44,"/vaddr":6442455056,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
-{"/rva":350736,"/size":0,"/vaddr":6442801680,"@id":"SHELL32_NULL_THUNK_DATA_DLN"}
+{"/rva":351624,"/size":0,"/vaddr":6442802568,"@id":"SHELL32_NULL_THUNK_DATA_DLN"}
