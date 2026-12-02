@@ -1,11 +1,11 @@
-{"/rva":297772,"/size":0,"/vaddr":6442748716,"@id":"#ordinal441"}
+{"/rva":297676,"/size":0,"/vaddr":6442748620,"@id":"#ordinal441"}
 {"/rva":33472,"/size":32,"/vaddr":6442484416,"@id":"?AddRef@CBasePropertyBag@@UEAAKXZ"}
-{"/rva":53216,"/size":16,"/vaddr":6442504160,"@id":"?AddRef@CBasePropertyBag@@WBA@EAAKXZ"}
-{"/rva":124192,"/size":432,"/vaddr":6442575136,"@id":"?Scale@CThumbnailMaker@@QEBAJPEAY02EIHPEAY02$$CBEIH@Z"}
+{"/rva":53168,"/size":16,"/vaddr":6442504112,"@id":"?AddRef@CBasePropertyBag@@WBA@EAAKXZ"}
+{"/rva":124144,"/size":432,"/vaddr":6442575088,"@id":"?Scale@CThumbnailMaker@@QEBAJPEAY02EIHPEAY02$$CBEIH@Z"}
 {"/procedure_size":149,"/rva":26292,"/size":149,"/vaddr":6442477236,"@id":"Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::~Module<1,Microsoft::WRL::Details::DefaultModule<1> >"}
-{"/rva":60304,"/size":32,"/vaddr":6442511248,"@id":"PathCommonPrefixAStub"}
-{"/rva":139056,"/size":32,"/vaddr":6442590000,"@id":"SHPropertyBag_WriteStr"}
-{"/rva":132800,"/size":32,"/vaddr":6442583744,"@id":"SHUnlockSharedStub"}
+{"/rva":60256,"/size":32,"/vaddr":6442511200,"@id":"PathCommonPrefixAStub"}
+{"/rva":139008,"/size":32,"/vaddr":6442589952,"@id":"SHPropertyBag_WriteStr"}
+{"/rva":132752,"/size":32,"/vaddr":6442583696,"@id":"SHUnlockSharedStub"}
 {"/rva":335920,"/size":0,"/vaddr":6442786864,"@id":"__imp_CreatePalette"}
 {"/rva":196024,"/size":0,"/vaddr":6442646968,"@id":"__imp_IsDebuggerPresent"}
 {"/rva":197312,"/size":0,"/vaddr":6442648256,"@id":"__imp_PathAddBackslashA"}

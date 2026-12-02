@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":77696,"/size":48,"@id":"#ordinal451"}
-{"/cfg_edges":[],"/instructions":[],"/rva":138352,"/size":32,"@id":"#ordinal521"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154676,"/size":564,"@id":"?_CreateNode@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGPEAPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77648,"/size":48,"@id":"#ordinal451"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138304,"/size":32,"@id":"#ordinal521"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154532,"/size":564,"@id":"?_CreateNode@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGPEAPEAU2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18724,"/size":92,"@id":"DPA_GetPtr"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6048,"/size":32,"@id":"PathFindFileNameA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52384,"/size":18,"@id":"__imp_load_GetIconInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47984,"/size":18,"@id":"__imp_load_SHFreeShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52448,"/size":18,"@id":"__imp_load_GetIconInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48048,"/size":18,"@id":"__imp_load_SHFreeShared"}

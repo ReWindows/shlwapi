@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33376,"/size":16,"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52432,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129608,"/size":596,"@id":"RtlpFindVersionResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62672,"/size":32,"@id":"StrCSpnIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41187,"/size":18,"@id":"__imp_load_ILGetSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52258,"/size":18,"@id":"__imp_load_IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52496,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129560,"/size":596,"@id":"RtlpFindVersionResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62624,"/size":32,"@id":"StrCSpnIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41251,"/size":18,"@id":"__imp_load_ILGetSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52322,"/size":18,"@id":"__imp_load_IsChild"}
