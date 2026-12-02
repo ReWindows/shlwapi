@@ -1,2 +1,6 @@
-{"@id":"IStream_WritePidl","symbol_ids":["IStream_WritePidl","IStream_WritePidl_Forwarder"]}
-{"@id":"__imp_load_IUnknown_HasFocusIO","symbol_ids":["__imp_load_IUnknown_HasFocusIO"]}
+{"@id":"#ordinal541","symbol_ids":["#ordinal541","SHInvokeCommandsOnContextMenu"]}
+{"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z","symbol_ids":["?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"]}
+{"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z","symbol_ids":["?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"]}
+{"@id":"IStream_WritePidl","symbol_ids":["IStream_WritePidl"]}
+{"@id":"PathUnmakeSystemFolderW","symbol_ids":["PathUnmakeSystemFolderW"]}
+{"@id":"__local_stdio_printf_options","symbol_ids":["__local_stdio_printf_options"]}

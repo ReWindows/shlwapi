@@ -1,7 +1,17 @@
-{"/rva":16144,"/size":0,"/vaddr":6442467088,"@id":"#ordinal544"}
-{"/rva":48510,"/size":0,"/vaddr":6442499454,"@id":"SHAnsiToAnsi"}
-{"/rva":21232,"/size":96,"/vaddr":6442472176,"@id":"SHStringFromGUIDW_Forwarder"}
-{"/rva":22288,"/size":112,"/vaddr":6442473232,"@id":"StrFromTimeIntervalW_Forwarder"}
-{"/rva":56204,"/size":0,"/vaddr":6442507148,"@id":"StrPBrkA"}
-{"/rva":8529,"/size":12,"/vaddr":6442459473,"@id":"__C_specific_handler"}
-{"/rva":7256,"/size":18,"/vaddr":6442458200,"@id":"__imp_load_SHForwardContextMenuMsg"}
+{"/rva":358205,"/size":0,"/vaddr":6442809149,"@id":"#ordinal159"}
+{"/rva":32240,"/size":0,"/vaddr":6442483184,"@id":"#ordinal544"}
+{"/rva":268280,"/size":0,"/vaddr":6442719224,"@id":"??_C@_19GDICMEOJ@?$AA?4?$AAm?$AAd?$AAw@"}
+{"/rva":268040,"/size":0,"/vaddr":6442718984,"@id":"??_C@_19NLOKGFKA@?$AA?4?$AAm?$AAa?$AAf@"}
+{"/rva":321016,"/size":0,"/vaddr":6442771960,"@id":"??_C@_1BG@DMKHIFCL@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAI?$AAC?$AAW@"}
+{"/rva":96136,"/size":396,"/vaddr":6442547080,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
+{"/rva":196928,"/size":196,"/vaddr":6442647872,"@id":"?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"}
+{"/rva":223668,"/size":180,"/vaddr":6442674612,"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"}
+{"/rva":385504,"/size":0,"/vaddr":6442836448,"@id":"?g_IERegPolicyKeyCache@@3PAUIERegCacheEntry@@A"}
+{"/rva":102064,"/size":0,"/vaddr":6442553008,"@id":"SHAnsiToAnsi"}
+{"/rva":89344,"/size":0,"/vaddr":6442540288,"@id":"StrPBrkA"}
+{"/rva":90368,"/size":32,"/vaddr":6442541312,"@id":"UrlIsOpaqueWStub"}
+{"/rva":78782,"/size":12,"/vaddr":6442529726,"@id":"__C_specific_handler"}
+{"/rva":261088,"/size":0,"/vaddr":6442712032,"@id":"__imp__set_errno"}
+{"/rva":74724,"/size":64,"/vaddr":6442525668,"@id":"__scrt_acquire_startup_lock"}
+{"/procedure_size":12,"/rva":7392,"/size":12,"/vaddr":6442458336,"@id":"`dynamic initializer for 'CViewStatePropertyBag::s_mruCachedNormalized''"}
+{"/rva":350896,"/size":0,"/vaddr":6442801840,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLB"}
