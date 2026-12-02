@@ -1,0 +1,14 @@
+{"/rva":158464,"/size":0,"/vaddr":6442609408,"@id":"#ordinal347"}
+{"/rva":175796,"/size":212,"/vaddr":6442626740,"@id":"?RetrieveRootNodeAndNamespace@CStubSaxParser2@CXMLPropStoreSaxParser@@QEAAJPEAPEAG0@Z"}
+{"/rva":9312,"/size":96,"/vaddr":6442460256,"@id":"PathFileExistsDefExtW"}
+{"/rva":70144,"/size":0,"/vaddr":6442521088,"@id":"PathGetArgsA"}
+{"/rva":59376,"/size":0,"/vaddr":6442510320,"@id":"PathIsRelativeA"}
+{"/rva":72608,"/size":32,"/vaddr":6442523552,"@id":"StrChrNIWStub"}
+{"/rva":57156,"/size":97,"/vaddr":6442508100,"@id":"__GSHandlerCheckCommon"}
+{"/rva":370328,"/size":0,"/vaddr":6442821272,"@id":"__imp_IUnknown_SetSite"}
+{"/rva":370584,"/size":0,"/vaddr":6442821528,"@id":"__imp_SHEnumKeyExW"}
+{"/rva":369872,"/size":0,"/vaddr":6442820816,"@id":"__imp_SendNotifyMessageA"}
+{"/rva":53518,"/size":18,"/vaddr":6442504462,"@id":"__imp_load_CoWaitForMultipleHandles"}
+{"/rva":56424,"/size":18,"/vaddr":6442507368,"@id":"__imp_load_GetPropW"}
+{"/rva":54286,"/size":18,"/vaddr":6442505230,"@id":"__imp_load_GetWindowLongPtrW"}
+{"/rva":52284,"/size":18,"/vaddr":6442503228,"@id":"__imp_load_SHUnicodeToAnsiCP"}

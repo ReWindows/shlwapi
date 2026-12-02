@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":35812,"/size":60,"@id":"?Alloc@CTLocalAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38748,"/size":148,"@id":"?SHAddSkipBindCtx@@YAJPEAUIBindCtx@@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158040,"/size":216,"@id":"GetMIMETypeStringValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85920,"/size":32,"@id":"IStream_Read"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6208,"/size":32,"@id":"IUnknown_SetSite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72576,"/size":32,"@id":"StrChrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5600,"/size":32,"@id":"StrFormatByteSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128992,"/size":192,"@id":"StrRetToBufA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46559,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteUnknown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51458,"/size":18,"@id":"__imp_load_SHStrDupA"}

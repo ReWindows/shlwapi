@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":110208,"/size":32,"@id":"#ordinal170"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28928,"/size":176,"@id":"#ordinal464"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190332,"/size":676,"@id":"?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37376,"/size":16,"@id":"?endElement@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116000,"/size":48,"@id":"AssocIsDangerous"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120824,"/size":176,"@id":"CaseConvertPathExceptDBCS#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40624,"/size":384,"@id":"ConnectToConnectionPoint"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27280,"/size":32,"@id":"QISearch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86240,"/size":32,"@id":"SHCopyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19520,"/size":488,"@id":"SHGetViewStatePropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55222,"/size":18,"@id":"__imp_load_GetGlyphIndicesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50465,"/size":18,"@id":"__imp_load_SHRegGetPathA"}

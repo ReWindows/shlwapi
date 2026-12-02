@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":97284,"/size":140,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22960,"/size":654,"@id":"?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112408,"/size":144,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70560,"/size":32,"@id":"PathIsUNCServerShareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36528,"/size":32,"@id":"SHCreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131500,"/size":356,"@id":"_StrOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46775,"/size":18,"@id":"__imp_load_PSGetPropertyDescription"}

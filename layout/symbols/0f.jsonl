@@ -1,0 +1,16 @@
+{"/rva":281120,"/size":0,"/vaddr":6442732064,"@id":"??_C@_1HI@FLEECLBC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":283592,"/size":0,"/vaddr":6442734536,"@id":"??_C@_1M@PIGKLJLL@?$AA?$CF?$AAs?$AA?2?$AA?$CF?$AAd@"}
+{"/rva":36960,"/size":32,"/vaddr":6442487904,"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/rva":106128,"/size":88,"/vaddr":6442557072,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/rva":57056,"/size":12,"/vaddr":6442508000,"@id":"ApiSetQueryApiSetPresence"}
+{"/rva":6112,"/size":32,"/vaddr":6442457056,"@id":"GetAcceptLanguagesAStub"}
+{"/rva":34048,"/size":32,"/vaddr":6442484992,"@id":"IUnknown_SetStub"}
+{"/procedure_size":593,"/rva":155688,"/size":593,"/vaddr":6442606632,"@id":"RtlpFindVersionResource"}
+{"/rva":72352,"/size":0,"/vaddr":6442523296,"@id":"StrCSpnIA"}
+{"/rva":73024,"/size":0,"/vaddr":6442523968,"@id":"StrIsIntlEqualA"}
+{"/rva":368656,"/size":0,"/vaddr":6442819600,"@id":"__imp_GetObjectW"}
+{"/rva":369928,"/size":0,"/vaddr":6442820872,"@id":"__imp_LoadMenuW"}
+{"/rva":227896,"/size":0,"/vaddr":6442678840,"@id":"__imp_UrlApplySchemeW"}
+{"/rva":45736,"/size":18,"/vaddr":6442496680,"@id":"__imp_load_ILGetSize"}
+{"/rva":56930,"/size":18,"/vaddr":6442507874,"@id":"__imp_load_IsChild"}
+{"/rva":234720,"/size":0,"/vaddr":6442685664,"@id":"__sz_api_ms_win_core_registry_l2_1_0_dll"}

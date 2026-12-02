@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":24268,"/size":224,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15444,"/size":156,"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9752,"/size":841,"@id":"ApplyDefaultExts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71680,"/size":32,"@id":"SHRegDeleteUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60346,"/size":133,"@id":"StringVPrintfWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59120,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59024,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

@@ -1,0 +1,13 @@
+{"/rva":327548,"/size":0,"/vaddr":6442778492,"@id":"#ordinal441"}
+{"/rva":236336,"/size":0,"/vaddr":6442687280,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
+{"/rva":37104,"/size":32,"/vaddr":6442488048,"@id":"?AddRef@CBasePropertyBag@@UEAAKXZ"}
+{"/rva":57424,"/size":32,"/vaddr":6442508368,"@id":"?AddRef@CBasePropertyBag@@WBA@EAAKXZ"}
+{"/rva":150156,"/size":436,"/vaddr":6442601100,"@id":"?Scale@CThumbnailMaker@@QEBAJPEAY02EIHPEAY02$$CBEIH@Z"}
+{"/rva":107040,"/size":36,"/vaddr":6442557984,"@id":"?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/rva":69952,"/size":32,"/vaddr":6442520896,"@id":"PathCommonPrefixAStub"}
+{"/rva":165600,"/size":32,"/vaddr":6442616544,"@id":"SHPropertyBag_WriteStr"}
+{"/rva":159168,"/size":32,"/vaddr":6442610112,"@id":"SHUnlockSharedStub"}
+{"/rva":368688,"/size":0,"/vaddr":6442819632,"@id":"__imp_CreatePalette"}
+{"/rva":224920,"/size":0,"/vaddr":6442675864,"@id":"__imp_IsDebuggerPresent"}
+{"/rva":226032,"/size":0,"/vaddr":6442676976,"@id":"__imp_PathAddBackslashA"}
+{"/rva":225888,"/size":0,"/vaddr":6442676832,"@id":"__imp_SHRegEnumUSKeyA"}

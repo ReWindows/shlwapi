@@ -1,0 +1,21 @@
+{"/rva":281464,"/size":0,"/vaddr":6442732408,"@id":"??_C@_13HOIJIPNN@?$AA?5@"}
+{"/rva":237984,"/size":0,"/vaddr":6442688928,"@id":"??_C@_19NMIELAIB@?$AA?4?$AAw?$AAm?$AAa@"}
+{"/rva":233168,"/size":0,"/vaddr":6442684112,"@id":"??_C@_1BG@HAOCIFPA@?$AAB?$AAa?$AAg?$AAs?$AA?2?$AA?$CF?$AAd?$AA?2?$AA?$CF?$AAs@"}
+{"/rva":240632,"/size":0,"/vaddr":6442691576,"@id":"??_C@_1BK@CECDDAML@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs@"}
+{"/rva":235104,"/size":0,"/vaddr":6442686048,"@id":"??_C@_1EK@JHOMBJFL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
+{"/rva":83184,"/size":44,"/vaddr":6442534128,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/rva":105392,"/size":92,"/vaddr":6442556336,"@id":"?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z"}
+{"/rva":183092,"/size":352,"/vaddr":6442634036,"@id":"?_CreateSchemaCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMSchemaCollection@@@Z"}
+{"/rva":351208,"/size":0,"/vaddr":6442802152,"@id":"?g_wil_details_pfnNtQueryWnfStateData@@3P6AJPEBU__WIL__WNF_STATE_NAME@@PEBU__WIL__WNF_TYPE_ID@@PEBXPEAKPEAX3@ZEA"}
+{"/rva":69568,"/size":32,"/vaddr":6442520512,"@id":"IsCharCntrlWStub"}
+{"/rva":121536,"/size":240,"/vaddr":6442572480,"@id":"NextPathW"}
+{"/rva":36272,"/size":0,"/vaddr":6442487216,"@id":"PathRemoveBlanksW"}
+{"/rva":86432,"/size":0,"/vaddr":6442537376,"@id":"SHDeleteKeyA"}
+{"/rva":350832,"/size":0,"/vaddr":6442801776,"@id":"__hmod__ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":369792,"/size":0,"/vaddr":6442820736,"@id":"__imp_GetPropA"}
+{"/rva":368768,"/size":0,"/vaddr":6442819712,"@id":"__imp_SetStretchBltMode"}
+{"/rva":226832,"/size":0,"/vaddr":6442677776,"@id":"__imp_StrCmpNW"}
+{"/rva":228184,"/size":0,"/vaddr":6442679128,"@id":"__imp__get_errno"}
+{"/rva":56622,"/size":18,"/vaddr":6442507566,"@id":"__imp_load_RemoveMenu"}
+{"/procedure_size":78,"/rva":28840,"/size":78,"/vaddr":6442479784,"@id":"wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>"}
+{"/rva":312640,"/size":0,"/vaddr":6442763584,"@id":"api-ms-win-shcore-comhelpers-l1-1-0_NULL_THUNK_DATA_DLB"}

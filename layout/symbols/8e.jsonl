@@ -1,0 +1,15 @@
+{"/rva":109152,"/size":0,"/vaddr":6442560096,"@id":"#ordinal349"}
+{"/rva":327660,"/size":0,"/vaddr":6442778604,"@id":"#ordinal414"}
+{"/rva":151184,"/size":0,"/vaddr":6442602128,"@id":"#ordinal583"}
+{"/rva":168472,"/size":48,"/vaddr":6442619416,"@id":"??1CStubSaxParser2@CXMLPropStoreSaxParser@@UEAA@XZ"}
+{"/rva":218080,"/size":0,"/vaddr":6442669024,"@id":"??_7?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
+{"/rva":32272,"/size":160,"/vaddr":6442483216,"@id":"?_CoTaskMemSize@CTCoAllocPolicy@@CA_KPEAX@Z"}
+{"/rva":151184,"/size":752,"/vaddr":6442602128,"@id":"CreateSizedDIBSECTION"}
+{"/rva":13364,"/size":88,"/vaddr":6442464308,"@id":"DPA_Create"}
+{"/rva":72704,"/size":0,"/vaddr":6442523648,"@id":"StrCmpLogicalW"}
+{"/rva":333028,"/size":0,"/vaddr":6442783972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":369576,"/size":0,"/vaddr":6442820520,"@id":"__imp_SHWindowsPolicyGetValue"}
+{"/rva":225096,"/size":0,"/vaddr":6442676040,"@id":"__imp_SetFileAttributesW"}
+{"/rva":227920,"/size":0,"/vaddr":6442678864,"@id":"__imp_UrlCanonicalizeA"}
+{"/rva":56004,"/size":18,"/vaddr":6442506948,"@id":"__imp_load_SetupDiGetDeviceInterfaceDetailW"}
+{"/rva":305272,"/size":0,"/vaddr":6442756216,"@id":"MPR_NULL_THUNK_DATA_DLN"}

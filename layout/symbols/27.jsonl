@@ -1,0 +1,15 @@
+{"/rva":34400,"/size":0,"/vaddr":6442485344,"@id":"#ordinal231"}
+{"/rva":323391,"/size":0,"/vaddr":6442774335,"@id":"#ordinal644"}
+{"/rva":159376,"/size":0,"/vaddr":6442610320,"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z"}
+{"/rva":174356,"/size":940,"/vaddr":6442625300,"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"}
+{"/rva":157344,"/size":32,"/vaddr":6442608288,"@id":"GetFileVersionInfoSizeWrapW"}
+{"/rva":30656,"/size":224,"/vaddr":6442481600,"@id":"IStream_ReadPidl"}
+{"/rva":12256,"/size":528,"/vaddr":6442463200,"@id":"SHRestrictionLookup"}
+{"/rva":238624,"/size":0,"/vaddr":6442689568,"@id":"_GUID_22f55882_280b_11d0_a8a9_00a0c90c2004"}
+{"/rva":228240,"/size":0,"/vaddr":6442679184,"@id":"__imp_EtwUnregisterTraceGuids"}
+{"/rva":370368,"/size":0,"/vaddr":6442821312,"@id":"__imp_PathBuildRootW"}
+{"/rva":226544,"/size":0,"/vaddr":6442677488,"@id":"__imp_PathRenameExtensionA"}
+{"/rva":225712,"/size":0,"/vaddr":6442676656,"@id":"__imp_RegCloseKey"}
+{"/rva":227088,"/size":0,"/vaddr":6442678032,"@id":"__imp_StrCmpNIA"}
+{"/rva":57038,"/size":18,"/vaddr":6442507982,"@id":"__imp_load_GetSysColor"}
+{"/rva":51548,"/size":18,"/vaddr":6442502492,"@id":"__imp_load_SHCreateStreamOnFileW"}

@@ -1,0 +1,18 @@
+{"/rva":329870,"/size":0,"/vaddr":6442780814,"@id":"#ordinal260"}
+{"/rva":144032,"/size":0,"/vaddr":6442594976,"@id":"#ordinal279"}
+{"/rva":322413,"/size":0,"/vaddr":6442773357,"@id":"#ordinal442"}
+{"/rva":327856,"/size":0,"/vaddr":6442778800,"@id":"#ordinal474"}
+{"/rva":321157,"/size":0,"/vaddr":6442772101,"@id":"#ordinal49"}
+{"/rva":168424,"/size":0,"/vaddr":6442619368,"@id":"??1?$CComPtr@UIXMLDOMAttribute@@@ATL@@QEAA@XZ"}
+{"/rva":78384,"/size":96,"/vaddr":6442529328,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
+{"/rva":351420,"/size":0,"/vaddr":6442802364,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
+{"/rva":210308,"/size":92,"/vaddr":6442661252,"@id":"DPA_Destroy"}
+{"/rva":235664,"/size":0,"/vaddr":6442686608,"@id":"IID_IQueryAssociations"}
+{"/procedure_size":44,"/rva":29424,"/size":44,"/vaddr":6442480368,"@id":"Microsoft::WRL::Details::DefaultModule<1>::`scalar deleting destructor'"}
+{"/rva":159104,"/size":32,"/vaddr":6442610048,"@id":"SHLockSharedStub"}
+{"/rva":73888,"/size":0,"/vaddr":6442524832,"@id":"UrlFixupW"}
+{"/rva":227984,"/size":0,"/vaddr":6442678928,"@id":"__imp_EncodePointer"}
+{"/rva":369816,"/size":0,"/vaddr":6442820760,"@id":"__imp_MessageBoxW"}
+{"/rva":370464,"/size":0,"/vaddr":6442821408,"@id":"__imp_SHDeleteValueW"}
+{"/rva":46397,"/size":18,"/vaddr":6442497341,"@id":"__imp_load_PSPropertyBag_ReadPOINTL"}
+{"/rva":234592,"/size":0,"/vaddr":6442685536,"@id":"__sz_SHCORE_dll"}

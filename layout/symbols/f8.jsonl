@@ -1,0 +1,12 @@
+{"/rva":327996,"/size":0,"/vaddr":6442778940,"@id":"#ordinal242"}
+{"/rva":328248,"/size":0,"/vaddr":6442779192,"@id":"#ordinal480"}
+{"/rva":164992,"/size":0,"/vaddr":6442615936,"@id":"#ordinal523"}
+{"/rva":139296,"/size":0,"/vaddr":6442590240,"@id":"#ordinal546"}
+{"/rva":217408,"/size":0,"/vaddr":6442668352,"@id":"??_7CViewStatePropertyBag@@6BIDataProvider@@@"}
+{"/rva":112552,"/size":80,"/vaddr":6442563496,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/rva":127088,"/size":224,"/vaddr":6442578032,"@id":"ResourceCStrToStrW"}
+{"/rva":72960,"/size":32,"/vaddr":6442523904,"@id":"StrCpyNXWStub"}
+{"/rva":73952,"/size":32,"/vaddr":6442524896,"@id":"UrlGetLocationWStub"}
+{"/rva":333508,"/size":0,"/vaddr":6442784452,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registryuserspecific-l1-1-0"}
+{"/rva":225192,"/size":0,"/vaddr":6442676136,"@id":"__imp_LocalFree"}
+{"/rva":227528,"/size":0,"/vaddr":6442678472,"@id":"__imp_Sleep"}

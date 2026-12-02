@@ -1,0 +1,16 @@
+{"/rva":44368,"/size":0,"/vaddr":6442495312,"@id":"#ordinal173"}
+{"/rva":95456,"/size":96,"/vaddr":6442546400,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/rva":74240,"/size":72,"/vaddr":6442525184,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/rva":285624,"/size":0,"/vaddr":6442736568,"@id":"??_C@_1BI@KFFHELDP@?$AAP?$AAr?$AAo?$AAx?$AAy?$AAS?$AAe?$AAr?$AAv?$AAe?$AAr@"}
+{"/rva":99708,"/size":84,"/vaddr":6442550652,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
+{"/rva":235488,"/size":0,"/vaddr":6442686432,"@id":"CLSID_SAXXMLReader60"}
+{"/procedure_size":654,"/rva":22960,"/size":654,"/vaddr":6442473904,"@id":"CRegPropertyBag::Read"}
+{"/rva":157664,"/size":48,"/vaddr":6442608608,"@id":"IConnectionPoint_OnChanged"}
+{"/procedure_size":224,"/rva":24268,"/size":224,"/vaddr":6442475212,"@id":"IsValidDataBlock"}
+{"/rva":43600,"/size":0,"/vaddr":6442494544,"@id":"PathAddBackslashA"}
+{"/rva":158432,"/size":32,"/vaddr":6442609376,"@id":"RegDeleteKeyWrapW"}
+{"/rva":333328,"/size":0,"/vaddr":6442784272,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":225288,"/size":0,"/vaddr":6442676232,"@id":"__imp_GetModuleHandleExW"}
+{"/rva":369208,"/size":0,"/vaddr":6442820152,"@id":"__imp_PSPropertyBag_ReadDWORD"}
+{"/rva":50815,"/size":18,"/vaddr":6442501759,"@id":"__imp_load_IStream_Write"}
+{"/rva":53428,"/size":18,"/vaddr":6442504372,"@id":"__imp_load_SysAllocStringByteLen"}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":135340,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_SystemLightDarkAware@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79668,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34260,"/size":59,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110240,"/size":160,"@id":"ConstructMessageStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91748,"/size":156,"@id":"PathFileExistsDefExtAndAttributesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86688,"/size":32,"@id":"SHOpenRegStream2W"}

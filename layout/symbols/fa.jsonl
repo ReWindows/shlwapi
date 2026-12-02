@@ -1,0 +1,16 @@
+{"/rva":238048,"/size":0,"/vaddr":6442688992,"@id":"??_C@_19BHBAHPON@?$AA?4?$AAh?$AAt?$AAm@"}
+{"/rva":208272,"/size":440,"/vaddr":6442659216,"@id":"?DithScan24to8@@YAXPEAEPEBEPEBUtagRGBQUAD@@1PEAUERRBUF@@3III@Z"}
+{"/rva":45040,"/size":0,"/vaddr":6442495984,"@id":"?Read@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/rva":102144,"/size":84,"/vaddr":6442553088,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
+{"/rva":121488,"/size":48,"/vaddr":6442572432,"@id":"FixSlashesAndColonW"}
+{"/rva":59312,"/size":32,"/vaddr":6442510256,"@id":"PathAddBackslashWStub"}
+{"/procedure_size":112,"/rva":155568,"/size":112,"/vaddr":6442606512,"@id":"RtlpDetermineVersionResourceValueLengthInBytes"}
+{"/rva":86784,"/size":32,"/vaddr":6442537728,"@id":"SHQueryInfoKeyAStub"}
+{"/rva":5904,"/size":0,"/vaddr":6442456848,"@id":"SHUnicodeToAnsi"}
+{"/rva":73312,"/size":32,"/vaddr":6442524256,"@id":"StrStrAStub"}
+{"/rva":370640,"/size":0,"/vaddr":6442821584,"@id":"__imp_SHRegGetValueFromHKCUHKLM"}
+{"/rva":51993,"/size":18,"/vaddr":6442502937,"@id":"__imp_load_IStream_Copy"}
+{"/rva":55636,"/size":18,"/vaddr":6442506580,"@id":"__imp_load_Rectangle"}
+{"/rva":49750,"/size":26,"/vaddr":6442500694,"@id":"__imp_load_SHRegGetValueFromHKCUHKLM"}
+{"/rva":235424,"/size":0,"/vaddr":6442686368,"@id":"__sz_MrmCoreR_dll"}
+{"/rva":312608,"/size":0,"/vaddr":6442763552,"@id":"api-ms-win-shcore-registry-l1-1-0_NULL_THUNK_DATA_DLB"}

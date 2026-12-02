@@ -1,0 +1,13 @@
+{"/rva":240112,"/size":0,"/vaddr":6442691056,"@id":"??_C@_0BN@DEFCDLII@RtlQueryFeatureConfiguration@"}
+{"/rva":238432,"/size":0,"/vaddr":6442689376,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":286904,"/size":0,"/vaddr":6442737848,"@id":"??_C@_1BM@LBFDGIL@?$AAI?$AAE?$AAA?$AAK?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAU?$AAr?$AAl@"}
+{"/rva":289136,"/size":0,"/vaddr":6442740080,"@id":"??_C@_1GE@DLDFJPFM@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":6048,"/size":32,"/vaddr":6442456992,"@id":"PathBuildRootWStub"}
+{"/rva":70272,"/size":32,"/vaddr":6442521216,"@id":"PathIsFileSpecWStub"}
+{"/rva":35632,"/size":32,"/vaddr":6442486576,"@id":"PathIsNetworkPathWStub"}
+{"/rva":43568,"/size":0,"/vaddr":6442494512,"@id":"PathSkipRootW"}
+{"/procedure_size":168,"/rva":38152,"/size":168,"/vaddr":6442489096,"@id":"PrettifyFileDescription"}
+{"/rva":73760,"/size":32,"/vaddr":6442524704,"@id":"UrlCompareWStub"}
+{"/rva":233432,"/size":0,"/vaddr":6442684376,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
+{"/rva":234608,"/size":0,"/vaddr":6442685552,"@id":"__sz_USERENV_dll"}
+{"/rva":53018,"/size":0,"/vaddr":6442503962,"@id":"__tailMerge_oleaut32_dll"}

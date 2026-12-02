@@ -1,0 +1,15 @@
+{"/rva":43168,"/size":0,"/vaddr":6442494112,"@id":"#ordinal178"}
+{"/rva":326708,"/size":0,"/vaddr":6442777652,"@id":"#ordinal329"}
+{"/rva":140224,"/size":0,"/vaddr":6442591168,"@id":"#ordinal481"}
+{"/rva":241168,"/size":0,"/vaddr":6442692112,"@id":"??_C@_19LBDCJILD@?$AA?4?$AAc?$AAr?$AAt@"}
+{"/rva":288728,"/size":0,"/vaddr":6442739672,"@id":"??_C@_1BI@PEPNHFIJ@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAs?$AAT?$AAa?$AAb@"}
+{"/rva":242512,"/size":0,"/vaddr":6442693456,"@id":"??_C@_1M@KNNNHAPO@?$AAH?$AAK?$AAC?$AAR?$AA?3@"}
+{"/rva":37136,"/size":16,"/vaddr":6442488080,"@id":"?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z"}
+{"/rva":43360,"/size":32,"/vaddr":6442494304,"@id":"PathStripToRootWStub"}
+{"/rva":31184,"/size":192,"/vaddr":6442482128,"@id":"SHRemoveDataBlock"}
+{"/rva":35504,"/size":32,"/vaddr":6442486448,"@id":"UrlEscapeWStub"}
+{"/rva":73920,"/size":32,"/vaddr":6442524864,"@id":"UrlGetLocationAStub"}
+{"/rva":56294,"/size":18,"/vaddr":6442507238,"@id":"__imp_load_GetWindowThreadProcessId"}
+{"/rva":50959,"/size":18,"/vaddr":6442501903,"@id":"__imp_load_SHEnumValueW"}
+{"/rva":52302,"/size":18,"/vaddr":6442503246,"@id":"__imp_load_SHWindowsPolicyGetValue"}
+{"/rva":350984,"/size":0,"/vaddr":6442801928,"@id":"_pRawDllMain"}

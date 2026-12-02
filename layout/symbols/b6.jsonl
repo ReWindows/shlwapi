@@ -1,0 +1,17 @@
+{"/rva":326610,"/size":0,"/vaddr":6442777554,"@id":"#ordinal412"}
+{"/rva":327352,"/size":0,"/vaddr":6442778296,"@id":"#ordinal552"}
+{"/rva":217408,"/size":0,"/vaddr":6442668352,"@id":"??_7CRegPropertyBag@@6BIDataProvider@@@"}
+{"/rva":238328,"/size":0,"/vaddr":6442689272,"@id":"??_C@_19GJFHEGMI@?$AA?4?$AAc?$AAp?$AAl@"}
+{"/rva":288240,"/size":0,"/vaddr":6442739184,"@id":"??_C@_1BI@PPEELMEM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAR?$AAI?$AAE?$AAD@"}
+{"/rva":241984,"/size":0,"/vaddr":6442692928,"@id":"??_C@_1BO@LEALLKHE@?$AA?4?$AAp?$AAr?$AAi?$AAn?$AAt?$AAe?$AAr?$AAe?$AAx?$AAp?$AAo?$AAr?$AAt@"}
+{"/rva":136676,"/size":56,"/vaddr":6442587620,"@id":"?InternalRelease@?$ComPtr@VCXMLPropStoreSaxParser@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":37200,"/size":16,"/vaddr":6442488144,"@id":"?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z"}
+{"/procedure_size":75,"/rva":25272,"/size":75,"/vaddr":6442476216,"@id":"FreeViewStatePropertyBagCache"}
+{"/rva":157516,"/size":148,"/vaddr":6442608460,"@id":"IConnectionPoint_InvokeParamV"}
+{"/rva":165216,"/size":32,"/vaddr":6442616160,"@id":"SHPropertyBag_ReadUnknown"}
+{"/rva":74176,"/size":0,"/vaddr":6442525120,"@id":"UrlIsOpaqueW"}
+{"/rva":333128,"/size":0,"/vaddr":6442784072,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-1-0"}
+{"/rva":369360,"/size":0,"/vaddr":6442820304,"@id":"__imp_PSPropertyBag_WritePOINTL"}
+{"/rva":369344,"/size":0,"/vaddr":6442820288,"@id":"__imp_PSStrFormatByteSizeEx"}
+{"/rva":226176,"/size":0,"/vaddr":6442677120,"@id":"__imp_PathUnExpandEnvStringsW"}
+{"/rva":53464,"/size":18,"/vaddr":6442504408,"@id":"__imp_load_PropVariantCopy"}

@@ -1,0 +1,16 @@
+{"/rva":322190,"/size":0,"/vaddr":6442773134,"@id":"#ordinal111"}
+{"/rva":327618,"/size":0,"/vaddr":6442778562,"@id":"#ordinal223"}
+{"/rva":327590,"/size":0,"/vaddr":6442778534,"@id":"#ordinal423"}
+{"/rva":286528,"/size":0,"/vaddr":6442737472,"@id":"??_C@_1DC@IMPFCHPN@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAE?$AAn?$AAc?$AAl?$AAo?$AAs?$AAu?$AAr@"}
+{"/rva":126320,"/size":52,"/vaddr":6442577264,"@id":"?Free@CConvertStrW@@IEAAXXZ"}
+{"/rva":211080,"/size":80,"/vaddr":6442662024,"@id":"?IERegGetValue@@YAJIPEAKPEAX00@Z"}
+{"/rva":175504,"/size":112,"/vaddr":6442626448,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":159620,"/size":304,"/vaddr":6442610564,"@id":"?_GetOldDesktopViewStream@CDesktopUpgradePropertyBag@@AEAAPEAUIStream@@XZ"}
+{"/rva":36336,"/size":0,"/vaddr":6442487280,"@id":"PathGetArgsW"}
+{"/rva":36368,"/size":0,"/vaddr":6442487312,"@id":"PathIsRootW"}
+{"/rva":43360,"/size":0,"/vaddr":6442494304,"@id":"PathStripToRootW"}
+{"/rva":86272,"/size":32,"/vaddr":6442537216,"@id":"SHCreateStreamOnFileAStub"}
+{"/rva":226152,"/size":0,"/vaddr":6442677096,"@id":"__imp_PathGetDriveNumberA"}
+{"/rva":369688,"/size":0,"/vaddr":6442820632,"@id":"__imp_SHBindToParent"}
+{"/rva":369552,"/size":0,"/vaddr":6442820496,"@id":"__imp_SHLoadRegUIStringW"}
+{"/rva":55618,"/size":18,"/vaddr":6442506562,"@id":"__imp_load_SetMapMode"}

@@ -1,0 +1,9 @@
+{"/rva":321605,"/size":0,"/vaddr":6442772549,"@id":"#ordinal58"}
+{"/rva":191224,"/size":560,"/vaddr":6442642168,"@id":"?_LoadDOMFromStream@CXMLPropStore@@IEAAJPEAUIStream@@@Z"}
+{"/rva":235680,"/size":0,"/vaddr":6442686624,"@id":"CLSID_QueryAssociations"}
+{"/rva":109152,"/size":1056,"/vaddr":6442560096,"@id":"SHGetFileDescriptionA"}
+{"/rva":62384,"/size":166,"/vaddr":6442513328,"@id":"SHGetIniStringW"}
+{"/rva":164768,"/size":32,"/vaddr":6442615712,"@id":"SHPropertyBag_ReadDWORD"}
+{"/rva":73856,"/size":32,"/vaddr":6442524800,"@id":"UrlEscapeAStub"}
+{"/rva":370568,"/size":0,"/vaddr":6442821512,"@id":"__imp_SHRegGetValueA"}
+{"/rva":227048,"/size":0,"/vaddr":6442677992,"@id":"__imp_StrRChrIA"}

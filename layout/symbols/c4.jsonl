@@ -1,0 +1,16 @@
+{"/rva":291088,"/size":0,"/vaddr":6442742032,"@id":"??_C@_17FGJJPDOI@?$AAY?$AAE?$AAS@"}
+{"/rva":241496,"/size":0,"/vaddr":6442692440,"@id":"??_C@_19BGCEAKIG@?$AA?4?$AAm?$AAa?$AAq@"}
+{"/rva":283200,"/size":0,"/vaddr":6442734144,"@id":"??_C@_1BC@PFDAMJID@?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt?$AAy@"}
+{"/rva":278488,"/size":0,"/vaddr":6442729432,"@id":"??_C@_1BK@PDHNGCLI@?$AAI?$AAE?$AAX?$AAP?$AAL?$AAO?$AAR?$AAE?$AA?4?$AAE?$AAX?$AAE@"}
+{"/rva":242080,"/size":0,"/vaddr":6442693024,"@id":"??_C@_1M@GHELMAKN@?$AA?4?$AAp?$AAs?$AAc?$AA1@"}
+{"/rva":279592,"/size":0,"/vaddr":6442730536,"@id":"??_C@_1M@HLIPEPOG@?$AAi?$AAn?$AAt?$AA6?$AA4@"}
+{"/rva":283184,"/size":0,"/vaddr":6442734128,"@id":"??_C@_1M@NNHNMOGC@?$AAF?$AAM?$AAT?$AAI?$AAD@"}
+{"/rva":29712,"/size":272,"/vaddr":6442480656,"@id":"AssocQueryStringW"}
+{"/rva":235696,"/size":0,"/vaddr":6442686640,"@id":"BHID_SFObject"}
+{"/rva":23632,"/size":336,"/vaddr":6442474576,"@id":"SHReadDataBlockList"}
+{"/rva":72032,"/size":0,"/vaddr":6442522976,"@id":"SHRegQueryInfoUSKeyA"}
+{"/rva":333568,"/size":0,"/vaddr":6442784512,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-kernel32-legacy-l1-1-0"}
+{"/rva":369472,"/size":0,"/vaddr":6442820416,"@id":"__imp_SHLockSharedEx"}
+{"/rva":56406,"/size":18,"/vaddr":6442507350,"@id":"__imp_load_GetWindowTextW"}
+{"/rva":234672,"/size":0,"/vaddr":6442685616,"@id":"__sz_api_ms_win_core_winrt_error_l1_1_0_dll"}
+{"/procedure_size":63,"/rva":28768,"/size":63,"/vaddr":6442479712,"@id":"wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (__cdecl*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy,wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t> >::reset"}
