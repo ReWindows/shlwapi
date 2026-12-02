@@ -1,2 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16608,"/size":112,"@id":"#ordinal471"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":18,"@id":"__imp_load_PathSetDlgItemPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24496,"/size":388,"@id":"#ordinal471"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179772,"/size":36,"@id":"??1?$out_param_t@V?$unique_ptr@U_ITEMIDLIST_ABSOLUTE@@U?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@@wistd@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165344,"/size":368,"@id":"?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141216,"/size":344,"@id":"AssocQueryStringByKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71248,"/size":32,"@id":"IUnknown_GetSite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70400,"/size":32,"@id":"SHCreateStreamOnFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71152,"/size":32,"@id":"StrStrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65616,"/size":32,"@id":"UrlCombineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85414,"/size":18,"@id":"__imp_load_GetParent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78238,"/size":12,"@id":"__std_type_info_destroy_list"}

@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":219580,"/size":504,"@id":"?_InitializeFromRegistry@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEAUHKEY__@@PEBG_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194900,"/size":140,"@id":"?_ReadULONGLONG@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137956,"/size":140,"@id":"?_SetStr@ShStrW@@AEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89168,"/size":32,"@id":"StrRChrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80988,"/size":18,"@id":"__imp_load_SHRegSetValue"}

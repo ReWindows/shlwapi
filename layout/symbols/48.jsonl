@@ -1,3 +1,20 @@
-{"/rva":15040,"/size":96,"/vaddr":6442465984,"@id":"PathFindOnPathW_Forwarder"}
-{"/rva":51248,"/size":0,"/vaddr":6442502192,"@id":"SHRegDeleteUSValueA"}
-{"/rva":70184,"/size":0,"/vaddr":6442521128,"@id":"__imp_MIME_GetExtensionW"}
+{"/rva":364454,"/size":0,"/vaddr":6442815398,"@id":"#ordinal188"}
+{"/rva":359841,"/size":0,"/vaddr":6442810785,"@id":"#ordinal70"}
+{"/rva":274080,"/size":0,"/vaddr":6442725024,"@id":"??_C@_13COJANIEC@?$AA0@"}
+{"/rva":313608,"/size":0,"/vaddr":6442764552,"@id":"??_C@_1BI@HCCAONKE@?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":323360,"/size":0,"/vaddr":6442774304,"@id":"??_C@_1GO@CNDLDCGB@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":266704,"/size":0,"/vaddr":6442717648,"@id":"??_C@_1IG@IMIHJMPD@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":25944,"/size":228,"/vaddr":6442476888,"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/procedure_size":774,"/rva":10696,"/size":774,"/vaddr":6442461640,"@id":"ApplyDefaultExts"}
+{"/rva":65936,"/size":32,"/vaddr":6442516880,"@id":"PathParseIconLocationWStub"}
+{"/rva":70400,"/size":32,"/vaddr":6442521344,"@id":"SHCreateStreamOnFileWStub"}
+{"/rva":87984,"/size":0,"/vaddr":6442538928,"@id":"SHRegDeleteUSValueA"}
+{"/procedure_size":94,"/rva":64292,"/size":94,"/vaddr":6442515236,"@id":"StringVPrintfWorkerW#1"}
+{"/rva":260552,"/size":0,"/vaddr":6442711496,"@id":"__imp_GetWindowsDirectoryW"}
+{"/rva":409928,"/size":0,"/vaddr":6442860872,"@id":"__imp_VariantChangeType"}
+{"/rva":261200,"/size":0,"/vaddr":6442712144,"@id":"__imp__o__cexit"}
+{"/rva":75024,"/size":56,"/vaddr":6442525968,"@id":"__scrt_dllmain_uninitialize_c"}
+{"/rva":388600,"/size":0,"/vaddr":6442839544,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/rva":388584,"/size":0,"/vaddr":6442839528,"@id":"g_wil_details_featureProcessUsageHook"}
+{"/procedure_size":59,"/rva":39696,"/size":59,"/vaddr":6442490640,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":19,"/rva":56336,"/size":19,"/vaddr":6442507280,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

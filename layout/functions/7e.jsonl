@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7454,"/size":18,"@id":"__imp_load_SHExpandEnvironmentStringsAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36720,"/size":32,"@id":"?AddRef@CBasePropertyBag@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180432,"/size":16,"@id":"?AddRef@CBasePropertyBag@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166464,"/size":432,"@id":"?Scale@CThumbnailMaker@@QEBAJPEAY02EIHPEAY02$$CBEIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25840,"/size":104,"@id":"?_ReadFolderDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190344,"/size":388,"@id":"?serialize_data@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAPEBDAEAVwrite_buffer@tson@@W4serialize_options@23@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74128,"/size":128,"@id":"dllmain_crt_process_detach"}

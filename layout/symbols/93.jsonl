@@ -1,2 +1,14 @@
-{"/rva":53606,"/size":0,"/vaddr":6442504550,"@id":"SHSetValueA"}
-{"/rva":70336,"/size":0,"/vaddr":6442521280,"@id":"__imp_DupWideToAnsi"}
+{"/rva":196300,"/size":108,"/vaddr":6442647244,"@id":"??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z"}
+{"/rva":324536,"/size":0,"/vaddr":6442775480,"@id":"??_C@_1BG@FAEHHMAB@?$AAT?$AAo?$AAt?$AAa?$AAl?$AAL?$AAi?$AAm?$AAi?$AAt@"}
+{"/rva":322504,"/size":0,"/vaddr":6442773448,"@id":"??_C@_1CO@MKHACDB@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe?$AAP?$AAa@"}
+{"/rva":216648,"/size":192,"/vaddr":6442667592,"@id":"?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z"}
+{"/rva":62064,"/size":192,"/vaddr":6442513008,"@id":"AssocGetUrlAction"}
+{"/rva":8480,"/size":528,"/vaddr":6442459424,"@id":"PathFileExistsDefExtAndAttributesW"}
+{"/rva":102272,"/size":0,"/vaddr":6442553216,"@id":"SHSetValueA"}
+{"/rva":388064,"/size":0,"/vaddr":6442839008,"@id":"__hmod__ole32_dll"}
+{"/rva":411760,"/size":0,"/vaddr":6442862704,"@id":"__imp_SHCreateStreamOnFileA"}
+{"/rva":410400,"/size":0,"/vaddr":6442861344,"@id":"__imp_SHFreeShared"}
+{"/rva":259984,"/size":0,"/vaddr":6442710928,"@id":"__imp_StrStrNIW"}
+{"/rva":79753,"/size":18,"/vaddr":6442530697,"@id":"__imp_load_SHCreateThreadRef"}
+{"/rva":7080,"/size":200,"/vaddr":6442458024,"@id":"_tlgWriteTransfer_EtwEventWriteTransfer"}
+{"/rva":258992,"/size":0,"/vaddr":6442709936,"@id":"api-ms-win-core-rtlsupport-l1-1-0_NULL_THUNK_DATA"}
