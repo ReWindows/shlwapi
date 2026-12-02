@@ -617,6 +617,12 @@
       "first_windows": "10.0.26100.6584",
       "key": "169643942-3A40EBEAD4D01DC95D88E5EB8C791574-1",
       "sha256": "67398cec585ebc12176288a98b989abf872b487bacf16e899d79ed399b550eb3"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.26100.6725",
+      "key": "1495840930-E364541E28658361F78FF5056714A920-1",
+      "sha256": "5cd0d1a2f59d81ef14d0f50e362c80f3dfae5d6bdf797bc6fe9926c8e7922c32"
     }
   ],
   "format": 2,
