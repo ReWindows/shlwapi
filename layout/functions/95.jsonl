@@ -1,10 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":163088,"/size":176,"@id":"#ordinal195"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39648,"/size":160,"@id":"#ordinal317"}
-{"/cfg_edges":[],"/instructions":[],"/rva":162464,"/size":16,"@id":"#ordinal342"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172592,"/size":64,"@id":"??_E?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185984,"/size":152,"@id":"?clear@?$vector_nothrow@Utest_flag@tip2@@@tip2@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69856,"/size":32,"@id":"SHGetValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85840,"/size":32,"@id":"SHRegCreateUSKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40324,"/size":92,"@id":"WppCleanupUm"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83013,"/size":18,"@id":"__imp_load_GetDlgItem"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64720,"/size":112,"@id":"wnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35120,"/size":272,"@id":"#ordinal195"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16336,"/size":320,"@id":"#ordinal317"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8795,"/size":18,"@id":"__imp_load_ColorHLSToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9744,"/size":96,"@id":"wnsprintfW"}

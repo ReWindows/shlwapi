@@ -1,19 +1,5 @@
-{"/rva":367975,"/size":0,"/vaddr":6442818919,"@id":"#ordinal138"}
-{"/rva":86960,"/size":0,"/vaddr":6442537904,"@id":"#ordinal399"}
-{"/rva":177856,"/size":0,"/vaddr":6442628800,"@id":"#ordinal641"}
-{"/rva":273248,"/size":0,"/vaddr":6442724192,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
-{"/rva":321944,"/size":0,"/vaddr":6442772888,"@id":"??_C@_1BK@FMEPAILI@?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr@"}
-{"/rva":320792,"/size":0,"/vaddr":6442771736,"@id":"??_C@_1CK@GOKGLOFO@?$AAB?$AAa?$AAc?$AAk?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAS?$AAy?$AAn?$AAc?$AAS@"}
-{"/rva":274584,"/size":0,"/vaddr":6442725528,"@id":"??_C@_1M@LAJNLKJI@?$AA?4?$AAv?$AAh?$AAd?$AAx@"}
-{"/rva":127860,"/size":216,"/vaddr":6442578804,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID49718509@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":123452,"/size":0,"/vaddr":6442574396,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/rva":75232,"/size":20,"/vaddr":6442526176,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/rva":98120,"/size":88,"/vaddr":6442549064,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/rva":57392,"/size":0,"/vaddr":6442508336,"@id":"PathCreateFromUrlW"}
-{"/rva":70016,"/size":0,"/vaddr":6442520960,"@id":"PathFindExtensionA"}
-{"/rva":239852,"/size":92,"/vaddr":6442690796,"@id":"SHFusionLoadLibrary"}
-{"/rva":87728,"/size":0,"/vaddr":6442538672,"@id":"UrlCreateFromPathA"}
-{"/rva":31404,"/size":164,"/vaddr":6442482348,"@id":"WppInitUm"}
-{"/rva":258880,"/size":0,"/vaddr":6442709824,"@id":"__imp_GlobalFree"}
-{"/rva":386416,"/size":0,"/vaddr":6442837360,"@id":"__scrt_native_startup_lock"}
-{"/procedure_size":72,"/rva":7392,"/size":72,"/vaddr":6442458336,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/rva":51120,"/size":0,"/vaddr":6442502064,"@id":"??_C@_1EA@COLNHJLA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl@"}
+{"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsPathFileExistsDefExtAndAttributesWPresent"}
+{"/rva":74890,"/size":0,"/vaddr":6442525834,"@id":"PathCreateFromUrlW"}
+{"/rva":75095,"/size":0,"/vaddr":6442526039,"@id":"PathFindExtensionA"}
+{"/rva":89746,"/size":0,"/vaddr":6442540690,"@id":"UrlCreateFromPathA"}

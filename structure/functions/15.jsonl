@@ -1,8 +1,0 @@
-{"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z","symbol_ids":["?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z"]}
-{"@id":"PathIsUNCA","symbol_ids":["PathIsUNCA","PathIsUNCAStub"]}
-{"@id":"SHAnsiToUnicode","symbol_ids":["SHAnsiToUnicode","SHAnsiToUnicodeStub"]}
-{"@id":"SHRegDeleteEmptyUSKeyW","symbol_ids":["SHRegDeleteEmptyUSKeyW","SHRegDeleteEmptyUSKeyWStub"]}
-{"@id":"__imp_load_SHUnlockShared","symbol_ids":["__imp_load_SHUnlockShared"]}
-{"@id":"`dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''","symbol_ids":["`dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"]}
