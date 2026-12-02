@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":14416,"/size":128,"@id":"PathCompactPathExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174672,"/size":48,"@id":"#ordinal285"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196336,"/size":32,"@id":"#ordinal531"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134564,"/size":544,"@id":"?Reg_GetCommand@@YAHPEAUHKEY__@@PEBG1PEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205664,"/size":16,"@id":"?Release@CXMLPropStore@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39368,"/size":312,"@id":"?TerminateMap@Details@WRL@Microsoft@@YA_NPEAVModuleBase@123@PEBG_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122832,"/size":192,"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9968,"/size":728,"@id":"PathCompactPathExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87120,"/size":32,"@id":"PathMatchSpecExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51264,"/size":32,"@id":"StrCmpNICW"}

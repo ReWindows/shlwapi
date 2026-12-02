@@ -1,0 +1,12 @@
+{"/rva":354575,"/size":0,"/vaddr":6442805519,"@id":"#ordinal58"}
+{"/rva":219904,"/size":516,"/vaddr":6442670848,"@id":"?_LoadDOMFromStream@CXMLPropStore@@IEAAJPEAUIStream@@@Z"}
+{"/rva":267248,"/size":0,"/vaddr":6442718192,"@id":"CLSID_QueryAssociations"}
+{"/rva":125152,"/size":1164,"/vaddr":6442576096,"@id":"SHGetFileDescriptionA"}
+{"/rva":229408,"/size":168,"/vaddr":6442680352,"@id":"SHGetIniStringW"}
+{"/rva":195984,"/size":32,"/vaddr":6442646928,"@id":"SHPropertyBag_ReadDWORD"}
+{"/rva":89680,"/size":32,"/vaddr":6442540624,"@id":"UrlEscapeAStub"}
+{"/rva":406944,"/size":0,"/vaddr":6442857888,"@id":"__imp_DialogBoxIndirectParamW"}
+{"/rva":407456,"/size":0,"/vaddr":6442858400,"@id":"__imp_SHRegGetValueA"}
+{"/rva":255880,"/size":0,"/vaddr":6442706824,"@id":"__imp_StrRChrIA"}
+{"/rva":72559,"/size":18,"/vaddr":6442523503,"@id":"__imp_load_ILIsEqual"}
+{"/rva":384504,"/size":0,"/vaddr":6442835448,"@id":"g_wil_details_pfnLogStagedFeatureUsage"}
