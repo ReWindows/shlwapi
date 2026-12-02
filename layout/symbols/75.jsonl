@@ -1,2 +1,15 @@
-{"/rva":84330,"/size":0,"/vaddr":6442535274,"@id":"UrlApplySchemeW"}
-{"/rva":39901,"/size":18,"/vaddr":6442490845,"@id":"__imp_load_SHFindDataBlock"}
+{"/rva":297680,"/size":0,"/vaddr":6442748624,"@id":"#ordinal473"}
+{"/rva":257208,"/size":0,"/vaddr":6442708152,"@id":"??_C@_1BI@LKIHDJDG@?$AAU?$AAr?$AAl?$AAE?$AAn?$AAc?$AAo?$AAd?$AAi?$AAn?$AAg@"}
+{"/rva":258968,"/size":0,"/vaddr":6442709912,"@id":"??_C@_1BO@EAIPDPOD@?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AAs?$AAT?$AAa?$AAb@"}
+{"/rva":88212,"/size":284,"/vaddr":6442539156,"@id":"?Trim@ShStrW@@QEAAXXZ"}
+{"/rva":77016,"/size":380,"/vaddr":6442527960,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"}
+{"/rva":204200,"/size":0,"/vaddr":6442655144,"@id":"Microsoft_Windows_Shell_Core_Provider"}
+{"/rva":60240,"/size":32,"/vaddr":6442511184,"@id":"PathCanonicalizeWStub"}
+{"/rva":63984,"/size":0,"/vaddr":6442514928,"@id":"UrlApplySchemeW"}
+{"/rva":322008,"/size":0,"/vaddr":6442772952,"@id":"__hmod__SHCORE_dll"}
+{"/rva":337384,"/size":0,"/vaddr":6442788328,"@id":"__imp_CreateStreamOnHGlobal"}
+{"/rva":336872,"/size":0,"/vaddr":6442787816,"@id":"__imp_ILGetSize"}
+{"/rva":337928,"/size":0,"/vaddr":6442788872,"@id":"__imp_IStream_Copy"}
+{"/rva":198264,"/size":0,"/vaddr":6442649208,"@id":"__imp_StrChrNW"}
+{"/rva":45436,"/size":0,"/vaddr":6442496380,"@id":"__tailMerge_api_ms_win_shcore_thread_l1_1_0_dll"}
+{"/rva":276016,"/size":0,"/vaddr":6442726960,"@id":"PROPSYS_NULL_THUNK_DATA_DLN"}

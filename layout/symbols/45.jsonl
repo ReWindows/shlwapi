@@ -1,6 +1,9 @@
-{"/rva":18624,"/size":0,"/vaddr":6442469568,"@id":"#ordinal572"}
-{"/rva":38632,"/size":0,"/vaddr":6442489576,"@id":"IsDoesStringRoundTripWPresent"}
-{"/rva":72659,"/size":0,"/vaddr":6442523603,"@id":"PathMatchSpecExA"}
-{"/rva":75548,"/size":0,"/vaddr":6442526492,"@id":"SHCreateStreamOnFileEx"}
-{"/rva":14592,"/size":272,"/vaddr":6442465536,"@id":"SHSetWindowBits_Forwarder"}
-{"/rva":47008,"/size":0,"/vaddr":6442497952,"@id":"__sz_ext_ms_win_shell_shlwapi_l1_1_1_dll"}
+{"/rva":6336,"/size":0,"/vaddr":6442457280,"@id":"#ordinal572"}
+{"/rva":210976,"/size":0,"/vaddr":6442661920,"@id":"??_C@_19CDFGJLOL@?$AA?$CC?$AA?$CF?$AA1?$AA?$CC@"}
+{"/rva":142432,"/size":0,"/vaddr":6442593376,"@id":"??_ECXMLPropStoreSaxParser@@EEAAPEAXI@Z"}
+{"/rva":323208,"/size":0,"/vaddr":6442774152,"@id":"?s_cErrorCount@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
+{"/rva":61104,"/size":0,"/vaddr":6442512048,"@id":"PathMatchSpecExA"}
+{"/rva":132224,"/size":80,"/vaddr":6442583168,"@id":"RegEnumValueWrapW"}
+{"/rva":74272,"/size":0,"/vaddr":6442525216,"@id":"SHCreateStreamOnFileEx"}
+{"/rva":204376,"/size":0,"/vaddr":6442655320,"@id":"_GUID_b722bccb_4e68_101b_a2bc_00aa00404770"}
+{"/rva":46425,"/size":18,"/vaddr":6442497369,"@id":"__imp_load_SHEnumKeyExW"}
