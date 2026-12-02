@@ -1,7 +1,4 @@
-{"@id":"#ordinal292","symbol_ids":["#ordinal292","SHMessageBoxCheckExW"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableViewStatePidlNormalization_55063784@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_EnableViewStatePidlNormalization_55063784@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z","symbol_ids":["?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z"]}
-{"@id":"DSA_Create","symbol_ids":["DSA_Create"]}
-{"@id":"SHRegDuplicateHKey","symbol_ids":["SHRegDuplicateHKey","SHRegDuplicateHKeyStub"]}
-{"@id":"__imp_load_SHRegGetPathW","symbol_ids":["__imp_load_SHRegGetPathW"]}
-{"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification","symbol_ids":["wil_details_RtlRegisterFeatureConfigurationChangeNotification"]}
+{"@id":"#ordinal292","symbol_ids":["#ordinal292","SHMessageBoxCheckExW_Forwarder"]}
+{"@id":"__imp_load_AssocMakeProgid","symbol_ids":["__imp_load_AssocMakeProgid"]}
+{"@id":"__imp_load_IUnknown_EnableModeless","symbol_ids":["__imp_load_IUnknown_EnableModeless"]}
+{"@id":"__imp_load_SHInvokeDefaultCommand","symbol_ids":["__imp_load_SHInvokeDefaultCommand"]}

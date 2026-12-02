@@ -1,18 +1,5 @@
-{"/rva":175872,"/size":0,"/vaddr":6442626816,"@id":"#ordinal125"}
-{"/rva":365032,"/size":0,"/vaddr":6442815976,"@id":"#ordinal248"}
-{"/rva":311424,"/size":0,"/vaddr":6442762368,"@id":"??_C@_19LKDNPCHH@?$AAb?$AAs?$AAt?$AAr@"}
-{"/rva":275672,"/size":0,"/vaddr":6442726616,"@id":"??_C@_1CA@NLGGCBOO@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr@"}
-{"/rva":312848,"/size":0,"/vaddr":6442763792,"@id":"??_C@_1EC@CCFPCECA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":142728,"/size":216,"/vaddr":6442593672,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_55070915@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":186368,"/size":32,"/vaddr":6442637312,"@id":"?evaluate@?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@EEAAXXZ"}
-{"/rva":86608,"/size":0,"/vaddr":6442537552,"@id":"PathGetDriveNumberA"}
-{"/rva":86896,"/size":32,"/vaddr":6442537840,"@id":"PathIsUNCServerAStub"}
-{"/rva":89216,"/size":0,"/vaddr":6442540160,"@id":"StrStrNW"}
-{"/rva":257976,"/size":0,"/vaddr":6442708920,"@id":"__imp_CreateFileA"}
-{"/rva":410032,"/size":0,"/vaddr":6442860976,"@id":"__imp_PSPropertyBag_Delete"}
-{"/rva":259640,"/size":0,"/vaddr":6442710584,"@id":"__imp_PathIsFileSpecW"}
-{"/rva":409896,"/size":0,"/vaddr":6442860840,"@id":"__imp_SysAllocStringLen"}
-{"/rva":81580,"/size":18,"/vaddr":6442532524,"@id":"__imp_load_CoGetMalloc"}
-{"/rva":75880,"/size":28,"/vaddr":6442526824,"@id":"__report_rangecheckfailure"}
-{"/procedure_size":147,"/rva":155108,"/size":147,"/vaddr":6442606052,"@id":"`anonymous namespace'::GetTextScaleFactor"}
-{"/rva":343360,"/size":0,"/vaddr":6442794304,"@id":"USER32_NULL_THUNK_DATA_DLN"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsFDSA_DeleteItemPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathFileExistsDefExtWPresent"}
+{"/rva":44241,"/size":0,"/vaddr":6442495185,"@id":"PathGetDriveNumberA"}
+{"/rva":57046,"/size":0,"/vaddr":6442507990,"@id":"StrStrNW"}
+{"/rva":70304,"/size":0,"/vaddr":6442521248,"@id":"__imp_SHGetRestriction"}

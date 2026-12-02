@@ -1,20 +1,2 @@
-{"/rva":62272,"/size":0,"/vaddr":6442513216,"@id":"#ordinal209"}
-{"/rva":359243,"/size":0,"/vaddr":6442810187,"@id":"#ordinal72"}
-{"/rva":90020,"/size":16,"/vaddr":6442540964,"@id":"??$?8XUprocess_heap_deleter@wil@@@wistd@@YA_NAEBV?$unique_ptr@XUprocess_heap_deleter@wil@@@0@$$T@Z"}
-{"/rva":273168,"/size":0,"/vaddr":6442724112,"@id":"??_C@_0O@CFGPNODG@?$CFSystemDrive?$CF@"}
-{"/rva":128112,"/size":264,"/vaddr":6442579056,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":155816,"/size":0,"/vaddr":6442606760,"@id":"?InternalRelease@?$ComPtr@UIPersistStreamInit@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":155816,"/size":0,"/vaddr":6442606760,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMElement@@@WRL@Microsoft@@IEAAKXZ"}
-{"/rva":206096,"/size":28,"/vaddr":6442657040,"@id":"?ResultFromWin32Bool@@YAJH@Z"}
-{"/rva":112084,"/size":176,"/vaddr":6442563028,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/rva":186768,"/size":236,"/vaddr":6442637712,"@id":"?evaluate@_tip_MruLookupTest@@QEAAXXZ"}
-{"/rva":140920,"/size":136,"/vaddr":6442591864,"@id":"InDelimitedList"}
-{"/rva":163808,"/size":48,"/vaddr":6442614752,"@id":"SHSendMessageBroadcastW"}
-{"/rva":313360,"/size":0,"/vaddr":6442764304,"@id":"_GUID_00000116_0000_0000_c000_000000000046"}
-{"/rva":261488,"/size":0,"/vaddr":6442712432,"@id":"__guard_check_icall_fptr"}
-{"/rva":411144,"/size":0,"/vaddr":6442862088,"@id":"__imp_CoInitializeEx"}
-{"/rva":259336,"/size":0,"/vaddr":6442710280,"@id":"__imp_PathIsUNCServerShareW"}
-{"/rva":82466,"/size":0,"/vaddr":6442533410,"@id":"__tailMerge_ext_ms_win_advapi32_safer_l1_1_0_dll"}
-{"/rva":78186,"/size":0,"/vaddr":6442529130,"@id":"_cexit"}
-{"/rva":78282,"/size":12,"/vaddr":6442529226,"@id":"_o__invalid_parameter_noinfo"}
-{"/procedure_size":185,"/rva":157144,"/size":185,"/vaddr":6442608088,"@id":"`anonymous namespace'::ScaleDialogTemplate"}
+{"/rva":20576,"/size":0,"/vaddr":6442471520,"@id":"SHSendMessageBroadcastW"}
+{"/rva":29448,"/size":0,"/vaddr":6442480392,"@id":"__guard_check_icall_fptr"}
