@@ -1,8 +1,1 @@
-{"@id":"#ordinal537","symbol_ids":["#ordinal537","SHBoolSystemParametersInfo"]}
-{"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ","symbol_ids":["?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"]}
-{"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z","symbol_ids":["?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z","symbol_ids":["?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z"]}
-{"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_CadTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ","symbol_ids":["?RtlDllShutdownInProgress@details@wil@@YAEXZ"]}
+{"@id":"__imp_load_SHMessageBoxCheckExW","symbol_ids":["__imp_load_SHMessageBoxCheckExW"]}

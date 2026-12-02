@@ -1,10 +1,1 @@
-{"@id":"#ordinal382","symbol_ids":["#ordinal382","ZoneComputePaneSize"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z"]}
-{"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z","symbol_ids":["?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"]}
-{"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
-{"@id":"PathFileExistsAndAttributesW","symbol_ids":["PathFileExistsAndAttributesW"]}
-{"@id":"SHEnumValueW","symbol_ids":["SHEnumValueW","SHEnumValueWStub"]}
-{"@id":"__imp_load_IUnknown_Set","symbol_ids":["__imp_load_IUnknown_Set"]}
-{"@id":"__imp_load_SHLockShared","symbol_ids":["__imp_load_SHLockShared"]}
-{"@id":"wil_StagingConfig_LogStagedFeatureUsage","symbol_ids":["wil_StagingConfig_LogStagedFeatureUsage"]}
+{"@id":"__imp_load_StrFormatByteSizeEx","symbol_ids":["__imp_load_StrFormatByteSizeEx"]}

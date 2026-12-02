@@ -1,8 +1,1 @@
-{"@id":"#ordinal121","symbol_ids":["#ordinal121","RegDeleteKeyWrapW"]}
-{"@id":"??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ","symbol_ids":["??1?$unique_storage@U?$resource_policy@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAU1@@Z$1?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"]}
-{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
-{"@id":"RtlpUntrustedStringLengthW","symbol_ids":["RtlpUntrustedStringLengthW"]}
-{"@id":"__imp_load_SHGetDataFromIDListW","symbol_ids":["__imp_load_SHGetDataFromIDListW"]}
-{"@id":"__imp_load_SHRegDuplicateHKey","symbol_ids":["__imp_load_SHRegDuplicateHKey"]}
-{"@id":"memcpy","symbol_ids":["memcpy"]}
-{"@id":"wil_details_FeatureReporting_IncrementUsageInCache","symbol_ids":["wil_details_FeatureReporting_IncrementUsageInCache"]}
+{"@id":"__imp_load_SHAddDataBlock","symbol_ids":["__imp_load_SHAddDataBlock"]}

@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190096,"/size":352,"@id":"#ordinal292"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150192,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225980,"/size":464,"@id":"?_CreateXPath@CXMLPropStore@@IEAAJPEBGPEAPEAUIXMLDOMNode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251504,"/size":84,"@id":"DSA_Create"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96400,"/size":32,"@id":"SHRegDuplicateHKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74876,"/size":18,"@id":"__imp_load_SHRegGetPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117120,"/size":108,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36208,"/size":336,"@id":"#ordinal292"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7239,"/size":18,"@id":"__imp_load_AssocMakeProgid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7365,"/size":18,"@id":"__imp_load_IUnknown_EnableModeless"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8260,"/size":18,"@id":"__imp_load_SHInvokeDefaultCommand"}

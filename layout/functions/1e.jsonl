@@ -1,12 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":188496,"/size":48,"@id":"#ordinal363"}
-{"/cfg_edges":[],"/instructions":[],"/rva":209616,"/size":32,"@id":"#ordinal526"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96864,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214208,"/size":352,"@id":"?Commit@CXMLPropStore@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":242652,"/size":564,"@id":"?SHTraceSQMStream@@YAXPEBU_EVENT_DESCRIPTOR@@KPEAU_SHSQM_STREAM_ENTRY@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204856,"/size":156,"@id":"?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230572,"/size":740,"@id":"?_InitXPathProps@CXMLPropStore@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101052,"/size":288,"@id":"IsSystemSpecialCase#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75092,"/size":18,"@id":"__imp_load_PathBuildRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79088,"/size":18,"@id":"__imp_load_RealizePalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71656,"/size":152,"@id":"_onexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160248,"/size":376,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34320,"/size":272,"@id":"#ordinal363"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7491,"/size":139,"@id":"__imp_load_PathFileExistsAndAttributesA"}

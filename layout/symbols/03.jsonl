@@ -1,18 +1,6 @@
-{"/rva":203520,"/size":0,"/vaddr":6442654464,"@id":"#ordinal125"}
-{"/rva":375656,"/size":0,"/vaddr":6442826600,"@id":"#ordinal248"}
-{"/rva":323200,"/size":0,"/vaddr":6442774144,"@id":"??_C@_19LKDNPCHH@?$AAb?$AAs?$AAt?$AAr@"}
-{"/rva":287448,"/size":0,"/vaddr":6442738392,"@id":"??_C@_1CA@NLGGCBOO@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AA?5?$AAM?$AAa?$AAn?$AAa?$AAg?$AAe?$AAr@"}
-{"/rva":324736,"/size":0,"/vaddr":6442775680,"@id":"??_C@_1EC@CCFPCECA@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":169512,"/size":240,"/vaddr":6442620456,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_55070915@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/rva":81408,"/size":0,"/vaddr":6442532352,"@id":"PathGetDriveNumberA"}
-{"/rva":81696,"/size":32,"/vaddr":6442532640,"@id":"PathIsUNCServerAStub"}
-{"/rva":84016,"/size":0,"/vaddr":6442534960,"@id":"StrStrNW"}
-{"/rva":73214,"/size":12,"/vaddr":6442524158,"@id":"__dllonexit"}
-{"/rva":270136,"/size":0,"/vaddr":6442721080,"@id":"__imp_CreateFileA"}
-{"/rva":422312,"/size":0,"/vaddr":6442873256,"@id":"__imp_PSPropertyBag_Delete"}
-{"/rva":271200,"/size":0,"/vaddr":6442722144,"@id":"__imp_PathIsFileSpecW"}
-{"/rva":422208,"/size":0,"/vaddr":6442873152,"@id":"__imp_SysAllocStringLen"}
-{"/rva":76412,"/size":18,"/vaddr":6442527356,"@id":"__imp_load_CoGetMalloc"}
-{"/rva":72324,"/size":300,"/vaddr":6442523268,"@id":"__report_rangecheckfailure"}
-{"/procedure_size":147,"/rva":182516,"/size":147,"/vaddr":6442633460,"@id":"`anonymous namespace'::GetTextScaleFactor"}
-{"/rva":353984,"/size":0,"/vaddr":6442804928,"@id":"USER32_NULL_THUNK_DATA_DLN"}
+{"/rva":54992,"/size":0,"/vaddr":6442505936,"@id":"??_C@_1EA@NJOODHOM@?$AAI?$AAU?$AAn?$AAk?$AAn?$AAo?$AAw?$AAn?$AA_?$AAT?$AAr?$AAa?$AAn?$AAs?$AAl@"}
+{"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsFDSA_DeleteItemPresent"}
+{"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsPathFileExistsDefExtWPresent"}
+{"/rva":75873,"/size":0,"/vaddr":6442526817,"@id":"PathGetDriveNumberA"}
+{"/rva":88678,"/size":0,"/vaddr":6442539622,"@id":"StrStrNW"}
+{"/rva":103072,"/size":0,"/vaddr":6442554016,"@id":"__imp_SHGetRestriction"}
