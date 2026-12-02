@@ -4,6 +4,6 @@
 {"/rva":38496,"/size":272,"/vaddr":6442489440,"@id":"SHSendMessageBroadcastW_Forwarder"}
 {"/rva":88735,"/size":0,"/vaddr":6442539679,"@id":"StrStrW"}
 {"/rva":89586,"/size":0,"/vaddr":6442540530,"@id":"UrlCombineW"}
-{"/rva":96408,"/size":0,"/vaddr":6442547352,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_2_1_dll"}
+{"/rva":96376,"/size":0,"/vaddr":6442547320,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_2_1_dll"}
 {"/rva":102784,"/size":0,"/vaddr":6442553728,"@id":"__imp_SHLoadMenuPopup"}
 {"/rva":8476,"/size":18,"/vaddr":6442459420,"@id":"__imp_load_PathSetDlgItemPathW"}

@@ -2,5 +2,5 @@
 {"/rva":20992,"/size":320,"/vaddr":6442471936,"@id":"MayExecForward_Forwarder"}
 {"/rva":74624,"/size":0,"/vaddr":6442525568,"@id":"PathCommonPrefixW"}
 {"/rva":36208,"/size":336,"/vaddr":6442487152,"@id":"SHMessageBoxCheckExW_Forwarder"}
-{"/rva":96376,"/size":0,"/vaddr":6442547320,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_2_0_dll"}
+{"/rva":96344,"/size":0,"/vaddr":6442547288,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_2_0_dll"}
 {"/rva":6884,"/size":18,"/vaddr":6442457828,"@id":"__imp_load_CharUpperNoDBCSW"}
