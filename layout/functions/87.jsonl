@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":164224,"/size":192,"@id":"#ordinal232"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108688,"/size":288,"@id":"#ordinal291"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81936,"/size":240,"@id":"#ordinal561"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28928,"/size":32,"@id":"??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6592,"/size":16,"@id":"PathFindOnPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31360,"/size":16,"@id":"PathGetCharTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19856,"/size":256,"@id":"PathFindOnPathW"}

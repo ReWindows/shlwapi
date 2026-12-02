@@ -1,13 +1,4 @@
-{"/rva":284396,"/size":0,"/vaddr":6442735340,"@id":"#ordinal322"}
-{"/rva":283416,"/size":0,"/vaddr":6442734360,"@id":"#ordinal375"}
-{"/rva":107600,"/size":0,"/vaddr":6442558544,"@id":"#ordinal639"}
-{"/rva":194688,"/size":0,"/vaddr":6442645632,"@id":"??_C@_08IAOKKAJK@FailFast@"}
-{"/rva":198984,"/size":0,"/vaddr":6442649928,"@id":"??_C@_1BI@FAOJLPH@?$AAU?$AAS?$AAE?$AAR?$AAP?$AAR?$AAO?$AAF?$AAI?$AAL?$AAE@"}
-{"/rva":200128,"/size":0,"/vaddr":6442651072,"@id":"??_C@_1M@MNGJJFNI@?$AA?4?$AAm?$AAs?$AAh?$AA2@"}
-{"/rva":130752,"/size":0,"/vaddr":6442581696,"@id":"??_ECXMLPropStore@@MEAAPEAXI@Z"}
-{"/rva":140000,"/size":196,"/vaddr":6442590944,"@id":"?_AddEntryAndRetrieveReference@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEAPEAUPROPVALUERESULT@@@Z"}
-{"/rva":28720,"/size":16,"/vaddr":6442479664,"@id":"StrCmpICAStub"}
-{"/rva":242176,"/size":0,"/vaddr":6442693120,"@id":"_GUID_b824b49d_22ac_4161_ac8a_9916e8fa3f7f"}
-{"/procedure_size":84,"/rva":48788,"/size":84,"/vaddr":6442499732,"@id":"__DllMainCRTStartup$filt$1"}
-{"/rva":184056,"/size":0,"/vaddr":6442635000,"@id":"__imp_EnumChildWindows"}
-{"/rva":44673,"/size":18,"/vaddr":6442495617,"@id":"__imp_load_SHOpenRegStream2A"}
+{"/rva":25120,"/size":0,"/vaddr":6442476064,"@id":"#ordinal639"}
+{"/procedure_size":34,"/rva":40362,"/size":34,"/vaddr":6442491306,"@id":"__DllMainCRTStartup$filt$1"}
+{"/rva":94432,"/size":0,"/vaddr":6442545376,"@id":"__imp_SHGetPerScreenResName"}
+{"/rva":39420,"/size":18,"/vaddr":6442490364,"@id":"__imp_load_IShellFolder_ParseDisplayName"}
