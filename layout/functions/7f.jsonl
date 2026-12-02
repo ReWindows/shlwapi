@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":83760,"/size":32,"@id":"StrToIntA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56176,"/size":32,"@id":"UrlEscapeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78590,"/size":18,"@id":"__imp_load_ExtTextOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136352,"/size":72,"@id":"wvnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7059,"/size":18,"@id":"__imp_load_PathCompactPathExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8332,"/size":18,"@id":"__imp_load_SHGetRestriction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9904,"/size":80,"@id":"wvnsprintfW"}
