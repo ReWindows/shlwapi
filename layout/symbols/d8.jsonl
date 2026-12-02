@@ -1,15 +1,5 @@
-{"/rva":328022,"/size":0,"/vaddr":6442778966,"@id":"#ordinal492"}
-{"/rva":164832,"/size":0,"/vaddr":6442615776,"@id":"#ordinal508"}
-{"/rva":327590,"/size":0,"/vaddr":6442778534,"@id":"#ordinal576"}
-{"/rva":239992,"/size":0,"/vaddr":6442690936,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDe@"}
-{"/rva":239096,"/size":0,"/vaddr":6442690040,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
-{"/rva":234592,"/size":0,"/vaddr":6442685536,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp@"}
-{"/rva":351504,"/size":0,"/vaddr":6442802448,"@id":"?wil_details_ntdllModuleHandle@?1??wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ@4PEAU2@EA"}
-{"/rva":132616,"/size":120,"/vaddr":6442583560,"@id":"DupAnsiToAnsi"}
-{"/rva":236280,"/size":0,"/vaddr":6442687224,"@id":"POLID_HighRiskFileTypes"}
-{"/rva":80736,"/size":0,"/vaddr":6442531680,"@id":"PathCanonicalizeA"}
-{"/rva":82352,"/size":0,"/vaddr":6442533296,"@id":"SHRegEnumUSValueA"}
-{"/rva":278152,"/size":0,"/vaddr":6442729096,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
-{"/rva":226848,"/size":0,"/vaddr":6442677792,"@id":"__imp_StrChrIA"}
-{"/rva":225512,"/size":0,"/vaddr":6442676456,"@id":"__imp_WritePrivateProfileStringW"}
-{"/procedure_size":32,"/rva":210279,"/size":32,"/vaddr":6442661223,"@id":"`operator new'::`1'::catch$0"}
+{"/rva":54888,"/size":0,"/vaddr":6442505832,"@id":"??_C@_1CE@KKPAMPFP@?$AAS?$AAH?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAr?$AAo?$AAm?$AAG?$AAU?$AAI@"}
+{"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsSHGetFileDescriptionWPresent"}
+{"/rva":74274,"/size":0,"/vaddr":6442525218,"@id":"PathCanonicalizeA"}
+{"/rva":83270,"/size":0,"/vaddr":6442534214,"@id":"SHRegEnumUSValueA"}
+{"/rva":49912,"/size":0,"/vaddr":6442500856,"@id":"__imp_EventSetInformation"}
