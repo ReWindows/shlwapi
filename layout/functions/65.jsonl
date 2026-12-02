@@ -1,6 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":141568,"/size":16,"@id":"#ordinal532"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26160,"/size":240,"@id":"?CalcAspectScaledRect@@YAXPEBUtagSIZE@@HPEAUtagRECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82568,"/size":100,"@id":"?IsTrailByte@@YAHPEBD0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31952,"/size":16,"@id":"PathIsRelativeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47360,"/size":18,"@id":"__imp_load_SetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57600,"/size":45,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Copy"}

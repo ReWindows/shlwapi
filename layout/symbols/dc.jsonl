@@ -1,15 +1,1 @@
-{"/rva":293077,"/size":0,"/vaddr":6442744021,"@id":"#ordinal58"}
-{"/rva":208704,"/size":0,"/vaddr":6442659648,"@id":"??_C@_0BP@IKPJGMBG@internal?2sdk?2inc?2wil?2staging?4h?$AA@"}
-{"/rva":255992,"/size":0,"/vaddr":6442706936,"@id":"??_C@_1CG@LHJOHABE@?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt?$AAy?$AAS?$AAe?$AAt?$AAS?$AAt?$AAo?$AAr?$AAa?$AAg?$AAe?$AA?$AA@"}
-{"/rva":253504,"/size":0,"/vaddr":6442704448,"@id":"??_C@_1DG@EEMPCDPL@?$AAM?$AAI?$AAM?$AAE?$AA?2?$AAD?$AAa?$AAt?$AAa?$AAb?$AAa?$AAs?$AAe?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AA?5?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
-{"/rva":165140,"/size":516,"/vaddr":6442616084,"@id":"?_LoadDOMFromStream@CXMLPropStore@@IEAAJPEAUIStream@@@Z"}
-{"/rva":327360,"/size":0,"/vaddr":6442778304,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
-{"/rva":327432,"/size":0,"/vaddr":6442778376,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
-{"/rva":207920,"/size":0,"/vaddr":6442658864,"@id":"CLSID_QueryAssociations"}
-{"/rva":89712,"/size":928,"/vaddr":6442540656,"@id":"SHGetFileDescriptionA"}
-{"/rva":175952,"/size":176,"/vaddr":6442626896,"@id":"SHGetIniStringW"}
-{"/rva":141136,"/size":16,"/vaddr":6442592080,"@id":"SHPropertyBag_ReadDWORD"}
-{"/rva":71424,"/size":16,"/vaddr":6442522368,"@id":"UrlEscapeAStub"}
-{"/rva":345248,"/size":0,"/vaddr":6442796192,"@id":"__imp_SHRegGetValueA"}
-{"/rva":199608,"/size":0,"/vaddr":6442650552,"@id":"__imp_StrRChrIA"}
-{"/procedure_size":5,"/rva":57888,"/size":5,"/vaddr":6442508832,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Get"}
+{"/rva":48080,"/size":0,"/vaddr":6442499024,"@id":"??_C@_1EA@PPNMKIKN@?$AAS?$AAH?$AAI?$AAn?$AAv?$AAo?$AAk?$AAe?$AAC?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AAW?$AAi?$AAt?$AAh?$AAF?$AAl?$AAa?$AAg?$AAs?$AAA?$AAn?$AAd?$AAS?$AAi?$AAt?$AAe?$AA?$AA@"}

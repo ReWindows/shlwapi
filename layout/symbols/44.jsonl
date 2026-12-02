@@ -1,10 +1,4 @@
-{"/rva":263576,"/size":0,"/vaddr":6442714520,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE?$AA?$AA@"}
-{"/rva":75836,"/size":684,"/vaddr":6442526780,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
-{"/rva":80752,"/size":16,"/vaddr":6442531696,"@id":"PathBuildRootWStub"}
-{"/rva":69600,"/size":16,"/vaddr":6442520544,"@id":"PathIsFileSpecWStub"}
-{"/rva":31104,"/size":16,"/vaddr":6442482048,"@id":"PathIsNetworkPathWStub"}
-{"/rva":36384,"/size":0,"/vaddr":6442487328,"@id":"PathSkipRootW"}
-{"/rva":71376,"/size":16,"/vaddr":6442522320,"@id":"UrlCompareWStub"}
-{"/rva":205704,"/size":0,"/vaddr":6442656648,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
-{"/rva":206928,"/size":0,"/vaddr":6442657872,"@id":"__sz_USERENV_dll"}
-{"/rva":46250,"/size":0,"/vaddr":6442497194,"@id":"__tailMerge_oleaut32_dll"}
+{"/rva":46600,"/size":0,"/vaddr":6442497544,"@id":"??_C@_1CM@PJGJKHMN@?$AAP?$AAa?$AAt?$AAh?$AAF?$AAi?$AAl?$AAe?$AAE?$AAx?$AAi?$AAs?$AAt?$AAs?$AAD?$AAe?$AAf?$AAE?$AAx?$AAt?$AAW?$AA?$AA@"}
+{"/rva":17840,"/size":224,"/vaddr":6442468784,"@id":"FixSlashesAndColonW_Forwarder"}
+{"/rva":20592,"/size":256,"/vaddr":6442471536,"@id":"PathFindSuffixArrayW_Forwarder"}
+{"/rva":70523,"/size":0,"/vaddr":6442521467,"@id":"PathSkipRootW"}

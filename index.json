@@ -203,30 +203,6 @@
       "first_windows": "10.0.17763.2928",
       "key": "3731091640-85CF980346F46A4486935829BC6142ED-1",
       "sha256": "b5c25ed97887d95caa01cc19b7bd7302d42e7ba5fbaf695aa4d17b46e067a528"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.4737",
-      "key": "988511115-63C70B343A282B92A7D27F84FF4DFFA8-1",
-      "sha256": "f53f6b03856bb64f46fa8f124a21f6af67b56a42dcdefe2120dfee89d9a8995e"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.7558",
-      "key": "1812323148-AF1E46502B7513768ADD774F85FBD798-1",
-      "sha256": "51f2ff86a0ddc3fada422a18d4168bc0240ad8341937fd2df0f0457a912de823"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.8027",
-      "key": "2458733842-705EC405047459F7CD2EEF165DD1C009-1",
-      "sha256": "ba822e8545f678768cea6856628536de3ccd596f9eabaae35607ac8119637645"
-    },
-    {
-      "analysis": 3,
-      "first_windows": "10.0.17763.8389",
-      "key": "2838543481-74F69608CD7F47883424A30FE40AD86D-1",
-      "sha256": "1ba7acf39e5e63f4df590012d231ec2597bbedb006266120f7203898cd9390f7"
     }
   ],
   "format": 2,

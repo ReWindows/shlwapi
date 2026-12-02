@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":122672,"/size":80,"@id":"#ordinal640"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38128,"/size":148,"@id":"?Construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62080,"/size":16,"@id":"?Release@CXMLPropStore@@WBA@EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137420,"/size":256,"@id":"?_PruneMRUTree@CViewStatePropertyBag@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57972,"/size":100,"@id":"?close_reset@?$resource_policy@PEAU__WIL__WNF_USER_SUBSCRIPTION@@P6AXPEAU1@@Z$1?UnsubscribeWilWnf@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@$0A@$$T@details@wil@@SAXPEAU__WIL__WNF_USER_SUBSCRIPTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80992,"/size":16,"@id":"SHDeleteValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39297,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteLONG"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44173,"/size":18,"@id":"__imp_load_SHRegSetPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39222,"/size":18,"@id":"__imp_load_FDSA_DeleteItem"}

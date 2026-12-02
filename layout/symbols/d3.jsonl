@@ -1,17 +1,4 @@
-{"/rva":135488,"/size":0,"/vaddr":6442586432,"@id":"#ordinal347"}
-{"/rva":212272,"/size":0,"/vaddr":6442663216,"@id":"??_C@_19DDEPFFFK@?$AA?4?$AAm?$AAa?$AAw?$AA?$AA@"}
-{"/rva":214880,"/size":0,"/vaddr":6442665824,"@id":"??_C@_1CI@IEPCHCDP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
-{"/rva":150904,"/size":212,"/vaddr":6442601848,"@id":"?RetrieveRootNodeAndNamespace@CStubSaxParser2@CXMLPropStoreSaxParser@@QEAAJPEAPEAG0@Z"}
-{"/rva":6544,"/size":176,"/vaddr":6442457488,"@id":"PathFileExistsDefExtW"}
-{"/rva":69520,"/size":0,"/vaddr":6442520464,"@id":"PathGetArgsA"}
-{"/rva":69664,"/size":0,"/vaddr":6442520608,"@id":"PathIsRelativeA"}
-{"/rva":70784,"/size":16,"/vaddr":6442521728,"@id":"StrChrNIWStub"}
-{"/rva":278184,"/size":0,"/vaddr":6442729128,"@id":"__DELAY_IMPORT_DESCRIPTOR_MPR_dll"}
-{"/rva":61568,"/size":97,"/vaddr":6442512512,"@id":"__GSHandlerCheckCommon"}
-{"/rva":345096,"/size":0,"/vaddr":6442796040,"@id":"__imp_IUnknown_SetSite"}
-{"/rva":345240,"/size":0,"/vaddr":6442796184,"@id":"__imp_SHEnumKeyExW"}
-{"/rva":197552,"/size":0,"/vaddr":6442648496,"@id":"__imp_SendNotifyMessageA"}
-{"/rva":46611,"/size":18,"/vaddr":6442497555,"@id":"__imp_load_CoWaitForMultipleHandles"}
-{"/rva":47378,"/size":18,"/vaddr":6442498322,"@id":"__imp_load_GetWindowLongPtrW"}
-{"/rva":45516,"/size":18,"/vaddr":6442496460,"@id":"__imp_load_SHUnicodeToAnsiCP"}
-{"/procedure_size":45,"/rva":57600,"/size":45,"/vaddr":6442508544,"@id":"wistd::_Func_impl<wistd::_Callable_obj<<lambda_2f784ef15c303f2c8d3bec493a729414>,0>,wistd::details::function_allocator<wistd::_Func_class<bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil> >,bool,void * __ptr64,unsigned __int64,void * __ptr64,unsigned __int64,unsigned int,wistd::_Nil,wistd::_Nil>::_Move"}
+{"/rva":66546,"/size":0,"/vaddr":6442517490,"@id":"PathGetArgsA"}
+{"/rva":67615,"/size":0,"/vaddr":6442518559,"@id":"PathIsRelativeA"}
+{"/rva":40208,"/size":112,"/vaddr":6442491152,"@id":"__GSHandlerCheckCommon"}
+{"/rva":37020,"/size":140,"/vaddr":6442487964,"@id":"__imp_load_SHUnicodeToAnsiCP"}
