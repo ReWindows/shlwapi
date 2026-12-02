@@ -21,38 +21,38 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)>::`vftable'", rva: 0x3F3E0, first_slot: 60, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::`vftable'", rva: 0x3F408, first_slot: 65, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const wil::details::FeatureLogging::`vftable'", rva: 0x3F430, first_slot: 70, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const wil::TraceLoggingProvider::`vftable'", rva: 0x3FE70, first_slot: 74, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const CIniPropertyBag::`vftable'{for `IDataProvider'}", rva: 0x3FE90, first_slot: 78, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const CIniPropertyBag::`vftable'{for `IPropertyBag2'}", rva: 0x3FEB0, first_slot: 82, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CIniPropertyBag::`vftable'{for `IPropertyBag'}", rva: 0x3FEF0, first_slot: 90, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct ISAXContentHandler, struct ISAXErrorHandler>::`vftable'{for `ISAXContentHandler'}", rva: 0x3FF20, first_slot: 96, slot_count: 15, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct ISAXContentHandler, struct ISAXErrorHandler>::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct ISAXErrorHandler>'}", rva: 0x3FF98, first_slot: 111, slot_count: 6, confidence: "likely" },
-    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct ISAXContentHandler>::`vftable'", rva: 0x3FFC8, first_slot: 117, slot_count: 15, confidence: "likely" },
-    VTableInfo { name: "const CXMLPropStore::`vftable'{for `IObjectWithClassIdentity'}", rva: 0x40040, first_slot: 132, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const CXMLPropStore::`vftable'{for `INamedPropertyStore'}", rva: 0x40060, first_slot: 136, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const CXMLPropStore::`vftable'{for `IPropertyStore'}", rva: 0x40098, first_slot: 143, slot_count: 8, confidence: "likely" },
-    VTableInfo { name: "const CXMLPropStore::`vftable'{for `IPersistPropertyBag'}", rva: 0x400D8, first_slot: 151, slot_count: 7, confidence: "likely" },
-    VTableInfo { name: "const CXMLPropStore::`vftable'{for `IXMLPropertyStoreInit'}", rva: 0x40110, first_slot: 158, slot_count: 4, confidence: "likely" },
-    VTableInfo { name: "const CXMLPropStore::`vftable'{for `IInitializeWithStream'}", rva: 0x40130, first_slot: 162, slot_count: 5, confidence: "likely" },
-    VTableInfo { name: "const CXMLPropStoreSaxParser::CStubSaxParser2::`vftable'", rva: 0x40158, first_slot: 167, slot_count: 15, confidence: "likely" },
-    VTableInfo { name: "const CXMLPropStoreSaxParser::`vftable'{for `ISAXContentHandler'}", rva: 0x401D0, first_slot: 182, slot_count: 15, confidence: "likely" },
-    VTableInfo { name: "const CXMLPropStoreSaxParser::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct ISAXErrorHandler>'}", rva: 0x40248, first_slot: 197, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const wil::TraceLoggingProvider::`vftable'", rva: 0x3F810, first_slot: 74, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const CIniPropertyBag::`vftable'{for `IDataProvider'}", rva: 0x3F830, first_slot: 78, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const CIniPropertyBag::`vftable'{for `IPropertyBag2'}", rva: 0x3F850, first_slot: 82, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const CIniPropertyBag::`vftable'{for `IPropertyBag'}", rva: 0x3F890, first_slot: 90, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct ISAXContentHandler, struct ISAXErrorHandler>::`vftable'{for `ISAXContentHandler'}", rva: 0x3F8C0, first_slot: 96, slot_count: 15, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct ISAXContentHandler, struct ISAXErrorHandler>::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct ISAXErrorHandler>'}", rva: 0x3F938, first_slot: 111, slot_count: 6, confidence: "likely" },
+    VTableInfo { name: "const Microsoft::WRL::RuntimeClass<struct Microsoft::WRL::RuntimeClassFlags<2>, struct ISAXContentHandler>::`vftable'", rva: 0x3F968, first_slot: 117, slot_count: 15, confidence: "likely" },
+    VTableInfo { name: "const CXMLPropStore::`vftable'{for `IPropertyStore'}", rva: 0x3F9E0, first_slot: 132, slot_count: 8, confidence: "likely" },
+    VTableInfo { name: "const CXMLPropStore::`vftable'{for `IObjectWithClassIdentity'}", rva: 0x3FA20, first_slot: 140, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const CXMLPropStore::`vftable'{for `IXMLPropertyStoreInit'}", rva: 0x3FA40, first_slot: 144, slot_count: 4, confidence: "likely" },
+    VTableInfo { name: "const CXMLPropStore::`vftable'{for `INamedPropertyStore'}", rva: 0x3FA60, first_slot: 148, slot_count: 7, confidence: "likely" },
+    VTableInfo { name: "const CXMLPropStore::`vftable'{for `IInitializeWithStream'}", rva: 0x3FA98, first_slot: 155, slot_count: 5, confidence: "likely" },
+    VTableInfo { name: "const CXMLPropStore::`vftable'{for `IPersistPropertyBag'}", rva: 0x3FAC0, first_slot: 160, slot_count: 7, confidence: "likely" },
+    VTableInfo { name: "const CXMLPropStoreSaxParser::CStubSaxParser2::`vftable'", rva: 0x3FAF8, first_slot: 167, slot_count: 15, confidence: "likely" },
+    VTableInfo { name: "const CXMLPropStoreSaxParser::`vftable'{for `ISAXContentHandler'}", rva: 0x3FB70, first_slot: 182, slot_count: 15, confidence: "likely" },
+    VTableInfo { name: "const CXMLPropStoreSaxParser::`vftable'{for `Microsoft::WRL::Details::ImplementsHelper<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, struct ISAXErrorHandler>'}", rva: 0x3FBE8, first_slot: 197, slot_count: 6, confidence: "likely" },
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
-    VTableSlot { table_rva: 0x3F140, slot: 0, byte_offset: 0, target_rva: 0x18760, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F140, slot: 1, byte_offset: 8, target_rva: 0x18720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F140, slot: 2, byte_offset: 16, target_rva: 0x187A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F140, slot: 3, byte_offset: 24, target_rva: 0x32C60, target_id: Some("?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::ReadData(int, unsigned int, unsigned short const * const * const, struct tagVARIANT * const)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F140, slot: 0, byte_offset: 0, target_rva: 0x18530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F140, slot: 1, byte_offset: 8, target_rva: 0x184F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F140, slot: 2, byte_offset: 16, target_rva: 0x18570, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F140, slot: 3, byte_offset: 24, target_rva: 0x32A00, target_id: Some("?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::ReadData(int, unsigned int, unsigned short const * const * const, struct tagVARIANT * const)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F160, slot: 0, byte_offset: 0, target_rva: 0x79B0, target_id: Some("?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F160, slot: 1, byte_offset: 8, target_rva: 0x9370, target_id: Some("?AddRef@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::AddRef(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F160, slot: 2, byte_offset: 16, target_rva: 0x6820, target_id: Some("?Release@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::Release(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F160, slot: 3, byte_offset: 24, target_rva: 0x5A10, target_id: Some("?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"), target_name: Some("public: virtual long __cdecl CRegPropertyBag::Read(unsigned short const *, struct tagVARIANT *, struct IErrorLog *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F160, slot: 4, byte_offset: 32, target_rva: 0x83B0, target_id: Some("?Write@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CRegPropertyBag::Write(unsigned short const *, struct tagVARIANT *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F160, slot: 5, byte_offset: 40, target_rva: 0x47C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F190, slot: 0, byte_offset: 0, target_rva: 0x18740, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F190, slot: 1, byte_offset: 8, target_rva: 0x18700, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F190, slot: 2, byte_offset: 16, target_rva: 0x18780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F190, slot: 0, byte_offset: 0, target_rva: 0x18510, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F190, slot: 1, byte_offset: 8, target_rva: 0x184D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F190, slot: 2, byte_offset: 16, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x3F190, slot: 3, byte_offset: 24, target_rva: 0x93C0, target_id: Some("?Read@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUIErrorLog@@PEAUtagVARIANT@@PEAJ@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::Read(unsigned long, struct tagPROPBAG2*, struct IErrorLog *, struct tagVARIANT *, long *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F190, slot: 4, byte_offset: 32, target_rva: 0x93D0, target_id: Some("?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::Write(unsigned long, struct tagPROPBAG2*, struct tagVARIANT *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F190, slot: 5, byte_offset: 40, target_rva: 0x9390, target_id: Some("?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::CountProperties(unsigned long *)"), ambiguous: false, this_adjustment: None },
@@ -63,14 +63,14 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0x3F1D0, slot: 2, byte_offset: 16, target_rva: 0x6820, target_id: Some("?Release@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::Release(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F1D0, slot: 3, byte_offset: 24, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x3F1D0, slot: 4, byte_offset: 32, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F1D0, slot: 5, byte_offset: 40, target_rva: 0x31BB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F1D0, slot: 5, byte_offset: 40, target_rva: 0x31950, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x3F200, slot: 0, byte_offset: 0, target_rva: 0x79B0, target_id: Some("?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F200, slot: 1, byte_offset: 8, target_rva: 0x9370, target_id: Some("?AddRef@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::AddRef(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F200, slot: 2, byte_offset: 16, target_rva: 0x6820, target_id: Some("?Release@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::Release(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F200, slot: 3, byte_offset: 24, target_rva: 0x3560, target_id: Some("?Read@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"), target_name: Some("public: virtual long __cdecl CViewStatePropertyBag::Read(unsigned short const *, struct tagVARIANT *, struct IErrorLog *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F200, slot: 4, byte_offset: 32, target_rva: 0x3350, target_id: Some("?Write@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CViewStatePropertyBag::Write(unsigned short const *, struct tagVARIANT *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F200, slot: 5, byte_offset: 40, target_rva: 0x1890, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F240, slot: 0, byte_offset: 0, target_rva: 0x30420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F240, slot: 0, byte_offset: 0, target_rva: 0x301C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x3F240, slot: 1, byte_offset: 8, target_rva: 0x9350, target_id: Some("?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::IncrementObjectCount(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F240, slot: 2, byte_offset: 16, target_rva: 0x92A0, target_id: Some("?DecrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::DecrementObjectCount(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F240, slot: 3, byte_offset: 24, target_rva: 0x9340, target_id: Some("?GetObjectCount@ModuleBase@Details@WRL@Microsoft@@UEBAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::ModuleBase::GetObjectCount(void) const"), ambiguous: false, this_adjustment: None },
@@ -78,10 +78,10 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0x3F240, slot: 5, byte_offset: 40, target_rva: 0x9320, target_id: Some("?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"), target_name: Some("public: virtual struct Microsoft::WRL::Details::CreatorMap const * * __cdecl Microsoft::WRL::Details::ModuleBase::GetMidEntryPointer(void) const"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F240, slot: 6, byte_offset: 48, target_rva: 0x92E0, target_id: Some("?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"), target_name: Some("public: virtual struct Microsoft::WRL::Details::CreatorMap const * * __cdecl Microsoft::WRL::Details::ModuleBase::GetLastEntryPointer(void) const"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F240, slot: 7, byte_offset: 56, target_rva: 0x9300, target_id: Some("?GetLock@ModuleBase@Details@WRL@Microsoft@@UEBAPEAU_RTL_SRWLOCK@@XZ"), target_name: Some("public: virtual struct _RTL_SRWLOCK * __cdecl Microsoft::WRL::Details::ModuleBase::GetLock(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F240, slot: 8, byte_offset: 64, target_rva: 0x306A0, target_id: Some("?RegisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAPEBGPEAPEAU_RO_REGISTRATION_COOKIE@@I@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::RegisterWinRTObject(unsigned short const *, unsigned short const * *, struct _RO_REGISTRATION_COOKIE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F240, slot: 9, byte_offset: 72, target_rva: 0x311C0, target_id: Some("?UnregisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_RO_REGISTRATION_COOKIE@@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::UnregisterWinRTObject(unsigned short const *, struct _RO_REGISTRATION_COOKIE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F240, slot: 10, byte_offset: 80, target_rva: 0x30670, target_id: Some("?RegisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_GUID@@PEAPEAUIClassFactory@@PEAKI@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::RegisterCOMObject(unsigned short const *, struct _GUID *, struct IClassFactory * *, unsigned long *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F240, slot: 11, byte_offset: 88, target_rva: 0x31190, target_id: Some("?UnregisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAKI@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::UnregisterCOMObject(unsigned short const *, unsigned long *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F240, slot: 8, byte_offset: 64, target_rva: 0x30440, target_id: Some("?RegisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAPEBGPEAPEAU_RO_REGISTRATION_COOKIE@@I@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::RegisterWinRTObject(unsigned short const *, unsigned short const * *, struct _RO_REGISTRATION_COOKIE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F240, slot: 9, byte_offset: 72, target_rva: 0x30F60, target_id: Some("?UnregisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_RO_REGISTRATION_COOKIE@@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::UnregisterWinRTObject(unsigned short const *, struct _RO_REGISTRATION_COOKIE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F240, slot: 10, byte_offset: 80, target_rva: 0x30410, target_id: Some("?RegisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_GUID@@PEAPEAUIClassFactory@@PEAKI@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::RegisterCOMObject(unsigned short const *, struct _GUID *, struct IClassFactory * *, unsigned long *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F240, slot: 11, byte_offset: 88, target_rva: 0x30F30, target_id: Some("?UnregisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAKI@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::UnregisterCOMObject(unsigned short const *, unsigned long *, unsigned int)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F2E0, slot: 0, byte_offset: 0, target_rva: 0x7510, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x3F2E0, slot: 1, byte_offset: 8, target_rva: 0x9350, target_id: Some("?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::IncrementObjectCount(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F2E0, slot: 2, byte_offset: 16, target_rva: 0x92A0, target_id: Some("?DecrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::DecrementObjectCount(void)"), ambiguous: false, this_adjustment: None },
@@ -90,159 +90,159 @@ pub static VTABLE_SLOTS: &[VTableSlot] = &[
     VTableSlot { table_rva: 0x3F2E0, slot: 5, byte_offset: 40, target_rva: 0x9320, target_id: Some("?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"), target_name: Some("public: virtual struct Microsoft::WRL::Details::CreatorMap const * * __cdecl Microsoft::WRL::Details::ModuleBase::GetMidEntryPointer(void) const"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F2E0, slot: 6, byte_offset: 48, target_rva: 0x92E0, target_id: Some("?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"), target_name: Some("public: virtual struct Microsoft::WRL::Details::CreatorMap const * * __cdecl Microsoft::WRL::Details::ModuleBase::GetLastEntryPointer(void) const"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F2E0, slot: 7, byte_offset: 56, target_rva: 0x9300, target_id: Some("?GetLock@ModuleBase@Details@WRL@Microsoft@@UEBAPEAU_RTL_SRWLOCK@@XZ"), target_name: Some("public: virtual struct _RTL_SRWLOCK * __cdecl Microsoft::WRL::Details::ModuleBase::GetLock(void) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F2E0, slot: 8, byte_offset: 64, target_rva: 0x306A0, target_id: Some("?RegisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAPEBGPEAPEAU_RO_REGISTRATION_COOKIE@@I@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::RegisterWinRTObject(unsigned short const *, unsigned short const * *, struct _RO_REGISTRATION_COOKIE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F2E0, slot: 9, byte_offset: 72, target_rva: 0x311C0, target_id: Some("?UnregisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_RO_REGISTRATION_COOKIE@@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::UnregisterWinRTObject(unsigned short const *, struct _RO_REGISTRATION_COOKIE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F2E0, slot: 10, byte_offset: 80, target_rva: 0x30670, target_id: Some("?RegisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_GUID@@PEAPEAUIClassFactory@@PEAKI@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::RegisterCOMObject(unsigned short const *, struct _GUID *, struct IClassFactory * *, unsigned long *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F2E0, slot: 11, byte_offset: 88, target_rva: 0x31190, target_id: Some("?UnregisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAKI@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::UnregisterCOMObject(unsigned short const *, unsigned long *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F2E0, slot: 8, byte_offset: 64, target_rva: 0x30440, target_id: Some("?RegisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAPEBGPEAPEAU_RO_REGISTRATION_COOKIE@@I@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::RegisterWinRTObject(unsigned short const *, unsigned short const * *, struct _RO_REGISTRATION_COOKIE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F2E0, slot: 9, byte_offset: 72, target_rva: 0x30F60, target_id: Some("?UnregisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_RO_REGISTRATION_COOKIE@@@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::UnregisterWinRTObject(unsigned short const *, struct _RO_REGISTRATION_COOKIE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F2E0, slot: 10, byte_offset: 80, target_rva: 0x30410, target_id: Some("?RegisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_GUID@@PEAPEAUIClassFactory@@PEAKI@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::RegisterCOMObject(unsigned short const *, struct _GUID *, struct IClassFactory * *, unsigned long *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F2E0, slot: 11, byte_offset: 88, target_rva: 0x30F30, target_id: Some("?UnregisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAKI@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Module<1, class Microsoft::WRL::Details::DefaultModule<1> >::UnregisterCOMObject(unsigned short const *, unsigned long *, unsigned int)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F340, slot: 0, byte_offset: 0, target_rva: 0x79B0, target_id: Some("?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F340, slot: 1, byte_offset: 8, target_rva: 0x9370, target_id: Some("?AddRef@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::AddRef(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F340, slot: 2, byte_offset: 16, target_rva: 0x6820, target_id: Some("?Release@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::Release(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F340, slot: 3, byte_offset: 24, target_rva: 0xB3D0, target_id: Some("?Read@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"), target_name: Some("public: virtual long __cdecl CDesktopUpgradePropertyBag::Read(unsigned short const *, struct tagVARIANT *, struct IErrorLog *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F340, slot: 4, byte_offset: 32, target_rva: 0x93E0, target_id: Some("?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CDesktopUpgradePropertyBag::Write(unsigned short const *, struct tagVARIANT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F340, slot: 5, byte_offset: 40, target_rva: 0x31BB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F3E0, slot: 0, byte_offset: 0, target_rva: 0x204A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F340, slot: 5, byte_offset: 40, target_rva: 0x31950, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F3E0, slot: 0, byte_offset: 0, target_rva: 0x20240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x3F3E0, slot: 1, byte_offset: 8, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x3F3E0, slot: 2, byte_offset: 16, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x3F3E0, slot: 3, byte_offset: 24, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0x3F3E0, slot: 4, byte_offset: 32, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F408, slot: 0, byte_offset: 0, target_rva: 0x204A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F408, slot: 1, byte_offset: 8, target_rva: 0x22FB0, target_id: Some("?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__clone(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *) const"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F408, slot: 2, byte_offset: 16, target_rva: 0x22FE0, target_id: Some("?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__move(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F408, slot: 0, byte_offset: 0, target_rva: 0x20240, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F408, slot: 1, byte_offset: 8, target_rva: 0x22D50, target_id: Some("?__clone@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__clone(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *) const"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F408, slot: 2, byte_offset: 16, target_rva: 0x22D80, target_id: Some("?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::__move(class wistd::__function::__base<bool __cdecl (void *, uint64_t, void *, uint64_t, unsigned int)> *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F408, slot: 3, byte_offset: 24, target_rva: 0x9280, target_id: Some("?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::destroy(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F408, slot: 4, byte_offset: 32, target_rva: 0x20430, target_id: Some("??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"), target_name: Some("public: virtual bool __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::operator()(void * &&, uint64_t &&, void * &&, uint64_t &&, unsigned int &&)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F430, slot: 0, byte_offset: 0, target_rva: 0x25970, target_id: Some("?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F408, slot: 4, byte_offset: 32, target_rva: 0x201D0, target_id: Some("??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"), target_name: Some("public: virtual bool __cdecl wistd::__function::__func<class <lambda_8db0ce862824541f40dfb767113f1e28>, bool __cdecl (void *, uint64_t, class <lambda_8db0ce862824541f40dfb767113f1e28>, void *, unsigned int)>::operator()(void * &&, uint64_t &&, void * &&, uint64_t &&, unsigned int &&)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F430, slot: 0, byte_offset: 0, target_rva: 0x25710, target_id: Some("?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0x3F430, slot: 1, byte_offset: 8, target_rva: 0x9290, target_id: Some("?Initialize@TraceLoggingProvider@wil@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::Initialize(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F430, slot: 2, byte_offset: 16, target_rva: 0x259C0, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3F430, slot: 3, byte_offset: 24, target_rva: 0x254E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FE70, slot: 0, byte_offset: 0, target_rva: 0x25970, target_id: Some("?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FE70, slot: 1, byte_offset: 8, target_rva: 0x9290, target_id: Some("?Initialize@TraceLoggingProvider@wil@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::Initialize(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FE70, slot: 2, byte_offset: 16, target_rva: 0x259C0, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FE70, slot: 3, byte_offset: 24, target_rva: 0x254E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FE90, slot: 0, byte_offset: 0, target_rva: 0x18760, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FE90, slot: 1, byte_offset: 8, target_rva: 0x18720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FE90, slot: 2, byte_offset: 16, target_rva: 0x187A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FE90, slot: 3, byte_offset: 24, target_rva: 0x32C60, target_id: Some("?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::ReadData(int, unsigned int, unsigned short const * const * const, struct tagVARIANT * const)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEB0, slot: 0, byte_offset: 0, target_rva: 0x18740, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEB0, slot: 1, byte_offset: 8, target_rva: 0x18700, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEB0, slot: 2, byte_offset: 16, target_rva: 0x18780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEB0, slot: 3, byte_offset: 24, target_rva: 0x93C0, target_id: Some("?Read@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUIErrorLog@@PEAUtagVARIANT@@PEAJ@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::Read(unsigned long, struct tagPROPBAG2*, struct IErrorLog *, struct tagVARIANT *, long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEB0, slot: 4, byte_offset: 32, target_rva: 0x93D0, target_id: Some("?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::Write(unsigned long, struct tagPROPBAG2*, struct tagVARIANT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEB0, slot: 5, byte_offset: 40, target_rva: 0x9390, target_id: Some("?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::CountProperties(unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEB0, slot: 6, byte_offset: 48, target_rva: 0x93A0, target_id: Some("?GetPropertyInfo@CBasePropertyBag@@UEAAJKKPEAUtagPROPBAG2@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::GetPropertyInfo(unsigned long, unsigned long, struct tagPROPBAG2*, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEB0, slot: 7, byte_offset: 56, target_rva: 0x93B0, target_id: Some("?LoadObject@CBasePropertyBag@@UEAAJPEBGKPEAUIUnknown@@PEAUIErrorLog@@@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::LoadObject(unsigned short const *, unsigned long, struct IUnknown *, struct IErrorLog *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEF0, slot: 0, byte_offset: 0, target_rva: 0x79B0, target_id: Some("?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEF0, slot: 1, byte_offset: 8, target_rva: 0x9370, target_id: Some("?AddRef@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEF0, slot: 2, byte_offset: 16, target_rva: 0x6820, target_id: Some("?Release@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEF0, slot: 3, byte_offset: 24, target_rva: 0x32650, target_id: Some("?Read@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"), target_name: Some("public: virtual long __cdecl CIniPropertyBag::Read(unsigned short const *, struct tagVARIANT *, struct IErrorLog *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEF0, slot: 4, byte_offset: 32, target_rva: 0x32890, target_id: Some("?Write@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CIniPropertyBag::Write(unsigned short const *, struct tagVARIANT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FEF0, slot: 5, byte_offset: 40, target_rva: 0x325A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 0, byte_offset: 0, target_rva: 0x35810, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 1, byte_offset: 8, target_rva: 0x34210, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 2, byte_offset: 16, target_rva: 0x358C0, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 3, byte_offset: 24, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 4, byte_offset: 32, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 5, byte_offset: 40, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 6, byte_offset: 48, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 7, byte_offset: 56, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 8, byte_offset: 64, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 9, byte_offset: 72, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 10, byte_offset: 80, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 11, byte_offset: 88, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 12, byte_offset: 96, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 13, byte_offset: 104, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF20, slot: 14, byte_offset: 112, target_rva: 0x340E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF98, slot: 0, byte_offset: 0, target_rva: 0x18880, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF98, slot: 1, byte_offset: 8, target_rva: 0x187C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF98, slot: 2, byte_offset: 16, target_rva: 0x18940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF98, slot: 3, byte_offset: 24, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF98, slot: 4, byte_offset: 32, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FF98, slot: 5, byte_offset: 40, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 0, byte_offset: 0, target_rva: 0x35780, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 1, byte_offset: 8, target_rva: 0x341F0, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 2, byte_offset: 16, target_rva: 0x35850, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 3, byte_offset: 24, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 4, byte_offset: 32, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 5, byte_offset: 40, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 6, byte_offset: 48, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 7, byte_offset: 56, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 8, byte_offset: 64, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 9, byte_offset: 72, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 10, byte_offset: 80, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 11, byte_offset: 88, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 12, byte_offset: 96, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 13, byte_offset: 104, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x3FFC8, slot: 14, byte_offset: 112, target_rva: 0x340B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40040, slot: 0, byte_offset: 0, target_rva: 0x18920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40040, slot: 1, byte_offset: 8, target_rva: 0x18860, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40040, slot: 2, byte_offset: 16, target_rva: 0x189E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40040, slot: 3, byte_offset: 24, target_rva: 0x34660, target_id: Some("?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetClassIdentity(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40060, slot: 0, byte_offset: 0, target_rva: 0x188E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40060, slot: 1, byte_offset: 8, target_rva: 0x18820, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40060, slot: 2, byte_offset: 16, target_rva: 0x189A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40060, slot: 3, byte_offset: 24, target_rva: 0x34910, target_id: Some("?GetNamedValue@CXMLPropStore@@UEAAJPEBGPEAUtagPROPVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetNamedValue(unsigned short const *, struct tagPROPVARIANT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40060, slot: 4, byte_offset: 32, target_rva: 0x35C30, target_id: Some("?SetNamedValue@CXMLPropStore@@UEAAJPEBGAEBUtagPROPVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::SetNamedValue(unsigned short const *, struct tagPROPVARIANT const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40060, slot: 5, byte_offset: 40, target_rva: 0x34840, target_id: Some("?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetNameCount(unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40060, slot: 6, byte_offset: 48, target_rva: 0x346E0, target_id: Some("?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetNameAt(unsigned long, unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40098, slot: 0, byte_offset: 0, target_rva: 0x18900, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40098, slot: 1, byte_offset: 8, target_rva: 0x18840, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40098, slot: 2, byte_offset: 16, target_rva: 0x189C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40098, slot: 3, byte_offset: 24, target_rva: 0x34690, target_id: Some("?GetCount@CXMLPropStore@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetCount(unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40098, slot: 4, byte_offset: 32, target_rva: 0x345C0, target_id: Some("?GetAt@CXMLPropStore@@UEAAJKPEAU_tagpropertykey@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetAt(unsigned long, struct _tagpropertykey *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40098, slot: 5, byte_offset: 40, target_rva: 0x349D0, target_id: Some("?GetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetValue(struct _tagpropertykey const &, struct tagPROPVARIANT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40098, slot: 6, byte_offset: 48, target_rva: 0x36210, target_id: Some("?SetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::SetValue(struct _tagpropertykey const &, struct tagPROPVARIANT const &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40098, slot: 7, byte_offset: 56, target_rva: 0x34430, target_id: Some("?Commit@CXMLPropStore@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStore::Commit(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x400D8, slot: 0, byte_offset: 0, target_rva: 0x188A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x400D8, slot: 1, byte_offset: 8, target_rva: 0x187E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x400D8, slot: 2, byte_offset: 16, target_rva: 0x18960, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x400D8, slot: 3, byte_offset: 24, target_rva: 0x9570, target_id: Some("?GetClassID@CXMLPropStore@@UEAAJPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetClassID(struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x400D8, slot: 4, byte_offset: 32, target_rva: 0x9590, target_id: Some("?InitNew@CXMLPropStore@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStore::InitNew(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x400D8, slot: 5, byte_offset: 40, target_rva: 0x34D40, target_id: Some("?Load@CXMLPropStore@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::Load(struct IPropertyBag *, struct IErrorLog *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x400D8, slot: 6, byte_offset: 48, target_rva: 0x95A0, target_id: Some("?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::Save(struct IPropertyBag *, int, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40110, slot: 0, byte_offset: 0, target_rva: 0x188C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40110, slot: 1, byte_offset: 8, target_rva: 0x18800, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40110, slot: 2, byte_offset: 16, target_rva: 0x18980, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40110, slot: 3, byte_offset: 24, target_rva: 0x34CB0, target_id: Some("?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::Initialize(struct IXMLDOMNode *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40130, slot: 0, byte_offset: 0, target_rva: 0x35820, target_id: Some("?QueryInterface@CXMLPropStore@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40130, slot: 1, byte_offset: 8, target_rva: 0x9550, target_id: Some("?AddRef@CXMLPropStore@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CXMLPropStore::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40130, slot: 2, byte_offset: 16, target_rva: 0x35930, target_id: Some("?Release@CXMLPropStore@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CXMLPropStore::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40130, slot: 3, byte_offset: 24, target_rva: 0x34C10, target_id: Some("?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::Initialize(struct IStream *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40130, slot: 4, byte_offset: 32, target_rva: 0x34150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 0, byte_offset: 0, target_rva: 0x35780, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 1, byte_offset: 8, target_rva: 0x341F0, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 2, byte_offset: 16, target_rva: 0x35850, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 3, byte_offset: 24, target_rva: 0x9640, target_id: Some("?putDocumentLocator@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::putDocumentLocator(struct ISAXLocator *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 4, byte_offset: 32, target_rva: 0x9660, target_id: Some("?startDocument@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::startDocument(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 5, byte_offset: 40, target_rva: 0x95D0, target_id: Some("?endDocument@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::endDocument(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 6, byte_offset: 48, target_rva: 0x9670, target_id: Some("?startPrefixMapping@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::startPrefixMapping(unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 7, byte_offset: 56, target_rva: 0x95F0, target_id: Some("?endPrefixMapping@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::endPrefixMapping(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 8, byte_offset: 64, target_rva: 0x3AE90, target_id: Some("?startElement@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0HPEAUISAXAttributes@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::startElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int, struct ISAXAttributes *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 9, byte_offset: 72, target_rva: 0x95E0, target_id: Some("?endElement@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::endElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 10, byte_offset: 80, target_rva: 0x95C0, target_id: Some("?characters@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::characters(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 11, byte_offset: 88, target_rva: 0x9620, target_id: Some("?ignorableWhitespace@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::ignorableWhitespace(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 12, byte_offset: 96, target_rva: 0x9630, target_id: Some("?processingInstruction@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::processingInstruction(unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 13, byte_offset: 104, target_rva: 0x9650, target_id: Some("?skippedEntity@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::skippedEntity(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40158, slot: 14, byte_offset: 112, target_rva: 0x34110, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 0, byte_offset: 0, target_rva: 0x35810, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 1, byte_offset: 8, target_rva: 0x34210, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::AddRef(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 2, byte_offset: 16, target_rva: 0x358C0, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::Release(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 3, byte_offset: 24, target_rva: 0x9640, target_id: Some("?putDocumentLocator@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::putDocumentLocator(struct ISAXLocator *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 4, byte_offset: 32, target_rva: 0x3AE20, target_id: Some("?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::startDocument(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 5, byte_offset: 40, target_rva: 0x3A5D0, target_id: Some("?endDocument@CXMLPropStoreSaxParser@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::endDocument(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 6, byte_offset: 48, target_rva: 0x9670, target_id: Some("?startPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::startPrefixMapping(unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 7, byte_offset: 56, target_rva: 0x95F0, target_id: Some("?endPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::endPrefixMapping(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 8, byte_offset: 64, target_rva: 0x3AF40, target_id: Some("?startElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0HPEAUISAXAttributes@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::startElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int, struct ISAXAttributes *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 9, byte_offset: 72, target_rva: 0x3A5F0, target_id: Some("?endElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::endElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 10, byte_offset: 80, target_rva: 0x3A3C0, target_id: Some("?characters@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::characters(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 11, byte_offset: 88, target_rva: 0x9620, target_id: Some("?ignorableWhitespace@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::ignorableWhitespace(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 12, byte_offset: 96, target_rva: 0x9630, target_id: Some("?processingInstruction@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::processingInstruction(unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 13, byte_offset: 104, target_rva: 0x9650, target_id: Some("?skippedEntity@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::skippedEntity(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x401D0, slot: 14, byte_offset: 112, target_rva: 0x34190, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40248, slot: 0, byte_offset: 0, target_rva: 0x18880, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40248, slot: 1, byte_offset: 8, target_rva: 0x187C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40248, slot: 2, byte_offset: 16, target_rva: 0x18940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0x40248, slot: 3, byte_offset: 24, target_rva: 0x3AD00, target_id: Some("?error@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::error(struct ISAXLocator *, unsigned short const *, long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40248, slot: 4, byte_offset: 32, target_rva: 0x9600, target_id: Some("?fatalError@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::fatalError(struct ISAXLocator *, unsigned short const *, long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0x40248, slot: 5, byte_offset: 40, target_rva: 0x9610, target_id: Some("?ignorableWarning@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::ignorableWarning(struct ISAXLocator *, unsigned short const *, long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F430, slot: 2, byte_offset: 16, target_rva: 0x25760, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F430, slot: 3, byte_offset: 24, target_rva: 0x25280, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F810, slot: 0, byte_offset: 0, target_rva: 0x25710, target_id: Some("?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"), target_name: Some("private: virtual bool __cdecl wil::TraceLoggingProvider::NotifyFailure(struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F810, slot: 1, byte_offset: 8, target_rva: 0x9290, target_id: Some("?Initialize@TraceLoggingProvider@wil@@MEAAXXZ"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::Initialize(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F810, slot: 2, byte_offset: 16, target_rva: 0x25760, target_id: Some("?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z"), target_name: Some("protected: virtual void __cdecl wil::TraceLoggingProvider::OnErrorReported(bool, struct wil::FailureInfo const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F810, slot: 3, byte_offset: 24, target_rva: 0x25280, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F830, slot: 0, byte_offset: 0, target_rva: 0x18530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F830, slot: 1, byte_offset: 8, target_rva: 0x184F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F830, slot: 2, byte_offset: 16, target_rva: 0x18570, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F830, slot: 3, byte_offset: 24, target_rva: 0x32A00, target_id: Some("?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::ReadData(int, unsigned int, unsigned short const * const * const, struct tagVARIANT * const)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F850, slot: 0, byte_offset: 0, target_rva: 0x18510, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F850, slot: 1, byte_offset: 8, target_rva: 0x184D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F850, slot: 2, byte_offset: 16, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F850, slot: 3, byte_offset: 24, target_rva: 0x93C0, target_id: Some("?Read@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUIErrorLog@@PEAUtagVARIANT@@PEAJ@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::Read(unsigned long, struct tagPROPBAG2*, struct IErrorLog *, struct tagVARIANT *, long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F850, slot: 4, byte_offset: 32, target_rva: 0x93D0, target_id: Some("?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::Write(unsigned long, struct tagPROPBAG2*, struct tagVARIANT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F850, slot: 5, byte_offset: 40, target_rva: 0x9390, target_id: Some("?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::CountProperties(unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F850, slot: 6, byte_offset: 48, target_rva: 0x93A0, target_id: Some("?GetPropertyInfo@CBasePropertyBag@@UEAAJKKPEAUtagPROPBAG2@@PEAK@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::GetPropertyInfo(unsigned long, unsigned long, struct tagPROPBAG2*, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F850, slot: 7, byte_offset: 56, target_rva: 0x93B0, target_id: Some("?LoadObject@CBasePropertyBag@@UEAAJPEBGKPEAUIUnknown@@PEAUIErrorLog@@@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::LoadObject(unsigned short const *, unsigned long, struct IUnknown *, struct IErrorLog *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F890, slot: 0, byte_offset: 0, target_rva: 0x79B0, target_id: Some("?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CBasePropertyBag::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F890, slot: 1, byte_offset: 8, target_rva: 0x9370, target_id: Some("?AddRef@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F890, slot: 2, byte_offset: 16, target_rva: 0x6820, target_id: Some("?Release@CBasePropertyBag@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CBasePropertyBag::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F890, slot: 3, byte_offset: 24, target_rva: 0x323F0, target_id: Some("?Read@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"), target_name: Some("public: virtual long __cdecl CIniPropertyBag::Read(unsigned short const *, struct tagVARIANT *, struct IErrorLog *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F890, slot: 4, byte_offset: 32, target_rva: 0x32630, target_id: Some("?Write@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CIniPropertyBag::Write(unsigned short const *, struct tagVARIANT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F890, slot: 5, byte_offset: 40, target_rva: 0x32340, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 0, byte_offset: 0, target_rva: 0x355B0, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 1, byte_offset: 8, target_rva: 0x33FB0, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 2, byte_offset: 16, target_rva: 0x35660, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 3, byte_offset: 24, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 4, byte_offset: 32, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 5, byte_offset: 40, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 6, byte_offset: 48, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 7, byte_offset: 56, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 8, byte_offset: 64, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 9, byte_offset: 72, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 10, byte_offset: 80, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 11, byte_offset: 88, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 12, byte_offset: 96, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 13, byte_offset: 104, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F8C0, slot: 14, byte_offset: 112, target_rva: 0x33E80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F938, slot: 0, byte_offset: 0, target_rva: 0x18650, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F938, slot: 1, byte_offset: 8, target_rva: 0x18590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F938, slot: 2, byte_offset: 16, target_rva: 0x18710, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F938, slot: 3, byte_offset: 24, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F938, slot: 4, byte_offset: 32, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F938, slot: 5, byte_offset: 40, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 0, byte_offset: 0, target_rva: 0x35520, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 1, byte_offset: 8, target_rva: 0x33F90, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 2, byte_offset: 16, target_rva: 0x355F0, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 3, byte_offset: 24, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 4, byte_offset: 32, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 5, byte_offset: 40, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 6, byte_offset: 48, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 7, byte_offset: 56, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 8, byte_offset: 64, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 9, byte_offset: 72, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 10, byte_offset: 80, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 11, byte_offset: 88, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 12, byte_offset: 96, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 13, byte_offset: 104, target_rva: 0x9680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F968, slot: 14, byte_offset: 112, target_rva: 0x33E50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F9E0, slot: 0, byte_offset: 0, target_rva: 0x186D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F9E0, slot: 1, byte_offset: 8, target_rva: 0x18610, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F9E0, slot: 2, byte_offset: 16, target_rva: 0x18790, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F9E0, slot: 3, byte_offset: 24, target_rva: 0x34430, target_id: Some("?GetCount@CXMLPropStore@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetCount(unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F9E0, slot: 4, byte_offset: 32, target_rva: 0x34360, target_id: Some("?GetAt@CXMLPropStore@@UEAAJKPEAU_tagpropertykey@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetAt(unsigned long, struct _tagpropertykey *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F9E0, slot: 5, byte_offset: 40, target_rva: 0x34770, target_id: Some("?GetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetValue(struct _tagpropertykey const &, struct tagPROPVARIANT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F9E0, slot: 6, byte_offset: 48, target_rva: 0x35FB0, target_id: Some("?SetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::SetValue(struct _tagpropertykey const &, struct tagPROPVARIANT const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3F9E0, slot: 7, byte_offset: 56, target_rva: 0x341D0, target_id: Some("?Commit@CXMLPropStore@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStore::Commit(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA20, slot: 0, byte_offset: 0, target_rva: 0x186F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA20, slot: 1, byte_offset: 8, target_rva: 0x18630, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA20, slot: 2, byte_offset: 16, target_rva: 0x187B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA20, slot: 3, byte_offset: 24, target_rva: 0x34400, target_id: Some("?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetClassIdentity(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA40, slot: 0, byte_offset: 0, target_rva: 0x18690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA40, slot: 1, byte_offset: 8, target_rva: 0x185D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA40, slot: 2, byte_offset: 16, target_rva: 0x18750, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA40, slot: 3, byte_offset: 24, target_rva: 0x34A50, target_id: Some("?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::Initialize(struct IXMLDOMNode *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA60, slot: 0, byte_offset: 0, target_rva: 0x186B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA60, slot: 1, byte_offset: 8, target_rva: 0x185F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA60, slot: 2, byte_offset: 16, target_rva: 0x18770, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA60, slot: 3, byte_offset: 24, target_rva: 0x346B0, target_id: Some("?GetNamedValue@CXMLPropStore@@UEAAJPEBGPEAUtagPROPVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetNamedValue(unsigned short const *, struct tagPROPVARIANT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA60, slot: 4, byte_offset: 32, target_rva: 0x359D0, target_id: Some("?SetNamedValue@CXMLPropStore@@UEAAJPEBGAEBUtagPROPVARIANT@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::SetNamedValue(unsigned short const *, struct tagPROPVARIANT const &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA60, slot: 5, byte_offset: 40, target_rva: 0x345E0, target_id: Some("?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetNameCount(unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA60, slot: 6, byte_offset: 48, target_rva: 0x34480, target_id: Some("?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetNameAt(unsigned long, unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA98, slot: 0, byte_offset: 0, target_rva: 0x355C0, target_id: Some("?QueryInterface@CXMLPropStore@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA98, slot: 1, byte_offset: 8, target_rva: 0x9550, target_id: Some("?AddRef@CXMLPropStore@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CXMLPropStore::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA98, slot: 2, byte_offset: 16, target_rva: 0x356D0, target_id: Some("?Release@CXMLPropStore@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl CXMLPropStore::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA98, slot: 3, byte_offset: 24, target_rva: 0x349B0, target_id: Some("?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::Initialize(struct IStream *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FA98, slot: 4, byte_offset: 32, target_rva: 0x33EF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAC0, slot: 0, byte_offset: 0, target_rva: 0x18670, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAC0, slot: 1, byte_offset: 8, target_rva: 0x185B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAC0, slot: 2, byte_offset: 16, target_rva: 0x18730, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAC0, slot: 3, byte_offset: 24, target_rva: 0x9570, target_id: Some("?GetClassID@CXMLPropStore@@UEAAJPEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::GetClassID(struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAC0, slot: 4, byte_offset: 32, target_rva: 0x9590, target_id: Some("?InitNew@CXMLPropStore@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStore::InitNew(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAC0, slot: 5, byte_offset: 40, target_rva: 0x34AE0, target_id: Some("?Load@CXMLPropStore@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::Load(struct IPropertyBag *, struct IErrorLog *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAC0, slot: 6, byte_offset: 48, target_rva: 0x95A0, target_id: Some("?Save@CXMLPropStore@@UEAAJPEAUIPropertyBag@@HH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStore::Save(struct IPropertyBag *, int, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 0, byte_offset: 0, target_rva: 0x35520, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 1, byte_offset: 8, target_rva: 0x33F90, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 2, byte_offset: 16, target_rva: 0x355F0, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 3, byte_offset: 24, target_rva: 0x9640, target_id: Some("?putDocumentLocator@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::putDocumentLocator(struct ISAXLocator *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 4, byte_offset: 32, target_rva: 0x9660, target_id: Some("?startDocument@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::startDocument(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 5, byte_offset: 40, target_rva: 0x95D0, target_id: Some("?endDocument@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::endDocument(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 6, byte_offset: 48, target_rva: 0x9670, target_id: Some("?startPrefixMapping@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::startPrefixMapping(unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 7, byte_offset: 56, target_rva: 0x95F0, target_id: Some("?endPrefixMapping@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::endPrefixMapping(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 8, byte_offset: 64, target_rva: 0x3AC30, target_id: Some("?startElement@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0HPEAUISAXAttributes@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::startElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int, struct ISAXAttributes *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 9, byte_offset: 72, target_rva: 0x95E0, target_id: Some("?endElement@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::endElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 10, byte_offset: 80, target_rva: 0x95C0, target_id: Some("?characters@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::characters(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 11, byte_offset: 88, target_rva: 0x9620, target_id: Some("?ignorableWhitespace@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::ignorableWhitespace(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 12, byte_offset: 96, target_rva: 0x9630, target_id: Some("?processingInstruction@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::processingInstruction(unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 13, byte_offset: 104, target_rva: 0x9650, target_id: Some("?skippedEntity@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::CStubSaxParser2::skippedEntity(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FAF8, slot: 14, byte_offset: 112, target_rva: 0x33EB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 0, byte_offset: 0, target_rva: 0x355B0, target_id: Some("?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"), target_name: Some("public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::QueryInterface(struct _GUID const &, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 1, byte_offset: 8, target_rva: 0x33FB0, target_id: Some("?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::AddRef(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 2, byte_offset: 16, target_rva: 0x35660, target_id: Some("?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler, struct ISAXErrorHandler>::Release(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 3, byte_offset: 24, target_rva: 0x9640, target_id: Some("?putDocumentLocator@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::putDocumentLocator(struct ISAXLocator *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 4, byte_offset: 32, target_rva: 0x3ABC0, target_id: Some("?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::startDocument(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 5, byte_offset: 40, target_rva: 0x3A370, target_id: Some("?endDocument@CXMLPropStoreSaxParser@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::endDocument(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 6, byte_offset: 48, target_rva: 0x9670, target_id: Some("?startPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::startPrefixMapping(unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 7, byte_offset: 56, target_rva: 0x95F0, target_id: Some("?endPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::endPrefixMapping(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 8, byte_offset: 64, target_rva: 0x3ACE0, target_id: Some("?startElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0HPEAUISAXAttributes@@@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::startElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int, struct ISAXAttributes *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 9, byte_offset: 72, target_rva: 0x3A390, target_id: Some("?endElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::endElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 10, byte_offset: 80, target_rva: 0x3A160, target_id: Some("?characters@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::characters(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 11, byte_offset: 88, target_rva: 0x9620, target_id: Some("?ignorableWhitespace@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::ignorableWhitespace(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 12, byte_offset: 96, target_rva: 0x9630, target_id: Some("?processingInstruction@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::processingInstruction(unsigned short const *, int, unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 13, byte_offset: 104, target_rva: 0x9650, target_id: Some("?skippedEntity@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::skippedEntity(unsigned short const *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FB70, slot: 14, byte_offset: 112, target_rva: 0x33F30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FBE8, slot: 0, byte_offset: 0, target_rva: 0x18650, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FBE8, slot: 1, byte_offset: 8, target_rva: 0x18590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FBE8, slot: 2, byte_offset: 16, target_rva: 0x18710, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FBE8, slot: 3, byte_offset: 24, target_rva: 0x3AAA0, target_id: Some("?error@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::error(struct ISAXLocator *, unsigned short const *, long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FBE8, slot: 4, byte_offset: 32, target_rva: 0x9600, target_id: Some("?fatalError@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::fatalError(struct ISAXLocator *, unsigned short const *, long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0x3FBE8, slot: 5, byte_offset: 40, target_rva: 0x9610, target_id: Some("?ignorableWarning@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z"), target_name: Some("public: virtual long __cdecl CXMLPropStoreSaxParser::ignorableWarning(struct ISAXLocator *, unsigned short const *, long)"), ambiguous: false, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
@@ -1291,66 +1291,6 @@ pub unsafe fn Microsoft__WRL__RuntimeClass_struct_Microsoft__WRL__RuntimeClassFl
     unsafe { function(this, p0) }
 }
 
-/// Slot 3: public: virtual long __cdecl CXMLPropStore::GetClassIdentity(unsigned short * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IObjectWithClassIdentity_vslot_3_GetClassIdentity(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 3: public: virtual long __cdecl CXMLPropStore::GetNamedValue(unsigned short const *, struct tagPROPVARIANT *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn INamedPropertyStore_vslot_3_GetNamedValue(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 4: public: virtual long __cdecl CXMLPropStore::SetNamedValue(unsigned short const *, struct tagPROPVARIANT const &)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn INamedPropertyStore_vslot_4_SetNamedValue(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 5: public: virtual long __cdecl CXMLPropStore::GetNameCount(unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn INamedPropertyStore_vslot_5_GetNameCount(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 6: public: virtual long __cdecl CXMLPropStore::GetNameAt(unsigned long, unsigned short * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn INamedPropertyStore_vslot_6_GetNameAt(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
 /// Slot 3: public: virtual long __cdecl CXMLPropStore::GetCount(unsigned long *)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
@@ -1411,52 +1351,16 @@ pub unsafe fn IPropertyStore_vslot_7_Commit(this: *mut c_void) -> i32 {
     unsafe { function(this) }
 }
 
-/// Slot 3: public: virtual long __cdecl CXMLPropStore::GetClassID(struct _GUID *)
+/// Slot 3: public: virtual long __cdecl CXMLPropStore::GetClassIdentity(unsigned short * *)
 /// Identity ambiguity: false; ABI-equivalent candidates: true.
 ///
 /// # Safety
 /// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
 #[inline]
-pub unsafe fn IPersistPropertyBag_vslot_3_GetClassID(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+pub unsafe fn IObjectWithClassIdentity_vslot_3_GetClassIdentity(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
-}
-
-/// Slot 4: public: virtual long __cdecl CXMLPropStore::InitNew(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IPersistPropertyBag_vslot_4_InitNew(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 5: public: virtual long __cdecl CXMLPropStore::Load(struct IPropertyBag *, struct IErrorLog *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IPersistPropertyBag_vslot_5_Load(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 6: public: virtual long __cdecl CXMLPropStore::Save(struct IPropertyBag *, int, int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn IPersistPropertyBag_vslot_6_Save(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, i32, i32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
 }
 
 /// Slot 3: public: virtual long __cdecl CXMLPropStore::Initialize(struct IXMLDOMNode *, unsigned long)
@@ -1468,6 +1372,54 @@ pub unsafe fn IPersistPropertyBag_vslot_6_Save(this: *mut c_void, p0: *mut ::cor
 pub unsafe fn IXMLPropertyStoreInit_vslot_3_Initialize(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
     let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 3: public: virtual long __cdecl CXMLPropStore::GetNamedValue(unsigned short const *, struct tagPROPVARIANT *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn INamedPropertyStore_vslot_3_GetNamedValue(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 4: public: virtual long __cdecl CXMLPropStore::SetNamedValue(unsigned short const *, struct tagPROPVARIANT const &)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn INamedPropertyStore_vslot_4_SetNamedValue(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 5: public: virtual long __cdecl CXMLPropStore::GetNameCount(unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn INamedPropertyStore_vslot_5_GetNameCount(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 6: public: virtual long __cdecl CXMLPropStore::GetNameAt(unsigned long, unsigned short * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn INamedPropertyStore_vslot_6_GetNameAt(this: *mut c_void, p0: u32, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0, p1) }
 }
 
@@ -1529,6 +1481,54 @@ pub unsafe fn IInitializeWithStream_vslot_4_abi_equivalent(this: *mut c_void, p0
     let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
     unsafe { function(this, p0) }
+}
+
+/// Slot 3: public: virtual long __cdecl CXMLPropStore::GetClassID(struct _GUID *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IPersistPropertyBag_vslot_3_GetClassID(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 4: public: virtual long __cdecl CXMLPropStore::InitNew(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IPersistPropertyBag_vslot_4_InitNew(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 5: public: virtual long __cdecl CXMLPropStore::Load(struct IPropertyBag *, struct IErrorLog *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IPersistPropertyBag_vslot_5_Load(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 6: public: virtual long __cdecl CXMLPropStore::Save(struct IPropertyBag *, int, int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn IPersistPropertyBag_vslot_6_Save(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: i32, p2: i32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, i32, i32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
 }
 
 /// Slot 0: public: virtual long __cdecl Microsoft::WRL::Details::RuntimeClassImpl<struct Microsoft::WRL::RuntimeClassFlags<2>, 1, 0, 0, struct ISAXContentHandler>::QueryInterface(struct _GUID const &, void * *)
