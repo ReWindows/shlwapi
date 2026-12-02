@@ -1,5 +1,6 @@
-{"/rva":275234,"/size":0,"/vaddr":6442726178,"@id":"#ordinal337"}
+{"/rva":275282,"/size":0,"/vaddr":6442726226,"@id":"#ordinal337"}
 {"/rva":188424,"/size":0,"/vaddr":6442639368,"@id":"??_C@_07KCCHMJJI@WorkerA?$AA@"}
+{"/rva":191968,"/size":0,"/vaddr":6442642912,"@id":"??_C@_19JANOMMEE@?$AA?4?$AAi?$AAm?$AAg?$AA?$AA@"}
 {"/rva":183784,"/size":0,"/vaddr":6442634728,"@id":"??_C@_1CM@DENKAFLA@?$AAS?$AAk?$AAi?$AAp?$AAB?$AAi?$AAn?$AAd?$AAi?$AAn?$AAg?$AAC?$AAL?$AAS?$AAI?$AAD?$AAA?$AAr?$AAr?$AAa?$AAy?$AA?$AA@"}
 {"/rva":11760,"/size":0,"/vaddr":6442462704,"@id":"?_AddEntryForContent@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEBG@Z"}
 {"/rva":183688,"/size":0,"/vaddr":6442634632,"@id":"CLSID_MruPidlList"}
@@ -9,7 +10,7 @@
 {"/rva":51552,"/size":16,"/vaddr":6442502496,"@id":"SHGetValueWStub"}
 {"/rva":85168,"/size":0,"/vaddr":6442536112,"@id":"StrChrA"}
 {"/rva":109856,"/size":16,"/vaddr":6442560800,"@id":"StrFormatByteSizeA"}
-{"/rva":150976,"/size":48,"/vaddr":6442601920,"@id":"ZoneCheckHost"}
+{"/rva":150992,"/size":48,"/vaddr":6442601936,"@id":"ZoneCheckHost"}
 {"/rva":321144,"/size":0,"/vaddr":6442772088,"@id":"__imp_GetWindowLongPtrA"}
 {"/rva":69824,"/size":32,"/vaddr":6442520768,"@id":"__imp_load_ResourceManagerQueueGetString"}
 {"/rva":68640,"/size":32,"/vaddr":6442519584,"@id":"__imp_load_SaferiIsExecutableFileType"}

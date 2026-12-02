@@ -1,5 +1,5 @@
 {"/rva":130784,"/size":56,"/vaddr":6442581728,"@id":"??_G?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":132112,"/size":48,"/vaddr":6442583056,"@id":"GetFileVersionInfoWrapW"}
+{"/rva":132128,"/size":48,"/vaddr":6442583072,"@id":"GetFileVersionInfoWrapW"}
 {"/rva":117792,"/size":176,"/vaddr":6442568736,"@id":"IUnknown_DoContextMenuPopup"}
 {"/rva":85584,"/size":0,"/vaddr":6442536528,"@id":"StrToIntA"}
 {"/rva":50720,"/size":0,"/vaddr":6442501664,"@id":"UrlEscapeW"}

@@ -7,7 +7,7 @@
 {"/rva":84000,"/size":16,"/vaddr":6442534944,"@id":"PathGetArgsAStub"}
 {"/rva":86288,"/size":16,"/vaddr":6442537232,"@id":"SHGetValueAStub"}
 {"/procedure_size":35,"/rva":72200,"/size":35,"/vaddr":6442523144,"@id":"__DllMainCRTStartup$fin$8"}
-{"/rva":286840,"/size":0,"/vaddr":6442737784,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":286888,"/size":0,"/vaddr":6442737832,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
 {"/rva":173392,"/size":0,"/vaddr":6442624336,"@id":"__imp_OpenProcessToken"}
 {"/rva":320256,"/size":0,"/vaddr":6442771200,"@id":"__imp_SHRegGetBoolValueFromHKCUHKLM"}
 {"/rva":175696,"/size":0,"/vaddr":6442626640,"@id":"api-ms-win-core-winrt-error-l1-1-1_NULL_THUNK_DATA"}

@@ -1,13 +1,13 @@
-{"/rva":281750,"/size":0,"/vaddr":6442732694,"@id":"#ordinal134"}
-{"/rva":282708,"/size":0,"/vaddr":6442733652,"@id":"#ordinal205"}
-{"/rva":281210,"/size":0,"/vaddr":6442732154,"@id":"#ordinal259"}
+{"/rva":281798,"/size":0,"/vaddr":6442732742,"@id":"#ordinal134"}
+{"/rva":282756,"/size":0,"/vaddr":6442733700,"@id":"#ordinal205"}
+{"/rva":281258,"/size":0,"/vaddr":6442732202,"@id":"#ordinal259"}
 {"/rva":99264,"/size":0,"/vaddr":6442550208,"@id":"#ordinal381"}
 {"/rva":4772,"/size":0,"/vaddr":6442455716,"@id":"?InternalRelease@?$ComPtr@UIIdentityPath@@@WRL@Microsoft@@IEAAKXZ"}
 {"/procedure_size":102,"/rva":21248,"/size":102,"/vaddr":6442472192,"@id":"ATL::AtlComPtrAssign"}
 {"/rva":104144,"/size":48,"/vaddr":6442555088,"@id":"CharLowerNoDBCSW"}
 {"/rva":53152,"/size":16,"/vaddr":6442504096,"@id":"SHStrDupWStub"}
 {"/rva":85664,"/size":16,"/vaddr":6442536608,"@id":"UrlCanonicalizeAStub"}
-{"/rva":231128,"/size":0,"/vaddr":6442682072,"@id":"_GUID_000214e4_0000_0000_c000_000000000046"}
+{"/rva":231176,"/size":0,"/vaddr":6442682120,"@id":"_GUID_000214e4_0000_0000_c000_000000000046"}
 {"/rva":305576,"/size":0,"/vaddr":6442756520,"@id":"__hmod__api_ms_win_shcore_stream_l1_1_0_dll"}
 {"/rva":173936,"/size":0,"/vaddr":6442624880,"@id":"__imp_PathIsPrefixA"}
 {"/rva":172768,"/size":0,"/vaddr":6442623712,"@id":"__imp_SetFileAttributesA"}

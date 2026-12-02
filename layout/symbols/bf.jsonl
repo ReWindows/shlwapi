@@ -1,5 +1,5 @@
-{"/rva":277324,"/size":0,"/vaddr":6442728268,"@id":"#ordinal103"}
-{"/rva":281196,"/size":0,"/vaddr":6442732140,"@id":"#ordinal273"}
+{"/rva":277372,"/size":0,"/vaddr":6442728316,"@id":"#ordinal103"}
+{"/rva":281244,"/size":0,"/vaddr":6442732188,"@id":"#ordinal273"}
 {"/rva":182776,"/size":0,"/vaddr":6442633720,"@id":"??_7CBasePropertyBag@@6BIDataProvider@@@"}
 {"/rva":190400,"/size":0,"/vaddr":6442641344,"@id":"??_7CIniPropertyBag@@6BIDataProvider@@@"}
 {"/rva":188472,"/size":0,"/vaddr":6442639416,"@id":"??_C@_19EBFDIIDI@?$AA?4?$AAw?$AAm?$AAf?$AA?$AA@"}
@@ -10,4 +10,4 @@
 {"/rva":186736,"/size":0,"/vaddr":6442637680,"@id":"__sz_apphelp_dll"}
 {"/rva":175000,"/size":0,"/vaddr":6442625944,"@id":"api-ms-win-core-sidebyside-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":175256,"/size":0,"/vaddr":6442626200,"@id":"api-ms-win-core-sysinfo-l1-2-1_NULL_THUNK_DATA"}
-{"/rva":267536,"/size":0,"/vaddr":6442718480,"@id":"ext-ms-win-advapi32-safer-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":267584,"/size":0,"/vaddr":6442718528,"@id":"ext-ms-win-advapi32-safer-l1-1-0_NULL_THUNK_DATA_DLB"}

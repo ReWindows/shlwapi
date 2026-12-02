@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":137536,"/size":16,"@id":"#ordinal520"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139248,"/size":336,"@id":"?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139584,"/size":224,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137552,"/size":16,"@id":"#ordinal520"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139264,"/size":336,"@id":"?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139600,"/size":224,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":98100,"/size":216,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":119008,"/size":208,"@id":"IUnknown_QueryStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53776,"/size":16,"@id":"IUnknown_Set"}

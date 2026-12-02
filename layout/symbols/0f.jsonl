@@ -1,9 +1,10 @@
-{"/rva":237728,"/size":0,"/vaddr":6442688672,"@id":"??_C@_1EK@FNECMJKN@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAS?$AAe?$AAc?$AAu@"}
+{"/rva":192016,"/size":0,"/vaddr":6442642960,"@id":"??_C@_19GMLGIHEA@?$AA?4?$AAi?$AAs?$AAo?$AA?$AA@"}
+{"/rva":237776,"/size":0,"/vaddr":6442688720,"@id":"??_C@_1EK@FNECMJKN@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAS?$AAe?$AAc?$AAu@"}
 {"/rva":43696,"/size":16,"/vaddr":6442494640,"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
 {"/rva":70704,"/size":12,"/vaddr":6442521648,"@id":"ApiSetQueryApiSetPresence"}
 {"/rva":83600,"/size":16,"/vaddr":6442534544,"@id":"GetAcceptLanguagesAStub"}
 {"/rva":53776,"/size":16,"/vaddr":6442504720,"@id":"IUnknown_SetStub"}
-{"/procedure_size":595,"/rva":158164,"/size":595,"/vaddr":6442609108,"@id":"RtlpFindVersionResource"}
+{"/procedure_size":595,"/rva":158180,"/size":595,"/vaddr":6442609124,"@id":"RtlpFindVersionResource"}
 {"/rva":85088,"/size":0,"/vaddr":6442536032,"@id":"StrCSpnIA"}
 {"/rva":85392,"/size":0,"/vaddr":6442536336,"@id":"StrIsIntlEqualA"}
 {"/rva":172584,"/size":0,"/vaddr":6442623528,"@id":"__imp_LoadMenuW"}

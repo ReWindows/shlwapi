@@ -1,8 +1,8 @@
 {"/rva":52064,"/size":0,"/vaddr":6442503008,"@id":"#ordinal179"}
 {"/rva":110480,"/size":0,"/vaddr":6442561424,"@id":"#ordinal23"}
 {"/rva":182808,"/size":0,"/vaddr":6442633752,"@id":"??_7CBasePropertyBag@@6BIPropertyBag2@@@"}
-{"/rva":163056,"/size":240,"/vaddr":6442614000,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
-{"/rva":146540,"/size":228,"/vaddr":6442597484,"@id":"?_NodeFromXPath@CXMLPropStore@@IEAAJPEBGAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":163072,"/size":240,"/vaddr":6442614016,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/rva":146556,"/size":228,"/vaddr":6442597500,"@id":"?_NodeFromXPath@CXMLPropStore@@IEAAJPEBGAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":43728,"/size":320,"/vaddr":6442494672,"@id":"IUnknown_GetWindow"}
 {"/rva":102560,"/size":288,"/vaddr":6442553504,"@id":"RunRegCommand"}
 {"/rva":172152,"/size":0,"/vaddr":6442623096,"@id":"__imp_DeleteDC"}

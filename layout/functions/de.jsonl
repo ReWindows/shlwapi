@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130564,"/size":220,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":152524,"/size":316,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152540,"/size":316,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108384,"/size":608,"@id":"ShellMessageBoxW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85680,"/size":16,"@id":"UrlCombineA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62896,"/size":52,"@id":"_ValidateImageBase"}

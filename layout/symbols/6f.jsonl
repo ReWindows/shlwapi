@@ -1,7 +1,7 @@
 {"/rva":189328,"/size":0,"/vaddr":6442640272,"@id":"??_C@_19CDGLJBOD@?$AA?4?$AAc?$AAo?$AAm?$AA?$AA@"}
 {"/rva":87844,"/size":128,"/vaddr":6442538788,"@id":"?StringCchCatA@@YAJPEAD_KPEBD@Z"}
 {"/rva":83616,"/size":16,"/vaddr":6442534560,"@id":"GetAcceptLanguagesWStub"}
-{"/rva":137632,"/size":16,"/vaddr":6442588576,"@id":"SHPropertyBag_ReadPOINTS"}
+{"/rva":137648,"/size":16,"/vaddr":6442588592,"@id":"SHPropertyBag_ReadPOINTS"}
 {"/rva":86496,"/size":0,"/vaddr":6442537440,"@id":"SHRegGetValueA"}
 {"/rva":124112,"/size":80,"/vaddr":6442575056,"@id":"SHRemoveAllSubMenus"}
 {"/rva":48256,"/size":112,"/vaddr":6442499200,"@id":"SHSetWindowBits"}

@@ -1,5 +1,5 @@
-{"/rva":277073,"/size":0,"/vaddr":6442728017,"@id":"#ordinal308"}
-{"/rva":137792,"/size":0,"/vaddr":6442588736,"@id":"#ordinal499"}
+{"/rva":277121,"/size":0,"/vaddr":6442728065,"@id":"#ordinal308"}
+{"/rva":137808,"/size":0,"/vaddr":6442588752,"@id":"#ordinal499"}
 {"/rva":184240,"/size":0,"/vaddr":6442635184,"@id":"??_C@_1CG@KKHIJFLG@?$AAB?$AAa?$AAg?$AAs?$AA?2?$AA?$CF?$AAd?$AA?2?$AA?$CF?$AAs?$AA?2?$AAI?$AAn?$AAh?$AAe?$AAr?$AAi?$AAt?$AA?$AA@"}
 {"/rva":83504,"/size":12,"/vaddr":6442534448,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/procedure_size":316,"/rva":9568,"/size":316,"/vaddr":6442460512,"@id":"CXMLPropStoreSaxParser::_CreateSchemaCollection"}
@@ -9,4 +9,4 @@
 {"/rva":84832,"/size":16,"/vaddr":6442535776,"@id":"SHRegEnumUSValueAStub"}
 {"/rva":319952,"/size":0,"/vaddr":6442770896,"@id":"__imp_PSPropertyBag_WriteUnknown"}
 {"/rva":173592,"/size":0,"/vaddr":6442624536,"@id":"__imp_SHRegDeleteUSValueW"}
-{"/rva":262272,"/size":0,"/vaddr":6442713216,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":262320,"/size":0,"/vaddr":6442713264,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLN"}

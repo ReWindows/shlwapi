@@ -1,5 +1,5 @@
-{"/rva":280720,"/size":0,"/vaddr":6442731664,"@id":"#ordinal473"}
-{"/rva":160068,"/size":256,"/vaddr":6442611012,"@id":"?Trim@ShStrW@@QEAAXXZ"}
+{"/rva":280768,"/size":0,"/vaddr":6442731712,"@id":"#ordinal473"}
+{"/rva":160084,"/size":256,"/vaddr":6442611028,"@id":"?Trim@ShStrW@@QEAAXXZ"}
 {"/rva":88124,"/size":384,"/vaddr":6442539068,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"}
 {"/rva":185040,"/size":0,"/vaddr":6442635984,"@id":"Microsoft_Windows_Shell_Core_Provider"}
 {"/rva":53664,"/size":16,"/vaddr":6442504608,"@id":"PathCanonicalizeWStub"}
@@ -10,4 +10,4 @@
 {"/rva":320872,"/size":0,"/vaddr":6442771816,"@id":"__imp_IStream_Copy"}
 {"/rva":174768,"/size":0,"/vaddr":6442625712,"@id":"__imp_StrChrNW"}
 {"/rva":63648,"/size":128,"/vaddr":6442514592,"@id":"__tailMerge_api_ms_win_shcore_thread_l1_1_0_dll"}
-{"/rva":261424,"/size":0,"/vaddr":6442712368,"@id":"PROPSYS_NULL_THUNK_DATA_DLN"}
+{"/rva":261472,"/size":0,"/vaddr":6442712416,"@id":"PROPSYS_NULL_THUNK_DATA_DLN"}

@@ -1,10 +1,10 @@
-{"/rva":279992,"/size":0,"/vaddr":6442730936,"@id":"#ordinal255"}
-{"/rva":274624,"/size":0,"/vaddr":6442725568,"@id":"#ordinal304"}
+{"/rva":280040,"/size":0,"/vaddr":6442730984,"@id":"#ordinal255"}
+{"/rva":274672,"/size":0,"/vaddr":6442725616,"@id":"#ordinal304"}
 {"/rva":121744,"/size":0,"/vaddr":6442572688,"@id":"#ordinal491"}
-{"/rva":229560,"/size":0,"/vaddr":6442680504,"@id":"??_C@_0CN@NMCHMJNP@Microsoft?5Unified?5Security?5Proto@"}
+{"/rva":229608,"/size":0,"/vaddr":6442680552,"@id":"??_C@_0CN@NMCHMJNP@Microsoft?5Unified?5Security?5Proto@"}
 {"/rva":188024,"/size":0,"/vaddr":6442638968,"@id":"??_C@_19HIPAKEND@?$AAt?$AAe?$AAx?$AAt?$AA?$AA@"}
-{"/rva":237936,"/size":0,"/vaddr":6442688880,"@id":"??_C@_1HM@PNMNDJNA@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
-{"/rva":234184,"/size":0,"/vaddr":6442685128,"@id":"??_C@_1O@DGBBOFII@?$AAs?$AAt?$AAr?$AAi?$AAn?$AAg?$AA?$AA@"}
+{"/rva":237984,"/size":0,"/vaddr":6442688928,"@id":"??_C@_1HM@PNMNDJNA@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo?$AAw?$AAs?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":234232,"/size":0,"/vaddr":6442685176,"@id":"??_C@_1O@DGBBOFII@?$AAs?$AAt?$AAr?$AAi?$AAn?$AAg?$AA?$AA@"}
 {"/procedure_size":154,"/rva":43520,"/size":154,"/vaddr":6442494464,"@id":"Microsoft::WRL::Details::DefaultModule<1>::~DefaultModule<1>"}
 {"/rva":85136,"/size":16,"/vaddr":6442536080,"@id":"StrCatBuffWStub"}
 {"/rva":110368,"/size":112,"/vaddr":6442561312,"@id":"StringCchCopyA"}
@@ -14,4 +14,4 @@
 {"/rva":67152,"/size":32,"/vaddr":6442518096,"@id":"__imp_load_SHAnsiToUnicodeCP"}
 {"/rva":175072,"/size":0,"/vaddr":6442626016,"@id":"__imp_lstrlenA"}
 {"/rva":112880,"/size":36,"/vaddr":6442563824,"@id":"ualstrcpyW"}
-{"/rva":266528,"/size":0,"/vaddr":6442717472,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":266576,"/size":0,"/vaddr":6442717520,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLB"}

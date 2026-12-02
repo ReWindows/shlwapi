@@ -1,9 +1,9 @@
-{"/rva":274419,"/size":0,"/vaddr":6442725363,"@id":"#ordinal48"}
+{"/rva":274467,"/size":0,"/vaddr":6442725411,"@id":"#ordinal48"}
 {"/rva":179928,"/size":0,"/vaddr":6442630872,"@id":"??_C@_1BI@FIJILCBF@?$AAT?$AAe?$AAx?$AAt?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AA?$AA@"}
-{"/rva":237560,"/size":0,"/vaddr":6442688504,"@id":"??_C@_1CM@OAJMHFBD@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AA?5?$AAI?$AAn?$AAl?$AAi?$AAn?$AAe?$AA?5?$AAI?$AAm?$AAa?$AAg?$AAe?$AAs?$AA?$AA@"}
+{"/rva":237608,"/size":0,"/vaddr":6442688552,"@id":"??_C@_1CM@OAJMHFBD@?$AAD?$AAi?$AAs?$AAp?$AAl?$AAa?$AAy?$AA?5?$AAI?$AAn?$AAl?$AAi?$AAn?$AAe?$AA?5?$AAI?$AAm?$AAa?$AAg?$AAe?$AAs?$AA?$AA@"}
 {"/rva":70944,"/size":16,"/vaddr":6442521888,"@id":"?GetLock@ModuleBase@Details@WRL@Microsoft@@UEBAPEAU_RTL_SRWLOCK@@XZ"}
 {"/rva":36904,"/size":136,"/vaddr":6442487848,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/rva":134588,"/size":152,"/vaddr":6442585532,"@id":"?_ReadFlags@CDesktopUpgradePropertyBag@@AEAAJPEAUtagVARIANT@@@Z"}
+{"/rva":134604,"/size":152,"/vaddr":6442585548,"@id":"?_ReadFlags@CDesktopUpgradePropertyBag@@AEAAJPEAUtagVARIANT@@@Z"}
 {"/rva":56656,"/size":80,"/vaddr":6442507600,"@id":"PathUndecorateW"}
 {"/rva":85280,"/size":16,"/vaddr":6442536224,"@id":"StrCmpNCAStub"}
 {"/rva":85616,"/size":16,"/vaddr":6442536560,"@id":"StrTrimAStub"}

@@ -1,8 +1,8 @@
-{"/rva":281602,"/size":0,"/vaddr":6442732546,"@id":"#ordinal227"}
-{"/rva":280454,"/size":0,"/vaddr":6442731398,"@id":"#ordinal274"}
-{"/rva":281126,"/size":0,"/vaddr":6442732070,"@id":"#ordinal343"}
-{"/rva":277706,"/size":0,"/vaddr":6442728650,"@id":"#ordinal401"}
-{"/rva":274608,"/size":0,"/vaddr":6442725552,"@id":"#ordinal54"}
+{"/rva":281650,"/size":0,"/vaddr":6442732594,"@id":"#ordinal227"}
+{"/rva":280502,"/size":0,"/vaddr":6442731446,"@id":"#ordinal274"}
+{"/rva":281174,"/size":0,"/vaddr":6442732118,"@id":"#ordinal343"}
+{"/rva":277754,"/size":0,"/vaddr":6442728698,"@id":"#ordinal401"}
+{"/rva":274656,"/size":0,"/vaddr":6442725600,"@id":"#ordinal54"}
 {"/rva":71024,"/size":0,"/vaddr":6442521968,"@id":"?LoadObject@CBasePropertyBag@@UEAAJPEBGKPEAUIUnknown@@PEAUIErrorLog@@@Z"}
 {"/procedure_size":211,"/rva":9348,"/size":211,"/vaddr":6442460292,"@id":"CXMLPropStoreSaxParser::_LoadResourceString"}
 {"/rva":53744,"/size":16,"/vaddr":6442504688,"@id":"SHRegGetBoolUSValueWStub"}

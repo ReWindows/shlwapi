@@ -1,8 +1,8 @@
-{"/procedure_size":51,"/rva":168432,"/size":51,"/vaddr":6442619376,"@id":"<lambda_390c66c2908903922ef572b807d19e3b>::operator()"}
+{"/procedure_size":51,"/rva":168448,"/size":51,"/vaddr":6442619392,"@id":"<lambda_390c66c2908903922ef572b807d19e3b>::operator()"}
 {"/rva":19492,"/size":48,"/vaddr":6442470436,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
 {"/rva":181784,"/size":0,"/vaddr":6442632728,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@VNil@Details@23@V5623@V5623@V5623@V5623@V5623@V5623@V5623@@WRL@Microsoft@@6B@"}
 {"/rva":191760,"/size":0,"/vaddr":6442642704,"@id":"??_C@_19DBLNKJJC@?$AA?4?$AAa?$AAp?$AAp?$AA?$AA@"}
-{"/rva":159472,"/size":160,"/vaddr":6442610416,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/rva":159488,"/size":160,"/vaddr":6442610432,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
 {"/rva":100928,"/size":464,"/vaddr":6442551872,"@id":"AssocMakeShell"}
 {"/rva":101392,"/size":256,"/vaddr":6442552336,"@id":"AssocQueryKeyA"}
 {"/rva":84096,"/size":0,"/vaddr":6442535040,"@id":"PathIsPrefixA"}

@@ -1,13 +1,13 @@
 {"/rva":118464,"/size":0,"/vaddr":6442569408,"@id":"#ordinal190"}
-{"/rva":135456,"/size":0,"/vaddr":6442586400,"@id":"#ordinal549"}
-{"/rva":234280,"/size":0,"/vaddr":6442685224,"@id":"??_C@_1M@OCJIBIJ@?$AAi?$AAn?$AAt?$AA3?$AA2?$AA?$AA@"}
+{"/rva":135472,"/size":0,"/vaddr":6442586416,"@id":"#ordinal549"}
+{"/rva":234328,"/size":0,"/vaddr":6442685272,"@id":"??_C@_1M@OCJIBIJ@?$AAi?$AAn?$AAt?$AA3?$AA2?$AA?$AA@"}
 {"/rva":17856,"/size":64,"/vaddr":6442468800,"@id":"?AppendPtr@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAAJPEAUPROPVALUERESULT@@PEAH@Z"}
-{"/rva":144404,"/size":216,"/vaddr":6442595348,"@id":"?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z"}
+{"/rva":144420,"/size":216,"/vaddr":6442595364,"@id":"?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z"}
 {"/rva":305904,"/size":0,"/vaddr":6442756848,"@id":"?objectCount_@ModuleBase@Details@WRL@Microsoft@@1KC"}
-{"/rva":234848,"/size":0,"/vaddr":6442685792,"@id":"CLSID_PrivateProfile"}
+{"/rva":234896,"/size":0,"/vaddr":6442685840,"@id":"CLSID_PrivateProfile"}
 {"/rva":85952,"/size":0,"/vaddr":6442536896,"@id":"IStream_WriteStr"}
-{"/rva":137536,"/size":16,"/vaddr":6442588480,"@id":"SHPropertyBag_ReadBSTR"}
-{"/rva":167652,"/size":132,"/vaddr":6442618596,"@id":"TaskDialogIndirect"}
+{"/rva":137552,"/size":16,"/vaddr":6442588496,"@id":"SHPropertyBag_ReadBSTR"}
+{"/rva":167668,"/size":132,"/vaddr":6442618612,"@id":"TaskDialogIndirect"}
 {"/rva":85936,"/size":16,"/vaddr":6442536880,"@id":"UrlUnescapeAStub"}
 {"/rva":184992,"/size":0,"/vaddr":6442635936,"@id":"WPP_ThisDir_CTLGUID_ShellTraceHomeGroupProvider"}
 {"/rva":174984,"/size":0,"/vaddr":6442625928,"@id":"__imp_CreateActCtxW"}
@@ -16,4 +16,4 @@
 {"/rva":175824,"/size":0,"/vaddr":6442626768,"@id":"__imp__lock"}
 {"/rva":66448,"/size":32,"/vaddr":6442517392,"@id":"__imp_load_PathIsNetworkPathW"}
 {"/rva":58496,"/size":32,"/vaddr":6442509440,"@id":"__imp_load_SHEvaluateSystemCommandTemplate"}
-{"/rva":267080,"/size":0,"/vaddr":6442718024,"@id":"SHCORE_NULL_THUNK_DATA_DLB"}
+{"/rva":267128,"/size":0,"/vaddr":6442718072,"@id":"SHCORE_NULL_THUNK_DATA_DLB"}
