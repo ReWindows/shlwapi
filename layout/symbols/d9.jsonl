@@ -1,8 +1,8 @@
-{"/rva":9504,"/size":80,"/vaddr":6442460448,"@id":"IsCharPunctW_Forwarder"}
+{"/rva":9536,"/size":80,"/vaddr":6442460480,"@id":"IsCharPunctW_Forwarder"}
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsQuerySourceCreateFromKeyPresent"}
 {"/rva":45770,"/size":0,"/vaddr":6442496714,"@id":"PathIsUNCW"}
 {"/rva":46740,"/size":0,"/vaddr":6442497684,"@id":"PathRemoveBackslashA"}
-{"/rva":17264,"/size":96,"/vaddr":6442468208,"@id":"SHFillRectClr_Forwarder"}
-{"/rva":19872,"/size":0,"/vaddr":6442470816,"@id":"SHPinDllOfCLSID"}
-{"/procedure_size":18,"/rva":23058,"/size":18,"/vaddr":6442474002,"@id":"__DllMainCRTStartup$filt$3"}
+{"/rva":17296,"/size":96,"/vaddr":6442468240,"@id":"SHFillRectClr_Forwarder"}
+{"/rva":19904,"/size":0,"/vaddr":6442470848,"@id":"SHPinDllOfCLSID"}
+{"/procedure_size":18,"/rva":23090,"/size":18,"/vaddr":6442474034,"@id":"__DllMainCRTStartup$filt$3"}
 {"/rva":69712,"/size":0,"/vaddr":6442520656,"@id":"__imp_SHCreateShellPalette"}

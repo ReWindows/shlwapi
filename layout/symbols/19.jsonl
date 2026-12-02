@@ -3,7 +3,7 @@
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_QueryServiceExecPresent"}
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHAddDataBlockPresent"}
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHInvokeCommandPresent"}
-{"/rva":19376,"/size":96,"/vaddr":6442470320,"@id":"SHIsExpandableFolder_Forwarder"}
+{"/rva":19408,"/size":96,"/vaddr":6442470352,"@id":"SHIsExpandableFolder_Forwarder"}
 {"/rva":54698,"/size":0,"/vaddr":6442505642,"@id":"StrChrIW"}
-{"/rva":22032,"/size":0,"/vaddr":6442472976,"@id":"StrFormatByteSizeEx"}
+{"/rva":22064,"/size":0,"/vaddr":6442473008,"@id":"StrFormatByteSizeEx"}
 {"/rva":30264,"/size":0,"/vaddr":6442481208,"@id":"__guard_iat_table"}

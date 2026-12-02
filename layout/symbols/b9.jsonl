@@ -1,5 +1,5 @@
 {"/rva":41847,"/size":0,"/vaddr":6442492791,"@id":"IsCharSpaceW"}
-{"/rva":16496,"/size":112,"/vaddr":6442467440,"@id":"SHCreatePropertyBagOnProfileSection_Forwarder"}
-{"/rva":18944,"/size":144,"/vaddr":6442469888,"@id":"SHInvokeCommandWithFlagsAndSite_Forwarder"}
+{"/rva":16528,"/size":112,"/vaddr":6442467472,"@id":"SHCreatePropertyBagOnProfileSection_Forwarder"}
+{"/rva":18976,"/size":144,"/vaddr":6442469920,"@id":"SHInvokeCommandWithFlagsAndSite_Forwarder"}
 {"/rva":69744,"/size":0,"/vaddr":6442520688,"@id":"__imp_IUnknown_Exec"}
 {"/rva":70376,"/size":0,"/vaddr":6442521320,"@id":"__imp_SHReadDataBlockList"}

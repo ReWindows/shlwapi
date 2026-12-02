@@ -1,7 +1,7 @@
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHRegisterClassWPresent"}
 {"/rva":47364,"/size":0,"/vaddr":6442498308,"@id":"PathRenameExtensionA"}
-{"/rva":20752,"/size":128,"/vaddr":6442471696,"@id":"SHSetIniStringW_Forwarder"}
+{"/rva":20784,"/size":128,"/vaddr":6442471728,"@id":"SHSetIniStringW_Forwarder"}
 {"/rva":4104,"/size":232,"/vaddr":6442455048,"@id":"_CRT_INIT"}
-{"/procedure_size":16,"/rva":23094,"/size":16,"/vaddr":6442474038,"@id":"__DllMainCRTStartup$fin$5"}
+{"/procedure_size":16,"/rva":23126,"/size":16,"/vaddr":6442474070,"@id":"__DllMainCRTStartup$fin$5"}
 {"/rva":31000,"/size":0,"/vaddr":6442481944,"@id":"__pfnDliFailureHook2"}
 {"/rva":34776,"/size":0,"/vaddr":6442485720,"@id":"ext-ms-win-shell-shlwapi-l1-1-2_NULL_THUNK_DATA_DLB"}

@@ -1,7 +1,7 @@
-{"/rva":11040,"/size":0,"/vaddr":6442461984,"@id":"AssocQueryStringByKeyW"}
-{"/rva":13552,"/size":112,"/vaddr":6442464496,"@id":"IUnknown_QueryServicePropertyBag_Forwarder"}
+{"/rva":11072,"/size":0,"/vaddr":6442462016,"@id":"AssocQueryStringByKeyW"}
+{"/rva":13584,"/size":112,"/vaddr":6442464528,"@id":"IUnknown_QueryServicePropertyBag_Forwarder"}
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHAutoCompletePresent"}
 {"/rva":49770,"/size":0,"/vaddr":6442500714,"@id":"SHEnumKeyExW"}
-{"/rva":22368,"/size":112,"/vaddr":6442473312,"@id":"StrRetToBufW_Forwarder"}
+{"/rva":22400,"/size":112,"/vaddr":6442473344,"@id":"StrRetToBufW_Forwarder"}
 {"/rva":70296,"/size":0,"/vaddr":6442521240,"@id":"__imp_SHSetDefaultDialogFont"}
 {"/rva":5867,"/size":139,"/vaddr":6442456811,"@id":"__imp_load_PathUnExpandEnvStringsForUserW"}

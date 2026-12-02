@@ -1,6 +1,6 @@
-{"/rva":18464,"/size":0,"/vaddr":6442469408,"@id":"#ordinal635"}
+{"/rva":18496,"/size":0,"/vaddr":6442469440,"@id":"#ordinal635"}
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsCharUpperNoDBCSWPresent"}
 {"/rva":5644,"/size":0,"/vaddr":6442456588,"@id":"IsSHIsChildOrSelfPresent"}
-{"/rva":16832,"/size":80,"/vaddr":6442467776,"@id":"SHCreateShellPalette_Forwarder"}
+{"/rva":16864,"/size":80,"/vaddr":6442467808,"@id":"SHCreateShellPalette_Forwarder"}
 {"/rva":70568,"/size":0,"/vaddr":6442521512,"@id":"__imp_AssocCopyVerbs"}
 {"/rva":29304,"/size":0,"/vaddr":6442480248,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

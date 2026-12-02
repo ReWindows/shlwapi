@@ -1,7 +1,7 @@
-{"/rva":21488,"/size":0,"/vaddr":6442472432,"@id":"#ordinal268"}
+{"/rva":21520,"/size":0,"/vaddr":6442472464,"@id":"#ordinal268"}
 {"/rva":46567,"/size":0,"/vaddr":6442497511,"@id":"PathRelativePathToA"}
 {"/rva":49522,"/size":0,"/vaddr":6442500466,"@id":"SHDeleteKeyW"}
-{"/rva":21296,"/size":80,"/vaddr":6442472240,"@id":"SHStripMneumonicW_Forwarder"}
+{"/rva":21328,"/size":80,"/vaddr":6442472272,"@id":"SHStripMneumonicW_Forwarder"}
 {"/rva":56813,"/size":0,"/vaddr":6442507757,"@id":"StrStrA"}
 {"/rva":58644,"/size":0,"/vaddr":6442509588,"@id":"UrlHashW"}
 {"/rva":29472,"/size":0,"/vaddr":6442480416,"@id":"__guard_xfg_dispatch_icall_fptr"}

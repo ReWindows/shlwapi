@@ -1,5 +1,5 @@
-{"/rva":11168,"/size":0,"/vaddr":6442462112,"@id":"AssocQueryStringW"}
+{"/rva":11200,"/size":0,"/vaddr":6442462144,"@id":"AssocQueryStringW"}
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsColorHLSToRGBPresent"}
 {"/rva":52679,"/size":0,"/vaddr":6442503623,"@id":"SHRegQueryInfoUSKeyA"}
-{"/rva":10048,"/size":80,"/vaddr":6442460992,"@id":"SHTruncateString_Forwarder"}
+{"/rva":10080,"/size":80,"/vaddr":6442461024,"@id":"SHTruncateString_Forwarder"}
 {"/rva":7508,"/size":18,"/vaddr":6442458452,"@id":"__imp_load_SHSetIniStringW"}

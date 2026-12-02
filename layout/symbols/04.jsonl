@@ -1,4 +1,4 @@
-{"/rva":18688,"/size":0,"/vaddr":6442469632,"@id":"#ordinal639"}
-{"/procedure_size":18,"/rva":23022,"/size":18,"/vaddr":6442473966,"@id":"__DllMainCRTStartup$filt$1"}
+{"/rva":18720,"/size":0,"/vaddr":6442469664,"@id":"#ordinal639"}
+{"/procedure_size":18,"/rva":23054,"/size":18,"/vaddr":6442473998,"@id":"__DllMainCRTStartup$filt$1"}
 {"/rva":69856,"/size":0,"/vaddr":6442520800,"@id":"__imp_SHGetPerScreenResName"}
 {"/rva":7670,"/size":18,"/vaddr":6442458614,"@id":"__imp_load_IShellFolder_ParseDisplayName"}

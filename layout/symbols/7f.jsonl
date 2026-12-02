@@ -1,7 +1,7 @@
-{"/rva":20992,"/size":112,"/vaddr":6442471936,"@id":"SHSimulateDrop_Forwarder"}
+{"/rva":21024,"/size":112,"/vaddr":6442471968,"@id":"SHSimulateDrop_Forwarder"}
 {"/rva":57297,"/size":0,"/vaddr":6442508241,"@id":"StrToIntA"}
 {"/rva":58285,"/size":0,"/vaddr":6442509229,"@id":"UrlEscapeW"}
 {"/rva":69680,"/size":0,"/vaddr":6442520624,"@id":"__imp_SHCreateWorkerWindowW"}
 {"/rva":6343,"/size":18,"/vaddr":6442457287,"@id":"__imp_load_PathCompactPathExW"}
 {"/rva":7616,"/size":18,"/vaddr":6442458560,"@id":"__imp_load_SHGetRestriction"}
-{"/rva":9184,"/size":80,"/vaddr":6442460128,"@id":"wvnsprintfW"}
+{"/rva":9216,"/size":80,"/vaddr":6442460160,"@id":"wvnsprintfW"}

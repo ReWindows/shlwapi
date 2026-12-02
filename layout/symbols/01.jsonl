@@ -1,5 +1,5 @@
 {"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsAssocIsDangerousPresent"}
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_CPContainerInvokeIndirectPresent"}
-{"/rva":10128,"/size":96,"/vaddr":6442461072,"@id":"SHUnicodeToAnsiCP_Forwarder"}
+{"/rva":10160,"/size":96,"/vaddr":6442461104,"@id":"SHUnicodeToAnsiCP_Forwarder"}
 {"/rva":70592,"/size":0,"/vaddr":6442521536,"@id":"__imp_SHInvokeCommand"}
 {"/rva":8115,"/size":18,"/vaddr":6442459059,"@id":"__imp_load_SHInvokeCommandOnContextMenuEx"}

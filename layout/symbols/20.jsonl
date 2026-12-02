@@ -1,5 +1,5 @@
 {"/rva":40788,"/size":0,"/vaddr":6442491732,"@id":"GetAcceptLanguagesW"}
-{"/rva":13216,"/size":96,"/vaddr":6442464160,"@id":"IUnknown_OnFocusChangeIS_Forwarder"}
-{"/rva":9264,"/size":80,"/vaddr":6442460208,"@id":"IsCharBlankW_Forwarder"}
+{"/rva":13248,"/size":96,"/vaddr":6442464192,"@id":"IUnknown_OnFocusChangeIS_Forwarder"}
+{"/rva":9296,"/size":80,"/vaddr":6442460240,"@id":"IsCharBlankW_Forwarder"}
 {"/rva":55830,"/size":0,"/vaddr":6442506774,"@id":"StrCpyNW"}
 {"/rva":70064,"/size":0,"/vaddr":6442521008,"@id":"__imp_SHCreatePropertyBagOnProfileSection"}

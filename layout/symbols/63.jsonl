@@ -1,7 +1,7 @@
-{"/rva":20352,"/size":0,"/vaddr":6442471296,"@id":"#ordinal221"}
-{"/rva":10400,"/size":0,"/vaddr":6442461344,"@id":"AssocGetPerceivedType"}
-{"/rva":13456,"/size":96,"/vaddr":6442464400,"@id":"IUnknown_QueryServiceForWebBrowserApp_Forwarder"}
+{"/rva":20384,"/size":0,"/vaddr":6442471328,"@id":"#ordinal221"}
+{"/rva":10432,"/size":0,"/vaddr":6442461376,"@id":"AssocGetPerceivedType"}
+{"/rva":13488,"/size":96,"/vaddr":6442464432,"@id":"IUnknown_QueryServiceForWebBrowserApp_Forwarder"}
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsColorRGBToHLSPresent"}
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_UIActivateIOPresent"}
-{"/rva":19088,"/size":112,"/vaddr":6442470032,"@id":"SHInvokeCommand_Forwarder"}
+{"/rva":19120,"/size":112,"/vaddr":6442470064,"@id":"SHInvokeCommand_Forwarder"}
 {"/rva":7004,"/size":18,"/vaddr":6442457948,"@id":"__imp_load_SHPinDllOfCLSID"}

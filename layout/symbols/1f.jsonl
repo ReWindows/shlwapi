@@ -1,8 +1,8 @@
-{"/rva":11296,"/size":0,"/vaddr":6442462240,"@id":"#ordinal581"}
-{"/rva":11472,"/size":0,"/vaddr":6442462416,"@id":"ColorHLSToRGB"}
+{"/rva":11328,"/size":0,"/vaddr":6442462272,"@id":"#ordinal581"}
+{"/rva":11504,"/size":0,"/vaddr":6442462448,"@id":"ColorHLSToRGB"}
 {"/rva":42716,"/size":0,"/vaddr":6442493660,"@id":"PathCanonicalizeW"}
 {"/rva":42918,"/size":0,"/vaddr":6442493862,"@id":"PathCommonPrefixA"}
-{"/rva":20112,"/size":80,"/vaddr":6442471056,"@id":"SHReadDataBlockList_Forwarder"}
+{"/rva":20144,"/size":80,"/vaddr":6442471088,"@id":"SHReadDataBlockList_Forwarder"}
 {"/rva":32580,"/size":0,"/vaddr":6442483524,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_shell_shlwapi_l1_1_0_dll"}
 {"/rva":29280,"/size":0,"/vaddr":6442480224,"@id":"__imp_GetCurrentProcessId"}
 {"/rva":70584,"/size":0,"/vaddr":6442521528,"@id":"__imp_SHRemoveDataBlock"}

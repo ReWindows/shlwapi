@@ -1,5 +1,5 @@
 {"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHGetMenuFromIDPresent"}
 {"/rva":49830,"/size":0,"/vaddr":6442500774,"@id":"SHEnumValueA"}
-{"/rva":17056,"/size":80,"/vaddr":6442468000,"@id":"SHExpandEnvironmentStringsAlloc_Forwarder"}
+{"/rva":17088,"/size":80,"/vaddr":6442468032,"@id":"SHExpandEnvironmentStringsAlloc_Forwarder"}
 {"/rva":29336,"/size":0,"/vaddr":6442480280,"@id":"__imp_IsCharCntrlW"}
 {"/rva":70416,"/size":0,"/vaddr":6442521360,"@id":"__imp_SHSendMessageBroadcastW"}
