@@ -1,12 +1,1 @@
-{"/rva":291199,"/size":0,"/vaddr":6442742143,"@id":"#ordinal149"}
-{"/rva":112960,"/size":0,"/vaddr":6442563904,"@id":"#ordinal407"}
-{"/rva":145616,"/size":0,"/vaddr":6442596560,"@id":"CCDllGetVersion"}
-{"/rva":52000,"/size":16,"/vaddr":6442502944,"@id":"SHCreateThreadStub"}
-{"/rva":133344,"/size":48,"/vaddr":6442584288,"@id":"SHInvokeCommand"}
-{"/rva":38192,"/size":0,"/vaddr":6442489136,"@id":"StrCmpW"}
-{"/rva":124728,"/size":264,"/vaddr":6442575672,"@id":"_StrFromTimeIntervalW"}
-{"/rva":324568,"/size":0,"/vaddr":6442775512,"@id":"__imp_CoUninitialize"}
-{"/rva":183872,"/size":0,"/vaddr":6442634816,"@id":"__imp_GetDIBits"}
-{"/rva":187288,"/size":0,"/vaddr":6442638232,"@id":"__imp_IsInternetESCEnabled"}
-{"/rva":187264,"/size":0,"/vaddr":6442638208,"@id":"__imp_UrlCombineW"}
-{"/rva":187464,"/size":0,"/vaddr":6442638408,"@id":"__imp___CxxFrameHandler3"}
+{"/rva":28214,"/size":0,"/vaddr":6442479158,"@id":"StrCmpW"}

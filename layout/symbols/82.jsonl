@@ -1,12 +1,2 @@
-{"/rva":282273,"/size":0,"/vaddr":6442733217,"@id":"#ordinal308"}
-{"/rva":152000,"/size":0,"/vaddr":6442602944,"@id":"#ordinal499"}
-{"/rva":192872,"/size":0,"/vaddr":6442643816,"@id":"??_C@_1CG@KKHIJFLG@?$AAB?$AAa?$AAg?$AAs?$AA?2?$AA?$CF?$AAd?$AA?2?$AA?$CF?$AAs?$AA?2?$AAI?$AAn?$AAh?$AAe?$AAr?$AAi?$AAt?$AA?$AA@"}
-{"/rva":86944,"/size":12,"/vaddr":6442537888,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/procedure_size":310,"/rva":23184,"/size":310,"/vaddr":6442474128,"@id":"CXMLPropStoreSaxParser::_CreateSchemaCollection"}
-{"/rva":58688,"/size":0,"/vaddr":6442509632,"@id":"PathGetDriveNumberW"}
-{"/rva":54400,"/size":16,"/vaddr":6442505344,"@id":"SHAnsiToUnicodeStub"}
-{"/rva":88176,"/size":0,"/vaddr":6442539120,"@id":"SHRegCloseUSKey"}
-{"/rva":88320,"/size":16,"/vaddr":6442539264,"@id":"SHRegEnumUSValueAStub"}
-{"/rva":324000,"/size":0,"/vaddr":6442774944,"@id":"__imp_PSPropertyBag_WriteUnknown"}
-{"/rva":185272,"/size":0,"/vaddr":6442636216,"@id":"__imp_SHRegDeleteUSValueW"}
-{"/rva":267480,"/size":0,"/vaddr":6442718424,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":17422,"/size":0,"/vaddr":6442468366,"@id":"PathGetDriveNumberW"}
+{"/rva":23562,"/size":0,"/vaddr":6442474506,"@id":"SHRegCloseUSKey"}

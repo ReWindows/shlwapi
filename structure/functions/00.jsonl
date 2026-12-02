@@ -1,3 +1,1 @@
-{"@id":"??$_InitializeHelper@V<lambda_ba3db7aa6f4c4ff7c0aefa43081dccfe>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_ba3db7aa6f4c4ff7c0aefa43081dccfe>@@@Z","symbol_ids":["??$_InitializeHelper@V<lambda_ba3db7aa6f4c4ff7c0aefa43081dccfe>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_ba3db7aa6f4c4ff7c0aefa43081dccfe>@@@Z","Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_InitializeHelper<<lambda_ba3db7aa6f4c4ff7c0aefa43081dccfe> >"]}
-{"@id":"PathFileExistsA","symbol_ids":["PathFileExistsA","PathFileExistsAStub"]}
-{"@id":"SHFormatDateTimeW","symbol_ids":["SHFormatDateTimeW"]}
+{"@id":"_TlgEnableCallback","symbol_ids":["_TlgEnableCallback"]}

@@ -1,15 +1,2 @@
-{"/rva":133712,"/size":0,"/vaddr":6442584656,"@id":"#ordinal195"}
-{"/rva":59312,"/size":0,"/vaddr":6442510256,"@id":"#ordinal317"}
-{"/rva":133328,"/size":0,"/vaddr":6442584272,"@id":"#ordinal342"}
-{"/rva":245472,"/size":0,"/vaddr":6442696416,"@id":"??_C@_1EK@PKOMPADJ@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAS?$AAe?$AAt?$AAt@"}
-{"/rva":142304,"/size":0,"/vaddr":6442593248,"@id":"??_E?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/rva":151104,"/size":256,"/vaddr":6442602048,"@id":"SHCreatePropertyBagOnProfileSection"}
-{"/rva":97328,"/size":0,"/vaddr":6442548272,"@id":"SHGetValueA"}
-{"/rva":88208,"/size":0,"/vaddr":6442539152,"@id":"SHRegCreateUSKeyW"}
-{"/rva":58272,"/size":176,"/vaddr":6442509216,"@id":"SHSimulateDrop"}
-{"/rva":88608,"/size":16,"/vaddr":6442539552,"@id":"StrCatBuffAStub"}
-{"/rva":309848,"/size":0,"/vaddr":6442760792,"@id":"__hmod__ADVAPI32_dll"}
-{"/rva":184184,"/size":0,"/vaddr":6442635128,"@id":"__imp_CreateWindowExA"}
-{"/rva":185864,"/size":0,"/vaddr":6442636808,"@id":"__imp_PathFindFileNameW"}
-{"/rva":126400,"/size":80,"/vaddr":6442577344,"@id":"wnsprintfW"}
-{"/rva":325088,"/size":0,"/vaddr":6442776032,"@id":"api-ms-win-shcore-sysinfo-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":22838,"/size":0,"/vaddr":6442473782,"@id":"SHGetValueA"}
+{"/rva":23720,"/size":0,"/vaddr":6442474664,"@id":"SHRegCreateUSKeyW"}

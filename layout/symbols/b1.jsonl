@@ -1,7 +1,1 @@
-{"/rva":285430,"/size":0,"/vaddr":6442736374,"@id":"#ordinal405"}
-{"/rva":123008,"/size":112,"/vaddr":6442573952,"@id":"FDSA_DeleteItem"}
-{"/rva":87856,"/size":0,"/vaddr":6442538800,"@id":"PathMatchSpecW"}
-{"/rva":97424,"/size":16,"/vaddr":6442548368,"@id":"SHQueryInfoKeyWStub"}
-{"/rva":47104,"/size":16,"/vaddr":6442498048,"@id":"StrCmpICWStub"}
-{"/rva":323904,"/size":0,"/vaddr":6442774848,"@id":"__imp_PSPropertyBag_WriteULONGLONG"}
-{"/rva":185784,"/size":0,"/vaddr":6442636728,"@id":"__imp_PathMatchSpecExA"}
+{"/rva":19119,"/size":0,"/vaddr":6442470063,"@id":"PathMatchSpecW"}
