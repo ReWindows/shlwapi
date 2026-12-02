@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17824,"/size":224,"@id":"FixSlashesAndColonW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164744,"/size":432,"@id":"?DithScan24to8@@YAXPEAEPEBEPEBUtagRGBQUAD@@1PEAUERRBUF@@3III@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38624,"/size":116,"@id":"?Read@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116260,"/size":111,"@id":"RtlpDetermineVersionResourceValueLengthInBytes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66080,"/size":16,"@id":"SHUnicodeToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44943,"/size":12,"@id":"__imp_load_IStream_Copy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43072,"/size":32,"@id":"__imp_load_SHRegGetValueFromHKCUHKLM"}

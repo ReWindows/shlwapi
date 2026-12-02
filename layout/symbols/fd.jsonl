@@ -1,2 +1,12 @@
-{"/rva":63394,"/size":0,"/vaddr":6442514338,"@id":"IStream_Write"}
-{"/rva":25968,"/size":256,"/vaddr":6442476912,"@id":"SHFindDataBlock_Forwarder"}
+{"/rva":160704,"/size":0,"/vaddr":6442611648,"@id":"#ordinal228"}
+{"/rva":281801,"/size":0,"/vaddr":6442732745,"@id":"#ordinal628"}
+{"/rva":57476,"/size":168,"/vaddr":6442508420,"@id":"??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z"}
+{"/rva":197376,"/size":0,"/vaddr":6442648320,"@id":"??_C@_19HIIPOLND@?$AA?4?$AAw?$AAs?$AAf?$AA?$AA@"}
+{"/rva":306724,"/size":0,"/vaddr":6442757668,"@id":"?s_langID@?1??IsBiDiLocalizedSystemEx@@YAHPEAG@Z@4GA"}
+{"/rva":16696,"/size":88,"/vaddr":6442467640,"@id":"IDListContainerIsConsistent"}
+{"/rva":65440,"/size":0,"/vaddr":6442516384,"@id":"IStream_Write"}
+{"/rva":56192,"/size":16,"/vaddr":6442507136,"@id":"SHRegEnumUSValueWStub"}
+{"/rva":56512,"/size":16,"/vaddr":6442507456,"@id":"StrCatChainWStub"}
+{"/rva":182320,"/size":0,"/vaddr":6442633264,"@id":"__imp_StrPBrkA"}
+{"/rva":44714,"/size":133,"/vaddr":6442495658,"@id":"__imp_load_IsOS"}
+{"/rva":39903,"/size":12,"/vaddr":6442490847,"@id":"__imp_load_PSPropertyBag_WriteStream"}

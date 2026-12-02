@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36718,"/size":12,"@id":"__imp_load_FDSA_DeleteItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105456,"/size":80,"@id":"#ordinal640"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48464,"/size":16,"@id":"?Release@CXMLPropStore@@WBA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120700,"/size":252,"@id":"?_PruneMRUTree@CViewStatePropertyBag@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20448,"/size":8,"@id":"SHDeleteValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39735,"/size":12,"@id":"__imp_load_PSPropertyBag_WriteLONG"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44161,"/size":12,"@id":"__imp_load_SHRegSetPathA"}

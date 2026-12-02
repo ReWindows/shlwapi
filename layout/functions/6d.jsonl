@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35635,"/size":133,"@id":"__imp_load_SHGetInverseCMAP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104400,"/size":32,"@id":"#ordinal181"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48496,"/size":16,"@id":"?Release@CXMLPropStore@@WCA@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64280,"/size":72,"@id":"?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151616,"/size":1760,"@id":"?endElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z"}

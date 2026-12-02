@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36874,"/size":12,"@id":"__imp_load_SHAddDataBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118800,"/size":32,"@id":"#ordinal121"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117352,"/size":91,"@id":"RtlpUntrustedStringLengthW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39374,"/size":12,"@id":"__imp_load_SHGetDataFromIDListW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44618,"/size":12,"@id":"__imp_load_SHRegDuplicateHKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48091,"/size":6,"@id":"memcpy"}

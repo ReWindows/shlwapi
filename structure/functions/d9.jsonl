@@ -1,1 +1,6 @@
-{"@id":"SHPinDllOfCLSID","symbol_ids":["SHPinDllOfCLSID","SHPinDllOfCLSID_Forwarder"]}
+{"@id":"PathIsUNCW","symbol_ids":["PathIsUNCW","PathIsUNCWStub"]}
+{"@id":"PathRemoveBackslashA","symbol_ids":["PathRemoveBackslashA","PathRemoveBackslashAStub"]}
+{"@id":"SHPinDllOfCLSID","symbol_ids":["SHPinDllOfCLSID"]}
+{"@id":"__DllMainCRTStartup$filt$3","symbol_ids":["__DllMainCRTStartup$filt$3"]}
+{"@id":"__imp_load_CoTaskMemAlloc","symbol_ids":["__imp_load_CoTaskMemAlloc"]}
+{"@id":"__imp_load_SHOpenRegStreamW","symbol_ids":["__imp_load_SHOpenRegStreamW"]}

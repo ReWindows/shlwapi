@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35332,"/size":80,"@id":"IsAssocCreatePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36249,"/size":12,"@id":"__imp_load_MayQSForward"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36189,"/size":12,"@id":"__imp_load_SHIsExpandableFolder"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40327,"/size":6,"@id":"RtlWakeAllConditionVariable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4720,"/size":16,"@id":"StrCmpIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57328,"/size":8,"@id":"UrlUnescapeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44558,"/size":12,"@id":"__imp_load_SHCreateStreamOnFileA"}

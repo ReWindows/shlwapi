@@ -1,1 +1,5 @@
-{"@id":"PathFileExistsAndAttributesA","symbol_ids":["PathFileExistsAndAttributesA","PathFileExistsAndAttributesA_Forwarder"]}
+{"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z","symbol_ids":["?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"]}
+{"@id":"PathIsUNCA","symbol_ids":["PathIsUNCA","PathIsUNCAStub"]}
+{"@id":"SHAnsiToUnicode","symbol_ids":["SHAnsiToUnicode","SHAnsiToUnicodeStub"]}
+{"@id":"SHRegDeleteEmptyUSKeyW","symbol_ids":["SHRegDeleteEmptyUSKeyW","SHRegDeleteEmptyUSKeyWStub"]}
+{"@id":"__imp_load_SHUnlockShared","symbol_ids":["__imp_load_SHUnlockShared"]}

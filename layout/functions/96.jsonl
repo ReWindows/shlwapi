@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":62556,"/size":24,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65648,"/size":16,"@id":"SHDeleteEmptyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56080,"/size":16,"@id":"SHRegDeleteEmptyUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45008,"/size":127,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47088,"/size":133,"@id":"__imp_load_ApphelpCheckShellObject"}

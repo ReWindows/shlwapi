@@ -1,1 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36814,"/size":12,"@id":"__imp_load_SHGetRestriction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40333,"/size":19,"@id":"RtlSleepConditionVariableSRW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56976,"/size":16,"@id":"StrToIntA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19040,"/size":16,"@id":"UrlEscapeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96560,"/size":64,"@id":"wvnsprintfW"}

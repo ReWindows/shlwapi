@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":256,"@id":"SHRemoveDataBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36624,"/size":144,"@id":"#ordinal178"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101936,"/size":128,"@id":"#ordinal481"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31584,"/size":16,"@id":"?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44173,"/size":12,"@id":"__imp_load_SHEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45218,"/size":12,"@id":"__imp_load_SHWindowsPolicyGetValue"}

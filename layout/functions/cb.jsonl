@@ -1,2 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33568,"/size":16,"@id":"MIME_GetExtensionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6176,"/size":240,"@id":"SHGetInverseCMAP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123936,"/size":240,"@id":"#ordinal472"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65504,"/size":16,"@id":"PathBuildRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93904,"/size":144,"@id":"SHGetInverseCMAP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6352,"/size":82,"@id":"StringCopyWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45742,"/size":12,"@id":"__imp_load_ExpandEnvironmentStringsForUserW"}
