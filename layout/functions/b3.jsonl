@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7848,"/size":242,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147232,"/size":72,"@id":"DllGetClassObject"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99952,"/size":832,"@id":"PathCompactPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46352,"/size":16,"@id":"PathFindFileNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5048,"/size":242,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBGPEAGK@Z0112I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118496,"/size":64,"@id":"DllGetClassObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70016,"/size":832,"@id":"PathCompactPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17872,"/size":16,"@id":"PathFindFileNameW"}

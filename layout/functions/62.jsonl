@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":49248,"/size":144,"@id":"#ordinal173"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96656,"/size":96,"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87296,"/size":16,"@id":"PathAddBackslashA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65792,"/size":32,"@id":"__imp_load_IStream_Write"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69616,"/size":32,"@id":"__imp_load_SysAllocStringByteLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37216,"/size":136,"@id":"#ordinal173"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56416,"/size":16,"@id":"PathAddBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44139,"/size":12,"@id":"__imp_load_IStream_Write"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46043,"/size":12,"@id":"__imp_load_SysAllocStringByteLen"}

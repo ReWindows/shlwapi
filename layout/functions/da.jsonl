@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":154544,"/size":48,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@UISAXErrorHandler@@VNil@Details@23@V6723@V6723@V6723@V6723@V6723@V6723@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35712,"/size":84,"@id":"?Alloc@CTCoAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":10336,"/size":58,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126452,"/size":180,"@id":"StringCchVPrintfExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70464,"/size":32,"@id":"__imp_load_SetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128400,"/size":48,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@UISAXErrorHandler@@VNil@Details@23@V6723@V6723@V6723@V6723@V6723@V6723@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17656,"/size":80,"@id":"?Alloc@CTCoAllocPolicy@@SAJPEAXK_KPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9240,"/size":58,"@id":"?StringCchCopyW@@YAJPEAG_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23812,"/size":96,"@id":"?_ReadUpgradeBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96972,"/size":172,"@id":"StringCchVPrintfExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46628,"/size":12,"@id":"__imp_load_SetWindowLongW"}

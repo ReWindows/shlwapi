@@ -1,11 +1,12 @@
-{"/rva":8368,"/size":0,"/vaddr":6442459312,"@id":"#ordinal621"}
-{"/rva":285408,"/size":0,"/vaddr":6442736352,"@id":"#ordinal73"}
-{"/rva":154640,"/size":64,"/vaddr":6442605584,"@id":"??_GCStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z"}
-{"/procedure_size":704,"/rva":97520,"/size":704,"/vaddr":6442548464,"@id":"ApplyDefaultExts#1"}
-{"/rva":132432,"/size":224,"/vaddr":6442583376,"@id":"IWebBrowser_Navigate2"}
-{"/rva":87232,"/size":0,"/vaddr":6442538176,"@id":"IsCharSpaceA"}
-{"/rva":47696,"/size":16,"/vaddr":6442498640,"@id":"UrlCanonicalizeWStub"}
-{"/rva":270256,"/size":0,"/vaddr":6442721200,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_1_dll"}
-{"/rva":296100,"/size":0,"/vaddr":6442747044,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
-{"/rva":188856,"/size":0,"/vaddr":6442639800,"@id":"__imp_GlobalLock"}
-{"/rva":188632,"/size":0,"/vaddr":6442639576,"@id":"__imp_SetLastError"}
+{"/rva":155008,"/size":0,"/vaddr":6442605952,"@id":"#ordinal621"}
+{"/rva":274736,"/size":0,"/vaddr":6442725680,"@id":"#ordinal73"}
+{"/rva":128496,"/size":48,"/vaddr":6442579440,"@id":"??_GCStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z"}
+{"/procedure_size":931,"/rva":5632,"/size":931,"/vaddr":6442456576,"@id":"ApplyDefaultExts#1"}
+{"/procedure_size":306,"/rva":125892,"/size":306,"/vaddr":6442576836,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_0cc3b98b8705d0bb9bf0e95b5e816a0a> >"}
+{"/rva":103808,"/size":224,"/vaddr":6442554752,"@id":"IWebBrowser_Navigate2"}
+{"/rva":56352,"/size":0,"/vaddr":6442507296,"@id":"IsCharSpaceA"}
+{"/rva":19664,"/size":16,"/vaddr":6442470608,"@id":"UrlCanonicalizeWStub"}
+{"/rva":259576,"/size":0,"/vaddr":6442710520,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_core_com_l1_1_1_dll"}
+{"/rva":285428,"/size":0,"/vaddr":6442736372,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":180488,"/size":0,"/vaddr":6442631432,"@id":"__imp_GlobalLock"}
+{"/rva":180272,"/size":0,"/vaddr":6442631216,"@id":"__imp_SetLastError"}

@@ -1,7 +1,6 @@
-{"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z","symbol_ids":["?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z","LoadStreamFromResourceHandle"]}
-{"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z","symbol_ids":["?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z","Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_Initialize"]}
+{"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z","symbol_ids":["?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"]}
+{"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z","symbol_ids":["?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"]}
 {"@id":"CaseConvertPathExceptDBCS","symbol_ids":["CaseConvertPathExceptDBCS"]}
 {"@id":"SHCreateMemStream","symbol_ids":["SHCreateMemStream","SHCreateMemStreamStub"]}
 {"@id":"StrCmpCW","symbol_ids":["StrCmpCW","StrCmpCWStub"]}
 {"@id":"__imp_load_ExpandEnvironmentStringsForUserA","symbol_ids":["__imp_load_ExpandEnvironmentStringsForUserA"]}
-{"@id":"__tailMerge_api_ms_win_shcore_unicodeansi_l1_1_0_dll","symbol_ids":["__tailMerge_api_ms_win_shcore_unicodeansi_l1_1_0_dll"]}

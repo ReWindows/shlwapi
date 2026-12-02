@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":47712,"/size":144,"@id":"#ordinal536"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39344,"/size":64,"@id":"?StringCbLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32672,"/size":80,"@id":"?s_PropVariantResultClear@CXMLPropStoreSaxParser@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43164,"/size":52,"@id":"McGenEventUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117840,"/size":176,"@id":"PathIsContentTypeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87584,"/size":16,"@id":"PathIsLFNFileSpecW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60672,"/size":32,"@id":"__imp_load_PSPropertyBag_ReadBSTR"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67264,"/size":128,"@id":"__tailMerge_api_ms_win_shcore_sysinfo_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36912,"/size":144,"@id":"#ordinal536"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12016,"/size":64,"@id":"?StringCbLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152096,"/size":48,"@id":"?s_PropVariantResultClear@CXMLPropStoreSaxParser@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14520,"/size":56,"@id":"McGenEventUnregister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88368,"/size":176,"@id":"PathIsContentTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56720,"/size":16,"@id":"PathIsLFNFileSpecW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40079,"/size":12,"@id":"__imp_load_PSPropertyBag_ReadBSTR"}

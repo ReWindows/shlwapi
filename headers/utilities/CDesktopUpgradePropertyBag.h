@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from shlwapi.dll by Windissect. 8 member(s).
+// Reconstructed from shlwapi.dll by Windissect. 9 member(s).
 class CDesktopUpgradePropertyBag {
 public:
     // Category: Method | Source: PDB Internal
@@ -14,6 +14,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z
     int _AlreadyUpgraded(HKEY__*);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_GetOldDesktopViewStream@CDesktopUpgradePropertyBag@@AEAAPEAUIStream@@XZ
+    IStream * _GetOldDesktopViewStream();
     // Category: Method | Source: PDB Internal
     // Symbol: ?_NewStreamFromOld@CDesktopUpgradePropertyBag@@AEAAPEAUIStream@@PEAU2@@Z
     IStream * _NewStreamFromOld(IStream *);

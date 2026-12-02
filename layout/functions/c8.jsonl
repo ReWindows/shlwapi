@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":72896,"/size":16,"@id":"?InitNew@CXMLPropStore@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158016,"/size":204,"@id":"?SetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18880,"/size":325,"@id":"?_ReadProp@CXMLPropStore@@IEAAJPEBGGAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72076,"/size":36,"@id":"__GSHandlerCheck"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60448,"/size":32,"@id":"__imp_load_PSStrFormatByteSizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60320,"/size":128,"@id":"__tailMerge_PROPSYS_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30896,"/size":16,"@id":"?InitNew@CXMLPropStore@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136448,"/size":200,"@id":"?SetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147632,"/size":584,"@id":"?_ReadProp@CXMLPropStore@@IEAAJPEBGGAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47896,"/size":32,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39995,"/size":12,"@id":"__imp_load_PSStrFormatByteSizeW"}

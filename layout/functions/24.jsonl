@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":72400,"/size":16,"@id":"?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161368,"/size":544,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87664,"/size":16,"@id":"PathIsSameRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37152,"/size":108,"@id":"SHActivateContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31040,"/size":16,"@id":"?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143068,"/size":536,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56800,"/size":16,"@id":"PathIsSameRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29740,"/size":100,"@id":"SHActivateContext"}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":153168,"/size":16,"@id":"#ordinal520"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155344,"/size":320,"@id":"?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54432,"/size":78,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":111168,"/size":180,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131984,"/size":176,"@id":"IUnknown_QueryStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48688,"/size":16,"@id":"IUnknown_Set"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37776,"/size":208,"@id":"McGenControlCallbackV2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49920,"/size":16,"@id":"PathRemoveFileSpecW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125104,"/size":16,"@id":"#ordinal520"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129584,"/size":304,"@id":"?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129888,"/size":192,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80656,"/size":176,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103232,"/size":176,"@id":"IUnknown_QueryStatus"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18672,"/size":16,"@id":"IUnknown_Set"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10496,"/size":208,"@id":"McGenControlCallbackV2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19424,"/size":16,"@id":"PathRemoveFileSpecW"}

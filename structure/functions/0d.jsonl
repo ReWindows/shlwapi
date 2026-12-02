@@ -5,7 +5,7 @@
 {"@id":"?StaticInitialize@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@CA_NXZ","symbol_ids":["?StaticInitialize@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@CA_NXZ"]}
 {"@id":"?Write@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z","symbol_ids":["?Write@CViewStatePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"]}
 {"@id":"?_AddPropKeysToDSA@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@AEBU_GUID@@@Z","symbol_ids":["?_AddPropKeysToDSA@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@AEBU_GUID@@@Z"]}
-{"@id":"?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ","symbol_ids":["?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ","CXMLPropStoreSaxParser::startDocument"]}
+{"@id":"?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ","symbol_ids":["?startDocument@CXMLPropStoreSaxParser@@UEAAJXZ"]}
 {"@id":"SHQueryInfoKeyA","symbol_ids":["SHQueryInfoKeyA","SHQueryInfoKeyAStub"]}
 {"@id":"StrFromTimeIntervalW","symbol_ids":["StrFromTimeIntervalW"]}
 {"@id":"UrlApplySchemeA","symbol_ids":["UrlApplySchemeA","UrlApplySchemeAStub"]}

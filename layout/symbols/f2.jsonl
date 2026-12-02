@@ -1,7 +1,7 @@
-{"/rva":87200,"/size":0,"/vaddr":6442538144,"@id":"#ordinal33"}
-{"/rva":290326,"/size":0,"/vaddr":6442741270,"@id":"#ordinal565"}
-{"/rva":314104,"/size":0,"/vaddr":6442765048,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
-{"/rva":87552,"/size":16,"/vaddr":6442538496,"@id":"PathIsFileSpecAStub"}
-{"/rva":69808,"/size":32,"/vaddr":6442520752,"@id":"__imp_load_CoInitializeEx"}
-{"/rva":270680,"/size":0,"/vaddr":6442721624,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
-{"/rva":191960,"/size":0,"/vaddr":6442642904,"@id":"ntdll_NULL_THUNK_DATA"}
+{"/rva":56320,"/size":0,"/vaddr":6442507264,"@id":"#ordinal33"}
+{"/rva":279654,"/size":0,"/vaddr":6442730598,"@id":"#ordinal565"}
+{"/rva":305908,"/size":0,"/vaddr":6442756852,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
+{"/rva":56688,"/size":16,"/vaddr":6442507632,"@id":"PathIsFileSpecAStub"}
+{"/rva":46115,"/size":12,"/vaddr":6442497059,"@id":"__imp_load_CoInitializeEx"}
+{"/rva":260000,"/size":0,"/vaddr":6442710944,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
+{"/rva":183584,"/size":0,"/vaddr":6442634528,"@id":"ntdll_NULL_THUNK_DATA"}

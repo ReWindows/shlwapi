@@ -20,6 +20,9 @@ pub struct ATL_CComPtr_struct_IXMLDOMDocument { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_IXMLDOMElement { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtr_struct_IXMLDOMNode { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtr_struct_IXMLDOMNodeList { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -125,6 +128,9 @@ pub struct Microsoft_WRL_ComPtr_struct_IXMLDOMElement { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_ComPtr_struct_IXMLDOMSchemaCollection { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IXMLDOMSchemaCollection2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -149,9 +155,6 @@ pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2
 pub struct Microsoft_WRL_RuntimeClass_struct_Microsoft__WRL__RuntimeClassFlags_2___struct_ISAXContentHandler__struct_ISAXErrorHandler__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil__class_Microsoft__WRL__Details__Nil { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_Wrappers_SRWLock { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct PROPVALUERESULT { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -161,5 +164,5 @@ pub struct ShStrW { _opaque: [u8; 0] }
 pub struct Windows_Internal_NativeString_class_Windows__Internal__CoTaskMemPolicy_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct public__static_class_WRL_Module_1__class_Microsoft_WRL_Details_DefaultModule_1____Details_DefaultModule_1______cdecl_Microsoft_WRL_Module_1__class_Microsoft_WRL_Details_DefaultModule_1____Create_void____2__module { _opaque: [u8; 0] }
+pub struct public__static_class_WRL_Module_1__class_Microsoft_WRL_Details_DefaultModule_1____Details_DefaultModule_1______cdecl_Microsoft_WRL_Module_1__class_Microsoft_WRL_Details_DefaultModule_1____Create_void____2__moduleSingleton { _opaque: [u8; 0] }
 
