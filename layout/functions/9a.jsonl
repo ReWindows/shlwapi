@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":138512,"/size":188,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35360,"/size":144,"@id":"AssocCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240284,"/size":92,"@id":"DPA_DestroyCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108960,"/size":304,"@id":"PathIsDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87872,"/size":32,"@id":"PathSkipRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50000,"/size":32,"@id":"StrRetToBufW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10336,"/size":96,"@id":"AssocCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15280,"/size":80,"@id":"PathIsDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22400,"/size":112,"@id":"StrRetToBufW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6150,"/size":18,"@id":"__imp_load_SHWeakQueryInterface"}
