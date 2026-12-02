@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87248,"/size":16,"@id":"#ordinal34"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151856,"/size":16,"@id":"#ordinal525"}
-{"/cfg_edges":[],"/instructions":[],"/rva":153184,"/size":48,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@VNil@Details@23@V5623@V5623@V5623@V5623@V5623@V5623@V5623@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128572,"/size":424,"@id":"?ACGetLists@@YAPEAUIUnknown@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94608,"/size":272,"@id":"?ReportFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBGW4ReportFailureOptions@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95336,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8216,"/size":39,"@id":"?_ExpandedEnvironmentStringsCheckForTruncation@@YAKKPEBGPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22720,"/size":29,"@id":"?_TerminateParsing@CXMLPropStoreSaxParser@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37260,"/size":260,"@id":"SHFusionInitializeFromModuleID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52144,"/size":16,"@id":"SHSetThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36896,"/size":80,"@id":"_GetProcFromComCtl32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5508,"/size":16,"@id":"_encoded_null"}

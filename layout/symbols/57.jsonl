@@ -1,11 +1,2 @@
-{"/rva":289767,"/size":0,"/vaddr":6442740711,"@id":"#ordinal380"}
-{"/rva":151984,"/size":0,"/vaddr":6442602928,"@id":"#ordinal577"}
-{"/rva":238544,"/size":0,"/vaddr":6442689488,"@id":"??_C@_1CE@FKFFHAAO@?$AAC?$AAu?$AAs?$AAt?$AAo?$AAm?$AAi?$AAz?$AAe?$AAd?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":239328,"/size":0,"/vaddr":6442690272,"@id":"??_C@_1FO@FKJDHINC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl@"}
-{"/rva":154576,"/size":48,"/vaddr":6442605520,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
-{"/rva":196816,"/size":0,"/vaddr":6442647760,"@id":"IID_IWebBrowserApp"}
-{"/rva":96848,"/size":16,"/vaddr":6442547792,"@id":"IStream_CopyStub"}
-{"/rva":87872,"/size":0,"/vaddr":6442538816,"@id":"PathParseIconLocationA"}
-{"/rva":51872,"/size":16,"/vaddr":6442502816,"@id":"SHDeleteKeyWStub"}
-{"/rva":89104,"/size":16,"/vaddr":6442540048,"@id":"StrToIntExAStub"}
-{"/rva":186816,"/size":0,"/vaddr":6442637760,"@id":"api-ms-win-core-stringansi-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":19195,"/size":0,"/vaddr":6442470139,"@id":"PathParseIconLocationA"}
+{"/rva":31688,"/size":0,"/vaddr":6442482632,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-crt-l1-1-0"}
