@@ -1,2 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8169,"/size":18,"@id":"__imp_load_DoesStringRoundTripW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7868,"/size":18,"@id":"__imp_load_SHSendMessageBroadcastW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193408,"/size":192,"@id":"#ordinal626"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41436,"/size":100,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80420,"/size":44,"@id":"??_U@YAPEAX_KAEBUnothrow_t@std@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73892,"/size":280,"@id":"?Dith15to8@@YAXPEAEPEBGHHPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4IIIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163924,"/size":332,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1511946555@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219692,"/size":212,"@id":"?_LoadDOMFromStream@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMDocument2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54512,"/size":277,"@id":"IsSystemSpecialCase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47472,"/size":32,"@id":"PathFileExistsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84150,"/size":18,"@id":"__imp_load_SHOpenRegStream2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141268,"/size":172,"@id":"wil_details_MapReportingKind"}

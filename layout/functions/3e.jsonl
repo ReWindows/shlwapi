@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19584,"/size":80,"@id":"#ordinal177"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21232,"/size":96,"@id":"#ordinal24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6096,"/size":18,"@id":"__imp_load_AssocQueryStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8457,"/size":18,"@id":"__imp_load_IStream_ReadPidl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158400,"/size":128,"@id":"#ordinal177"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14064,"/size":596,"@id":"#ordinal24"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63564,"/size":100,"@id":"??$_AllocArray@GVCTCoAllocPolicy@@@@YAJPEAXK_KPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63512,"/size":52,"@id":"?ResultFromKnownLastError@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220400,"/size":92,"@id":"?_ReportEvent@CXMLPropStoreSaxParser@@AEAAXPEBGHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103920,"/size":32,"@id":"IStream_Copy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60640,"/size":32,"@id":"PathCombineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54864,"/size":48,"@id":"Shlwapi_StrCpyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89376,"/size":18,"@id":"__imp_load_PostMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89240,"/size":18,"@id":"__imp_load_SetParent"}

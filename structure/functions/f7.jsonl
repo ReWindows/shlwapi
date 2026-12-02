@@ -1,2 +1,11 @@
-{"@id":"#ordinal162","symbol_ids":["#ordinal162","SHTruncateString_Forwarder"]}
-{"@id":"#ordinal201","symbol_ids":["#ordinal201","MayExecForward_Forwarder"]}
+{"@id":"#ordinal162","symbol_ids":["#ordinal162","SHTruncateStringStub"]}
+{"@id":"#ordinal201","symbol_ids":["#ordinal201","MayExecForward"]}
+{"@id":"#ordinal534","symbol_ids":["#ordinal534","SHPropertyBag_ReadBOOL"]}
+{"@id":"?Append@CComBSTR@ATL@@QEAAJPEBGH@Z","symbol_ids":["?Append@CComBSTR@ATL@@QEAAJPEBGH@Z"]}
+{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
+{"@id":"?Release@?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@AEAAKXZ","symbol_ids":["?Release@?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@AEAAKXZ"]}
+{"@id":"?SHRegGetStringEx@@YAJPEAUHKEY__@@PEBG1HPEAGK@Z","symbol_ids":["?SHRegGetStringEx@@YAJPEAUHKEY__@@PEBG1HPEAGK@Z"]}
+{"@id":"InitPropVariantFromStringEx","symbol_ids":["InitPropVariantFromStringEx"]}
+{"@id":"__dyn_tls_dtor","symbol_ids":["__dyn_tls_dtor"]}
+{"@id":"__imp_load_StrRetToBSTR","symbol_ids":["__imp_load_StrRetToBSTR"]}
+{"@id":"_o_memcpy_s","symbol_ids":["_o_memcpy_s","memcpy_s"]}

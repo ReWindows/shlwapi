@@ -1,4 +1,13 @@
-{"/rva":13104,"/size":80,"/vaddr":6442464048,"@id":"IUnknown_GetWindow_Forwarder"}
-{"/rva":13344,"/size":144,"/vaddr":6442464288,"@id":"IUnknown_QueryServiceExec_Forwarder"}
-{"/rva":52598,"/size":0,"/vaddr":6442503542,"@id":"SHRegOpenUSKeyW"}
-{"/rva":58796,"/size":0,"/vaddr":6442509740,"@id":"UrlIsNoHistoryW"}
+{"/rva":359408,"/size":0,"/vaddr":6442810352,"@id":"#ordinal566"}
+{"/rva":355561,"/size":0,"/vaddr":6442806505,"@id":"#ordinal611"}
+{"/rva":152128,"/size":44,"/vaddr":6442603072,"@id":"?GetMsgBoxCheckRegPath@@YAPEBGXZ"}
+{"/rva":120576,"/size":96,"/vaddr":6442571520,"@id":"?RecordFeatureUsageUnderLock@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/rva":188564,"/size":268,"/vaddr":6442639508,"@id":"?search@input_archive@tson@@AEAA_NXZ"}
+{"/rva":173168,"/size":0,"/vaddr":6442624112,"@id":"SHFreeShared"}
+{"/rva":63824,"/size":0,"/vaddr":6442514768,"@id":"SHRegOpenUSKeyW"}
+{"/rva":63360,"/size":0,"/vaddr":6442514304,"@id":"UrlIsNoHistoryW"}
+{"/rva":253936,"/size":0,"/vaddr":6442704880,"@id":"__imp_FindClose"}
+{"/rva":401408,"/size":0,"/vaddr":6442852352,"@id":"__imp_GetCurrentHwProfileW"}
+{"/rva":256520,"/size":0,"/vaddr":6442707464,"@id":"__imp_ParseURLA"}
+{"/rva":403408,"/size":0,"/vaddr":6442854352,"@id":"__imp_SHDeleteKeyW"}
+{"/rva":256984,"/size":0,"/vaddr":6442707928,"@id":"__imp__initialize_onexit_table"}

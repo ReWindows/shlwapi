@@ -1,4 +1,10 @@
-{"/rva":9456,"/size":0,"/vaddr":6442460400,"@id":"#ordinal33"}
-{"/rva":10624,"/size":96,"/vaddr":6442461568,"@id":"AssocMakeApplicationByKeyW_Forwarder"}
-{"/rva":12800,"/size":96,"/vaddr":6442463744,"@id":"IUnknown_CPContainerInvokeIndirect_Forwarder"}
-{"/rva":6186,"/size":139,"/vaddr":6442457130,"@id":"__imp_load_FDSA_InsertItem"}
+{"/rva":89984,"/size":0,"/vaddr":6442540928,"@id":"#ordinal33"}
+{"/rva":359184,"/size":0,"/vaddr":6442810128,"@id":"#ordinal565"}
+{"/rva":71660,"/size":156,"/vaddr":6442522604,"@id":"??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z"}
+{"/rva":267072,"/size":0,"/vaddr":6442718016,"@id":"??_C@_0BJ@JLKDKHFJ@WilFailureNotifyWatchers@"}
+{"/rva":263200,"/size":0,"/vaddr":6442714144,"@id":"??_C@_1M@NHCOFMD@?$AAv?$AAi?$AAd?$AAe?$AAo@"}
+{"/rva":384368,"/size":0,"/vaddr":6442835312,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
+{"/rva":90656,"/size":32,"/vaddr":6442541600,"@id":"PathIsFileSpecAStub"}
+{"/rva":86205,"/size":18,"/vaddr":6442537149,"@id":"__imp_load_CoInitializeEx"}
+{"/rva":336816,"/size":0,"/vaddr":6442787760,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
+{"/rva":257328,"/size":0,"/vaddr":6442708272,"@id":"ntdll_NULL_THUNK_DATA"}

@@ -1,1 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4680,"/size":16,"@id":"_decode_pointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28880,"/size":160,"@id":"#ordinal283"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179984,"/size":16,"@id":"?QueryInterface@CBasePropertyBag@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48932,"/size":604,"@id":"?SHInvokeCommandOnContextMenu2@@YAJPEAUHWND__@@PEAUIUnknown@@PEAUIContextMenu@@KIPEBDPEBGPEBUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134588,"/size":448,"@id":"?_MakeCommandString@@YAJPEAKPEBG1AEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57392,"/size":32,"@id":"StrCmpICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86362,"/size":18,"@id":"__imp_load_RegQueryValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82094,"/size":12,"@id":"_execute_onexit_table"}

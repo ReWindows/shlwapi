@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21024,"/size":112,"@id":"#ordinal186"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8493,"/size":18,"@id":"__imp_load_StrRetToStrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160912,"/size":208,"@id":"#ordinal186"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98512,"/size":96,"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33376,"/size":64,"@id":"?Release@CBasePropertyBag@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104304,"/size":32,"@id":"SHCopyKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69520,"/size":32,"@id":"SHQueryValueExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91664,"/size":32,"@id":"SHRegCreateUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93552,"/size":32,"@id":"UrlCompareW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84904,"/size":18,"@id":"__imp_load_StrRetToStrW"}

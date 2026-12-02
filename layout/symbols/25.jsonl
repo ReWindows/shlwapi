@@ -1,3 +1,12 @@
-{"/rva":9696,"/size":0,"/vaddr":6442460640,"@id":"#ordinal455"}
-{"/rva":53375,"/size":0,"/vaddr":6442504319,"@id":"SHRegWriteUSValueW"}
-{"/rva":8097,"/size":18,"/vaddr":6442459041,"@id":"__imp_load_PathFindOnPathExW"}
+{"/rva":91008,"/size":0,"/vaddr":6442541952,"@id":"#ordinal455"}
+{"/rva":148816,"/size":0,"/vaddr":6442599760,"@id":"#ordinal504"}
+{"/rva":268384,"/size":0,"/vaddr":6442719328,"@id":"??_C@_1EC@MLNLNCBI@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe?$AAs@"}
+{"/rva":383292,"/size":0,"/vaddr":6442834236,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":109728,"/size":84,"/vaddr":6442560672,"@id":"PathFileExistsDefExtA"}
+{"/rva":13376,"/size":164,"/vaddr":6442464320,"@id":"SHExpandEnvironmentStringsForUserW"}
+{"/rva":69488,"/size":0,"/vaddr":6442520432,"@id":"SHRegWriteUSValueW"}
+{"/rva":403624,"/size":0,"/vaddr":6442854568,"@id":"__imp_SHCreateThreadRef"}
+{"/rva":402168,"/size":0,"/vaddr":6442853112,"@id":"__imp_SetupDiDestroyDeviceInfoList"}
+{"/rva":255704,"/size":0,"/vaddr":6442706648,"@id":"__imp_StrSpnW"}
+{"/rva":89186,"/size":18,"/vaddr":6442540130,"@id":"__imp_load_SetPropW"}
+{"/rva":382216,"/size":0,"/vaddr":6442833160,"@id":"__isa_available"}
