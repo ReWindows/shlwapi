@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":181900,"/size":164,"@id":"?NormalizePidlForViewState@@YAJPEBU_ITEMIDLIST_ABSOLUTE@@PEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191828,"/size":56,"@id":"?set_position@write_buffer@tson@@QEAAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65344,"/size":32,"@id":"StrPBrkW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84488,"/size":18,"@id":"__imp_load_GetTextExtentPointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7424,"/size":12,"@id":"`dynamic initializer for 'CViewStatePropertyBag::s_mruCachedOriginal''"}

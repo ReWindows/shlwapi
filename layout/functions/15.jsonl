@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":92968,"/size":380,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192864,"/size":176,"@id":"?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71056,"/size":32,"@id":"PathIsUNCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65408,"/size":32,"@id":"SHAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88304,"/size":32,"@id":"SHRegDeleteEmptyUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81664,"/size":18,"@id":"__imp_load_SHUnlockShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76860,"/size":160,"@id":"__tlregdtor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48768,"/size":50,"@id":"`dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}

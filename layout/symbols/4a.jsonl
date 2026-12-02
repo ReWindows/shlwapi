@@ -1,5 +1,22 @@
-{"/rva":12128,"/size":0,"/vaddr":6442463072,"@id":"#ordinal210"}
-{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsSHWeakReleaseInterfacePresent"}
-{"/rva":9968,"/size":112,"/vaddr":6442460912,"@id":"SHExpandEnvironmentStringsW_Forwarder"}
-{"/rva":57165,"/size":0,"/vaddr":6442508109,"@id":"StrToInt64ExA"}
-{"/rva":7562,"/size":18,"/vaddr":6442458506,"@id":"__imp_load_IUnknown_QueryServiceExec"}
+{"/rva":57056,"/size":0,"/vaddr":6442508000,"@id":"#ordinal210"}
+{"/rva":364614,"/size":0,"/vaddr":6442815558,"@id":"#ordinal324"}
+{"/rva":364502,"/size":0,"/vaddr":6442815446,"@id":"#ordinal398"}
+{"/rva":359960,"/size":0,"/vaddr":6442810904,"@id":"#ordinal75"}
+{"/rva":199492,"/size":120,"/vaddr":6442650436,"@id":"??0PROPVALUERESULT@@QEAA@XZ"}
+{"/rva":273944,"/size":0,"/vaddr":6442724888,"@id":"??_C@_1M@IDADAHFF@?$AAs?$AAh?$AAe?$AAl?$AAl@"}
+{"/rva":201088,"/size":32,"/vaddr":6442652032,"@id":"?AddRef@CXMLPropStore@@UEAAKXZ"}
+{"/rva":189332,"/size":836,"/vaddr":6442640276,"@id":"?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAUtest_flag@tip2@@@Z"}
+{"/rva":52352,"/size":96,"/vaddr":6442503296,"@id":"DPA_DeletePtr"}
+{"/rva":145012,"/size":172,"/vaddr":6442595956,"@id":"DisplayNameOfW"}
+{"/rva":88624,"/size":32,"/vaddr":6442539568,"@id":"SHRegQueryInfoUSKeyAStub"}
+{"/rva":89360,"/size":32,"/vaddr":6442540304,"@id":"StrCpyNXAStub"}
+{"/rva":89808,"/size":0,"/vaddr":6442540752,"@id":"StrToInt64ExA"}
+{"/rva":313472,"/size":0,"/vaddr":6442764416,"@id":"_GUID_0811aebe_0b87_4c54_9e72_548cf649016b"}
+{"/rva":269128,"/size":0,"/vaddr":6442720072,"@id":"_GUID_55272a00_42cb_11ce_8135_00aa004bb851"}
+{"/rva":371328,"/size":0,"/vaddr":6442822272,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-privateprofile-l1-1-0"}
+{"/rva":411208,"/size":0,"/vaddr":6442862152,"@id":"__imp_CoTaskMemRealloc"}
+{"/rva":258096,"/size":0,"/vaddr":6442709040,"@id":"__imp_LocalAlloc"}
+{"/rva":259128,"/size":0,"/vaddr":6442710072,"@id":"__imp_PathCombineW"}
+{"/rva":261176,"/size":0,"/vaddr":6442712120,"@id":"__imp__o__crt_atexit"}
+{"/procedure_size":31,"/rva":243680,"/size":31,"/vaddr":6442694624,"@id":"`dynamic atexit destructor for 'CViewStatePropertyBag::s_mruCachedNormalized''"}
+{"/rva":389304,"/size":0,"/vaddr":6442840248,"@id":"g_hinstCC"}
