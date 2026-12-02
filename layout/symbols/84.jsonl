@@ -1,19 +1,5 @@
-{"/rva":368599,"/size":0,"/vaddr":6442819543,"@id":"#ordinal138"}
-{"/rva":89008,"/size":0,"/vaddr":6442539952,"@id":"#ordinal399"}
-{"/rva":174976,"/size":0,"/vaddr":6442625920,"@id":"#ordinal641"}
-{"/rva":267664,"/size":0,"/vaddr":6442718608,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd@"}
-{"/rva":321520,"/size":0,"/vaddr":6442772464,"@id":"??_C@_1BK@FMEPAILI@?$AAA?$AAn?$AAc?$AAh?$AAo?$AAr?$AA?5?$AAC?$AAo?$AAl?$AAo?$AAr@"}
-{"/rva":320440,"/size":0,"/vaddr":6442771384,"@id":"??_C@_1CK@GOKGLOFO@?$AAB?$AAa?$AAc?$AAk?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAS?$AAy?$AAn?$AAc?$AAS@"}
-{"/rva":269040,"/size":0,"/vaddr":6442719984,"@id":"??_C@_1M@LAJNLKJI@?$AA?4?$AAv?$AAh?$AAd?$AAx@"}
-{"/rva":121700,"/size":0,"/vaddr":6442572644,"@id":"?StringCchPrintfA@@YAJPEAD_KPEBDZZ"}
-{"/rva":77108,"/size":20,"/vaddr":6442528052,"@id":"?__scrt_initialize_type_info@@YAXXZ"}
-{"/rva":100216,"/size":88,"/vaddr":6442551160,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
-{"/rva":57952,"/size":0,"/vaddr":6442508896,"@id":"PathCreateFromUrlW"}
-{"/rva":71376,"/size":0,"/vaddr":6442522320,"@id":"PathFindExtensionA"}
-{"/rva":239628,"/size":92,"/vaddr":6442690572,"@id":"SHFusionLoadLibrary"}
-{"/rva":89776,"/size":0,"/vaddr":6442540720,"@id":"UrlCreateFromPathA"}
-{"/rva":31692,"/size":164,"/vaddr":6442482636,"@id":"WppInitUm"}
-{"/rva":258120,"/size":0,"/vaddr":6442709064,"@id":"__imp_GlobalFree"}
-{"/rva":386352,"/size":0,"/vaddr":6442837296,"@id":"__scrt_native_startup_lock"}
-{"/rva":78358,"/size":0,"/vaddr":6442529302,"@id":"_malloc_base"}
-{"/procedure_size":86,"/rva":33952,"/size":86,"/vaddr":6442484896,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"}
+{"/rva":30704,"/size":0,"/vaddr":6442481648,"@id":"??_C@_1EA@COLNHJLA@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl@"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathFileExistsDefExtAndAttributesWPresent"}
+{"/rva":43258,"/size":0,"/vaddr":6442494202,"@id":"PathCreateFromUrlW"}
+{"/rva":43463,"/size":0,"/vaddr":6442494407,"@id":"PathFindExtensionA"}
+{"/rva":58114,"/size":0,"/vaddr":6442509058,"@id":"UrlCreateFromPathA"}
