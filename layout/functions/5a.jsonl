@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":138080,"/size":32,"@id":"#ordinal535"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60704,"/size":32,"@id":"PathIsRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":26016,"/size":64,"@id":"SHIsChildOrSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5728,"/size":256,"@id":"SHIsChildOrSelf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41781,"/size":18,"@id":"__imp_load_PathMakeSystemFolderW"}

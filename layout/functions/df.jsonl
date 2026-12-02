@@ -1,9 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19360,"/size":644,"@id":"#ordinal548"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158548,"/size":860,"@id":"?_GetPathAndVarType@CXMLPropStore@@IEAAJAEBU_tagpropertykey@@PEAPEAGPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":116128,"/size":32,"@id":"MLLoadLibraryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63424,"/size":32,"@id":"StrRChrIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63520,"/size":32,"@id":"StrSpnA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54151,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41966,"/size":18,"@id":"__imp_load_PSPropertyBag_WritePOINTS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46201,"/size":18,"@id":"__imp_load_SHDeleteKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50698,"/size":18,"@id":"__imp_load_SelectObject"}
