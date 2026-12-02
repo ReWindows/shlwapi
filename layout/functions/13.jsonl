@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":106192,"/size":48,"@id":"#ordinal454"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106864,"/size":48,"@id":"#ordinal454"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15688,"/size":400,"@id":"?_CreateBag@CViewStatePropertyBag@@AEAAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGKKAEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232472,"/size":744,"@id":"?_InitVariantStringProperty@CXMLPropStoreSaxParser@@AEAAJPEBGGAEBU_tagpropertykey@@0PEAUtagPROPVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":233144,"/size":744,"@id":"?_InitVariantStringProperty@CXMLPropStoreSaxParser@@AEAAJPEBGGAEBU_tagpropertykey@@0PEAUtagPROPVARIANT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26032,"/size":516,"@id":"?_ProcessAttach@@YAXPEAUHINSTANCE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92364,"/size":872,"@id":"?_ShellMessageBoxImpl@@YAHPEAUHINSTANCE__@@PEAUHWND__@@W4SHELL_MESSAGE_BOX_INTERNAL_FLAGS@@PEBD3IPEAPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54366,"/size":18,"@id":"__imp_load_VariantChangeType"}

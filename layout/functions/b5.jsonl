@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":213488,"/size":72,"@id":"??4CComBSTR@ATL@@QEAAAEAV01@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96100,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID56287097@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214160,"/size":72,"@id":"??4CComBSTR@ATL@@QEAAAEAV01@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96724,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID56287097@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72192,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78912,"/size":212,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_04_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182104,"/size":168,"@id":"?IsLowMICProcess@@YAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219904,"/size":112,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182776,"/size":168,"@id":"?IsLowMICProcess@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220576,"/size":112,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44352,"/size":32,"@id":"ParseURLW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131296,"/size":32,"@id":"SHReleaseThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117728,"/size":32,"@id":"StrCmpNICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131968,"/size":32,"@id":"SHReleaseThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118400,"/size":32,"@id":"StrCmpNICA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56466,"/size":18,"@id":"__imp_load_GetObjectW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57542,"/size":18,"@id":"__imp_load_SendNotifyMessageW"}
