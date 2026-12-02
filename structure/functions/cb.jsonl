@@ -1,2 +1,9 @@
-{"@id":"#ordinal472","symbol_ids":["#ordinal472","SHCreatePropertyBagOnProfileSection_Forwarder"]}
-{"@id":"SHGetInverseCMAP","symbol_ids":["SHGetInverseCMAP","SHGetInverseCMAP_Forwarder"]}
+{"@id":"#ordinal472","symbol_ids":["#ordinal472","SHCreatePropertyBagOnProfileSection"]}
+{"@id":"?HrToNtStatus@details@wil@@YAJJ@Z","symbol_ids":["?HrToNtStatus@details@wil@@YAJJ@Z"]}
+{"@id":"?Length@CComBSTR@ATL@@QEBAIXZ","symbol_ids":["?Length@CComBSTR@ATL@@QEBAIXZ"]}
+{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
+{"@id":"McGenEventUnregister_EtwEventUnregister","symbol_ids":["McGenEventUnregister_EtwEventUnregister"]}
+{"@id":"PathBuildRootW","symbol_ids":["PathBuildRootW","PathBuildRootWStub"]}
+{"@id":"SHGetInverseCMAP","symbol_ids":["SHGetInverseCMAP"]}
+{"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}
+{"@id":"__imp_load_ExpandEnvironmentStringsForUserW","symbol_ids":["__imp_load_ExpandEnvironmentStringsForUserW"]}

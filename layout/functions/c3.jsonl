@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":4984,"/size":16,"@id":"_decode_pointer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29456,"/size":160,"@id":"#ordinal283"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123592,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204544,"/size":16,"@id":"?QueryInterface@CBasePropertyBag@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149444,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49172,"/size":604,"@id":"?SHInvokeCommandOnContextMenu2@@YAJPEAUHWND__@@PEAUIUnknown@@PEAUIContextMenu@@KIPEBDPEBGPEBUtagPOINT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163544,"/size":368,"@id":"?_MakeCommandString@@YAJPEAKPEBG1AEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58016,"/size":20,"@id":"StrCmpICA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77183,"/size":18,"@id":"__imp_load_RegQueryValueW"}

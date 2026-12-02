@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7756,"/size":18,"@id":"__imp_load_AssocIsDangerous"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8458,"/size":18,"@id":"__imp_load_MayExecForward"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6794,"/size":18,"@id":"__imp_load_SHReadDataBlockList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198400,"/size":208,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246016,"/size":276,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140100,"/size":212,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91520,"/size":84,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65504,"/size":676,"@id":"ShellMessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84272,"/size":32,"@id":"UrlCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72880,"/size":52,"@id":"_ValidateImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69948,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76900,"/size":18,"@id":"__imp_load_PropVariantClear"}

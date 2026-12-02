@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32816,"/size":288,"@id":"#ordinal635"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208944,"/size":32,"@id":"#ordinal505"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22656,"/size":956,"@id":"#ordinal635"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137724,"/size":184,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_MTestUx14@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143716,"/size":212,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78854,"/size":18,"@id":"__imp_load_CreateCompatibleDC"}

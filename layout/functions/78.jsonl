@@ -1,4 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27232,"/size":256,"@id":"#ordinal616"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6848,"/size":18,"@id":"__imp_load_MIME_GetExtensionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7846,"/size":18,"@id":"__imp_load_QuerySourceCreateFromKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5016,"/size":223,"@id":"__security_init_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209296,"/size":32,"@id":"#ordinal493"}
+{"/cfg_edges":[],"/instructions":[],"/rva":206112,"/size":624,"@id":"#ordinal616"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98336,"/size":48,"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142644,"/size":212,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_06_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204016,"/size":32,"@id":"SHUnlockShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38640,"/size":32,"@id":"StrChrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74233,"/size":18,"@id":"__imp_load_PathIsNetworkPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72932,"/size":223,"@id":"__security_init_cookie"}

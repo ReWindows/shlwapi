@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5272,"/size":72,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172704,"/size":164,"@id":"#ordinal438"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156284,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_UxSettingTest@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77220,"/size":205,"@id":"IsSaferiIsExecutableFileTypePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81344,"/size":32,"@id":"PathGetCharTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71840,"/size":64,"@id":"__raise_securityfailure"}

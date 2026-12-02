@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":9257,"/size":15,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63472,"/size":16,"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108080,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20916,"/size":140,"@id":"?_LookupKnownTypeByExt@@YAPEBUKNOWNTYPE@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80560,"/size":16,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201000,"/size":590,"@id":"RtlpFindVersionResource"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83152,"/size":32,"@id":"StrCSpnIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32052,"/size":76,"@id":"UninitializeShellKeys"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69323,"/size":18,"@id":"__imp_load_ILGetSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80452,"/size":18,"@id":"__imp_load_IsChild"}

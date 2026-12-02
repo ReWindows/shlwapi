@@ -1,1 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28352,"/size":256,"@id":"SHCreateShellPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97492,"/size":44,"@id":"??0?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAA@$$QEAV01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38728,"/size":48,"@id":"??1?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142432,"/size":212,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":216336,"/size":268,"@id":"?Load@CXMLPropStore@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51680,"/size":324,"@id":"SHCreateShellPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171104,"/size":112,"@id":"SHExpandEnvironmentStringsForSystemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83216,"/size":32,"@id":"StrCSpnW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63632,"/size":32,"@id":"StrRChrIW"}

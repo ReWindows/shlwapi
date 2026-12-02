@@ -1,5 +1,16 @@
-{"/rva":54904,"/size":0,"/vaddr":6442505848,"@id":"??_C@_1CE@KKPAMPFP@?$AAS?$AAH?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAr?$AAo?$AAm?$AAG?$AAU?$AAI@"}
-{"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsSHGetFileDescriptionWPresent"}
-{"/rva":74274,"/size":0,"/vaddr":6442525218,"@id":"PathCanonicalizeA"}
-{"/rva":83270,"/size":0,"/vaddr":6442534214,"@id":"SHRegEnumUSValueA"}
-{"/rva":49920,"/size":0,"/vaddr":6442500864,"@id":"__imp_EventSetInformation"}
+{"/rva":374592,"/size":0,"/vaddr":6442825536,"@id":"#ordinal492"}
+{"/rva":209456,"/size":0,"/vaddr":6442660400,"@id":"#ordinal508"}
+{"/rva":374160,"/size":0,"/vaddr":6442825104,"@id":"#ordinal576"}
+{"/rva":285272,"/size":0,"/vaddr":6442736216,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDe@"}
+{"/rva":284216,"/size":0,"/vaddr":6442735160,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
+{"/rva":279712,"/size":0,"/vaddr":6442730656,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp@"}
+{"/rva":401560,"/size":0,"/vaddr":6442852504,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@3@XZ@4V453@A"}
+{"/rva":400720,"/size":0,"/vaddr":6442851664,"@id":"?wil_details_ntdllModuleHandle@?1??wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ@4PEAU2@EA"}
+{"/rva":173992,"/size":120,"/vaddr":6442624936,"@id":"DupAnsiToAnsi"}
+{"/rva":281400,"/size":0,"/vaddr":6442732344,"@id":"POLID_HighRiskFileTypes"}
+{"/rva":81088,"/size":0,"/vaddr":6442532032,"@id":"PathCanonicalizeA"}
+{"/rva":82704,"/size":0,"/vaddr":6442533648,"@id":"SHRegEnumUSValueA"}
+{"/rva":325152,"/size":0,"/vaddr":6442776096,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
+{"/rva":271800,"/size":0,"/vaddr":6442722744,"@id":"__imp_StrChrIA"}
+{"/rva":270592,"/size":0,"/vaddr":6442721536,"@id":"__imp_WritePrivateProfileStringW"}
+{"/procedure_size":32,"/rva":254887,"/size":32,"/vaddr":6442705831,"@id":"`operator new'::`1'::catch$0"}

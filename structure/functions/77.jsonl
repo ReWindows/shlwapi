@@ -1,1 +1,6 @@
-{"@id":"#ordinal407","symbol_ids":["#ordinal407","AssocMakeProgid_Forwarder"]}
+{"@id":"#ordinal407","symbol_ids":["#ordinal407","AssocMakeProgid"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
+{"@id":"?_ShellMessageBoxImpl@@YAHPEAUHINSTANCE__@@PEAUHWND__@@W4SHELL_MESSAGE_BOX_INTERNAL_FLAGS@@PEBG3IPEAPEAD@Z","symbol_ids":["?_ShellMessageBoxImpl@@YAHPEAUHINSTANCE__@@PEAUHWND__@@W4SHELL_MESSAGE_BOX_INTERNAL_FLAGS@@PEBG3IPEAPEAD@Z"]}
+{"@id":"CCDllGetVersion","symbol_ids":["CCDllGetVersion","DllGetVersion"]}
+{"@id":"StrCmpW","symbol_ids":["StrCmpW","StrCmpWStub"]}
+{"@id":"_StrFromTimeIntervalW","symbol_ids":["_StrFromTimeIntervalW"]}

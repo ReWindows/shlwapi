@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":209136,"/size":32,"@id":"#ordinal523"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185488,"/size":160,"@id":"#ordinal546"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119116,"/size":360,"@id":"?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155076,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9168,"/size":80,"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24212,"/size":108,"@id":"?_ResetTryAgainFlag@CViewStatePropertyBag@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66336,"/size":216,"@id":"ResourceCStrToStrW"}
