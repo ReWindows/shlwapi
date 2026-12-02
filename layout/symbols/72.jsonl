@@ -1,16 +1,16 @@
-{"/rva":374568,"/size":0,"/vaddr":6442825512,"@id":"#ordinal260"}
-{"/rva":187936,"/size":0,"/vaddr":6442638880,"@id":"#ordinal279"}
-{"/rva":367111,"/size":0,"/vaddr":6442818055,"@id":"#ordinal442"}
-{"/rva":372554,"/size":0,"/vaddr":6442823498,"@id":"#ordinal474"}
-{"/rva":365855,"/size":0,"/vaddr":6442816799,"@id":"#ordinal49"}
-{"/rva":211884,"/size":0,"/vaddr":6442662828,"@id":"??1?$CComPtr@UIXMLDOMAttribute@@@ATL@@QEAA@XZ"}
-{"/rva":122496,"/size":96,"/vaddr":6442573440,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
+{"/rva":374696,"/size":0,"/vaddr":6442825640,"@id":"#ordinal260"}
+{"/rva":187840,"/size":0,"/vaddr":6442638784,"@id":"#ordinal279"}
+{"/rva":367239,"/size":0,"/vaddr":6442818183,"@id":"#ordinal442"}
+{"/rva":372682,"/size":0,"/vaddr":6442823626,"@id":"#ordinal474"}
+{"/rva":365983,"/size":0,"/vaddr":6442816927,"@id":"#ordinal49"}
+{"/rva":211788,"/size":0,"/vaddr":6442662732,"@id":"??1?$CComPtr@UIXMLDOMAttribute@@@ATL@@QEAA@XZ"}
+{"/rva":122400,"/size":96,"/vaddr":6442573344,"@id":"?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z"}
 {"/rva":396604,"/size":0,"/vaddr":6442847548,"@id":"?s_cErrorCount@?1??RecordReturn@details@wil@@YAHJ@Z@4JC"}
-{"/rva":253832,"/size":92,"/vaddr":6442704776,"@id":"DPA_Destroy"}
+{"/rva":253736,"/size":92,"/vaddr":6442704680,"@id":"DPA_Destroy"}
 {"/rva":276800,"/size":0,"/vaddr":6442727744,"@id":"IID_IQueryAssociations"}
 {"/procedure_size":44,"/rva":29968,"/size":44,"/vaddr":6442480912,"@id":"Microsoft::WRL::Details::DefaultModule<1>::`scalar deleting destructor'"}
-{"/rva":203184,"/size":32,"/vaddr":6442654128,"@id":"SHLockSharedStub"}
-{"/rva":118192,"/size":0,"/vaddr":6442569136,"@id":"UrlFixupW"}
+{"/rva":203088,"/size":32,"/vaddr":6442654032,"@id":"SHLockSharedStub"}
+{"/rva":118096,"/size":0,"/vaddr":6442569040,"@id":"UrlFixupW"}
 {"/rva":269048,"/size":0,"/vaddr":6442719992,"@id":"__imp_EncodePointer"}
 {"/rva":418968,"/size":0,"/vaddr":6442869912,"@id":"__imp_MessageBoxW"}
 {"/rva":419624,"/size":0,"/vaddr":6442870568,"@id":"__imp_SHDeleteValueW"}

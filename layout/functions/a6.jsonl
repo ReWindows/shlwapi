@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":187776,"/size":80,"@id":"#ordinal541"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84224,"/size":152,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ID49718509@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90756,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219748,"/size":56,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":225160,"/size":424,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201968,"/size":136,"@id":"IStream_WritePidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170688,"/size":84,"@id":"PathUnmakeSystemFolderW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187680,"/size":80,"@id":"#ordinal541"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84196,"/size":152,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ID49718509@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90724,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_TestConfVar@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219652,"/size":56,"@id":"?SHRegValueExists@@YAHPEAUHKEY__@@PEBGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225064,"/size":424,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201872,"/size":136,"@id":"IStream_WritePidl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170592,"/size":84,"@id":"PathUnmakeSystemFolderW"}
