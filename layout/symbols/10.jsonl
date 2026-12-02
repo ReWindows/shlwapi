@@ -1,0 +1,16 @@
+{"/rva":284043,"/size":0,"/vaddr":6442734987,"@id":"#ordinal136"}
+{"/rva":280410,"/size":0,"/vaddr":6442731354,"@id":"#ordinal277"}
+{"/rva":279976,"/size":0,"/vaddr":6442730920,"@id":"#ordinal330"}
+{"/rva":273764,"/size":0,"/vaddr":6442724708,"@id":"#ordinal332"}
+{"/rva":124624,"/size":0,"/vaddr":6442575568,"@id":"#ordinal529"}
+{"/rva":283932,"/size":0,"/vaddr":6442734876,"@id":"#ordinal648"}
+{"/rva":192848,"/size":0,"/vaddr":6442643792,"@id":"??_C@_1M@DPKCEAKN@?$AAa?$AAu?$AAd?$AAi?$AAo?$AA?$AA@"}
+{"/rva":188752,"/size":0,"/vaddr":6442639696,"@id":"??_C@_1O@BFCALFK@?$AAB?$AAa?$AAg?$AAM?$AAR?$AAU?$AA?$AA@"}
+{"/rva":58484,"/size":36,"/vaddr":6442509428,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/rva":55856,"/size":0,"/vaddr":6442506800,"@id":"PathRenameExtensionA"}
+{"/procedure_size":52,"/rva":116208,"/size":52,"/vaddr":6442567152,"@id":"RtlpCheckBounds"}
+{"/rva":40404,"/size":572,"/vaddr":6442491348,"@id":"_CRT_INIT"}
+{"/rva":182888,"/size":0,"/vaddr":6442633832,"@id":"__imp_GetSystemDirectoryA"}
+{"/rva":182488,"/size":0,"/vaddr":6442633432,"@id":"__imp_StrCmpNIW"}
+{"/rva":239640,"/size":0,"/vaddr":6442690584,"@id":"__pfnDliFailureHook2"}
+{"/rva":180304,"/size":0,"/vaddr":6442631248,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

@@ -1,0 +1,10 @@
+{"/rva":156480,"/size":0,"/vaddr":6442607424,"@id":"#ordinal621"}
+{"/rva":275408,"/size":0,"/vaddr":6442726352,"@id":"#ordinal73"}
+{"/rva":127952,"/size":48,"/vaddr":6442578896,"@id":"??_GCStubSaxParser2@CXMLPropStoreSaxParser@@UEAAPEAXI@Z"}
+{"/procedure_size":918,"/rva":7152,"/size":918,"/vaddr":6442458096,"@id":"ApplyDefaultExts#1"}
+{"/procedure_size":306,"/rva":125344,"/size":306,"/vaddr":6442576288,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_0cc3b98b8705d0bb9bf0e95b5e816a0a> >"}
+{"/rva":102784,"/size":224,"/vaddr":6442553728,"@id":"IWebBrowser_Navigate2"}
+{"/rva":55072,"/size":0,"/vaddr":6442506016,"@id":"IsCharSpaceA"}
+{"/rva":18240,"/size":16,"/vaddr":6442469184,"@id":"UrlCanonicalizeWStub"}
+{"/rva":180600,"/size":0,"/vaddr":6442631544,"@id":"__imp_GlobalLock"}
+{"/rva":180376,"/size":0,"/vaddr":6442631320,"@id":"__imp_SetLastError"}

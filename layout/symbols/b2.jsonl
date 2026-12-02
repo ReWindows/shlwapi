@@ -1,0 +1,18 @@
+{"/rva":284144,"/size":0,"/vaddr":6442735088,"@id":"#ordinal139"}
+{"/rva":33744,"/size":0,"/vaddr":6442484688,"@id":"#ordinal288"}
+{"/rva":280466,"/size":0,"/vaddr":6442731410,"@id":"#ordinal461"}
+{"/rva":173904,"/size":0,"/vaddr":6442624848,"@id":"??_7CIniPropertyBag@@6BIPropertyBag2@@@"}
+{"/rva":142240,"/size":832,"/vaddr":6442593184,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
+{"/rva":306560,"/size":0,"/vaddr":6442757504,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
+{"/rva":80880,"/size":192,"/vaddr":6442531824,"@id":"AssocMakeApplicationByKeyA"}
+{"/procedure_size":328,"/rva":125964,"/size":328,"/vaddr":6442576908,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"}
+{"/rva":55744,"/size":0,"/vaddr":6442506688,"@id":"PathQuoteSpacesW"}
+{"/rva":55968,"/size":16,"/vaddr":6442506912,"@id":"PathUnExpandEnvStringsAStub"}
+{"/rva":16800,"/size":192,"/vaddr":6442467744,"@id":"SHStripMneumonicW"}
+{"/rva":57024,"/size":16,"/vaddr":6442507968,"@id":"UrlApplySchemeAStub"}
+{"/rva":57264,"/size":16,"/vaddr":6442508208,"@id":"UrlIsAStub"}
+{"/rva":259944,"/size":0,"/vaddr":6442710888,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_thread_l1_1_0_dll"}
+{"/rva":239632,"/size":0,"/vaddr":6442690576,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":320440,"/size":0,"/vaddr":6442771384,"@id":"__imp_CoTaskMemAlloc"}
+{"/rva":320568,"/size":0,"/vaddr":6442771512,"@id":"__imp_SHStrDupA"}
+{"/rva":182184,"/size":0,"/vaddr":6442633128,"@id":"__imp_StrToIntA"}

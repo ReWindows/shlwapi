@@ -1,0 +1,16 @@
+{"/rva":277182,"/size":0,"/vaddr":6442728126,"@id":"#ordinal107"}
+{"/rva":274889,"/size":0,"/vaddr":6442725833,"@id":"#ordinal62"}
+{"/rva":193344,"/size":0,"/vaddr":6442644288,"@id":"??_C@_19JNLACPEG@?$AA?4?$AAm?$AAi?$AAd?$AA?$AA@"}
+{"/rva":114288,"/size":416,"/vaddr":6442565232,"@id":"?GetCacheEntry@Details@WRL@Microsoft@@YAJPEAVModuleBase@123@PEAIAEBU_GUID@@PEBUCreatorMap@123@PEAPEAUIUnknown@@@Z"}
+{"/rva":63380,"/size":76,"/vaddr":6442514324,"@id":"?ReportFailure_Hr@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J@Z"}
+{"/rva":55600,"/size":0,"/vaddr":6442506544,"@id":"PathIsURLA"}
+{"/rva":55680,"/size":16,"/vaddr":6442506624,"@id":"PathMatchSpecExWStub"}
+{"/rva":167048,"/size":128,"/vaddr":6442617992,"@id":"PropertySheetW"}
+{"/rva":56368,"/size":0,"/vaddr":6442507312,"@id":"SHRegSetUSValueW"}
+{"/rva":38752,"/size":0,"/vaddr":6442489696,"@id":"SHSetValueW"}
+{"/rva":36800,"/size":0,"/vaddr":6442487744,"@id":"StrToIntExW"}
+{"/procedure_size":116,"/rva":96200,"/size":116,"/vaddr":6442547144,"@id":"StringVPrintfWorkerA"}
+{"/rva":179832,"/size":0,"/vaddr":6442630776,"@id":"__imp_GetTextExtentPointA"}
+{"/rva":319640,"/size":0,"/vaddr":6442770584,"@id":"__imp_PSGetPropertyDescription"}
+{"/rva":183448,"/size":0,"/vaddr":6442634392,"@id":"__imp___C_specific_handler"}
+{"/rva":182928,"/size":0,"/vaddr":6442633872,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

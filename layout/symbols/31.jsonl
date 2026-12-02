@@ -1,0 +1,8 @@
+{"/rva":10576,"/size":0,"/vaddr":6442461520,"@id":"#ordinal365"}
+{"/rva":280438,"/size":0,"/vaddr":6442731382,"@id":"#ordinal563"}
+{"/rva":11808,"/size":240,"/vaddr":6442462752,"@id":"IShellFolder_GetDisplayNameOf"}
+{"/rva":65680,"/size":0,"/vaddr":6442516624,"@id":"SHDeleteValueA"}
+{"/rva":92624,"/size":112,"/vaddr":6442543568,"@id":"StrFormatByteSize64A"}
+{"/rva":180608,"/size":0,"/vaddr":6442631552,"@id":"__imp_GlobalUnlock"}
+{"/rva":181576,"/size":0,"/vaddr":6442632520,"@id":"__imp_PathParseIconLocationA"}
+{"/rva":181208,"/size":0,"/vaddr":6442632152,"@id":"__imp_SHRegWriteUSValueA"}

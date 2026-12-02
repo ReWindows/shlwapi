@@ -1,0 +1,12 @@
+{"/rva":160864,"/size":0,"/vaddr":6442611808,"@id":"#ordinal230"}
+{"/rva":196960,"/size":0,"/vaddr":6442647904,"@id":"??_C@_19CEJANFNB@?$AA?4?$AAp?$AAs?$AA1?$AA?$AA@"}
+{"/rva":195728,"/size":0,"/vaddr":6442646672,"@id":"??_C@_1BA@NBJLPKHN@?$AAc?$AAo?$AAm?$AAm?$AAa?$AAn?$AAd?$AA?$AA@"}
+{"/rva":233064,"/size":0,"/vaddr":6442684008,"@id":"??_C@_1BK@DNCCOCJF@?$AAE?$AAX?$AAP?$AAL?$AAO?$AAR?$AAE?$AAR?$AA?4?$AAE?$AAX?$AAE?$AA?$AA@"}
+{"/rva":131104,"/size":44,"/vaddr":6442582048,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
+{"/rva":169036,"/size":532,"/vaddr":6442619980,"@id":"IERegGetBool"}
+{"/rva":55264,"/size":16,"/vaddr":6442506208,"@id":"PathCreateFromUrlAllocStub"}
+{"/rva":26256,"/size":512,"/vaddr":6442477200,"@id":"SHCreatePropertyBagOnRegKey"}
+{"/rva":19760,"/size":0,"/vaddr":6442470704,"@id":"SHCreateWorkerWindowW"}
+{"/rva":320416,"/size":0,"/vaddr":6442771360,"@id":"__imp_CLSIDFromString"}
+{"/rva":183520,"/size":0,"/vaddr":6442634464,"@id":"__imp_RtlSleepConditionVariableSRW"}
+{"/rva":44582,"/size":12,"/vaddr":6442495526,"@id":"__imp_load_SHQueryInfoKeyW"}

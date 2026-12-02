@@ -1,0 +1,17 @@
+{"/rva":274124,"/size":0,"/vaddr":6442725068,"@id":"#ordinal47"}
+{"/rva":124496,"/size":0,"/vaddr":6442575440,"@id":"#ordinal477"}
+{"/rva":12192,"/size":0,"/vaddr":6442463136,"@id":"#ordinal478"}
+{"/rva":280788,"/size":0,"/vaddr":6442731732,"@id":"#ordinal482"}
+{"/rva":48512,"/size":16,"/vaddr":6442499456,"@id":"?Release@CXMLPropStore@@WCI@EAAKXZ"}
+{"/rva":151600,"/size":16,"/vaddr":6442602544,"@id":"?endDocument@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/rva":37376,"/size":144,"/vaddr":6442488320,"@id":"IUnknown_QueryServicePropertyBag"}
+{"/rva":16480,"/size":16,"/vaddr":6442467424,"@id":"PathFindFileNameWStub"}
+{"/rva":65520,"/size":16,"/vaddr":6442516464,"@id":"PathIsNetworkPathAStub"}
+{"/rva":55504,"/size":16,"/vaddr":6442506448,"@id":"PathIsSameRootWStub"}
+{"/rva":73024,"/size":240,"/vaddr":6442523968,"@id":"PathUndecorateA"}
+{"/rva":104720,"/size":208,"/vaddr":6442555664,"@id":"SHGetRestriction"}
+{"/rva":183608,"/size":0,"/vaddr":6442634552,"@id":"__imp_EtwRegisterTraceGuidsW"}
+{"/rva":181848,"/size":0,"/vaddr":6442632792,"@id":"__imp_PathRemoveFileSpecW"}
+{"/rva":181368,"/size":0,"/vaddr":6442632312,"@id":"__imp_RtlCaptureContext"}
+{"/rva":182440,"/size":0,"/vaddr":6442633384,"@id":"__imp_StrRChrIW"}
+{"/rva":39290,"/size":12,"/vaddr":6442490234,"@id":"__imp_load_SHCoCreateInstance"}

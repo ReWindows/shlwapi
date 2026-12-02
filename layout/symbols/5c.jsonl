@@ -1,0 +1,21 @@
+{"/rva":14688,"/size":0,"/vaddr":6442465632,"@id":"#ordinal187"}
+{"/rva":274155,"/size":0,"/vaddr":6442725099,"@id":"#ordinal543"}
+{"/rva":172144,"/size":0,"/vaddr":6442623088,"@id":"??_7CDesktopUpgradePropertyBag@@6BIDataProvider@@@"}
+{"/rva":174544,"/size":0,"/vaddr":6442625488,"@id":"??_7CXMLPropStore@@6BIInitializeWithStream@@@"}
+{"/rva":241248,"/size":0,"/vaddr":6442692192,"@id":"??_C@_1EK@JLPLMFMD@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAW?$AAi@"}
+{"/rva":188928,"/size":0,"/vaddr":6442639872,"@id":"??_C@_1FC@JHBGJMIH@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AA0?$AA4?$AA0?$AA9?$AA0?$AA4?$AAB?$AA0?$AA?2?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs@"}
+{"/rva":189024,"/size":0,"/vaddr":6442639968,"@id":"??_C@_1FC@LJBODJDM@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo?$AA?2?$AA0?$AA4?$AA0?$AA9?$AA0?$AA4?$AAE?$AA4?$AA?2?$AAF?$AAi?$AAl?$AAe?$AAD?$AAe?$AAs@"}
+{"/rva":97072,"/size":908,"/vaddr":6442548016,"@id":"?SHAboutInfoWorker@@YAHPEAGK@Z"}
+{"/rva":25176,"/size":0,"/vaddr":6442476120,"@id":"?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z"}
+{"/rva":190800,"/size":0,"/vaddr":6442641744,"@id":"CLSID_ACLCustomMRU"}
+{"/rva":90996,"/size":136,"/vaddr":6442541940,"@id":"ConstructMessageStringW"}
+{"/rva":119360,"/size":32,"/vaddr":6442570304,"@id":"SHCancelTimerQueueTimer"}
+{"/rva":156480,"/size":232,"/vaddr":6442607424,"@id":"SHCreatePropertyStoreOnXML"}
+{"/rva":105152,"/size":240,"/vaddr":6442556096,"@id":"SHInvokeCommandWithFlagsAndSite"}
+{"/rva":124544,"/size":16,"/vaddr":6442575488,"@id":"SHPropertyBag_ReadBOOL"}
+{"/rva":124864,"/size":16,"/vaddr":6442575808,"@id":"SHPropertyBag_WriteGUID"}
+{"/rva":181992,"/size":0,"/vaddr":6442632936,"@id":"__imp_PathRemoveBlanksA"}
+{"/rva":43497,"/size":133,"/vaddr":6442494441,"@id":"__imp_load_IUnknown_SetSite"}
+{"/rva":44257,"/size":12,"/vaddr":6442495201,"@id":"__imp_load_SHQueryValueExA"}
+{"/procedure_size":27,"/rva":49280,"/size":27,"/vaddr":6442500224,"@id":"_onexit$fin$0"}
+{"/procedure_size":10,"/rva":4256,"/size":10,"/vaddr":6442455200,"@id":"`dynamic initializer for 'g_csrwlockRestrictions''"}

@@ -1,0 +1,14 @@
+{"/rva":281584,"/size":0,"/vaddr":6442732528,"@id":"#ordinal600"}
+{"/rva":276971,"/size":0,"/vaddr":6442727915,"@id":"#ordinal99"}
+{"/rva":196336,"/size":0,"/vaddr":6442647280,"@id":"??_C@_17KGMEHDLM@?$AA?4?$AAj?$AAs?$AA?$AA@"}
+{"/rva":197232,"/size":0,"/vaddr":6442648176,"@id":"??_C@_19JNNDCDA@?$AA?4?$AAv?$AAb?$AAp?$AA?$AA@"}
+{"/rva":242856,"/size":0,"/vaddr":6442693800,"@id":"??_C@_1BM@EEPAMGNI@?$AAU?$AAN?$AAC?$AAA?$AAs?$AAI?$AAn?$AAt?$AAr?$AAa?$AAn?$AAe?$AAt?$AA?$AA@"}
+{"/rva":167360,"/size":792,"/vaddr":6442618304,"@id":"?IERegGetValueInternal@@YAJIPEAKPEAX00PEBG2@Z"}
+{"/rva":306588,"/size":0,"/vaddr":6442757532,"@id":"?lastThread@?1??SetLastError@wil@@YAXAEBUFailureInfo@2@@Z@4IC"}
+{"/rva":31552,"/size":0,"/vaddr":6442482496,"@id":"?processingInstruction@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z"}
+{"/procedure_size":312,"/rva":125652,"/size":312,"/vaddr":6442576596,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_b626e44a9f7c27fdfec6a5960c6d1b34> >"}
+{"/rva":65456,"/size":0,"/vaddr":6442516400,"@id":"IUnknown_AtomicRelease"}
+{"/rva":20032,"/size":16,"/vaddr":6442470976,"@id":"StrChrIWStub"}
+{"/rva":16784,"/size":0,"/vaddr":6442467728,"@id":"StrRetToStrW"}
+{"/rva":18592,"/size":80,"/vaddr":6442469536,"@id":"ZoneCheckUrlExW"}
+{"/rva":179816,"/size":0,"/vaddr":6442630760,"@id":"__imp_GetTextExtentExPointI"}

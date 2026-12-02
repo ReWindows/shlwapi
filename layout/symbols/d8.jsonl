@@ -1,0 +1,13 @@
+{"/rva":280102,"/size":0,"/vaddr":6442731046,"@id":"#ordinal492"}
+{"/rva":124848,"/size":0,"/vaddr":6442575792,"@id":"#ordinal508"}
+{"/rva":279670,"/size":0,"/vaddr":6442730614,"@id":"#ordinal576"}
+{"/rva":237488,"/size":0,"/vaddr":6442688432,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/rva":92248,"/size":104,"/vaddr":6442543192,"@id":"DupAnsiToAnsi"}
+{"/rva":189232,"/size":0,"/vaddr":6442640176,"@id":"POLID_HighRiskFileTypes"}
+{"/rva":55184,"/size":0,"/vaddr":6442506128,"@id":"PathCanonicalizeA"}
+{"/rva":56176,"/size":0,"/vaddr":6442507120,"@id":"SHRegEnumUSValueA"}
+{"/rva":235176,"/size":0,"/vaddr":6442686120,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
+{"/procedure_size":308,"/rva":4788,"/size":308,"/vaddr":6442455732,"@id":"_PathUnExpandEnvStrings"}
+{"/rva":182432,"/size":0,"/vaddr":6442633376,"@id":"__imp_StrChrIA"}
+{"/rva":180912,"/size":0,"/vaddr":6442631856,"@id":"__imp_WritePrivateProfileStringW"}
+{"/procedure_size":32,"/rva":49307,"/size":32,"/vaddr":6442500251,"@id":"`operator new'::`1'::catch$0"}
