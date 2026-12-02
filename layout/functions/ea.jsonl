@@ -1,5 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":60316,"/size":600,"@id":"?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64772,"/size":256,"@id":"?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143668,"/size":224,"@id":"?_GetAttributeFromNode@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGGPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68196,"/size":69,"@id":"StringCopyWorkerA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57856,"/size":16,"@id":"UrlGetLocationA"}

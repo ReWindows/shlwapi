@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":38416,"/size":240,"@id":"AssocQueryStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56960,"/size":16,"@id":"SHRegQueryInfoUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4624,"/size":272,"@id":"AssocQueryStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24752,"/size":240,"@id":"SHReadDataBlockList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36742,"/size":12,"@id":"__imp_load_SHSetIniStringW"}

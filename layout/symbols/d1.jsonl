@@ -1,13 +1,4 @@
-{"/rva":280954,"/size":0,"/vaddr":6442731898,"@id":"#ordinal171"}
-{"/rva":194664,"/size":0,"/vaddr":6442645608,"@id":"??_C@_13CACJPPAP@?$AAh?$AA?$AA@"}
-{"/rva":196264,"/size":0,"/vaddr":6442647208,"@id":"??_C@_19ILPDDCDP@?$AA?4?$AAm?$AAa?$AAv?$AA?$AA@"}
-{"/rva":233520,"/size":0,"/vaddr":6442684464,"@id":"??_C@_19OGDDIBJJ@?$AAb?$AAy?$AAt?$AAe?$AA?$AA@"}
-{"/rva":242992,"/size":0,"/vaddr":6442693936,"@id":"??_C@_1BG@LHJOAABI@?$AAC?$AAo?$AAn?$AAt?$AAe?$AAn?$AAt?$AAT?$AAa?$AAb?$AA?$AA@"}
-{"/rva":130208,"/size":160,"/vaddr":6442581152,"@id":"?GetNamedValue@CXMLPropStore@@UEAAJPEBGPEAUtagPROPVARIANT@@@Z"}
-{"/rva":143892,"/size":28,"/vaddr":6442594836,"@id":"?_GetDocument@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMDocument@@@Z"}
-{"/rva":31648,"/size":16,"/vaddr":6442482592,"@id":"?_StandardDestroyCB@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}
-{"/rva":305932,"/size":0,"/vaddr":6442756876,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
-{"/rva":161360,"/size":192,"/vaddr":6442612304,"@id":"ZoneCheckUrlExCacheA"}
-{"/rva":188832,"/size":0,"/vaddr":6442639776,"@id":"_GUID_000214e6_0000_0000_c000_000000000046"}
-{"/rva":183632,"/size":0,"/vaddr":6442634576,"@id":"__imp_EtwGetTraceEnableFlags"}
-{"/rva":320824,"/size":0,"/vaddr":6442771768,"@id":"__imp_SHCopyKeyA"}
+{"/rva":46544,"/size":0,"/vaddr":6442497488,"@id":"??_C@_1CK@HENOIKJO@?$AAS?$AAH?$AAW?$AAe?$AAa?$AAk?$AAQ?$AAu?$AAe?$AAr?$AAy?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AA?$AA@"}
+{"/rva":45312,"/size":0,"/vaddr":6442496256,"@id":"??_C@_1EA@MKPFNLEE@?$AAS?$AAH?$AAE?$AAx?$AAp?$AAa?$AAn?$AAd?$AAE?$AAn?$AAv?$AAi?$AAr?$AAo?$AAn?$AAm?$AAe?$AAn?$AAt?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAs?$AAA?$AAl?$AAl?$AAo?$AAc?$AA?$AA@"}
+{"/rva":35412,"/size":0,"/vaddr":6442486356,"@id":"IsPathFileExistsAndAttributesAPresent"}
+{"/rva":35332,"/size":0,"/vaddr":6442486276,"@id":"IsPathIsDirectoryAPresent"}

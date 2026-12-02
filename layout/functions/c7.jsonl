@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55632,"/size":16,"@id":"GetAcceptLanguagesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42784,"/size":80,"@id":"_Init_thread_notify"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39747,"/size":12,"@id":"__imp_load_PSPropertyBag_ReadPOINTS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44366,"/size":133,"@id":"__imp_load_SHCreateStreamOnFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37126,"/size":12,"@id":"__imp_load_SHFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36550,"/size":12,"@id":"__imp_load_StrFormatByteSizeW"}

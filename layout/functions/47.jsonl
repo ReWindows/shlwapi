@@ -1,7 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":158056,"/size":344,"@id":"?Init@CStrIn@@IEAAXPEBGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130584,"/size":180,"@id":"?InitPropVariantFromString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68644,"/size":236,"@id":"?_UnExpandEnvironmentString@@YAHP6AKPEAXPEBDPEADK@Z0112I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151392,"/size":528,"@id":"?characters@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119792,"/size":16,"@id":"SHLockShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45438,"/size":12,"@id":"__imp_load_IUnknown_GetSite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31664,"/size":16,"@id":"_purecall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37210,"/size":12,"@id":"__imp_load_SHInvokeCommand"}

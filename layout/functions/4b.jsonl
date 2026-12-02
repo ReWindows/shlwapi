@@ -1,11 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":68976,"/size":48,"@id":"#ordinal447"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123052,"/size":116,"@id":"??1CIniPropertyBag@@EEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74524,"/size":132,"@id":"DisplayNameOfA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18976,"/size":16,"@id":"PathAddBackslashW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56064,"/size":16,"@id":"PathIsFileSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56832,"/size":16,"@id":"SHRegEnumUSKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56976,"/size":16,"@id":"SHRegQueryInfoUSKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14848,"/size":464,"@id":"SHSkipJunction"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57136,"/size":16,"@id":"StrCSpnIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43461,"/size":7,"@id":"__CxxFrameHandler3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39591,"/size":12,"@id":"__imp_load_PSPropertyBag_WriteInt"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12464,"/size":256,"@id":"SHSkipJunction"}

@@ -1,4 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37584,"/size":136,"@id":"#ordinal173"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36912,"/size":16,"@id":"PathAddBackslashA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44813,"/size":12,"@id":"__imp_load_IStream_Write"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46731,"/size":12,"@id":"__imp_load_SysAllocStringByteLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36237,"/size":12,"@id":"__imp_load_IStream_WritePidl"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36514,"/size":12,"@id":"__imp_load_IUnknown_SetOwner"}

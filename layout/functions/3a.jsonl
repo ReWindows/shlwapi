@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":131932,"/size":292,"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147240,"/size":176,"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67552,"/size":163,"@id":"CaseConvertPathExceptDBCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20240,"/size":16,"@id":"SHCreateMemStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20096,"/size":16,"@id":"StrCmpCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46182,"/size":133,"@id":"__imp_load_ExpandEnvironmentStringsForUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22912,"/size":240,"@id":"IUnknown_SetOwner"}

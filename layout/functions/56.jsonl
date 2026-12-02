@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":31600,"/size":16,"@id":"?GetLock@ModuleBase@Details@WRL@Microsoft@@UEBAPEAU_RTL_SRWLOCK@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6236,"/size":132,"@id":"?StringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121432,"/size":144,"@id":"?_ReadFlags@CDesktopUpgradePropertyBag@@AEAAJPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89392,"/size":160,"@id":"PathUndecorateW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48800,"/size":16,"@id":"_guard_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8672,"/size":224,"@id":"PathUndecorateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37488,"/size":191,"@id":"_guard_dispatch_icall_nop"}

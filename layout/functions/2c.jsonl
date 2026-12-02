@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":65852,"/size":8,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":22728,"/size":116,"@id":"?_ReadUserDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92700,"/size":132,"@id":"HueToRGB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56800,"/size":16,"@id":"SHRegDeleteUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39543,"/size":12,"@id":"__imp_load_PSPropertyBag_ReadStrAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25456,"/size":256,"@id":"SHAddDataBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36682,"/size":12,"@id":"__imp_load_AssocQueryStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35792,"/size":12,"@id":"__imp_load_IUnknown_UIActivateIO"}
