@@ -4,7 +4,7 @@
 {"/rva":187696,"/size":0,"/vaddr":6442638640,"@id":"??_C@_1BE@HHHFKALA@?$AAg?$AAa?$AAm?$AAe?$AAm?$AAe?$AAd?$AAi?$AAa?$AA?$AA@"}
 {"/rva":236168,"/size":0,"/vaddr":6442687112,"@id":"??_C@_1CK@GOKGLOFO@?$AAB?$AAa?$AAc?$AAk?$AAg?$AAr?$AAo?$AAu?$AAn?$AAd?$AAS?$AAy?$AAn?$AAc?$AAS?$AAt?$AAa?$AAt?$AAu?$AAs?$AA?$AA@"}
 {"/rva":107904,"/size":96,"/vaddr":6442558848,"@id":"?GetDockedState@@YAKXZ"}
-{"/rva":234936,"/size":0,"/vaddr":6442685880,"@id":"PKEY_HighKeywords"}
+{"/rva":234832,"/size":0,"/vaddr":6442685776,"@id":"PKEY_HighKeywords"}
 {"/rva":320240,"/size":0,"/vaddr":6442771184,"@id":"__imp_SHAnsiToUnicodeCP"}
 {"/rva":173736,"/size":0,"/vaddr":6442624680,"@id":"__imp_SHRegQueryInfoUSKeyA"}
 {"/rva":185632,"/size":0,"/vaddr":6442636576,"@id":"__sz_api_ms_win_shcore_registry_l1_1_1_dll"}

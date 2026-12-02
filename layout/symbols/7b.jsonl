@@ -4,7 +4,7 @@
 {"/rva":17856,"/size":64,"/vaddr":6442468800,"@id":"?AppendPtr@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAAJPEAUPROPVALUERESULT@@PEAH@Z"}
 {"/rva":144404,"/size":216,"/vaddr":6442595348,"@id":"?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z"}
 {"/rva":305920,"/size":0,"/vaddr":6442756864,"@id":"?objectCount_@ModuleBase@Details@WRL@Microsoft@@1KC"}
-{"/rva":234896,"/size":0,"/vaddr":6442685840,"@id":"CLSID_PrivateProfile"}
+{"/rva":234944,"/size":0,"/vaddr":6442685888,"@id":"CLSID_PrivateProfile"}
 {"/rva":85952,"/size":0,"/vaddr":6442536896,"@id":"IStream_WriteStr"}
 {"/rva":137536,"/size":16,"/vaddr":6442588480,"@id":"SHPropertyBag_ReadBSTR"}
 {"/rva":167656,"/size":132,"/vaddr":6442618600,"@id":"TaskDialogIndirect"}

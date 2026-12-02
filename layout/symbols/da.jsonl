@@ -11,7 +11,7 @@
 {"/rva":71456,"/size":0,"/vaddr":6442522400,"@id":"?endPrefixMapping@CStubSaxParser@@UEAAJPEBGH@Z"}
 {"/rva":48896,"/size":320,"/vaddr":6442499840,"@id":"FDSA_InsertItem"}
 {"/procedure_size":29,"/rva":45808,"/size":29,"/vaddr":6442496752,"@id":"InvokeWithCancelProc"}
-{"/rva":234848,"/size":0,"/vaddr":6442685792,"@id":"POLID_LowRiskFileTypes"}
+{"/rva":234896,"/size":0,"/vaddr":6442685840,"@id":"POLID_LowRiskFileTypes"}
 {"/rva":112916,"/size":180,"/vaddr":6442563860,"@id":"StringCchVPrintfExA"}
 {"/rva":165940,"/size":160,"/vaddr":6442616884,"@id":"VarTypeFromStringCch"}
 {"/procedure_size":210,"/rva":16952,"/size":210,"/vaddr":6442467896,"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_EnsureCapacity"}
