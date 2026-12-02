@@ -1,3 +1,22 @@
-{"/rva":45402,"/size":0,"/vaddr":6442496346,"@id":"PathIsUNCA"}
-{"/rva":48576,"/size":0,"/vaddr":6442499520,"@id":"SHAnsiToUnicode"}
-{"/rva":51161,"/size":0,"/vaddr":6442502105,"@id":"SHRegDeleteEmptyUSKeyW"}
+{"/rva":365046,"/size":0,"/vaddr":6442815990,"@id":"#ordinal252"}
+{"/rva":369164,"/size":0,"/vaddr":6442820108,"@id":"#ordinal427"}
+{"/rva":359995,"/size":0,"/vaddr":6442810939,"@id":"#ordinal90"}
+{"/rva":267992,"/size":0,"/vaddr":6442718936,"@id":"??_C@_19INIEGAMH@?$AA?4?$AAj?$AAs?$AAe@"}
+{"/rva":269056,"/size":0,"/vaddr":6442720000,"@id":"??_C@_1BE@BOMJBEEO@?$AA?4?$AAv?$AAs?$AAm?$AAa?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":321744,"/size":0,"/vaddr":6442772688,"@id":"??_C@_1CI@JBBBDLJG@?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAS?$AAe?$AAt?$AAt@"}
+{"/rva":275136,"/size":0,"/vaddr":6442726080,"@id":"??_C@_1CO@JAAPBGNJ@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
+{"/rva":91864,"/size":372,"/vaddr":6442542808,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/rva":156644,"/size":148,"/vaddr":6442607588,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":192928,"/size":176,"/vaddr":6442643872,"@id":"?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z"}
+{"/rva":117408,"/size":304,"/vaddr":6442568352,"@id":"PathFileExistsAndAttributesA"}
+{"/rva":86736,"/size":32,"/vaddr":6442537680,"@id":"PathIsPrefixAStub"}
+{"/rva":70976,"/size":0,"/vaddr":6442521920,"@id":"PathIsUNCA"}
+{"/rva":65536,"/size":0,"/vaddr":6442516480,"@id":"SHAnsiToUnicode"}
+{"/rva":87744,"/size":0,"/vaddr":6442538688,"@id":"SHRegDeleteEmptyUSKeyW"}
+{"/rva":49632,"/size":32,"/vaddr":6442500576,"@id":"StrCmpNWStub"}
+{"/rva":258544,"/size":0,"/vaddr":6442709488,"@id":"__imp_ExpandEnvironmentStringsW"}
+{"/rva":260384,"/size":0,"/vaddr":6442711328,"@id":"__imp_LeaveCriticalSection"}
+{"/rva":81248,"/size":18,"/vaddr":6442532192,"@id":"__imp_load_SHUnlockShared"}
+{"/rva":76700,"/size":160,"/vaddr":6442527644,"@id":"__tlregdtor"}
+{"/rva":269744,"/size":0,"/vaddr":6442720688,"@id":"__xmm@ffffffffffffffffffffffffffffffff"}
+{"/procedure_size":50,"/rva":48960,"/size":50,"/vaddr":6442499904,"@id":"`dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}

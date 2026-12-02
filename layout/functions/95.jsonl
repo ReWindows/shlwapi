@@ -1,4 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19376,"/size":96,"@id":"#ordinal195"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12464,"/size":144,"@id":"#ordinal317"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8079,"/size":18,"@id":"__imp_load_ColorHLSToRGB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9024,"/size":96,"@id":"wnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161472,"/size":176,"@id":"#ordinal195"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40112,"/size":160,"@id":"#ordinal317"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160848,"/size":16,"@id":"#ordinal342"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170976,"/size":64,"@id":"??_E?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184700,"/size":152,"@id":"?clear@?$vector_nothrow@Utest_flag@tip2@@@tip2@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71232,"/size":32,"@id":"SHGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87680,"/size":32,"@id":"SHRegCreateUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40788,"/size":92,"@id":"WppCleanupUm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84853,"/size":18,"@id":"__imp_load_GetDlgItem"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65632,"/size":112,"@id":"wnsprintfW"}

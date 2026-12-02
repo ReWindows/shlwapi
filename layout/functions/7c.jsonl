@@ -1,4 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20112,"/size":80,"@id":"#ordinal18"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13456,"/size":96,"@id":"#ordinal538"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15728,"/size":80,"@id":"PathRemoveArgsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7814,"/size":18,"@id":"__imp_load_SHInvokeCommandOnContextMenu"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":1144,"@id":"#ordinal18"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158608,"/size":160,"@id":"#ordinal538"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178744,"/size":116,"@id":"??$process@V?$nvp@AEAJ@tson@@@input_archive@tson@@AEAAX$$QEAV?$nvp@AEAJ@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127448,"/size":136,"@id":"?EnsureSubscribedToUsageFlush@EnabledStateManager@details@wil@@QEAAXP6AXPEAX@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108260,"/size":84,"@id":"?OnTimer@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30028,"/size":484,"@id":"IConnectionPoint_InvokeIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62352,"/size":80,"@id":"PathRemoveArgsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85622,"/size":18,"@id":"__imp_load_LoadCursorW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81230,"/size":18,"@id":"__imp_load_SHGetSizeShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74592,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121332,"/size":280,"@id":"wil_RtlStagingConfig_QueryFeatureState"}
