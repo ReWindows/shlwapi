@@ -1,0 +1,16 @@
+{"/rva":119312,"/size":0,"/vaddr":6442570256,"@id":"#ordinal347"}
+{"/rva":196280,"/size":0,"/vaddr":6442647224,"@id":"??_C@_19DDEPFFFK@?$AA?4?$AAm?$AAa?$AAw?$AA?$AA@"}
+{"/rva":197296,"/size":0,"/vaddr":6442648240,"@id":"??_C@_1CI@IEPCHCDP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
+{"/rva":134756,"/size":204,"/vaddr":6442585700,"@id":"?RetrieveRootNodeAndNamespace@CStubSaxParser2@CXMLPropStoreSaxParser@@QEAAJPEAPEAG0@Z"}
+{"/rva":9536,"/size":176,"/vaddr":6442460480,"@id":"PathFileExistsDefExtW"}
+{"/rva":56000,"/size":0,"/vaddr":6442506944,"@id":"PathGetArgsA"}
+{"/rva":56128,"/size":0,"/vaddr":6442507072,"@id":"PathIsRelativeA"}
+{"/rva":57232,"/size":16,"/vaddr":6442508176,"@id":"StrChrNIWStub"}
+{"/rva":259992,"/size":0,"/vaddr":6442710936,"@id":"__DELAY_IMPORT_DESCRIPTOR_MPR_dll"}
+{"/rva":48668,"/size":91,"/vaddr":6442499612,"@id":"__GSHandlerCheckCommon"}
+{"/rva":320544,"/size":0,"/vaddr":6442771488,"@id":"__imp_IUnknown_SetSite"}
+{"/rva":320624,"/size":0,"/vaddr":6442771568,"@id":"__imp_SHEnumKeyExW"}
+{"/rva":180104,"/size":0,"/vaddr":6442631048,"@id":"__imp_SendNotifyMessageA"}
+{"/rva":46791,"/size":12,"/vaddr":6442497735,"@id":"__imp_load_CoWaitForMultipleHandles"}
+{"/rva":47466,"/size":14,"/vaddr":6442498410,"@id":"__imp_load_GetWindowLongPtrW"}
+{"/rva":45942,"/size":12,"/vaddr":6442496886,"@id":"__imp_load_SHUnicodeToAnsiCP"}

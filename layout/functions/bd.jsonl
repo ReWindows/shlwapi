@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":112208,"/size":608,"@id":"#ordinal580"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110528,"/size":124,"@id":"?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32684,"/size":149,"@id":"?PrettifyFileDescription@@YAXPEAGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29688,"/size":100,"@id":"?s_GetMRUSize@CViewStatePropertyBag@@SAKPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56160,"/size":16,"@id":"PathIsSameRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66512,"/size":16,"@id":"SHGetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66688,"/size":16,"@id":"SHRegGetIntW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57344,"/size":16,"@id":"StrCmpNIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46502,"/size":133,"@id":"__imp_load_SysAllocString"}

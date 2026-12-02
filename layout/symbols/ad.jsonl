@@ -1,0 +1,13 @@
+{"/rva":274074,"/size":0,"/vaddr":6442725018,"@id":"#ordinal41"}
+{"/rva":237352,"/size":0,"/vaddr":6442688296,"@id":"??_C@_1BI@IOJAJGMI@?$AAP?$AAr?$AAo?$AAh?$AAi?$AAb?$AAi?$AAt?$AAD?$AAT?$AAD?$AA?$AA@"}
+{"/rva":37424,"/size":160,"/vaddr":6442488368,"@id":"FDSA_Initialize"}
+{"/rva":125152,"/size":16,"/vaddr":6442576096,"@id":"SHPropertyBag_ReadPropertyKey"}
+{"/rva":57072,"/size":16,"/vaddr":6442508016,"@id":"SHRegWriteUSValueWStub"}
+{"/rva":57216,"/size":0,"/vaddr":6442508160,"@id":"StrChrIA"}
+{"/rva":57456,"/size":16,"/vaddr":6442508400,"@id":"StrIsIntlEqualWStub"}
+{"/rva":180928,"/size":0,"/vaddr":6442631872,"@id":"__imp_GetEnvironmentVariableA"}
+{"/rva":181872,"/size":0,"/vaddr":6442632816,"@id":"__imp_PathRemoveExtensionW"}
+{"/rva":181504,"/size":0,"/vaddr":6442632448,"@id":"__imp_PathRemoveFileSpecA"}
+{"/rva":320200,"/size":0,"/vaddr":6442771144,"@id":"__imp_StrRetToBSTR"}
+{"/rva":44837,"/size":12,"/vaddr":6442495781,"@id":"__imp_load_SHSetThreadRef"}
+{"/rva":46683,"/size":12,"/vaddr":6442497627,"@id":"__imp_load_VariantInit"}

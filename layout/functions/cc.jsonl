@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":118336,"/size":32,"@id":"#ordinal350"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72352,"/size":208,"@id":"PathIsDirectoryEmptyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66384,"/size":16,"@id":"SHDeleteEmptyKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66544,"/size":16,"@id":"SHOpenRegStream2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19936,"/size":16,"@id":"StrStrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46647,"/size":12,"@id":"__imp_load_CoCreateInstance"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45619,"/size":12,"@id":"__imp_load_SHSetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39013,"/size":133,"@id":"__imp_load_WNetGetResourceInformationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97120,"/size":64,"@id":"wvnsprintfA"}

@@ -1,0 +1,10 @@
+{"/rva":245432,"/size":0,"/vaddr":6442696376,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE?$AA?$AA@"}
+{"/rva":62020,"/size":688,"/vaddr":6442512964,"@id":"?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@JPEBG_NPEAG_KPEAD6PEAUFailureInfo@2@@Z"}
+{"/rva":66256,"/size":16,"/vaddr":6442517200,"@id":"PathBuildRootWStub"}
+{"/rva":38864,"/size":16,"/vaddr":6442489808,"@id":"PathIsFileSpecWStub"}
+{"/rva":19984,"/size":16,"/vaddr":6442470928,"@id":"PathIsNetworkPathWStub"}
+{"/rva":20128,"/size":0,"/vaddr":6442471072,"@id":"PathSkipRootW"}
+{"/procedure_size":149,"/rva":32684,"/size":149,"/vaddr":6442483628,"@id":"PrettifyFileDescription"}
+{"/rva":57776,"/size":16,"/vaddr":6442508720,"@id":"UrlCompareWStub"}
+{"/rva":187944,"/size":0,"/vaddr":6442638888,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
+{"/rva":190144,"/size":0,"/vaddr":6442641088,"@id":"__sz_USERENV_dll"}

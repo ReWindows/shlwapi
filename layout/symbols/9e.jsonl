@@ -1,0 +1,16 @@
+{"/rva":281262,"/size":0,"/vaddr":6442732206,"@id":"#ordinal254"}
+{"/rva":118416,"/size":0,"/vaddr":6442569360,"@id":"#ordinal352"}
+{"/procedure_size":150,"/rva":22228,"/size":150,"/vaddr":6442473172,"@id":"CViewStatePropertyBag::_EnsureGlobalDefaultsBag"}
+{"/rva":17520,"/size":192,"/vaddr":6442468464,"@id":"GetMenuPosFromID"}
+{"/rva":34460,"/size":148,"/vaddr":6442485404,"@id":"IUnknown_FindConnectionPoint"}
+{"/rva":188624,"/size":0,"/vaddr":6442639568,"@id":"_GUID_9d264146_a94f_4195_9f9f_3bb12ce0c955"}
+{"/rva":260536,"/size":0,"/vaddr":6442711480,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":181584,"/size":0,"/vaddr":6442632528,"@id":"__imp_PathIsLFNFileSpecW"}
+{"/rva":181632,"/size":0,"/vaddr":6442632576,"@id":"__imp_PathStripPathA"}
+{"/rva":182576,"/size":0,"/vaddr":6442633520,"@id":"__imp_ReleaseActCtx"}
+{"/rva":320960,"/size":0,"/vaddr":6442771904,"@id":"__imp_SHOpenRegStreamW"}
+{"/rva":179776,"/size":0,"/vaddr":6442630720,"@id":"__imp_SetMapMode"}
+{"/rva":182560,"/size":0,"/vaddr":6442633504,"@id":"__imp_StrChrA"}
+{"/rva":45005,"/size":12,"/vaddr":6442495949,"@id":"__imp_load_IStream_Read"}
+{"/rva":45306,"/size":12,"/vaddr":6442496250,"@id":"__imp_load_SHSetValueW"}
+{"/rva":306544,"/size":0,"/vaddr":6442757488,"@id":"g_pfnThrowPlatformException"}
