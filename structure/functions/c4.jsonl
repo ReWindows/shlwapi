@@ -1,4 +1,2 @@
-{"@id":"??$assign_to_opt_param@I@wil@@YAXPEAII@Z","symbol_ids":["??$assign_to_opt_param@I@wil@@YAXPEAII@Z"]}
-{"@id":"AssocQueryStringW","symbol_ids":["AssocQueryStringW"]}
-{"@id":"SHRegQueryInfoUSKeyA","symbol_ids":["SHRegQueryInfoUSKeyA","SHRegQueryInfoUSKeyAStub"]}
-{"@id":"__imp_load_GetWindowTextW","symbol_ids":["__imp_load_GetWindowTextW"]}
+{"@id":"AssocQueryStringW","symbol_ids":["AssocQueryStringW","AssocQueryStringW_Forwarder"]}
+{"@id":"__imp_load_SHSetIniStringW","symbol_ids":["__imp_load_SHSetIniStringW"]}
