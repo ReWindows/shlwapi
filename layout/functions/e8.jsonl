@@ -1,1 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6114,"/size":18,"@id":"__imp_load_SHExpandEnvironmentStringsForUserW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101952,"/size":32,"@id":"IStream_Reset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150220,"/size":168,"@id":"StringCchCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73012,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteBSTR"}
