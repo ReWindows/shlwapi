@@ -20,9 +20,6 @@ pub struct ATL_CComPtr_struct_IXMLDOMDocument { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_IXMLDOMElement { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct ATL_CComPtr_struct_IXMLDOMNode { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct ATL_CComPtr_struct_IXMLDOMNodeList { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -74,9 +71,6 @@ pub struct CStrSectionX { _opaque: [u8; 0] }
 pub struct CStrUTF7 { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CStubSaxParser { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct CTCoAllocPolicy { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -95,13 +89,16 @@ pub struct CXMLPropStore { _opaque: [u8; 0] }
 pub struct CXMLPropStoreSaxParser { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CXMLPropStoreSaxParser_CStubSaxParser2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct CXmlPropSimpleXPathParser { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct CZeroInitNew { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_ComPtr_class_CXMLPropStoreSaxParser { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_class_CXMLPropStoreSaxParser { _opaque: [u8; 0] }
+pub struct Microsoft_WRL_ComPtr_struct_IContextMenuForProgInvoke { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IIdentityPath { _opaque: [u8; 0] }
@@ -128,9 +125,6 @@ pub struct Microsoft_WRL_ComPtr_struct_IXMLDOMElement { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_ComPtr_struct_IXMLDOMSchemaCollection { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct Microsoft_WRL_ComPtr_struct_IXMLDOMSchemaCollection2 { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct Microsoft_WRL_Details { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -138,9 +132,6 @@ pub struct Microsoft_WRL_Details_DefaultModule_1 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_ModuleBase { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct Microsoft_WRL_Details_RuntimeClassBaseT_2 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClass_struct_Microsoft__WRL__Details__InterfaceList_struct_ISAXContentHandler__class_Microsoft__WRL__Details__Nil___struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0 { _opaque: [u8; 0] }

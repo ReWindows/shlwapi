@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":141696,"/size":16,"@id":"#ordinal522"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19280,"/size":239,"@id":"??$_AllocStringWorker@VCTCoAllocPolicy@@@@YAJPEAXKPEBG_K2PEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142768,"/size":48,"@id":"?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151468,"/size":80,"@id":"?SHTraceSQMCreateStringStreamEntry@@YAXPEAU_SHSQM_STREAM_ENTRY@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28096,"/size":82,"@id":"?_ReadGlobalDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49408,"/size":16,"@id":"IUnknown_QueryService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152144,"/size":16,"@id":"#ordinal522"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34880,"/size":144,"@id":"??$_AllocStringWorker@VCTCoAllocPolicy@@@@YAJPEAXKPEBG_K2PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153904,"/size":48,"@id":"?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92500,"/size":100,"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165132,"/size":80,"@id":"?SHTraceSQMCreateStringStreamEntry@@YAXPEAU_SHSQM_STREAM_ENTRY@@PEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47696,"/size":16,"@id":"IUnknown_QueryService"}

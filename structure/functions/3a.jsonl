@@ -1,5 +1,4 @@
 {"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z","symbol_ids":["?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z","LoadStreamFromResourceHandle"]}
-{"@id":"?RetrieveRootNodeAndNamespace@CStubSaxParser@@QEAAJPEAPEAG0@Z","symbol_ids":["?RetrieveRootNodeAndNamespace@CStubSaxParser@@QEAAJPEAPEAG0@Z"]}
 {"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z","symbol_ids":["?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z","Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_Initialize"]}
 {"@id":"CaseConvertPathExceptDBCS","symbol_ids":["CaseConvertPathExceptDBCS"]}
 {"@id":"SHCreateMemStream","symbol_ids":["SHCreateMemStream","SHCreateMemStreamStub"]}

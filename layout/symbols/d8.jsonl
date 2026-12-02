@@ -1,13 +1,13 @@
-{"/rva":284998,"/size":0,"/vaddr":6442735942,"@id":"#ordinal492"}
-{"/rva":141632,"/size":0,"/vaddr":6442592576,"@id":"#ordinal508"}
-{"/rva":284566,"/size":0,"/vaddr":6442735510,"@id":"#ordinal576"}
-{"/rva":235848,"/size":0,"/vaddr":6442686792,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
-{"/rva":113164,"/size":100,"/vaddr":6442564108,"@id":"DupAnsiToAnsi"}
-{"/rva":238816,"/size":0,"/vaddr":6442689760,"@id":"POLID_HighRiskFileTypes"}
-{"/rva":87600,"/size":0,"/vaddr":6442538544,"@id":"PathCanonicalizeA"}
-{"/rva":88576,"/size":0,"/vaddr":6442539520,"@id":"SHRegEnumUSValueA"}
-{"/rva":235328,"/size":0,"/vaddr":6442686272,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
-{"/procedure_size":308,"/rva":40684,"/size":308,"/vaddr":6442491628,"@id":"_PathUnExpandEnvStrings"}
-{"/rva":179024,"/size":0,"/vaddr":6442629968,"@id":"__imp_StrChrIA"}
-{"/rva":177400,"/size":0,"/vaddr":6442628344,"@id":"__imp_WritePrivateProfileStringW"}
-{"/procedure_size":32,"/rva":74034,"/size":32,"/vaddr":6442524978,"@id":"`operator new'::`1'::catch$0"}
+{"/rva":285494,"/size":0,"/vaddr":6442736438,"@id":"#ordinal492"}
+{"/rva":152080,"/size":0,"/vaddr":6442603024,"@id":"#ordinal508"}
+{"/rva":285062,"/size":0,"/vaddr":6442736006,"@id":"#ordinal576"}
+{"/rva":241096,"/size":0,"/vaddr":6442692040,"@id":"??_C@_19DINFBLAK@?$AAN?$AAa?$AAm?$AAe?$AA?$AA@"}
+{"/rva":121964,"/size":100,"/vaddr":6442572908,"@id":"DupAnsiToAnsi"}
+{"/rva":243256,"/size":0,"/vaddr":6442694200,"@id":"POLID_HighRiskFileTypes"}
+{"/rva":87392,"/size":0,"/vaddr":6442538336,"@id":"PathCanonicalizeA"}
+{"/rva":88352,"/size":0,"/vaddr":6442539296,"@id":"SHRegEnumUSValueA"}
+{"/rva":240072,"/size":0,"/vaddr":6442691016,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
+{"/procedure_size":308,"/rva":7532,"/size":308,"/vaddr":6442458476,"@id":"_PathUnExpandEnvStrings"}
+{"/rva":186440,"/size":0,"/vaddr":6442637384,"@id":"__imp_StrChrIA"}
+{"/rva":184968,"/size":0,"/vaddr":6442635912,"@id":"__imp_WritePrivateProfileStringW"}
+{"/procedure_size":32,"/rva":73709,"/size":32,"/vaddr":6442524653,"@id":"`operator new'::`1'::catch$0"}

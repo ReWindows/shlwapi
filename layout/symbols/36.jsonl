@@ -1,10 +1,10 @@
-{"/rva":279449,"/size":0,"/vaddr":6442730393,"@id":"#ordinal373"}
-{"/rva":239792,"/size":0,"/vaddr":6442690736,"@id":"??_C@_1BG@ILMJCLGL@?$AAS?$AAt?$AAa?$AAr?$AAt?$AA?5?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
-{"/rva":238984,"/size":0,"/vaddr":6442689928,"@id":"??_C@_1DM@IAFBJFDF@?$AAO?$AAp?$AAe?$AAn?$AAM?$AAe?$AAt?$AAa?$AAd?$AAa?$AAt?$AAa?$AAK?$AAe?$AAy?$AAI?$AAn?$AAX?$AAM?$AAL?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt?$AAe?$AA?$AA@"}
-{"/rva":196752,"/size":0,"/vaddr":6442647696,"@id":"??_C@_1M@HKEOPABF@?$AA?4?$AAp?$AAs?$AAd?$AA1?$AA?$AA@"}
-{"/rva":56848,"/size":56,"/vaddr":6442507792,"@id":"??_GCViewStatePropertyBag@@EEAAPEAXI@Z"}
-{"/rva":128908,"/size":1584,"/vaddr":6442579852,"@id":"?AddDIBSECTION@CThumbnailMaker@@QEAAJPEAUtagBITMAPINFO@@PEAX@Z"}
-{"/rva":22704,"/size":0,"/vaddr":6442473648,"@id":"?_ValidateMUICache@@YAXPEAUHKEY__@@@Z"}
-{"/rva":88160,"/size":0,"/vaddr":6442539104,"@id":"PathRelativePathToW"}
-{"/procedure_size":15,"/rva":4128,"/size":15,"/vaddr":6442455072,"@id":"wil::details::`dynamic initializer for 'g_header_init_DeferredStaticInitializers''"}
-{"/rva":270704,"/size":0,"/vaddr":6442721648,"@id":"SHELL32_NULL_THUNK_DATA_DLB"}
+{"/rva":279945,"/size":0,"/vaddr":6442730889,"@id":"#ordinal373"}
+{"/rva":244016,"/size":0,"/vaddr":6442694960,"@id":"??_C@_1BG@ILMJCLGL@?$AAS?$AAt?$AAa?$AAr?$AAt?$AA?5?$AAP?$AAa?$AAg?$AAe?$AA?$AA@"}
+{"/rva":240808,"/size":0,"/vaddr":6442691752,"@id":"??_C@_1DM@IAFBJFDF@?$AAO?$AAp?$AAe?$AAn?$AAM?$AAe?$AAt?$AAa?$AAd?$AAa?$AAt?$AAa?$AAK?$AAe?$AAy?$AAI?$AAn?$AAX?$AAM?$AAL?$AAA?$AAt?$AAt?$AAr?$AAi?$AAb?$AAu?$AAt?$AAe?$AA?$AA@"}
+{"/rva":201904,"/size":0,"/vaddr":6442652848,"@id":"??_C@_1M@HKEOPABF@?$AA?4?$AAp?$AAs?$AAd?$AA1?$AA?$AA@"}
+{"/rva":55632,"/size":56,"/vaddr":6442506576,"@id":"??_GCViewStatePropertyBag@@EEAAPEAXI@Z"}
+{"/rva":136556,"/size":1580,"/vaddr":6442587500,"@id":"?AddDIBSECTION@CThumbnailMaker@@QEAAJPEAUtagBITMAPINFO@@PEAX@Z"}
+{"/rva":95060,"/size":148,"/vaddr":6442546004,"@id":"?ReportFailure_GetLastErrorHr@details@wil@@YAJPEAXIPEBD110W4FailureType@2@@Z"}
+{"/rva":7312,"/size":0,"/vaddr":6442458256,"@id":"?_ValidateMUICache@@YAXPEAUHKEY__@@@Z"}
+{"/rva":54304,"/size":0,"/vaddr":6442505248,"@id":"PathRelativePathToW"}
+{"/rva":271184,"/size":0,"/vaddr":6442722128,"@id":"SHELL32_NULL_THUNK_DATA_DLB"}

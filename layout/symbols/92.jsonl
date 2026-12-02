@@ -1,11 +1,11 @@
-{"/rva":287532,"/size":0,"/vaddr":6442738476,"@id":"#ordinal439"}
-{"/rva":235648,"/size":0,"/vaddr":6442686592,"@id":"??_C@_0DM@NLOOGFHK@Software?2Microsoft?2Windows?2Curre@"}
-{"/rva":54096,"/size":32,"/vaddr":6442505040,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":72768,"/size":16,"/vaddr":6442523712,"@id":"?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
-{"/rva":121144,"/size":216,"/vaddr":6442572088,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
-{"/rva":149028,"/size":572,"/vaddr":6442599972,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
-{"/rva":310688,"/size":0,"/vaddr":6442761632,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":238832,"/size":0,"/vaddr":6442689776,"@id":"PKEY_LowKeywords"}
-{"/rva":89872,"/size":16,"/vaddr":6442540816,"@id":"SHDeleteEmptyKeyAStub"}
-{"/rva":154224,"/size":348,"/vaddr":6442605168,"@id":"ZoneConfigureW"}
-{"/rva":60272,"/size":32,"/vaddr":6442511216,"@id":"__imp_load_ShellExecuteExW"}
+{"/rva":288028,"/size":0,"/vaddr":6442738972,"@id":"#ordinal439"}
+{"/rva":37552,"/size":24,"/vaddr":6442488496,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":72496,"/size":16,"/vaddr":6442523440,"@id":"?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/rva":130140,"/size":228,"/vaddr":6442581084,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
+{"/rva":161956,"/size":556,"/vaddr":6442612900,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
+{"/rva":310624,"/size":0,"/vaddr":6442761568,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
+{"/rva":243136,"/size":0,"/vaddr":6442694080,"@id":"PKEY_LowKeywords"}
+{"/rva":97216,"/size":16,"/vaddr":6442548160,"@id":"SHDeleteEmptyKeyAStub"}
+{"/rva":167824,"/size":344,"/vaddr":6442618768,"@id":"ZoneConfigureW"}
+{"/rva":60032,"/size":32,"/vaddr":6442510976,"@id":"__imp_load_ShellExecuteExW"}
+{"/procedure_size":12,"/rva":4176,"/size":12,"/vaddr":6442455120,"@id":"wil::details::`dynamic initializer for 'g_processLocalData''"}

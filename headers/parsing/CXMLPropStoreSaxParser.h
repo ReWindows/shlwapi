@@ -4,6 +4,8 @@
 // Reconstructed from shlwapi.dll by Windissect. 40 member(s).
 class CXMLPropStoreSaxParser {
 public:
+    class CStubSaxParser2;
+public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0CXMLPropStoreSaxParser@@QEAA@XZ
     CXMLPropStoreSaxParser();

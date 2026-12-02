@@ -4,7 +4,6 @@
 {"@id":"AssocIsDangerous","symbol_ids":["AssocIsDangerous"]}
 {"@id":"CaseConvertPathExceptDBCS#1","symbol_ids":["CaseConvertPathExceptDBCS"]}
 {"@id":"ConnectToConnectionPoint","symbol_ids":["ConnectToConnectionPoint"]}
-{"@id":"DefWindowProcA","symbol_ids":["DefWindowProcA"]}
 {"@id":"QISearch","symbol_ids":["QISearch","QISearchStub"]}
 {"@id":"SHCopyKeyW","symbol_ids":["SHCopyKeyW","SHCopyKeyWStub"]}
 {"@id":"SHGetViewStatePropertyBag","symbol_ids":["SHGetViewStatePropertyBag"]}

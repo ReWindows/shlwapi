@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":146944,"/size":372,"@id":"?_CreateRelativeXPath@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGPEAPEAU2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46176,"/size":256,"@id":"AssocQueryKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88544,"/size":16,"@id":"SHRegEnumUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":64544,"/size":96,"@id":"_IsNonwritableInCurrentImage"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66352,"/size":32,"@id":"__imp_load_IStream_Reset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61232,"/size":32,"@id":"__imp_load_PSPropertyBag_ReadDWORD"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60752,"/size":32,"@id":"__imp_load_PropVariantToVariant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154964,"/size":252,"@id":"?ReportFailure_Msg@details@wil@@YAXPEAXIPEBD110W4FailureType@2@J1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158640,"/size":384,"@id":"?_CreateRelativeXPath@CXMLPropStore@@IEAAJPEAUIXMLDOMNode@@PEAGPEAPEAU2@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43632,"/size":224,"@id":"AssocQueryKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88320,"/size":16,"@id":"SHRegEnumUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64304,"/size":96,"@id":"_IsNonwritableInCurrentImage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67392,"/size":32,"@id":"__imp_load_IStream_Reset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60992,"/size":32,"@id":"__imp_load_PSPropertyBag_ReadDWORD"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60512,"/size":32,"@id":"__imp_load_PropVariantToVariant"}

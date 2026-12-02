@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":170616,"/size":51,"@id":"<lambda_390c66c2908903922ef572b807d19e3b>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161520,"/size":160,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105120,"/size":256,"@id":"AssocQueryKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87840,"/size":16,"@id":"PathIsPrefixA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97472,"/size":68,"@id":"PathUnmakeSystemFolderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61840,"/size":32,"@id":"__imp_load_PSPropertyBag_ReadPropertyKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107596,"/size":160,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113952,"/size":256,"@id":"AssocQueryKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87632,"/size":16,"@id":"PathIsPrefixA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104800,"/size":68,"@id":"PathUnmakeSystemFolderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61600,"/size":32,"@id":"__imp_load_PSPropertyBag_ReadPropertyKey"}

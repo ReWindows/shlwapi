@@ -2,4 +2,3 @@
 {"@id":"DllGetClassObject","symbol_ids":["DllGetClassObject"]}
 {"@id":"PathCompactPathA","symbol_ids":["PathCompactPathA"]}
 {"@id":"PathFindFileNameW","symbol_ids":["PathFindFileNameW","PathFindFileNameWStub"]}
-{"@id":"PropertySheetA","symbol_ids":["PropertySheetA"]}

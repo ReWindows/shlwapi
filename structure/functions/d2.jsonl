@@ -1,6 +1,7 @@
 {"@id":"#ordinal192","symbol_ids":["#ordinal192","SHGetMenuFromID"]}
 {"@id":"#ordinal239","symbol_ids":["#ordinal239","SHUnregisterClassesW"]}
 {"@id":"#ordinal465","symbol_ids":["#ordinal465","PathUnExpandEnvStringsForUserA"]}
+{"@id":"??_GNode@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAXI@Z","symbol_ids":["??_GNode@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAXI@Z"]}
 {"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z","symbol_ids":["?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"]}
 {"@id":"ChrCmpIA","symbol_ids":["ChrCmpIA","ChrCmpIAStub"]}
 {"@id":"PathRemoveFileSpecA","symbol_ids":["PathRemoveFileSpecA","PathRemoveFileSpecAStub"]}

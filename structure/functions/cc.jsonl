@@ -1,6 +1,5 @@
 {"@id":"#ordinal350","symbol_ids":["#ordinal350","GetFileVersionInfoSizeWrapW"]}
 {"@id":"PathIsDirectoryEmptyA","symbol_ids":["PathIsDirectoryEmptyA"]}
-{"@id":"SHAddSkipBindCtx","symbol_ids":["SHAddSkipBindCtx"]}
 {"@id":"SHDeleteEmptyKeyA","symbol_ids":["SHDeleteEmptyKeyA","SHDeleteEmptyKeyAStub"]}
 {"@id":"SHOpenRegStream2A","symbol_ids":["SHOpenRegStream2A","SHOpenRegStream2AStub"]}
 {"@id":"StrStrIW","symbol_ids":["StrStrIW","StrStrIWStub"]}

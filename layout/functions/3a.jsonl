@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19876,"/size":240,"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8512,"/size":200,"@id":"?RetrieveRootNodeAndNamespace@CStubSaxParser@@QEAAJPEAPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17888,"/size":262,"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91048,"/size":167,"@id":"CaseConvertPathExceptDBCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54480,"/size":16,"@id":"SHCreateMemStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54512,"/size":16,"@id":"StrCmpCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68960,"/size":32,"@id":"__imp_load_ExpandEnvironmentStringsForUserA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66512,"/size":128,"@id":"__tailMerge_api_ms_win_shcore_unicodeansi_l1_1_0_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37620,"/size":240,"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31804,"/size":207,"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56824,"/size":167,"@id":"CaseConvertPathExceptDBCS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58560,"/size":16,"@id":"SHCreateMemStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51440,"/size":16,"@id":"StrCmpCW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68720,"/size":32,"@id":"__imp_load_ExpandEnvironmentStringsForUserA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65536,"/size":128,"@id":"__tailMerge_api_ms_win_shcore_unicodeansi_l1_1_0_dll"}

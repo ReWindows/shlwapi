@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":150564,"/size":244,"@id":"?SetUnicode@CStrUTF7@@QEAAXPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87968,"/size":16,"@id":"PathIsUNCServerShareW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":166356,"/size":340,"@id":"TextToBinary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72080,"/size":128,"@id":"__tailMerge_SETUPAPI_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89488,"/size":148,"@id":"??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164228,"/size":244,"@id":"?SetUnicode@CStrUTF7@@QEAAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87760,"/size":16,"@id":"PathIsUNCServerShareW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71808,"/size":128,"@id":"__tailMerge_SETUPAPI_dll"}

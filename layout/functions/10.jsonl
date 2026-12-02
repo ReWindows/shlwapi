@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":141408,"/size":16,"@id":"#ordinal529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88240,"/size":16,"@id":"PathRenameExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159852,"/size":52,"@id":"RtlpCheckBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62156,"/size":612,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151856,"/size":16,"@id":"#ordinal529"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90632,"/size":44,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88016,"/size":16,"@id":"PathRenameExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144176,"/size":52,"@id":"RtlpCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61980,"/size":580,"@id":"_CRT_INIT"}

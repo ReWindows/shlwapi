@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7944,"/size":65,"@id":"?InternalRelease@?$ComPtr@VCXMLPropStoreSaxParser@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136052,"/size":124,"@id":"IConnectionPoint_InvokeParamV"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89680,"/size":16,"@id":"UrlIsOpaqueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69856,"/size":32,"@id":"__imp_load_PropVariantCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37292,"/size":68,"@id":"?InternalRelease@?$ComPtr@VCXMLPropStoreSaxParser@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146256,"/size":128,"@id":"IConnectionPoint_InvokeParamV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89456,"/size":16,"@id":"UrlIsOpaqueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69648,"/size":32,"@id":"__imp_load_PropVariantCopy"}

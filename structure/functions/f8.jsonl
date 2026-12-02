@@ -1,5 +1,4 @@
 {"@id":"#ordinal523","symbol_ids":["#ordinal523","SHPropertyBag_ReadRECTL"]}
 {"@id":"#ordinal546","symbol_ids":["#ordinal546","IUnknown_DoContextMenuPopup"]}
-{"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?StringCchCopyNW@@YAJPEAG_KPEBG1@Z"]}
-{"@id":"?_ResetTryAgainFlag@CViewStatePropertyBag@@AEAAXXZ","symbol_ids":["?_ResetTryAgainFlag@CViewStatePropertyBag@@AEAAXXZ"]}
+{"@id":"?StringCchCopyNW@@YAJPEAG_KPEBG1@Z","symbol_ids":["?StringCchCopyNW@@YAJPEAG_KPEBG1@Z","StringCchCopyNW"]}
 {"@id":"ResourceCStrToStrW","symbol_ids":["ResourceCStrToStrW"]}

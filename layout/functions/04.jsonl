@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":125696,"/size":64,"@id":"#ordinal639"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7680,"/size":56,"@id":"??_ECXMLPropStore@@MEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15856,"/size":270,"@id":"?_AddEntryAndRetrieveReference@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEAPEAUPROPVALUERESULT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73354,"/size":84,"@id":"__DllMainCRTStartup$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67472,"/size":32,"@id":"__imp_load_SHOpenRegStream2A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133504,"/size":64,"@id":"#ordinal639"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21872,"/size":56,"@id":"??_ECXMLPropStore@@MEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27216,"/size":244,"@id":"?_AddEntryAndRetrieveReference@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEAPEAUPROPVALUERESULT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73002,"/size":84,"@id":"__DllMainCRTStartup$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67488,"/size":32,"@id":"__imp_load_SHOpenRegStream2A"}

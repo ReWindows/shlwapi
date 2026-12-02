@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from shlwapi.dll by Windissect. 57 member(s).
+// Reconstructed from shlwapi.dll by Windissect. 56 member(s).
 class CXMLPropStore {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -98,9 +98,6 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?_GetDocument@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMDocument@@@Z
     long _GetDocument(IXMLDOMDocument * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z
-    long _GetGenericPropsNode(IXMLDOMNode * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?_GetPathAndVarType@CXMLPropStore@@IEAAJAEBU_tagpropertykey@@PEAPEAGPEAG@Z
     long _GetPathAndVarType(_tagpropertykey const &, unsigned short * *, unsigned short *);

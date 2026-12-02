@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":154224,"/size":348,"@id":"#ordinal383"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90080,"/size":16,"@id":"SHOpenRegStreamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88912,"/size":16,"@id":"StrCatChainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69120,"/size":32,"@id":"__imp_load_CoTaskMemFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66928,"/size":32,"@id":"__imp_load_SHDeleteValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71440,"/size":128,"@id":"__tailMerge_apphelp_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167824,"/size":344,"@id":"#ordinal383"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97424,"/size":16,"@id":"SHOpenRegStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88672,"/size":16,"@id":"StrCatChainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68880,"/size":32,"@id":"__imp_load_CoTaskMemFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67360,"/size":32,"@id":"__imp_load_SHDeleteValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71168,"/size":128,"@id":"__tailMerge_apphelp_dll"}

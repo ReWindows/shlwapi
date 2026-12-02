@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":141824,"/size":16,"@id":"#ordinal637"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30352,"/size":112,"@id":"?_IsSamePidl@CViewStatePropertyBag@@AEAAHPEBU_ITEMIDLIST_ABSOLUTE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88608,"/size":16,"@id":"SHRegGetBoolUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61872,"/size":32,"@id":"__imp_load_PSPropertyBag_WritePropertyKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60784,"/size":32,"@id":"__imp_load_VariantToPropVariant"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152272,"/size":16,"@id":"#ordinal637"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88384,"/size":16,"@id":"SHRegGetBoolUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61632,"/size":32,"@id":"__imp_load_PSPropertyBag_WritePropertyKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60544,"/size":32,"@id":"__imp_load_VariantToPropVariant"}
