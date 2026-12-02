@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":12640,"/size":288,"@id":"#ordinal20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45168,"/size":6,"@id":"#ordinal344"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9488,"/size":176,"@id":"#ordinal4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126672,"/size":140,"@id":"??0CXMLPropStore@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60436,"/size":220,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87872,"/size":96,"@id":"PathMakePrettyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39915,"/size":12,"@id":"__imp_load_PSPropertyBag_ReadUnknown"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28016,"/size":240,"@id":"PathMakePrettyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9408,"/size":240,"@id":"SHLoadFromPropertyBag"}

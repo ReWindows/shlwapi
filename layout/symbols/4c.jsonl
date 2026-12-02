@@ -1,17 +1,6 @@
-{"/rva":119216,"/size":0,"/vaddr":6442570160,"@id":"#ordinal127"}
-{"/rva":285775,"/size":0,"/vaddr":6442736719,"@id":"#ordinal298"}
-{"/rva":70368,"/size":0,"/vaddr":6442521312,"@id":"#ordinal5"}
-{"/rva":197216,"/size":0,"/vaddr":6442648160,"@id":"??_C@_19GOBKJFJN@?$AA?4?$AAv?$AAb?$AAe?$AA?$AA@"}
-{"/rva":195592,"/size":0,"/vaddr":6442646536,"@id":"??_C@_1BI@FAOJLPH@?$AAU?$AAS?$AAE?$AAR?$AAP?$AAR?$AAO?$AAF?$AAI?$AAL?$AAE?$AA?$AA@"}
-{"/rva":242608,"/size":0,"/vaddr":6442693552,"@id":"??_C@_1CO@MKHACDB@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAD?$AAe?$AAl?$AAe?$AAt?$AAe?$AAP?$AAa?$AAs?$AAs?$AAw?$AAo?$AAr?$AAd?$AAs?$AA?$AA@"}
-{"/rva":237680,"/size":0,"/vaddr":6442688624,"@id":"??_C@_1EA@KLAGFNNG@?$AA?4?$AA?1?$AA?$CF?$AAs?$AA?1?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt?$AAy?$AA?$FL?$AA?$EA?$AAP?$AAr?$AAo?$AAp?$AAI?$AAD?$AA?5?$AA?$DN?$AA?5?$AA?8?$AA?$CF?$AA?$CF?$AAl?$AAs?$AA?8?$AA?$FN?$AA?$AA@"}
-{"/rva":305896,"/size":0,"/vaddr":6442756840,"@id":"?g_tbCanAccessHKCULS@@3W4TRIBIT@@A"}
-{"/rva":20256,"/size":0,"/vaddr":6442471200,"@id":"PathUnquoteSpacesW"}
-{"/rva":56992,"/size":0,"/vaddr":6442507936,"@id":"StrToIntExA"}
-{"/rva":320712,"/size":0,"/vaddr":6442771656,"@id":"__imp_SHRegSetPathA"}
-{"/rva":182304,"/size":0,"/vaddr":6442633248,"@id":"__imp_StrTrimW"}
-{"/rva":41744,"/size":372,"/vaddr":6442492688,"@id":"__report_gsfailure"}
-{"/rva":183808,"/size":0,"/vaddr":6442634752,"@id":"__xc_z"}
-{"/rva":43043,"/size":6,"/vaddr":6442493987,"@id":"_lock"}
-{"/procedure_size":43,"/rva":4096,"/size":43,"/vaddr":6442455040,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
-{"/rva":261504,"/size":0,"/vaddr":6442712448,"@id":"SHELL32_NULL_THUNK_DATA_DLN"}
+{"/rva":71095,"/size":0,"/vaddr":6442522039,"@id":"PathUnquoteSpacesW"}
+{"/rva":80938,"/size":0,"/vaddr":6442531882,"@id":"StrToIntExA"}
+{"/rva":4096,"/size":160,"/vaddr":6442455040,"@id":"_TlgWrite"}
+{"/rva":41344,"/size":0,"/vaddr":6442492288,"@id":"__imp__initterm_e"}
+{"/rva":34560,"/size":384,"/vaddr":6442485504,"@id":"__report_gsfailure"}
+{"/rva":41688,"/size":0,"/vaddr":6442492632,"@id":"__xc_z"}

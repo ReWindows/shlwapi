@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":105760,"/size":96,"@id":"#ordinal177"}
-{"/cfg_edges":[],"/instructions":[],"/rva":6800,"/size":176,"@id":"#ordinal24"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4648,"/size":56,"@id":"??$_AllocArray@GVCTCoAllocPolicy@@@@YAJPEAXK_KPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76884,"/size":40,"@id":"?ResultFromKnownLastError@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65360,"/size":16,"@id":"IStream_Copy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38784,"/size":16,"@id":"PathCombineW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92416,"/size":48,"@id":"Shlwapi_StrCpyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43049,"/size":6,"@id":"_unlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35800,"/size":12,"@id":"__imp_load_AssocQueryStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37254,"/size":12,"@id":"__imp_load_IStream_ReadPidl"}
