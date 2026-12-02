@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197008,"/size":32,"@id":"#ordinal522"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197832,"/size":132,"@id":"??$_AllocStringWorker@VCTCoAllocPolicy@@@@YAJPEAXKPEBG_K2PEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180976,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181208,"/size":60,"@id":"??C?$tip_test@V?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@@tip2@@QEAA?AV?$test_data_control@V?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@@1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202736,"/size":48,"@id":"?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":231784,"/size":84,"@id":"?SHTraceSQMCreateStringStreamEntry@@YAXPEAU_SHSQM_STREAM_ENTRY@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122116,"/size":268,"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18612,"/size":104,"@id":"?_ReadGlobalDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52512,"/size":32,"@id":"IUnknown_QueryService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5560,"/size":84,"@id":"IsAssocQueryStringAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6703,"/size":18,"@id":"__imp_load_IntlStrEqWorkerW"}

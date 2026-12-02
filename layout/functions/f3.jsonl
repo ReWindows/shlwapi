@@ -1,7 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176728,"/size":144,"@id":"??$?RV?$nvp@AEAD@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAD@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114032,"/size":164,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27024,"/size":896,"@id":"?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87488,"/size":32,"@id":"PathIsUNCServerShareA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102368,"/size":32,"@id":"SHCreateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151368,"/size":360,"@id":"_StrOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73624,"/size":18,"@id":"__imp_load_PSGetPropertyDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6433,"/size":18,"@id":"__imp_load_PathUndecorateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7382,"/size":18,"@id":"__imp_load_SHGetFileDescriptionW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6613,"/size":18,"@id":"__imp_load_SHQueueUserWorkItem"}
