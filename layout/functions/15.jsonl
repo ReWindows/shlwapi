@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":58928,"/size":440,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56544,"/size":16,"@id":"PathIsUNCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67264,"/size":16,"@id":"SHAnsiToUnicode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57120,"/size":16,"@id":"SHRegDeleteEmptyUSKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45518,"/size":18,"@id":"__imp_load_SHUnlockShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71992,"/size":364,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69472,"/size":16,"@id":"PathIsUNCA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80544,"/size":16,"@id":"SHAnsiToUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70048,"/size":16,"@id":"SHRegDeleteEmptyUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45822,"/size":18,"@id":"__imp_load_SHUnlockShared"}

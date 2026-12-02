@@ -2,6 +2,7 @@
 {"@id":"#ordinal506","symbol_ids":["#ordinal506","SHPropertyBag_WriteGUID"]}
 {"@id":"?DithScan15to8@@YAXPEAEPEBGPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4III@Z","symbol_ids":["?DithScan15to8@@YAXPEAEPEBGPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4III@Z"]}
 {"@id":"?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z","symbol_ids":["?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z"]}
+{"@id":"?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z","symbol_ids":["?wil_details_StagingConfig_Free@@YAXPEAUwil_details_StagingConfig@@@Z"]}
 {"@id":"DelayLoadCC","symbol_ids":["DelayLoadCC"]}
 {"@id":"SHFormatDateTimeA","symbol_ids":["SHFormatDateTimeA"]}
 {"@id":"SHPropertyBag_ReadStrAlloc","symbol_ids":["SHPropertyBag_ReadStrAlloc"]}

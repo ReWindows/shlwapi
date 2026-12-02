@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":94192,"/size":200,"@id":"#ordinal438"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46520,"/size":84,"@id":"IsSaferiIsExecutableFileTypePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56352,"/size":16,"@id":"PathGetCharTypeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41172,"/size":60,"@id":"__raise_securityfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107584,"/size":200,"@id":"#ordinal438"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46824,"/size":84,"@id":"IsSaferiIsExecutableFileTypePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69280,"/size":16,"@id":"PathGetCharTypeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41476,"/size":60,"@id":"__raise_securityfailure"}

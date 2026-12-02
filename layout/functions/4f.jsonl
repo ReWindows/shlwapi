@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":142164,"/size":120,"@id":"?_Concat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88624,"/size":848,"@id":"PathCompactPathW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47871,"/size":139,"@id":"__imp_load_CreateBindCtx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43833,"/size":18,"@id":"__imp_load_SHGetValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45464,"/size":18,"@id":"__imp_load_SHLockSharedEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155556,"/size":120,"@id":"?_Concat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101904,"/size":960,"@id":"PathCompactPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48175,"/size":139,"@id":"__imp_load_CreateBindCtx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44137,"/size":18,"@id":"__imp_load_SHGetValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45768,"/size":18,"@id":"__imp_load_SHLockSharedEx"}

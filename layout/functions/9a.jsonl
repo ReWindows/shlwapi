@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":81988,"/size":172,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27056,"/size":96,"@id":"AssocCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170496,"/size":92,"@id":"DPA_DestroyCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73216,"/size":256,"@id":"PathIsDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56944,"/size":16,"@id":"PathSkipRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31680,"/size":16,"@id":"StrRetToBufW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95268,"/size":172,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27152,"/size":96,"@id":"AssocCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183888,"/size":92,"@id":"DPA_DestroyCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86496,"/size":256,"@id":"PathIsDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69872,"/size":16,"@id":"PathSkipRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31776,"/size":16,"@id":"StrRetToBufW"}

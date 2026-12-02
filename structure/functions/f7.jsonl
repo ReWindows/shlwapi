@@ -2,5 +2,6 @@
 {"@id":"#ordinal201","symbol_ids":["#ordinal201","MayExecForward"]}
 {"@id":"#ordinal534","symbol_ids":["#ordinal534","SHPropertyBag_ReadBOOL"]}
 {"@id":"?Append@CComBSTR@ATL@@QEAAJPEBGH@Z","symbol_ids":["?Append@CComBSTR@ATL@@QEAAJPEBGH@Z"]}
+{"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
 {"@id":"InitPropVariantFromStringEx","symbol_ids":["InitPropVariantFromStringEx"]}
 {"@id":"__imp_load_StrRetToBSTR","symbol_ids":["__imp_load_StrRetToBSTR"]}

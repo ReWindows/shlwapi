@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":91456,"/size":976,"@id":"#ordinal348"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46936,"/size":84,"@id":"IsUnregisterClassAPresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56608,"/size":16,"@id":"PathIsUNCServerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163872,"/size":256,"@id":"SHRegisterValidateTemplate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104848,"/size":976,"@id":"#ordinal348"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47240,"/size":84,"@id":"IsUnregisterClassAPresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69536,"/size":16,"@id":"PathIsUNCServerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177264,"/size":256,"@id":"SHRegisterValidateTemplate"}
