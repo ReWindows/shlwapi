@@ -1,8 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":189916,"/size":368,"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120652,"/size":32,"@id":"?Provider@FeatureLogging@details@wil@@SAPEBU_tlgProvider_t@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":204624,"/size":172,"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44488,"/size":183,"@id":"CaseConvertPathExceptDBCS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45920,"/size":32,"@id":"SHCreateMemStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":35232,"/size":32,"@id":"StrCmpCW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81872,"/size":18,"@id":"__imp_load_DialogBoxParamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77711,"/size":139,"@id":"__imp_load_ExpandEnvironmentStringsForUserA"}

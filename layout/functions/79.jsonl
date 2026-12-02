@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":89264,"/size":52,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105932,"/size":136,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68160,"/size":32,"@id":"StrCatBuffA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81566,"/size":18,"@id":"__imp_load_GetSubMenu"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69149,"/size":18,"@id":"__imp_load_SHParseDisplayName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78338,"/size":18,"@id":"__imp_load_VariantClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7918,"/size":18,"@id":"__imp_load_SHIsChildOrSelf"}

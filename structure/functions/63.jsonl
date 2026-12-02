@@ -1,12 +1,3 @@
-{"@id":"#ordinal221","symbol_ids":["#ordinal221","SHRemoveDefaultDialogFont"]}
-{"@id":"#ordinal463","symbol_ids":["#ordinal463","SHExpandEnvironmentStringsForUserA"]}
-{"@id":"#ordinal582","symbol_ids":["#ordinal582","FactorAspectRatio"]}
-{"@id":"?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z","symbol_ids":["?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z"]}
-{"@id":"?WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z","symbol_ids":["?WilFailureNotifyWatchers@details@wil@@YAXIPEBUWilFailureReport@@PEAUWilFailureReportInformation@@@Z"]}
-{"@id":"AssocGetPerceivedType","symbol_ids":["AssocGetPerceivedType"]}
-{"@id":"CompareStringW","symbol_ids":["CompareStringW"]}
-{"@id":"__chkstk","symbol_ids":["__chkstk"]}
-{"@id":"__imp_load_ILClone","symbol_ids":["__imp_load_ILClone"]}
-{"@id":"__imp_load_PSPropertyBag_ReadInt","symbol_ids":["__imp_load_PSPropertyBag_ReadInt"]}
-{"@id":"__imp_load_PSPropertyBag_ReadStream","symbol_ids":["__imp_load_PSPropertyBag_ReadStream"]}
-{"@id":"`anonymous namespace'::details::GetDialogTemplate","symbol_ids":["`anonymous namespace'::details::GetDialogTemplate"]}
+{"@id":"#ordinal221","symbol_ids":["#ordinal221","SHRemoveDefaultDialogFont_Forwarder"]}
+{"@id":"AssocGetPerceivedType","symbol_ids":["AssocGetPerceivedType","AssocGetPerceivedType_Forwarder"]}
+{"@id":"__imp_load_SHPinDllOfCLSID","symbol_ids":["__imp_load_SHPinDllOfCLSID"]}
