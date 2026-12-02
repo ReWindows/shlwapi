@@ -1,12 +1,4 @@
-{"/rva":163792,"/size":0,"/vaddr":6442614736,"@id":"#ordinal234"}
-{"/rva":283640,"/size":0,"/vaddr":6442734584,"@id":"#ordinal557"}
-{"/rva":287048,"/size":0,"/vaddr":6442737992,"@id":"#ordinal618"}
-{"/rva":120768,"/size":32,"/vaddr":6442571712,"@id":"?OnChangedCallback@@YAJPEAUIUnknown@@_J@Z"}
-{"/rva":11476,"/size":44,"/vaddr":6442462420,"@id":"?_CanAccessUserDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
-{"/rva":169852,"/size":96,"/vaddr":6442620796,"@id":"GetTokenIL"}
-{"/rva":121952,"/size":16,"/vaddr":6442572896,"@id":"RegQueryValueWrapW"}
-{"/rva":239880,"/size":0,"/vaddr":6442690824,"@id":"_GUID_b57046bc_32e5_428a_9887_19f712b907bf"}
-{"/rva":324448,"/size":0,"/vaddr":6442775392,"@id":"__imp_ExpandEnvironmentStringsForUserW"}
-{"/rva":323936,"/size":0,"/vaddr":6442774880,"@id":"__imp_PSPropertyBag_ReadPOINTL"}
-{"/rva":324872,"/size":0,"/vaddr":6442775816,"@id":"__imp_SHEnumKeyExA"}
-{"/rva":324976,"/size":0,"/vaddr":6442775920,"@id":"__imp_SHOpenRegStream2A"}
+{"/rva":42480,"/size":0,"/vaddr":6442493424,"@id":"??_C@_1EA@BIIOBJDG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl@"}
+{"/rva":34384,"/size":288,"/vaddr":6442485328,"@id":"MayQSForward_Forwarder"}
+{"/rva":94488,"/size":0,"/vaddr":6442545432,"@id":"__imp_SKAllocValueW"}
+{"/rva":38489,"/size":18,"/vaddr":6442489433,"@id":"__imp_load_SHWeakReleaseInterface"}

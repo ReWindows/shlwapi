@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":130564,"/size":51,"@id":"<lambda_c7de25ca03c6ef4abbadffd08df9d502>::operator()"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37744,"/size":16,"@id":"PathFileExistsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91760,"/size":16,"@id":"SHFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29232,"/size":256,"@id":"SHFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4272,"/size":128,"@id":"_TlgEnableCallback"}

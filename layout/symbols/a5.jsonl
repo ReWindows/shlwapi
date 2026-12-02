@@ -1,14 +1,3 @@
-{"/rva":277835,"/size":0,"/vaddr":6442728779,"@id":"#ordinal60"}
-{"/rva":129816,"/size":0,"/vaddr":6442580760,"@id":"??1?$CComPtr@UIXMLDOMNode@@@ATL@@QEAA@XZ"}
-{"/rva":200744,"/size":0,"/vaddr":6442651688,"@id":"??_C@_17BJIMGCPJ@?$AA?4?$AAw?$AAs@"}
-{"/rva":125344,"/size":56,"/vaddr":6442576288,"@id":"??_GCIniPropertyBag@@EEAAPEAXI@Z"}
-{"/rva":137132,"/size":268,"/vaddr":6442588076,"@id":"?RuntimeClassInitialize@CXMLPropStoreSaxParser@@QEAAJPEAUHKEY__@@W4SAXPARSER_READ_MODE@@@Z"}
-{"/rva":12072,"/size":144,"/vaddr":6442463016,"@id":"?_EnsureInheritBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/rva":71472,"/size":608,"/vaddr":6442522416,"@id":"PathFindOnPathExA"}
-{"/rva":162064,"/size":252,"/vaddr":6442613008,"@id":"SHSetIniStringW"}
-{"/rva":192240,"/size":0,"/vaddr":6442643184,"@id":"_GUID_5632b1a4_e38a_400a_928a_d4cd63230295"}
-{"/rva":289364,"/size":0,"/vaddr":6442740308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
-{"/rva":185768,"/size":0,"/vaddr":6442636712,"@id":"__imp_PathParseIconLocationW"}
-{"/rva":46660,"/size":18,"/vaddr":6442497604,"@id":"__imp_load_GetClassInfoA"}
-{"/rva":38070,"/size":18,"/vaddr":6442489014,"@id":"__imp_load_SHChangeNotify"}
-{"/rva":43665,"/size":18,"/vaddr":6442494609,"@id":"__imp_load_SHRegSetPathW"}
+{"/rva":37160,"/size":84,"/vaddr":6442488104,"@id":"IsZoneCheckUrlExWPresent"}
+{"/rva":26704,"/size":240,"/vaddr":6442477648,"@id":"SHWriteDataBlockList_Forwarder"}
+{"/rva":40050,"/size":18,"/vaddr":6442490994,"@id":"__imp_load_IUnknown_QueryServicePropertyBag"}

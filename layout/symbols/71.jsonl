@@ -1,16 +1,1 @@
-{"/rva":277532,"/size":0,"/vaddr":6442728476,"@id":"#ordinal369"}
-{"/rva":196792,"/size":0,"/vaddr":6442647736,"@id":"??_C@_17KJEKECFF@?$AA?4?$AAw?$AAm@"}
-{"/rva":63104,"/size":204,"/vaddr":6442514048,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
-{"/procedure_size":323,"/rva":31992,"/size":323,"/vaddr":6442482936,"@id":"EnumConnectionPointSinks"}
-{"/rva":57504,"/size":16,"/vaddr":6442508448,"@id":"UrlApplySchemeWStub"}
-{"/procedure_size":331,"/rva":19472,"/size":331,"/vaddr":6442470416,"@id":"_GetShellKey"}
-{"/rva":187128,"/size":0,"/vaddr":6442638072,"@id":"__imp_GetAcceptLanguagesW"}
-{"/rva":183872,"/size":0,"/vaddr":6442634816,"@id":"__imp_GetGlyphIndicesW"}
-{"/rva":324272,"/size":0,"/vaddr":6442775216,"@id":"__imp_SHLockShared"}
-{"/rva":39163,"/size":18,"/vaddr":6442490107,"@id":"__imp_load_InitPropVariantFromStringAsVector"}
-{"/rva":47782,"/size":0,"/vaddr":6442498726,"@id":"__tailMerge_setupapi_dll"}
-{"/rva":323616,"/size":0,"/vaddr":6442774560,"@id":"MPR_NULL_THUNK_DATA_DLA"}
-{"/rva":324648,"/size":0,"/vaddr":6442775592,"@id":"api-ms-win-shcore-comhelpers-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":269688,"/size":0,"/vaddr":6442720632,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":269896,"/size":0,"/vaddr":6442720840,"@id":"api-ms-win-shcore-sysinfo-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":325160,"/size":0,"/vaddr":6442776104,"@id":"api-ms-win-shcore-thread-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":95064,"/size":0,"/vaddr":6442546008,"@id":"__imp_StrFromTimeIntervalW"}
