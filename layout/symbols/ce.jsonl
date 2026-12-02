@@ -1,11 +1,11 @@
-{"/rva":330448,"/size":0,"/vaddr":6442781392,"@id":"#ordinal326"}
-{"/rva":326515,"/size":0,"/vaddr":6442777459,"@id":"#ordinal340"}
-{"/rva":143664,"/size":0,"/vaddr":6442594608,"@id":"#ordinal537"}
-{"/rva":287920,"/size":0,"/vaddr":6442738864,"@id":"??_C@_1GO@FDIJNFHE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
-{"/rva":170384,"/size":16,"/vaddr":6442621328,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/rva":81100,"/size":52,"/vaddr":6442532044,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
-{"/rva":172944,"/size":160,"/vaddr":6442623888,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z"}
-{"/rva":175872,"/size":144,"/vaddr":6442626816,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/rva":330368,"/size":0,"/vaddr":6442781312,"@id":"#ordinal326"}
+{"/rva":326435,"/size":0,"/vaddr":6442777379,"@id":"#ordinal340"}
+{"/rva":143680,"/size":0,"/vaddr":6442594624,"@id":"#ordinal537"}
+{"/rva":287840,"/size":0,"/vaddr":6442738784,"@id":"??_C@_1GO@FDIJNFHE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
+{"/rva":170400,"/size":16,"/vaddr":6442621344,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/rva":81692,"/size":52,"/vaddr":6442532636,"@id":"?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z"}
+{"/rva":172960,"/size":160,"/vaddr":6442623904,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIStream@@K@Z"}
+{"/rva":175888,"/size":144,"/vaddr":6442626832,"@id":"?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":31952,"/size":92,"/vaddr":6442482896,"@id":"?RtlDllShutdownInProgress@details@wil@@YAEXZ"}
 {"/rva":356378,"/size":0,"/vaddr":6442807322,"@id":"?s_fModuleValid@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4_NC"}
 {"/rva":225520,"/size":0,"/vaddr":6442676464,"@id":"__imp_FormatMessageA"}
@@ -13,4 +13,4 @@
 {"/rva":226936,"/size":0,"/vaddr":6442677880,"@id":"__imp_StrCmpNA"}
 {"/rva":228488,"/size":0,"/vaddr":6442679432,"@id":"__imp_memset"}
 {"/rva":225624,"/size":0,"/vaddr":6442676568,"@id":"api-ms-win-core-privateprofile-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":309392,"/size":0,"/vaddr":6442760336,"@id":"api-ms-win-shcore-stream-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":309312,"/size":0,"/vaddr":6442760256,"@id":"api-ms-win-shcore-stream-l1-1-0_NULL_THUNK_DATA_DLN"}

@@ -1,12 +1,12 @@
-{"/rva":238568,"/size":0,"/vaddr":6442689512,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
-{"/rva":289144,"/size":0,"/vaddr":6442740088,"@id":"??_C@_1BM@LBFDGIL@?$AAI?$AAE?$AAA?$AAK?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAU?$AAr?$AAl@"}
-{"/rva":291376,"/size":0,"/vaddr":6442742320,"@id":"??_C@_1GE@DLDFJPFM@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":238648,"/size":0,"/vaddr":6442689592,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":289064,"/size":0,"/vaddr":6442740008,"@id":"??_C@_1BM@LBFDGIL@?$AAI?$AAE?$AAA?$AAK?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAU?$AAr?$AAl@"}
+{"/rva":291296,"/size":0,"/vaddr":6442742240,"@id":"??_C@_1GE@DLDFJPFM@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
 {"/rva":6000,"/size":32,"/vaddr":6442456944,"@id":"PathBuildRootWStub"}
-{"/rva":61520,"/size":32,"/vaddr":6442512464,"@id":"PathIsFileSpecWStub"}
+{"/rva":62112,"/size":32,"/vaddr":6442513056,"@id":"PathIsFileSpecWStub"}
 {"/rva":35808,"/size":32,"/vaddr":6442486752,"@id":"PathIsNetworkPathWStub"}
 {"/rva":44112,"/size":0,"/vaddr":6442495056,"@id":"PathSkipRootW"}
 {"/procedure_size":168,"/rva":39024,"/size":168,"/vaddr":6442489968,"@id":"PrettifyFileDescription"}
-{"/rva":76752,"/size":32,"/vaddr":6442527696,"@id":"UrlCompareWStub"}
+{"/rva":77344,"/size":32,"/vaddr":6442528288,"@id":"UrlCompareWStub"}
 {"/rva":233544,"/size":0,"/vaddr":6442684488,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
 {"/rva":234688,"/size":0,"/vaddr":6442685632,"@id":"__sz_USERENV_dll"}
 {"/rva":53562,"/size":0,"/vaddr":6442504506,"@id":"__tailMerge_oleaut32_dll"}

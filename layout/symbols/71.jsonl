@@ -1,10 +1,10 @@
-{"/rva":323612,"/size":0,"/vaddr":6442774556,"@id":"#ordinal369"}
-{"/rva":100624,"/size":48,"/vaddr":6442551568,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":101136,"/size":112,"/vaddr":6442552080,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
-{"/rva":237736,"/size":0,"/vaddr":6442688680,"@id":"??_C@_17KJEKECFF@?$AA?4?$AAw?$AAm@"}
-{"/rva":85816,"/size":140,"/vaddr":6442536760,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":323532,"/size":0,"/vaddr":6442774476,"@id":"#ordinal369"}
+{"/rva":101216,"/size":48,"/vaddr":6442552160,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/rva":101728,"/size":112,"/vaddr":6442552672,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
+{"/rva":237816,"/size":0,"/vaddr":6442688760,"@id":"??_C@_17KJEKECFF@?$AA?4?$AAw?$AAm@"}
+{"/rva":86408,"/size":140,"/vaddr":6442537352,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/procedure_size":321,"/rva":40388,"/size":321,"/vaddr":6442491332,"@id":"EnumConnectionPointSinks"}
-{"/rva":62496,"/size":32,"/vaddr":6442513440,"@id":"UrlApplySchemeWStub"}
+{"/rva":63088,"/size":32,"/vaddr":6442514032,"@id":"UrlApplySchemeWStub"}
 {"/rva":227832,"/size":0,"/vaddr":6442678776,"@id":"__imp_GetAcceptLanguagesW"}
 {"/rva":372968,"/size":0,"/vaddr":6442823912,"@id":"__imp_GetGlyphIndicesW"}
 {"/rva":373560,"/size":0,"/vaddr":6442824504,"@id":"__imp_SHLockShared"}
@@ -12,6 +12,6 @@
 {"/rva":56403,"/size":0,"/vaddr":6442507347,"@id":"__tailMerge_setupapi_dll"}
 {"/rva":373000,"/size":0,"/vaddr":6442823944,"@id":"MPR_NULL_THUNK_DATA_DLA"}
 {"/rva":374432,"/size":0,"/vaddr":6442825376,"@id":"api-ms-win-shcore-comhelpers-l1-1-0_NULL_THUNK_DATA_DLA"}
-{"/rva":315128,"/size":0,"/vaddr":6442766072,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLB"}
-{"/rva":315336,"/size":0,"/vaddr":6442766280,"@id":"api-ms-win-shcore-sysinfo-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":315048,"/size":0,"/vaddr":6442765992,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":315256,"/size":0,"/vaddr":6442766200,"@id":"api-ms-win-shcore-sysinfo-l1-1-0_NULL_THUNK_DATA_DLB"}
 {"/rva":374944,"/size":0,"/vaddr":6442825888,"@id":"api-ms-win-shcore-thread-l1-1-0_NULL_THUNK_DATA_DLA"}

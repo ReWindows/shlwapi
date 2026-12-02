@@ -1,7 +1,7 @@
 {"/rva":34656,"/size":0,"/vaddr":6442485600,"@id":"#ordinal233"}
-{"/rva":140848,"/size":0,"/vaddr":6442591792,"@id":"#ordinal435"}
-{"/rva":244448,"/size":0,"/vaddr":6442695392,"@id":"??_C@_19PCBDLANM@?$AA?4?$AAs?$AAh?$AAs@"}
-{"/rva":293352,"/size":0,"/vaddr":6442744296,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE@"}
+{"/rva":140864,"/size":0,"/vaddr":6442591808,"@id":"#ordinal435"}
+{"/rva":244368,"/size":0,"/vaddr":6442695312,"@id":"??_C@_19PCBDLANM@?$AA?4?$AAs?$AAh?$AAs@"}
+{"/rva":293272,"/size":0,"/vaddr":6442744216,"@id":"??_C@_1M@HCOOECOK@?$AAF?$AAA?$AAL?$AAS?$AAE@"}
 {"/rva":356296,"/size":0,"/vaddr":6442807240,"@id":"?g_fIsDebuggerPresent@wil@@3_NA"}
 {"/rva":235680,"/size":0,"/vaddr":6442686624,"@id":"CLSID_ACListISF"}
 {"/rva":31712,"/size":176,"/vaddr":6442482656,"@id":"PathFindSuffixArrayW"}
@@ -9,6 +9,6 @@
 {"/rva":226200,"/size":0,"/vaddr":6442677144,"@id":"__imp_PathMatchSpecW"}
 {"/rva":374592,"/size":0,"/vaddr":6442825536,"@id":"__imp_SHQueryValueExA"}
 {"/rva":227328,"/size":0,"/vaddr":6442678272,"@id":"__imp_WideCharToMultiByte"}
-{"/rva":306272,"/size":0,"/vaddr":6442757216,"@id":"__pobjectentryfirst"}
-{"/rva":58608,"/size":32,"/vaddr":6442509552,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/rva":306192,"/size":0,"/vaddr":6442757136,"@id":"__pobjectentryfirst"}
+{"/rva":59200,"/size":32,"/vaddr":6442510144,"@id":"_guard_xfg_dispatch_icall_nop"}
 {"/rva":373016,"/size":0,"/vaddr":6442823960,"@id":"MrmCoreR_NULL_THUNK_DATA_DLA"}
