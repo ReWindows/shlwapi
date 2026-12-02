@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15936,"/size":128,"@id":"#ordinal466"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13520,"/size":640,"@id":"#ordinal466"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201652,"/size":64,"@id":"??R<lambda_1c34188375db90f340125b75aaaf55b8>@@QEBAJPEAUHKEY__@@PEAUPROPVALUERESULT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182480,"/size":16,"@id":"?AddRef@CBasePropertyBag@@W7EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":64,"@id":"?Create@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@SAAEAV?$DefaultModule@$00@Details@23@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99808,"/size":100,"@id":"?StringCchCopyA@@YAJPEAD_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215156,"/size":200,"@id":"?_DupWideToAnsi@@YAJPEBGPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193524,"/size":88,"@id":"?tson_size_to_marker@tson@@YAI_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80069,"/size":18,"@id":"__imp_load_IStream_Size"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72922,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadType"}
