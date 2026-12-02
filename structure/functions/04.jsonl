@@ -3,6 +3,7 @@
 {"@id":"?Initialize@TraceLoggingProvider@wil@@MEAAXXZ","symbol_ids":["?Initialize@TraceLoggingProvider@wil@@MEAAXXZ"]}
 {"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"?_AddEntryAndRetrieveReference@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEAPEAUPROPVALUERESULT@@@Z","symbol_ids":["?_AddEntryAndRetrieveReference@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEAPEAUPROPVALUERESULT@@@Z"]}
+{"@id":"?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"__DllMainCRTStartup$filt$1","symbol_ids":["__DllMainCRTStartup$filt$1"]}
 {"@id":"__imp_load_SHOpenRegStream2A","symbol_ids":["__imp_load_SHOpenRegStream2A"]}
 {"@id":"__imp_load_SendMessageW","symbol_ids":["__imp_load_SendMessageW"]}

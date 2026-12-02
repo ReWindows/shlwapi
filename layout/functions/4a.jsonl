@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44240,"/size":336,"@id":"#ordinal210"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168884,"/size":120,"@id":"??0PROPVALUERESULT@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37776,"/size":32,"@id":"?AddRef@CXMLPropStore@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5136,"/size":112,"@id":"DPA_DeletePtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38744,"/size":140,"@id":"DisplayNameOfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77152,"/size":32,"@id":"StrToInt64ExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44688,"/size":336,"@id":"#ordinal210"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190900,"/size":120,"@id":"??0PROPVALUERESULT@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38224,"/size":32,"@id":"?AddRef@CXMLPropStore@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5232,"/size":112,"@id":"DPA_DeletePtr"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39192,"/size":140,"@id":"DisplayNameOfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97872,"/size":32,"@id":"StrToInt64ExA"}

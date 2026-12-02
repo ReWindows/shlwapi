@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":160112,"/size":32,"@id":"#ordinal127"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94896,"/size":672,"@id":"#ordinal5"}
-{"/cfg_edges":[],"/instructions":[],"/rva":62576,"/size":32,"@id":"PathUnquoteSpacesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77184,"/size":32,"@id":"StrToIntExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48832,"/size":376,"@id":"__report_gsfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50214,"/size":12,"@id":"_lock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182128,"/size":32,"@id":"#ordinal127"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115616,"/size":672,"@id":"#ordinal5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83248,"/size":32,"@id":"PathUnquoteSpacesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97904,"/size":32,"@id":"StrToIntExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49280,"/size":376,"@id":"__report_gsfailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50662,"/size":12,"@id":"_lock"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":44,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}

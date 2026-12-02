@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":24344,"/size":304,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14656,"/size":156,"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7480,"/size":843,"@id":"ApplyDefaultExts"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75776,"/size":32,"@id":"SHRegDeleteUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66602,"/size":133,"@id":"StringVPrintfWorkerW#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60928,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60864,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24520,"/size":304,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14752,"/size":156,"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7576,"/size":843,"@id":"ApplyDefaultExts"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96496,"/size":32,"@id":"SHRegDeleteUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87274,"/size":133,"@id":"StringVPrintfWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81600,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81504,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

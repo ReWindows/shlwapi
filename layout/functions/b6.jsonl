@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":16,"@id":"?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158700,"/size":148,"@id":"IConnectionPoint_InvokeParamV"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77728,"/size":32,"@id":"UrlIsOpaqueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54008,"/size":18,"@id":"__imp_load_PropVariantCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70384,"/size":248,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37840,"/size":16,"@id":"?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180716,"/size":148,"@id":"IConnectionPoint_InvokeParamV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98448,"/size":32,"@id":"UrlIsOpaqueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54456,"/size":18,"@id":"__imp_load_PropVariantCopy"}

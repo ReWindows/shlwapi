@@ -1,10 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":120944,"/size":192,"@id":"#ordinal410"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208384,"/size":492,"@id":"?DithScan16to8@@YAXPEAEPEBGPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4III@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104840,"/size":224,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88592,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":186268,"/size":72,"@id":"?_EnsureXPathProps@CXMLPropStore@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112404,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74416,"/size":32,"@id":"IsCharSpaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96944,"/size":448,"@id":"PathMakeSystemFolderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147392,"/size":48,"@id":"SHSendMessageBroadcastA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47121,"/size":18,"@id":"__imp_load_PSPropertyBag_Delete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142880,"/size":192,"@id":"#ordinal410"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230400,"/size":492,"@id":"?DithScan16to8@@YAXPEAEPEBGPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4III@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125992,"/size":224,"@id":"?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109312,"/size":120,"@id":"?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208284,"/size":72,"@id":"?_EnsureXPathProps@CXMLPropStore@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134212,"/size":48,"@id":"?ensure@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95136,"/size":32,"@id":"IsCharSpaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117664,"/size":448,"@id":"PathMakeSystemFolderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169408,"/size":48,"@id":"SHSendMessageBroadcastA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47569,"/size":18,"@id":"__imp_load_PSPropertyBag_Delete"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81568,"/size":12,"@id":"wil::details::`dynamic atexit destructor for 'g_enabledStateManager''"}
