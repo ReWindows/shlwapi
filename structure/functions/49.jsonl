@@ -3,3 +3,4 @@
 {"@id":"StringCopyWorkerW#2","symbol_ids":["StringCopyWorkerW"]}
 {"@id":"__imp_load_SHAnsiToAnsi","symbol_ids":["__imp_load_SHAnsiToAnsi"]}
 {"@id":"__imp_load_SHGlobalCounterGetValue","symbol_ids":["__imp_load_SHGlobalCounterGetValue"]}
+{"@id":"__imp_load_SetWindowTextW","symbol_ids":["__imp_load_SetWindowTextW"]}

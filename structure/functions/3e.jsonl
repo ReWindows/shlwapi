@@ -5,4 +5,6 @@
 {"@id":"IStream_Copy","symbol_ids":["IStream_Copy","IStream_CopyStub"]}
 {"@id":"PathCombineW","symbol_ids":["PathCombineW","PathCombineWStub"]}
 {"@id":"Shlwapi_StrCpyW","symbol_ids":["Shlwapi_StrCpyW","StrCpyW"]}
+{"@id":"__imp_load_PostMessageA","symbol_ids":["__imp_load_PostMessageA"]}
+{"@id":"__imp_load_SetParent","symbol_ids":["__imp_load_SetParent"]}
 {"@id":"_unlock","symbol_ids":["_unlock"]}

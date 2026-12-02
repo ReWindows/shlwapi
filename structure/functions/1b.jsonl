@@ -1,6 +1,7 @@
 {"@id":"#ordinal237","symbol_ids":["#ordinal237","SHRegisterClassWStub"]}
 {"@id":"#ordinal445","symbol_ids":["#ordinal445","PathFileExistsAndAttributesA"]}
 {"@id":"#ordinal479","symbol_ids":["#ordinal479","IUnknown_UIActivateIO"]}
+{"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ","symbol_ids":["??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"]}
 {"@id":"?InitializeFormat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEBGZZ","symbol_ids":["?InitializeFormat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEBGZZ"]}
 {"@id":"?SetNamedValue@CXMLPropStore@@UEAAJPEBGAEBUtagPROPVARIANT@@@Z","symbol_ids":["?SetNamedValue@CXMLPropStore@@UEAAJPEBGAEBUtagPROPVARIANT@@@Z"]}
 {"@id":"?_AssocCreateAppKey@@YAJPEBGHKPEAPEAUHKEY__@@@Z","symbol_ids":["?_AssocCreateAppKey@@YAJPEBGHKPEAPEAUHKEY__@@@Z"]}

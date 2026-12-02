@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15328,"/size":356,"@id":"#ordinal471"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112608,"/size":348,"@id":"?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84736,"/size":336,"@id":"AssocQueryStringByKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66480,"/size":16,"@id":"IUnknown_GetSite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66624,"/size":16,"@id":"SHCreateStreamOnFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4992,"/size":16,"@id":"StrStrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29200,"/size":16,"@id":"UrlCombineW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49249,"/size":102,"@id":"__DllMainCRTStartup$filt$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17184,"/size":384,"@id":"#ordinal471"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123056,"/size":352,"@id":"?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94368,"/size":344,"@id":"AssocQueryStringByKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73968,"/size":32,"@id":"IUnknown_GetSite"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74256,"/size":32,"@id":"SHCreateStreamOnFileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63712,"/size":32,"@id":"StrStrW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31328,"/size":32,"@id":"UrlCombineW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54049,"/size":102,"@id":"__DllMainCRTStartup$filt$6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51954,"/size":18,"@id":"__imp_load_GetParent"}

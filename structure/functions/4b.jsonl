@@ -8,4 +8,5 @@
 {"@id":"SHSkipJunction","symbol_ids":["SHSkipJunction"]}
 {"@id":"StrCSpnIW","symbol_ids":["StrCSpnIW","StrCSpnIWStub"]}
 {"@id":"__CxxFrameHandler3","symbol_ids":["__CxxFrameHandler3"]}
+{"@id":"__imp_load_CreateFontIndirectW","symbol_ids":["__imp_load_CreateFontIndirectW"]}
 {"@id":"__imp_load_PSPropertyBag_WriteInt","symbol_ids":["__imp_load_PSPropertyBag_WriteInt"]}

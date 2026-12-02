@@ -3,4 +3,5 @@
 {"@id":"CaseConvertPathExceptDBCS","symbol_ids":["CaseConvertPathExceptDBCS"]}
 {"@id":"SHCreateMemStream","symbol_ids":["SHCreateMemStream","SHCreateMemStreamStub"]}
 {"@id":"StrCmpCW","symbol_ids":["StrCmpCW","StrCmpCWStub"]}
+{"@id":"__imp_load_DialogBoxParamW","symbol_ids":["__imp_load_DialogBoxParamW"]}
 {"@id":"__imp_load_ExpandEnvironmentStringsForUserA","symbol_ids":["__imp_load_ExpandEnvironmentStringsForUserA"]}

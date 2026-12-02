@@ -1,5 +1,8 @@
 {"@id":"??4CComBSTR@ATL@@QEAAAEAV01@PEBG@Z","symbol_ids":["??4CComBSTR@ATL@@QEAAAEAV01@PEBG@Z"]}
+{"@id":"?IsLowMICProcess@@YAHXZ","symbol_ids":["?IsLowMICProcess@@YAHXZ"]}
 {"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ","symbol_ids":["?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@UEAAKXZ"]}
 {"@id":"ParseURLW","symbol_ids":["ParseURLW","ParseURLWStub"]}
 {"@id":"SHReleaseThreadRef","symbol_ids":["SHReleaseThreadRef","SHReleaseThreadRefStub"]}
 {"@id":"StrCmpNICA","symbol_ids":["StrCmpNICA","StrCmpNICAStub"]}
+{"@id":"__imp_load_GetObjectW","symbol_ids":["__imp_load_GetObjectW"]}
+{"@id":"__imp_load_SendNotifyMessageW","symbol_ids":["__imp_load_SendNotifyMessageW"]}

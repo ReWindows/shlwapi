@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":92708,"/size":76,"@id":"??0CStrInW@@QEAA@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":161660,"/size":228,"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30160,"/size":16,"@id":"SHGetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":108400,"/size":320,"@id":"SHMessageBoxCheckA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94928,"/size":64,"@id":"Shlwapi_StrCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18080,"/size":16,"@id":"StrToIntW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38196,"/size":18,"@id":"__imp_load_GUIDFromStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102108,"/size":76,"@id":"??0CStrInW@@QEAA@PEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174580,"/size":252,"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32272,"/size":32,"@id":"SHGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118576,"/size":368,"@id":"SHMessageBoxCheckA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104528,"/size":64,"@id":"Shlwapi_StrCatW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":25216,"/size":32,"@id":"StrToIntW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51112,"/size":18,"@id":"__imp_load_CreateDIBSection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41233,"/size":18,"@id":"__imp_load_GUIDFromStringW"}

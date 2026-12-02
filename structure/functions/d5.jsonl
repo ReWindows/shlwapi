@@ -6,3 +6,4 @@
 {"@id":"?_TryEnvSubst@@YAHAEAVShStrW@@@Z","symbol_ids":["?_TryEnvSubst@@YAHAEAVShStrW@@@Z"]}
 {"@id":"SHStrDupW","symbol_ids":["SHStrDupW","SHStrDupWStub"]}
 {"@id":"__DllMainCRTStartup","symbol_ids":["__DllMainCRTStartup"]}
+{"@id":"__imp_load_ReleaseDC","symbol_ids":["__imp_load_ReleaseDC"]}

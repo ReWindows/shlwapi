@@ -1,6 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":165056,"/size":344,"@id":"#ordinal383"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49632,"/size":5712,"@id":"??__FmoduleSingleton@?1??Create@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@SAAEAV?$DefaultModule@$00@Details@23@XZ@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66896,"/size":16,"@id":"SHOpenRegStreamW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56944,"/size":16,"@id":"StrCatChainW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45471,"/size":139,"@id":"__imp_load_CoTaskMemFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44537,"/size":18,"@id":"__imp_load_SHDeleteValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178224,"/size":376,"@id":"#ordinal383"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40772,"/size":57,"@id":"??1?$StaticStorage@V?$DefaultModule@$00@Details@WRL@Microsoft@@$0A@H@Details@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74800,"/size":32,"@id":"SHOpenRegStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62784,"/size":32,"@id":"StrCatChainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48223,"/size":139,"@id":"__imp_load_CoTaskMemFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50842,"/size":18,"@id":"__imp_load_CreatePalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48657,"/size":139,"@id":"__imp_load_RoOriginateError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47289,"/size":18,"@id":"__imp_load_SHDeleteValueW"}

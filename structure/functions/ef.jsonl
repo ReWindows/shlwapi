@@ -10,5 +10,6 @@
 {"@id":"StrRetToStrA","symbol_ids":["StrRetToStrA"]}
 {"@id":"StrStrA","symbol_ids":["StrStrA","StrStrAStub"]}
 {"@id":"UrlHashW","symbol_ids":["UrlHashW","UrlHashWStub"]}
+{"@id":"__imp_load_GetMenuItemInfoW","symbol_ids":["__imp_load_GetMenuItemInfoW"]}
 {"@id":"__imp_load_PSPropertyBag_WriteBOOL","symbol_ids":["__imp_load_PSPropertyBag_WriteBOOL"]}
 {"@id":"__imp_load_QuerySourceCreateFromKeyEx","symbol_ids":["__imp_load_QuerySourceCreateFromKeyEx"]}

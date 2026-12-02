@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":107568,"/size":64,"@id":"#ordinal540"}
-{"/cfg_edges":[],"/instructions":[],"/rva":171508,"/size":316,"@id":"IERegInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56416,"/size":16,"@id":"PathUnquoteSpacesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119748,"/size":159,"@id":"RtlpGetFirstVerChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57552,"/size":16,"@id":"UrlCompareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117712,"/size":64,"@id":"#ordinal540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184912,"/size":347,"@id":"IERegInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61728,"/size":32,"@id":"PathUnquoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130164,"/size":160,"@id":"RtlpGetFirstVerChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64032,"/size":32,"@id":"UrlCompareA"}

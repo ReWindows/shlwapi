@@ -6,3 +6,4 @@
 {"@id":"__DllMainCRTStartup$filt$7","symbol_ids":["__DllMainCRTStartup$filt$7"]}
 {"@id":"__imp_load_PSPropertyBag_WritePOINTS","symbol_ids":["__imp_load_PSPropertyBag_WritePOINTS"]}
 {"@id":"__imp_load_SHDeleteKeyA","symbol_ids":["__imp_load_SHDeleteKeyA"]}
+{"@id":"__imp_load_SelectObject","symbol_ids":["__imp_load_SelectObject"]}

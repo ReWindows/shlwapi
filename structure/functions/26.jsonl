@@ -4,4 +4,5 @@
 {"@id":"SHMessageBoxCheckA","symbol_ids":["SHMessageBoxCheckA"]}
 {"@id":"Shlwapi_StrCatW","symbol_ids":["Shlwapi_StrCatW","StrCatW"]}
 {"@id":"StrToIntW","symbol_ids":["StrToIntW","StrToIntWStub"]}
+{"@id":"__imp_load_CreateDIBSection","symbol_ids":["__imp_load_CreateDIBSection"]}
 {"@id":"__imp_load_GUIDFromStringW","symbol_ids":["__imp_load_GUIDFromStringW"]}

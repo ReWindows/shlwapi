@@ -3,4 +3,5 @@
 {"@id":"#ordinal342","symbol_ids":["#ordinal342","SHInterlockedCompareExchange"]}
 {"@id":"SHGetValueA","symbol_ids":["SHGetValueA","SHGetValueAStub"]}
 {"@id":"SHRegCreateUSKeyW","symbol_ids":["SHRegCreateUSKeyW","SHRegCreateUSKeyWStub"]}
+{"@id":"__imp_load_GetDlgItem","symbol_ids":["__imp_load_GetDlgItem"]}
 {"@id":"wnsprintfW","symbol_ids":["wnsprintfW"]}

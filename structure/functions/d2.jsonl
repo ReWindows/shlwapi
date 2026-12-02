@@ -5,4 +5,5 @@
 {"@id":"ChrCmpIA","symbol_ids":["ChrCmpIA","ChrCmpIAStub"]}
 {"@id":"PathRemoveFileSpecA","symbol_ids":["PathRemoveFileSpecA","PathRemoveFileSpecAStub"]}
 {"@id":"UrlGetLocationW","symbol_ids":["UrlGetLocationW","UrlGetLocationWStub"]}
+{"@id":"__imp_load_GetTextExtentPointA","symbol_ids":["__imp_load_GetTextExtentPointA"]}
 {"@id":"__imp_load_PropVariantChangeType","symbol_ids":["__imp_load_PropVariantChangeType"]}

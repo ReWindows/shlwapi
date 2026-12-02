@@ -146,6 +146,9 @@ pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__Runtime
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_ISAXContentHandler__struct_ISAXErrorHandler { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_Details_StaticStorage_class_Microsoft__WRL__Details__DefaultModule_1___0__int { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_Module_1__class_Microsoft__WRL__Details__DefaultModule_1 { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -164,5 +167,11 @@ pub struct ShStrW { _opaque: [u8; 0] }
 pub struct Windows_Internal_NativeString_class_Windows__Internal__CoTaskMemPolicy_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct public__static_class_WRL_Module_1__class_Microsoft_WRL_Details_DefaultModule_1____Details_DefaultModule_1______cdecl_Microsoft_WRL_Module_1__class_Microsoft_WRL_Details_DefaultModule_1____Create_void____2__moduleSingleton { _opaque: [u8; 0] }
+pub struct lambda_5f1dd388c03885d19ee806198d2ac5ef { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_72f7f8dfba68a50f6bfa0de8aa5b9ff6 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_c7de25ca03c6ef4abbadffd08df9d502 { _opaque: [u8; 0] }
 

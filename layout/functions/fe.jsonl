@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":25480,"/size":148,"@id":"??1?$DefaultModule@$00@Details@WRL@Microsoft@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125952,"/size":232,"@id":"?Write@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126184,"/size":184,"@id":"?_GetSectionAndName@CIniPropertyBag@@AEAAJPEBGPEAGI1I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37696,"/size":16,"@id":"SHCreateThreadWithHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140100,"/size":328,"@id":"??$_ExecuteForAllSubkeys@V<lambda_c7de25ca03c6ef4abbadffd08df9d502>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_c7de25ca03c6ef4abbadffd08df9d502>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136800,"/size":244,"@id":"?Write@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137044,"/size":188,"@id":"?_GetSectionAndName@CIniPropertyBag@@AEAAJPEBGPEAGI1I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40624,"/size":32,"@id":"SHCreateThreadWithHandle"}

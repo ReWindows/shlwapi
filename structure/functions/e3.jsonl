@@ -6,3 +6,4 @@
 {"@id":"StrStrW","symbol_ids":["StrStrW","StrStrWStub"]}
 {"@id":"UrlCombineW","symbol_ids":["UrlCombineW","UrlCombineWStub"]}
 {"@id":"__DllMainCRTStartup$filt$6","symbol_ids":["__DllMainCRTStartup$filt$6"]}
+{"@id":"__imp_load_GetParent","symbol_ids":["__imp_load_GetParent"]}

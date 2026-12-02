@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":66088,"/size":16,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":94620,"/size":132,"@id":"HueToRGB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56544,"/size":16,"@id":"SHRegDeleteUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38605,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadStrAlloc"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139420,"/size":348,"@id":"??$_ExecuteForAllSubkeys@V<lambda_3c597c234693fb915e2b87e16ce091e3>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_3c597c234693fb915e2b87e16ce091e3>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52804,"/size":28,"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13400,"/size":104,"@id":"?_ReadUserDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104192,"/size":128,"@id":"HueToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61984,"/size":32,"@id":"SHRegDeleteUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41642,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadStrAlloc"}

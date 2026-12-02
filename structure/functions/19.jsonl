@@ -6,6 +6,5 @@
 {"@id":"StrChrIW","symbol_ids":["StrChrIW","StrChrIWStub"]}
 {"@id":"StrFormatByteSizeEx","symbol_ids":["StrFormatByteSizeEx"]}
 {"@id":"StrRetToBufA","symbol_ids":["StrRetToBufA"]}
-{"@id":"_Init_thread_header","symbol_ids":["_Init_thread_header"]}
 {"@id":"__imp_load_PSPropertyBag_WriteUnknown","symbol_ids":["__imp_load_PSPropertyBag_WriteUnknown"]}
 {"@id":"__imp_load_SHStrDupA","symbol_ids":["__imp_load_SHStrDupA"]}

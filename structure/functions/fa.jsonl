@@ -3,4 +3,5 @@
 {"@id":"RtlpDetermineVersionResourceValueLengthInBytes","symbol_ids":["RtlpDetermineVersionResourceValueLengthInBytes"]}
 {"@id":"SHUnicodeToAnsi","symbol_ids":["SHUnicodeToAnsi","SHUnicodeToAnsiStub"]}
 {"@id":"__imp_load_IStream_Copy","symbol_ids":["__imp_load_IStream_Copy"]}
+{"@id":"__imp_load_Rectangle","symbol_ids":["__imp_load_Rectangle"]}
 {"@id":"__imp_load_SHRegGetValueFromHKCUHKLM","symbol_ids":["__imp_load_SHRegGetValueFromHKCUHKLM"]}

@@ -1,5 +1,4 @@
 {"@id":"#ordinal279","symbol_ids":["#ordinal279","SHInvokeDefaultCommand"]}
 {"@id":"DPA_Destroy","symbol_ids":["DPA_Destroy"]}
 {"@id":"UrlFixupW","symbol_ids":["UrlFixupW","UrlFixupWStub"]}
-{"@id":"Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_InitializeHelper<<lambda_fe718337787c493ce2d833414db25eba> >","symbol_ids":["Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::_InitializeHelper<<lambda_fe718337787c493ce2d833414db25eba> >"]}
 {"@id":"__imp_load_PSPropertyBag_ReadPOINTL","symbol_ids":["__imp_load_PSPropertyBag_ReadPOINTL"]}

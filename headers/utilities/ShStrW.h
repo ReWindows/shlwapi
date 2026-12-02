@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from shlwapi.dll by Windissect. 5 member(s).
+// Reconstructed from shlwapi.dll by Windissect. 6 member(s).
 class ShStrW {
 public:
     // Category: Method | Source: PDB Internal
@@ -20,4 +20,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?_SetStr@ShStrW@@AEAAJPEBDK@Z
     long _SetStr(char const *, unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_SetStr@ShStrW@@AEAAJPEBGK@Z
+    long _SetStr(unsigned short const *, unsigned long);
 };

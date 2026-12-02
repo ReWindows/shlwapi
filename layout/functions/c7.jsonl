@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":55376,"/size":16,"@id":"GetAcceptLanguagesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38911,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadPOINTS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43014,"/size":139,"@id":"__imp_load_SHCreateStreamOnFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59680,"/size":32,"@id":"GetAcceptLanguagesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52044,"/size":20,"@id":"__imp_load_IsWindowUnicode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41948,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadPOINTS"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45766,"/size":139,"@id":"__imp_load_SHCreateStreamOnFileEx"}

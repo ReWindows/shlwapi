@@ -1,14 +1,14 @@
-{"/rva":121952,"/size":0,"/vaddr":6442572896,"@id":"#ordinal127"}
-{"/rva":288927,"/size":0,"/vaddr":6442739871,"@id":"#ordinal298"}
-{"/rva":71472,"/size":0,"/vaddr":6442522416,"@id":"#ordinal5"}
-{"/rva":201728,"/size":0,"/vaddr":6442652672,"@id":"??_C@_1FC@LJBODJDM@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
-{"/rva":310008,"/size":0,"/vaddr":6442760952,"@id":"?g_tbCanAccessHKCULS@@3W4TRIBIT@@A"}
-{"/rva":37760,"/size":0,"/vaddr":6442488704,"@id":"PathUnquoteSpacesW"}
-{"/rva":57456,"/size":0,"/vaddr":6442508400,"@id":"StrToIntExA"}
-{"/rva":324808,"/size":0,"/vaddr":6442775752,"@id":"__imp_SHRegSetPathA"}
-{"/rva":186432,"/size":0,"/vaddr":6442637376,"@id":"__imp_StrTrimW"}
-{"/rva":40992,"/size":376,"/vaddr":6442491936,"@id":"__report_gsfailure"}
-{"/rva":187936,"/size":0,"/vaddr":6442638880,"@id":"__xc_z"}
-{"/rva":42377,"/size":12,"/vaddr":6442493321,"@id":"_lock"}
-{"/procedure_size":43,"/rva":4096,"/size":43,"/vaddr":6442455040,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
-{"/rva":264656,"/size":0,"/vaddr":6442715600,"@id":"SHELL32_NULL_THUNK_DATA_DLN"}
+{"/rva":132496,"/size":0,"/vaddr":6442583440,"@id":"#ordinal127"}
+{"/rva":302831,"/size":0,"/vaddr":6442753775,"@id":"#ordinal298"}
+{"/rva":80032,"/size":0,"/vaddr":6442530976,"@id":"#ordinal5"}
+{"/rva":213392,"/size":0,"/vaddr":6442664336,"@id":"??_C@_1FC@LJBODJDM@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":322416,"/size":0,"/vaddr":6442773360,"@id":"?g_tbCanAccessHKCULS@@3W4TRIBIT@@A"}
+{"/rva":39776,"/size":0,"/vaddr":6442490720,"@id":"PathUnquoteSpacesW"}
+{"/rva":63840,"/size":0,"/vaddr":6442514784,"@id":"StrToIntExA"}
+{"/rva":337656,"/size":0,"/vaddr":6442788600,"@id":"__imp_SHRegSetPathA"}
+{"/rva":198176,"/size":0,"/vaddr":6442649120,"@id":"__imp_StrTrimW"}
+{"/rva":43744,"/size":376,"/vaddr":6442494688,"@id":"__report_gsfailure"}
+{"/rva":199504,"/size":0,"/vaddr":6442650448,"@id":"__xc_z"}
+{"/rva":45129,"/size":12,"/vaddr":6442496073,"@id":"_lock"}
+{"/procedure_size":44,"/rva":4096,"/size":44,"/vaddr":6442455040,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/rva":276224,"/size":0,"/vaddr":6442727168,"@id":"SHELL32_NULL_THUNK_DATA_DLN"}

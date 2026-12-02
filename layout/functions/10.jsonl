@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":127296,"/size":16,"@id":"#ordinal529"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58896,"/size":44,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56272,"/size":16,"@id":"PathRenameExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118964,"/size":52,"@id":"RtlpCheckBounds"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39644,"/size":580,"@id":"_CRT_INIT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138272,"/size":32,"@id":"#ordinal529"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65776,"/size":48,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61440,"/size":32,"@id":"PathRenameExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129380,"/size":54,"@id":"RtlpCheckBounds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42396,"/size":580,"@id":"_CRT_INIT"}

@@ -4,5 +4,6 @@
 {"@id":"PathIsRelativeA","symbol_ids":["PathIsRelativeA","PathIsRelativeAStub"]}
 {"@id":"__GSHandlerCheckCommon","symbol_ids":["__GSHandlerCheckCommon"]}
 {"@id":"__imp_load_CoWaitForMultipleHandles","symbol_ids":["__imp_load_CoWaitForMultipleHandles"]}
+{"@id":"__imp_load_GetPropW","symbol_ids":["__imp_load_GetPropW"]}
 {"@id":"__imp_load_GetWindowLongPtrW","symbol_ids":["__imp_load_GetWindowLongPtrW"]}
 {"@id":"__imp_load_SHUnicodeToAnsiCP","symbol_ids":["__imp_load_SHUnicodeToAnsiCP"]}

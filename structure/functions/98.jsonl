@@ -3,4 +3,5 @@
 {"@id":"?PrettifyFileDescription@@YAXPEADPEBD@Z","symbol_ids":["?PrettifyFileDescription@@YAXPEADPEBD@Z"]}
 {"@id":"StrCmpNW","symbol_ids":["StrCmpNW","StrCmpNWStub"]}
 {"@id":"__imp_load_GetDeviceCaps","symbol_ids":["__imp_load_GetDeviceCaps"]}
+{"@id":"__imp_load_GetTextExtentExPointI","symbol_ids":["__imp_load_GetTextExtentExPointI"]}
 {"@id":"__imp_load_SHCreateThreadWithHandle","symbol_ids":["__imp_load_SHCreateThreadWithHandle"]}

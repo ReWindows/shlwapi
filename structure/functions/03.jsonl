@@ -1,4 +1,5 @@
 {"@id":"#ordinal125","symbol_ids":["#ordinal125","RegOpenKeyExWrapW"]}
+{"@id":"IsOtherDir","symbol_ids":["IsOtherDir"]}
 {"@id":"PathGetDriveNumberA","symbol_ids":["PathGetDriveNumberA","PathGetDriveNumberAStub"]}
 {"@id":"StrStrNW","symbol_ids":["StrStrNW","StrStrNWStub"]}
 {"@id":"__dllonexit","symbol_ids":["__dllonexit"]}

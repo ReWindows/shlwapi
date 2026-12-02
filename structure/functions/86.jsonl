@@ -3,3 +3,4 @@
 {"@id":"PathSetDlgItemPathA","symbol_ids":["PathSetDlgItemPathA"]}
 {"@id":"SHRegQueryUSValueA","symbol_ids":["SHRegQueryUSValueA","SHRegQueryUSValueAStub"]}
 {"@id":"__imp_load_SHQueryValueExW","symbol_ids":["__imp_load_SHQueryValueExW"]}
+{"@id":"`dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''","symbol_ids":["`dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"]}

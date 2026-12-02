@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26144,"/size":176,"@id":"#ordinal21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56048,"/size":16,"@id":"#ordinal456"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159008,"/size":248,"@id":"GetSafeSaveStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57520,"/size":16,"@id":"UrlCanonicalizeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44627,"/size":18,"@id":"__imp_load_PathBuildRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27456,"/size":208,"@id":"#ordinal21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":61008,"/size":16,"@id":"#ordinal456"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171776,"/size":252,"@id":"GetSafeSaveStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63968,"/size":32,"@id":"UrlCanonicalizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47379,"/size":18,"@id":"__imp_load_PathBuildRootA"}

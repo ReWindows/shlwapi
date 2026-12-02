@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from shlwapi.dll by Windissect. 25 member(s).
+// Reconstructed from shlwapi.dll by Windissect. 29 member(s).
 class CViewStatePropertyBag {
 public:
     // Category: Method | Source: PDB Internal
@@ -39,6 +39,9 @@ private:
     // Symbol: ?_EnsureInheritBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
     int _EnsureInheritBag(unsigned long, _GUID const &);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?_EnsurePidlBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
+    int _EnsurePidlBag(unsigned long, _GUID const &);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z
     int _EnsureReadBag(unsigned long, _GUID const &);
     // Category: Method | Source: PDB Internal
@@ -65,6 +68,15 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?_PruneMRUTree@CViewStatePropertyBag@@AEAAXXZ
     void _PruneMRUTree();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_ReadPidlBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z
+    long _ReadPidlBag(unsigned short const *, tagVARIANT *, IErrorLog *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_ReadUpgradeBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z
+    long _ReadUpgradeBag(unsigned short const *, tagVARIANT *, IErrorLog *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_ReadUserDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z
+    long _ReadUserDefaultsBag(unsigned short const *, tagVARIANT *, IErrorLog *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?s_ClearRegKey@CViewStatePropertyBag@@CAJPEAUHKEY__@@KPEBG@Z
     static long s_ClearRegKey(HKEY__*, unsigned long, unsigned short const *);

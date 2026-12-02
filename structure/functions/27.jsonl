@@ -2,4 +2,5 @@
 {"@id":"??_ECBasePropertyBag@@MEAAPEAXI@Z","symbol_ids":["??_ECBasePropertyBag@@MEAAPEAXI@Z","??_ECDesktopUpgradePropertyBag@@EEAAPEAXI@Z","??_GCBasePropertyBag@@MEAAPEAXI@Z","??_GCDesktopUpgradePropertyBag@@EEAAPEAXI@Z"]}
 {"@id":"?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z","symbol_ids":["?ParseSimpleXpath@CXmlPropSimpleXPathParser@@QEAAJPEBG@Z"]}
 {"@id":"IStream_ReadPidl","symbol_ids":["IStream_ReadPidl"]}
+{"@id":"__imp_load_GetSysColor","symbol_ids":["__imp_load_GetSysColor"]}
 {"@id":"__imp_load_SHCreateStreamOnFileW","symbol_ids":["__imp_load_SHCreateStreamOnFileW"]}
