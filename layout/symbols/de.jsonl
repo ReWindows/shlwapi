@@ -1,0 +1,16 @@
+{"/rva":297452,"/size":0,"/vaddr":6442748396,"@id":"#ordinal262"}
+{"/rva":127132,"/size":212,"/vaddr":6442578076,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
+{"/rva":211832,"/size":0,"/vaddr":6442662776,"@id":"??_C@_19JBOIBMDE@?$AA?4?$AAm?$AAd?$AAz@"}
+{"/rva":211144,"/size":0,"/vaddr":6442662088,"@id":"??_C@_1DM@EGLCEBFC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAa?$AAs?$AAs?$AAe@"}
+{"/rva":178600,"/size":308,"/vaddr":6442629544,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
+{"/rva":69720,"/size":80,"/vaddr":6442520664,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/rva":33648,"/size":0,"/vaddr":6442484592,"@id":"?endDocument@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/procedure_size":223,"/rva":14784,"/size":223,"/vaddr":6442465728,"@id":"CViewStatePropertyBag::s_GetRegKey"}
+{"/rva":26224,"/size":48,"/vaddr":6442477168,"@id":"QuerySourceCreateFromKey"}
+{"/rva":103392,"/size":608,"/vaddr":6442554336,"@id":"ShellMessageBoxW"}
+{"/rva":64000,"/size":0,"/vaddr":6442514944,"@id":"UrlCombineA"}
+{"/rva":44816,"/size":52,"/vaddr":6442495760,"@id":"_ValidateImageBase"}
+{"/rva":303416,"/size":0,"/vaddr":6442754360,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
+{"/rva":336368,"/size":0,"/vaddr":6442787312,"@id":"__imp_PSPropertyKeyFromString"}
+{"/rva":41876,"/size":18,"/vaddr":6442492820,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
+{"/rva":48850,"/size":18,"/vaddr":6442499794,"@id":"__imp_load_PropVariantClear"}
