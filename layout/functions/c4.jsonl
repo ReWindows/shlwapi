@@ -1,2 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":11168,"/size":128,"@id":"AssocQueryStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7508,"/size":18,"@id":"__imp_load_SHSetIniStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111728,"/size":104,"@id":"??1Completer@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130224,"/size":164,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ID47274802@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183672,"/size":232,"@id":"?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187752,"/size":120,"@id":"?push_node@input_archive@tson@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36352,"/size":352,"@id":"AssocQueryStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88272,"/size":32,"@id":"SHRegQueryInfoUSKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85270,"/size":18,"@id":"__imp_load_GetWindowTextW"}

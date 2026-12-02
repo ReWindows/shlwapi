@@ -1,5 +1,5 @@
-{"@id":"#ordinal208","symbol_ids":["#ordinal208","FDSA_Initialize_Forwarder"]}
-{"@id":"#ordinal509","symbol_ids":["#ordinal509","IUnknown_OnFocusChangeIS_Forwarder"]}
-{"@id":"__imp_load_PathIsDirectoryEmptyA","symbol_ids":["__imp_load_PathIsDirectoryEmptyA"]}
-{"@id":"__imp_load_SHGetMenuFromID","symbol_ids":["__imp_load_SHGetMenuFromID"]}
-{"@id":"__imp_load_SKAllocValueW","symbol_ids":["__imp_load_SKAllocValueW"]}
+{"@id":"#ordinal208","symbol_ids":["#ordinal208","FDSA_Initialize"]}
+{"@id":"#ordinal509","symbol_ids":["#ordinal509","IUnknown_OnFocusChangeIS"]}
+{"@id":"PathSearchAndQualifyA","symbol_ids":["PathSearchAndQualifyA","PathSearchAndQualifyAStub"]}
+{"@id":"__imp_load_IUnknown_AtomicRelease","symbol_ids":["__imp_load_IUnknown_AtomicRelease"]}
+{"@id":"__imp_load_UnregisterClassW","symbol_ids":["__imp_load_UnregisterClassW"]}
