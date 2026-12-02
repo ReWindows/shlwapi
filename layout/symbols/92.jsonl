@@ -1,11 +1,11 @@
-{"/rva":331740,"/size":0,"/vaddr":6442782684,"@id":"#ordinal439"}
+{"/rva":331724,"/size":0,"/vaddr":6442782668,"@id":"#ordinal439"}
 {"/rva":244112,"/size":0,"/vaddr":6442695056,"@id":"??_C@_19LJBGDBGP@?$AA?4?$AAp?$AAr?$AAf@"}
 {"/rva":37264,"/size":32,"/vaddr":6442488208,"@id":"?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ"}
 {"/rva":37408,"/size":16,"/vaddr":6442488352,"@id":"?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
 {"/rva":140624,"/size":240,"/vaddr":6442591568,"@id":"?_UpdateAutoCompleteFlags@@YAKKPEAK@Z"}
 {"/rva":194756,"/size":652,"/vaddr":6442645700,"@id":"?_WriteProp@CXMLPropStore@@IEAAJPEBGAEBU_tagpropertykey@@AEBUtagPROPVARIANT@@@Z"}
 {"/rva":356400,"/size":0,"/vaddr":6442807344,"@id":"?s_szModule@?1??GetCurrentModuleName@details@wil@@YAPEBDXZ@4PADA"}
-{"/rva":287416,"/size":0,"/vaddr":6442738360,"@id":"PKEY_LowKeywords"}
+{"/rva":287376,"/size":0,"/vaddr":6442738320,"@id":"PKEY_LowKeywords"}
 {"/rva":89680,"/size":32,"/vaddr":6442540624,"@id":"SHDeleteEmptyKeyAStub"}
 {"/rva":206272,"/size":384,"/vaddr":6442657216,"@id":"ZoneConfigureW"}
 {"/rva":46244,"/size":18,"/vaddr":6442497188,"@id":"__imp_load_ShellExecuteExW"}

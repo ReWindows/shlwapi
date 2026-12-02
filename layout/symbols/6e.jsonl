@@ -1,6 +1,6 @@
-{"/rva":330614,"/size":0,"/vaddr":6442781558,"@id":"#ordinal134"}
-{"/rva":331572,"/size":0,"/vaddr":6442782516,"@id":"#ordinal205"}
-{"/rva":330074,"/size":0,"/vaddr":6442781018,"@id":"#ordinal259"}
+{"/rva":330598,"/size":0,"/vaddr":6442781542,"@id":"#ordinal134"}
+{"/rva":331556,"/size":0,"/vaddr":6442782500,"@id":"#ordinal205"}
+{"/rva":330058,"/size":0,"/vaddr":6442781002,"@id":"#ordinal259"}
 {"/rva":120912,"/size":0,"/vaddr":6442571856,"@id":"#ordinal381"}
 {"/rva":238792,"/size":0,"/vaddr":6442689736,"@id":"??_C@_1M@PKIFHGMA@?$AA?4?$AAm?$AAp?$AA2?$AAv@"}
 {"/rva":102744,"/size":120,"/vaddr":6442553688,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
@@ -8,7 +8,7 @@
 {"/rva":65280,"/size":48,"/vaddr":6442516224,"@id":"CharLowerNoDBCSW"}
 {"/rva":5824,"/size":32,"/vaddr":6442456768,"@id":"SHStrDupWStub"}
 {"/rva":77280,"/size":32,"/vaddr":6442528224,"@id":"UrlCanonicalizeAStub"}
-{"/rva":281280,"/size":0,"/vaddr":6442732224,"@id":"_GUID_000214e4_0000_0000_c000_000000000046"}
+{"/rva":282512,"/size":0,"/vaddr":6442733456,"@id":"_GUID_000214e4_0000_0000_c000_000000000046"}
 {"/rva":354896,"/size":0,"/vaddr":6442805840,"@id":"__hmod__api_ms_win_shcore_stream_l1_1_0_dll"}
 {"/rva":226472,"/size":0,"/vaddr":6442677416,"@id":"__imp_PathIsPrefixA"}
 {"/rva":225160,"/size":0,"/vaddr":6442676104,"@id":"__imp_SetFileAttributesA"}

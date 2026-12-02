@@ -1,7 +1,7 @@
-{"/rva":325962,"/size":0,"/vaddr":6442776906,"@id":"#ordinal28"}
-{"/rva":328746,"/size":0,"/vaddr":6442779690,"@id":"#ordinal402"}
+{"/rva":325946,"/size":0,"/vaddr":6442776890,"@id":"#ordinal28"}
+{"/rva":328730,"/size":0,"/vaddr":6442779674,"@id":"#ordinal402"}
 {"/rva":121136,"/size":0,"/vaddr":6442572080,"@id":"#ordinal409"}
-{"/rva":329864,"/size":0,"/vaddr":6442780808,"@id":"#ordinal421"}
+{"/rva":329848,"/size":0,"/vaddr":6442780792,"@id":"#ordinal421"}
 {"/rva":244072,"/size":0,"/vaddr":6442695016,"@id":"??_C@_19NLJFCINK@?$AA?4?$AAp?$AAc?$AAd@"}
 {"/rva":86716,"/size":52,"/vaddr":6442537660,"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"}
 {"/rva":120912,"/size":32,"/vaddr":6442571856,"@id":"AssocCopyVerbs"}
@@ -10,7 +10,7 @@
 {"/rva":67392,"/size":18,"/vaddr":6442518336,"@id":"SHRegisterClassWStub"}
 {"/rva":147344,"/size":48,"/vaddr":6442598288,"@id":"SHSearchMapInt"}
 {"/rva":77088,"/size":32,"/vaddr":6442528032,"@id":"StrSpnWStub"}
-{"/rva":281480,"/size":0,"/vaddr":6442732424,"@id":"_GUID_000214e2_0000_0000_c000_000000000046"}
+{"/rva":282712,"/size":0,"/vaddr":6442733656,"@id":"_GUID_000214e2_0000_0000_c000_000000000046"}
 {"/rva":373472,"/size":0,"/vaddr":6442824416,"@id":"__imp_PSPropertyBag_ReadStream"}
 {"/rva":226088,"/size":0,"/vaddr":6442677032,"@id":"__imp_PathCommonPrefixA"}
 {"/rva":228304,"/size":0,"/vaddr":6442679248,"@id":"__imp_wcschr"}

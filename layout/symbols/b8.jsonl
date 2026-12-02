@@ -8,7 +8,7 @@
 {"/rva":65568,"/size":96,"/vaddr":6442516512,"@id":"PathMakePrettyW"}
 {"/rva":31536,"/size":176,"/vaddr":6442482480,"@id":"SHLoadFromPropertyBag"}
 {"/rva":133796,"/size":124,"/vaddr":6442584740,"@id":"StringCchPrintfW#1"}
-{"/rva":281336,"/size":0,"/vaddr":6442732280,"@id":"_GUID_d12f26b2_d90a_11d0_830d_00aa005b4383"}
+{"/rva":282568,"/size":0,"/vaddr":6442733512,"@id":"_GUID_d12f26b2_d90a_11d0_830d_00aa005b4383"}
 {"/procedure_size":189,"/rva":36080,"/size":189,"/vaddr":6442487024,"@id":"_ValidateMUICache"}
 {"/rva":228032,"/size":0,"/vaddr":6442678976,"@id":"__imp_UrlIsA"}
 {"/rva":55874,"/size":18,"/vaddr":6442506818,"@id":"__imp_load_GetPaletteEntries"}

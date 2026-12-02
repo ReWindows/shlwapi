@@ -1,13 +1,13 @@
-{"/rva":329808,"/size":0,"/vaddr":6442780752,"@id":"#ordinal224"}
+{"/rva":329792,"/size":0,"/vaddr":6442780736,"@id":"#ordinal224"}
 {"/rva":99128,"/size":200,"/vaddr":6442550072,"@id":"??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U?$_tlgWrapperByVal@$00@@U1@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@AEBU?$_tlgWrapperByVal@$00@@3AEBU?$_tlgWrapperByVal@$07@@@Z"}
 {"/rva":99328,"/size":696,"/vaddr":6442550272,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456@Z"}
-{"/rva":283760,"/size":0,"/vaddr":6442734704,"@id":"??_C@_19FPOAHCMC@?$AAl?$AAa?$AAn?$AAg@"}
-{"/rva":285584,"/size":0,"/vaddr":6442736528,"@id":"??_C@_1CG@OAACDGJH@?$AA?$CF?$AAs?$AA?1?$AAN?$AAa?$AAm?$AAe?$AAd?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt@"}
+{"/rva":283744,"/size":0,"/vaddr":6442734688,"@id":"??_C@_19FPOAHCMC@?$AAl?$AAa?$AAn?$AAg@"}
+{"/rva":285568,"/size":0,"/vaddr":6442736512,"@id":"??_C@_1CG@OAACDGJH@?$AA?$CF?$AAs?$AA?1?$AAN?$AAa?$AAm?$AAe?$AAd?$AAP?$AAr?$AAo?$AAp?$AAe?$AAr?$AAt@"}
 {"/rva":86376,"/size":32,"/vaddr":6442537320,"@id":"?RecordReturn@details@wil@@YAHJ@Z"}
 {"/rva":355576,"/size":0,"/vaddr":6442806520,"@id":"?moduleLock_@ModuleBase@Details@WRL@Microsoft@@0PEAXEA"}
 {"/rva":36608,"/size":32,"/vaddr":6442487552,"@id":"PathIsRelativeWStub"}
 {"/rva":43488,"/size":224,"/vaddr":6442494432,"@id":"SHSetParentHwnd"}
-{"/rva":355648,"/size":0,"/vaddr":6442806592,"@id":"WPP_MAIN_CB"}
+{"/rva":355600,"/size":0,"/vaddr":6442806544,"@id":"WPP_MAIN_CB"}
 {"/procedure_size":84,"/rva":60320,"/size":84,"/vaddr":6442511264,"@id":"__DllMainCRTStartup$filt$4"}
 {"/rva":225464,"/size":0,"/vaddr":6442676408,"@id":"__imp_LoadLibraryExW"}
 {"/rva":226520,"/size":0,"/vaddr":6442677464,"@id":"__imp_PathIsPrefixW"}

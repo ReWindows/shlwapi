@@ -1,5 +1,5 @@
-{"/rva":330396,"/size":0,"/vaddr":6442781340,"@id":"#ordinal322"}
-{"/rva":329416,"/size":0,"/vaddr":6442780360,"@id":"#ordinal375"}
+{"/rva":330380,"/size":0,"/vaddr":6442781324,"@id":"#ordinal322"}
+{"/rva":329400,"/size":0,"/vaddr":6442780344,"@id":"#ordinal375"}
 {"/rva":144704,"/size":0,"/vaddr":6442595648,"@id":"#ordinal639"}
 {"/rva":236024,"/size":0,"/vaddr":6442686968,"@id":"??_C@_08IAOKKAJK@FailFast@"}
 {"/rva":242768,"/size":0,"/vaddr":6442693712,"@id":"??_C@_1BI@FAOJLPH@?$AAU?$AAS?$AAE?$AAR?$AAP?$AAR?$AAO?$AAF?$AAI?$AAL?$AAE@"}
@@ -9,7 +9,7 @@
 {"/rva":110844,"/size":152,"/vaddr":6442561788,"@id":"?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
 {"/rva":179996,"/size":188,"/vaddr":6442630940,"@id":"?_AddEntryAndRetrieveReference@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@PEAPEAUPROPVALUERESULT@@@Z"}
 {"/rva":32688,"/size":32,"/vaddr":6442483632,"@id":"StrCmpICAStub"}
-{"/rva":285904,"/size":0,"/vaddr":6442736848,"@id":"_GUID_b824b49d_22ac_4161_ac8a_9916e8fa3f7f"}
+{"/rva":285888,"/size":0,"/vaddr":6442736832,"@id":"_GUID_b824b49d_22ac_4161_ac8a_9916e8fa3f7f"}
 {"/procedure_size":84,"/rva":60068,"/size":84,"/vaddr":6442511012,"@id":"__DllMainCRTStartup$filt$1"}
 {"/rva":374072,"/size":0,"/vaddr":6442825016,"@id":"__imp_EnumChildWindows"}
 {"/rva":52465,"/size":18,"/vaddr":6442503409,"@id":"__imp_load_SHOpenRegStream2A"}

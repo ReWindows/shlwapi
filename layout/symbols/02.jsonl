@@ -1,7 +1,7 @@
-{"/rva":331269,"/size":0,"/vaddr":6442782213,"@id":"#ordinal336"}
-{"/rva":293184,"/size":0,"/vaddr":6442744128,"@id":"??_C@_1BC@EAHCMADO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe@"}
-{"/rva":283704,"/size":0,"/vaddr":6442734648,"@id":"??_C@_1CE@NDHHJAIJ@?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AA?9?$AAv?$AAa?$AAl?$AAi?$AAd?$AAa?$AAt?$AAi@"}
-{"/rva":287984,"/size":0,"/vaddr":6442738928,"@id":"??_C@_1EC@POKOKMC@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":331253,"/size":0,"/vaddr":6442782197,"@id":"#ordinal336"}
+{"/rva":293168,"/size":0,"/vaddr":6442744112,"@id":"??_C@_1BC@EAHCMADO@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe@"}
+{"/rva":283688,"/size":0,"/vaddr":6442734632,"@id":"??_C@_1CE@NDHHJAIJ@?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AA?9?$AAv?$AAa?$AAl?$AAi?$AAd?$AAa?$AAt?$AAi@"}
+{"/rva":287968,"/size":0,"/vaddr":6442738912,"@id":"??_C@_1EC@POKOKMC@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
 {"/rva":74640,"/size":32,"/vaddr":6442525584,"@id":"PathCreateFromUrlAStub"}
 {"/rva":62544,"/size":0,"/vaddr":6442513488,"@id":"PathUnExpandEnvStringsW"}
 {"/rva":89808,"/size":32,"/vaddr":6442540752,"@id":"SHEnumValueAStub"}
@@ -9,12 +9,12 @@
 {"/rva":76480,"/size":0,"/vaddr":6442527424,"@id":"StrCatBuffW"}
 {"/rva":4896,"/size":32,"/vaddr":6442455840,"@id":"StrCmpIWStub"}
 {"/rva":77216,"/size":0,"/vaddr":6442528160,"@id":"StrTrimA"}
-{"/rva":285792,"/size":0,"/vaddr":6442736736,"@id":"_GUID_1545cdfa_9e4e_4497_a8a4_2bf7d0112c44"}
-{"/rva":306984,"/size":0,"/vaddr":6442757928,"@id":"__DELAY_IMPORT_DESCRIPTOR_advapi32_dll"}
+{"/rva":285776,"/size":0,"/vaddr":6442736720,"@id":"_GUID_1545cdfa_9e4e_4497_a8a4_2bf7d0112c44"}
+{"/rva":306968,"/size":0,"/vaddr":6442757912,"@id":"__DELAY_IMPORT_DESCRIPTOR_advapi32_dll"}
 {"/rva":354880,"/size":0,"/vaddr":6442805824,"@id":"__hmod__api_ms_win_shcore_thread_l1_1_0_dll"}
 {"/rva":373952,"/size":0,"/vaddr":6442824896,"@id":"__imp_GetPropW"}
 {"/rva":227992,"/size":0,"/vaddr":6442678936,"@id":"__imp_UrlGetLocationA"}
 {"/rva":51323,"/size":18,"/vaddr":6442502267,"@id":"__imp_load_SHEnumKeyExA"}
 {"/rva":46316,"/size":18,"/vaddr":6442497260,"@id":"__imp_load_SHGetDesktopFolder"}
 {"/rva":50272,"/size":22,"/vaddr":6442501216,"@id":"_guard_check_icall_nop"}
-{"/rva":307960,"/size":0,"/vaddr":6442758904,"@id":"SETUPAPI_NULL_THUNK_DATA_DLN"}
+{"/rva":307944,"/size":0,"/vaddr":6442758888,"@id":"SETUPAPI_NULL_THUNK_DATA_DLN"}

@@ -1,11 +1,11 @@
-{"/rva":329136,"/size":0,"/vaddr":6442780080,"@id":"#ordinal418"}
-{"/rva":329122,"/size":0,"/vaddr":6442780066,"@id":"#ordinal431"}
-{"/rva":323005,"/size":0,"/vaddr":6442773949,"@id":"#ordinal44"}
+{"/rva":329120,"/size":0,"/vaddr":6442780064,"@id":"#ordinal418"}
+{"/rva":329106,"/size":0,"/vaddr":6442780050,"@id":"#ordinal431"}
+{"/rva":322989,"/size":0,"/vaddr":6442773933,"@id":"#ordinal44"}
 {"/rva":165616,"/size":0,"/vaddr":6442616560,"@id":"#ordinal494"}
-{"/rva":334975,"/size":0,"/vaddr":6442785919,"@id":"#ordinal500"}
+{"/rva":334959,"/size":0,"/vaddr":6442785903,"@id":"#ordinal500"}
 {"/rva":7296,"/size":0,"/vaddr":6442458240,"@id":"#ordinal511"}
 {"/rva":80016,"/size":68,"/vaddr":6442530960,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":288600,"/size":0,"/vaddr":6442739544,"@id":"??_C@_1BA@NPJPKIM@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd@"}
+{"/rva":288584,"/size":0,"/vaddr":6442739528,"@id":"??_C@_1BA@NPJPKIM@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAd@"}
 {"/rva":235104,"/size":0,"/vaddr":6442686048,"@id":"??_C@_1EK@IFFJLGLF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs@"}
 {"/rva":137176,"/size":456,"/vaddr":6442588120,"@id":"?StringCchPrintfExW@@YAJPEAG_KPEAPEAGPEA_KKPEBGZZ"}
 {"/rva":18144,"/size":0,"/vaddr":6442469088,"@id":"?StringCchPrintfW@@YAJPEAG_KPEBGZZ"}
@@ -14,7 +14,7 @@
 {"/rva":159936,"/size":144,"/vaddr":6442610880,"@id":"RegQueryInfoKeyWrapW"}
 {"/rva":63408,"/size":32,"/vaddr":6442514352,"@id":"SHDeleteValueAStub"}
 {"/rva":34544,"/size":0,"/vaddr":6442485488,"@id":"UrlUnescapeW"}
-{"/rva":283592,"/size":0,"/vaddr":6442734536,"@id":"_GUID_75847177_f077_4171_bd2c_a6bb2164fbd0"}
+{"/rva":283576,"/size":0,"/vaddr":6442734520,"@id":"_GUID_75847177_f077_4171_bd2c_a6bb2164fbd0"}
 {"/rva":355096,"/size":0,"/vaddr":6442806040,"@id":"__hmod__USER32_dll"}
 {"/rva":53484,"/size":18,"/vaddr":6442504428,"@id":"__imp_load_CoTaskMemRealloc"}
 {"/rva":227624,"/size":0,"/vaddr":6442678568,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

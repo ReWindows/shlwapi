@@ -1,4 +1,4 @@
-{"/rva":326223,"/size":0,"/vaddr":6442777167,"@id":"#ordinal105"}
+{"/rva":326207,"/size":0,"/vaddr":6442777151,"@id":"#ordinal105"}
 {"/rva":166160,"/size":0,"/vaddr":6442617104,"@id":"#ordinal495"}
 {"/rva":217600,"/size":0,"/vaddr":6442668544,"@id":"??_7CViewStatePropertyBag@@6BIPropertyBag@@@"}
 {"/rva":236720,"/size":0,"/vaddr":6442687664,"@id":"??_C@_15IALCAGAM@?$AA?$DL?$AA?5@"}
@@ -16,5 +16,5 @@
 {"/rva":374360,"/size":0,"/vaddr":6442825304,"@id":"__imp_RegQueryValueW"}
 {"/rva":374000,"/size":0,"/vaddr":6442824944,"@id":"__imp_RemovePropW"}
 {"/rva":226760,"/size":0,"/vaddr":6442677704,"@id":"__imp_SHExpandEnvironmentStringsW"}
-{"/rva":308784,"/size":0,"/vaddr":6442759728,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":308768,"/size":0,"/vaddr":6442759712,"@id":"api-ms-win-core-com-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":375120,"/size":0,"/vaddr":6442826064,"@id":"msiltcfg_NULL_THUNK_DATA_DLA"}

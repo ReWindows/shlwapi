@@ -1,7 +1,7 @@
-{"/rva":324542,"/size":0,"/vaddr":6442775486,"@id":"#ordinal311"}
-{"/rva":322953,"/size":0,"/vaddr":6442773897,"@id":"#ordinal40"}
-{"/rva":322987,"/size":0,"/vaddr":6442773931,"@id":"#ordinal42"}
-{"/rva":330018,"/size":0,"/vaddr":6442780962,"@id":"#ordinal601"}
+{"/rva":324526,"/size":0,"/vaddr":6442775470,"@id":"#ordinal311"}
+{"/rva":322937,"/size":0,"/vaddr":6442773881,"@id":"#ordinal40"}
+{"/rva":322971,"/size":0,"/vaddr":6442773915,"@id":"#ordinal42"}
+{"/rva":330002,"/size":0,"/vaddr":6442780946,"@id":"#ordinal601"}
 {"/rva":217664,"/size":0,"/vaddr":6442668608,"@id":"??_7?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@6B@"}
 {"/rva":243000,"/size":0,"/vaddr":6442693944,"@id":"??_C@_1BC@DDMHDCBN@?$AAs?$AAh?$AAe?$AAl?$AAl?$AA?2?$AA?$CF?$AAs@"}
 {"/rva":233176,"/size":0,"/vaddr":6442684120,"@id":"??_C@_1O@BFCALFK@?$AAB?$AAa?$AAg?$AAM?$AAR?$AAU@"}
@@ -15,4 +15,4 @@
 {"/rva":375040,"/size":0,"/vaddr":6442825984,"@id":"__imp_UnregisterClassA"}
 {"/rva":46707,"/size":18,"/vaddr":6442497651,"@id":"__imp_load_PSPropertyBag_WriteBSTR"}
 {"/rva":235616,"/size":0,"/vaddr":6442686560,"@id":"__sz_USER32_dll"}
-{"/rva":309576,"/size":0,"/vaddr":6442760520,"@id":"ole32_NULL_THUNK_DATA_DLN"}
+{"/rva":309560,"/size":0,"/vaddr":6442760504,"@id":"ole32_NULL_THUNK_DATA_DLN"}

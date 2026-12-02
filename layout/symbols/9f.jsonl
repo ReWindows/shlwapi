@@ -1,8 +1,8 @@
-{"/rva":326408,"/size":0,"/vaddr":6442777352,"@id":"#ordinal108"}
-{"/rva":323209,"/size":0,"/vaddr":6442774153,"@id":"#ordinal112"}
+{"/rva":326392,"/size":0,"/vaddr":6442777336,"@id":"#ordinal108"}
+{"/rva":323193,"/size":0,"/vaddr":6442774137,"@id":"#ordinal112"}
 {"/rva":159936,"/size":0,"/vaddr":6442610880,"@id":"#ordinal126"}
 {"/rva":160272,"/size":0,"/vaddr":6442611216,"@id":"#ordinal510"}
-{"/rva":325752,"/size":0,"/vaddr":6442776696,"@id":"#ordinal514"}
+{"/rva":325736,"/size":0,"/vaddr":6442776680,"@id":"#ordinal514"}
 {"/rva":169052,"/size":32,"/vaddr":6442619996,"@id":"??1?$MakeAllocator@VCXMLPropStoreSaxParser@@@Details@WRL@Microsoft@@QEAA@XZ"}
 {"/rva":243376,"/size":0,"/vaddr":6442694320,"@id":"??_C@_19NHCLCCOG@?$AA?4?$AAf?$AAx?$AAp@"}
 {"/rva":41008,"/size":160,"/vaddr":6442491952,"@id":"?EnumInvokeCallback@@YAJPEAUIUnknown@@_J@Z"}
@@ -12,7 +12,7 @@
 {"/rva":166192,"/size":32,"/vaddr":6442617136,"@id":"SHPropertyBag_WriteStream"}
 {"/rva":75648,"/size":32,"/vaddr":6442526592,"@id":"SHRegCreateUSKeyAStub"}
 {"/rva":148352,"/size":16,"/vaddr":6442599296,"@id":"WhichPlatform"}
-{"/rva":281464,"/size":0,"/vaddr":6442732408,"@id":"_GUID_bd3f23c0_d43e_11cf_893b_00aa00bdce1a"}
+{"/rva":282696,"/size":0,"/vaddr":6442733640,"@id":"_GUID_bd3f23c0_d43e_11cf_893b_00aa00bdce1a"}
 {"/rva":233912,"/size":0,"/vaddr":6442684856,"@id":"_GUID_f1db8392_7331_11d0_8c99_00a0c92dbfe8"}
 {"/rva":133920,"/size":252,"/vaddr":6442584864,"@id":"_StrFromTimeInterval"}
 {"/rva":228072,"/size":0,"/vaddr":6442679016,"@id":"__imp_DecodePointer"}

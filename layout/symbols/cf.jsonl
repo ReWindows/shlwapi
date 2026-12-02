@@ -1,11 +1,11 @@
-{"/rva":293268,"/size":0,"/vaddr":6442744212,"@id":"??_C@_13JGCMLPCH@?$AA1@"}
+{"/rva":293252,"/size":0,"/vaddr":6442744196,"@id":"??_C@_13JGCMLPCH@?$AA1@"}
 {"/rva":239456,"/size":0,"/vaddr":6442690400,"@id":"??_C@_1GG@BOCMHPKL@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":355448,"/size":0,"/vaddr":6442806392,"@id":"?g_hdpaBags@@3PEAU_DPA@@EA"}
+{"/rva":355456,"/size":0,"/vaddr":6442806400,"@id":"?g_hdpaBags@@3PEAU_DPA@@EA"}
 {"/rva":356208,"/size":0,"/vaddr":6442807152,"@id":"?g_pfnGetModuleName@details@wil@@3P6APEBDX_EEA"}
 {"/rva":62416,"/size":0,"/vaddr":6442513360,"@id":"PathRenameExtensionW"}
 {"/rva":146272,"/size":272,"/vaddr":6442597216,"@id":"SHMessageBoxCheckExW"}
 {"/rva":75712,"/size":32,"/vaddr":6442526656,"@id":"SHRegDeleteEmptyUSKeyAStub"}
-{"/rva":281400,"/size":0,"/vaddr":6442732344,"@id":"_GUID_f729fc5e_8769_4f3e_bdb2_d7b50fd2275b"}
+{"/rva":282632,"/size":0,"/vaddr":6442733576,"@id":"_GUID_f729fc5e_8769_4f3e_bdb2_d7b50fd2275b"}
 {"/rva":228544,"/size":0,"/vaddr":6442679488,"@id":"__castguard_check_failure_os_handled_fptr"}
 {"/rva":225648,"/size":0,"/vaddr":6442676592,"@id":"__imp_GetEnvironmentVariableW"}
 {"/rva":228088,"/size":0,"/vaddr":6442679032,"@id":"__imp_GetFileVersionInfoExW"}
@@ -14,4 +14,4 @@
 {"/rva":227064,"/size":0,"/vaddr":6442678008,"@id":"__imp_StrCmpICA"}
 {"/rva":228640,"/size":0,"/vaddr":6442679584,"@id":"__xi_a"}
 {"/rva":225312,"/size":0,"/vaddr":6442676256,"@id":"api-ms-win-core-heap-obsolete-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":314792,"/size":0,"/vaddr":6442765736,"@id":"api-ms-win-shcore-thread-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":314776,"/size":0,"/vaddr":6442765720,"@id":"api-ms-win-shcore-thread-l1-1-0_NULL_THUNK_DATA_DLB"}

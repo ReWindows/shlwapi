@@ -1,7 +1,7 @@
-{"/rva":329850,"/size":0,"/vaddr":6442780794,"@id":"#ordinal171"}
+{"/rva":329834,"/size":0,"/vaddr":6442780778,"@id":"#ordinal171"}
 {"/rva":169004,"/size":0,"/vaddr":6442619948,"@id":"??1?$CComPtr@UIPropertyDescription@@@ATL@@QEAA@XZ"}
-{"/rva":285952,"/size":0,"/vaddr":6442736896,"@id":"??_C@_17LGGGMOOB@?$AA?$CF?$AAh?$AAs@"}
-{"/rva":289392,"/size":0,"/vaddr":6442740336,"@id":"??_C@_1EK@PKOMPADJ@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":285936,"/size":0,"/vaddr":6442736880,"@id":"??_C@_17LGGGMOOB@?$AA?$CF?$AAh?$AAs@"}
+{"/rva":289376,"/size":0,"/vaddr":6442740320,"@id":"??_C@_1EK@PKOMPADJ@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
 {"/rva":172192,"/size":192,"/vaddr":6442623136,"@id":"?GetNamedValue@CXMLPropStore@@UEAAJPEBGPEAUtagPROPVARIANT@@@Z"}
 {"/rva":85868,"/size":324,"/vaddr":6442536812,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":37872,"/size":16,"/vaddr":6442488816,"@id":"?_StandardDestroyCB@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}

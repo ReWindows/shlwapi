@@ -1,4 +1,4 @@
-{"/rva":325937,"/size":0,"/vaddr":6442776881,"@id":"#ordinal308"}
+{"/rva":325921,"/size":0,"/vaddr":6442776865,"@id":"#ordinal308"}
 {"/rva":165808,"/size":0,"/vaddr":6442616752,"@id":"#ordinal499"}
 {"/rva":31888,"/size":64,"/vaddr":6442482832,"@id":"?<lambda_invoker_cdecl>@<lambda_5f1dd388c03885d19ee806198d2ac5ef>@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
 {"/rva":79432,"/size":220,"/vaddr":6442530376,"@id":"??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
@@ -12,4 +12,4 @@
 {"/rva":225920,"/size":0,"/vaddr":6442676864,"@id":"__imp_SHRegDeleteUSValueW"}
 {"/rva":51178,"/size":0,"/vaddr":6442502122,"@id":"__tailMerge_api_ms_win_shcore_path_l1_1_0_dll"}
 {"/rva":58304,"/size":152,"/vaddr":6442509248,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
-{"/rva":309184,"/size":0,"/vaddr":6442760128,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":309168,"/size":0,"/vaddr":6442760112,"@id":"api-ms-win-shcore-registry-l1-1-1_NULL_THUNK_DATA_DLN"}

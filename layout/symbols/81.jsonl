@@ -1,9 +1,9 @@
 {"/rva":32720,"/size":0,"/vaddr":6442483664,"@id":"#ordinal17"}
-{"/rva":329738,"/size":0,"/vaddr":6442780682,"@id":"#ordinal222"}
+{"/rva":329722,"/size":0,"/vaddr":6442780666,"@id":"#ordinal222"}
 {"/rva":74288,"/size":0,"/vaddr":6442525232,"@id":"#ordinal32"}
 {"/rva":158560,"/size":0,"/vaddr":6442609504,"@id":"#ordinal351"}
-{"/rva":328926,"/size":0,"/vaddr":6442779870,"@id":"#ordinal550"}
-{"/rva":328996,"/size":0,"/vaddr":6442779940,"@id":"#ordinal573"}
+{"/rva":328910,"/size":0,"/vaddr":6442779854,"@id":"#ordinal550"}
+{"/rva":328980,"/size":0,"/vaddr":6442779924,"@id":"#ordinal573"}
 {"/rva":243536,"/size":0,"/vaddr":6442694480,"@id":"??_C@_19GLHMFPNP@?$AA?4?$AAi?$AAt?$AAs@"}
 {"/rva":243768,"/size":0,"/vaddr":6442694712,"@id":"??_C@_19JGCCMEKL@?$AA?4?$AAm?$AAc?$AAf@"}
 {"/rva":25324,"/size":0,"/vaddr":6442476268,"@id":"?FreeViewStatePropertyBagCache@@YAXXZ"}
@@ -13,7 +13,7 @@
 {"/rva":36800,"/size":224,"/vaddr":6442487744,"@id":"IUnknown_Exec"}
 {"/rva":127360,"/size":256,"/vaddr":6442578304,"@id":"PathIsDirectoryEmptyW"}
 {"/procedure_size":88,"/rva":157640,"/size":88,"/vaddr":6442608584,"@id":"RtlpGetNextVerSibling"}
-{"/rva":331173,"/size":0,"/vaddr":6442782117,"@id":"SHDeleteOrphanKeyW"}
+{"/rva":331157,"/size":0,"/vaddr":6442782101,"@id":"SHDeleteOrphanKeyW"}
 {"/rva":225176,"/size":0,"/vaddr":6442676120,"@id":"__imp_CreateFileW"}
 {"/rva":226424,"/size":0,"/vaddr":6442677368,"@id":"__imp_PathStripToRootA"}
 {"/rva":50190,"/size":12,"/vaddr":6442501134,"@id":"_initterm"}

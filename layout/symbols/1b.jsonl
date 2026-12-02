@@ -1,9 +1,9 @@
-{"/rva":326269,"/size":0,"/vaddr":6442777213,"@id":"#ordinal106"}
+{"/rva":326253,"/size":0,"/vaddr":6442777197,"@id":"#ordinal106"}
 {"/rva":67392,"/size":0,"/vaddr":6442518336,"@id":"#ordinal237"}
-{"/rva":331033,"/size":0,"/vaddr":6442781977,"@id":"#ordinal358"}
+{"/rva":331017,"/size":0,"/vaddr":6442781961,"@id":"#ordinal358"}
 {"/rva":94336,"/size":0,"/vaddr":6442545280,"@id":"#ordinal445"}
 {"/rva":25504,"/size":0,"/vaddr":6442476448,"@id":"#ordinal479"}
-{"/rva":333060,"/size":0,"/vaddr":6442784004,"@id":"#ordinal560"}
+{"/rva":333044,"/size":0,"/vaddr":6442783988,"@id":"#ordinal560"}
 {"/rva":80216,"/size":0,"/vaddr":6442531160,"@id":"??1?$unique_ptr@V?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@Uprocess_heap_deleter@3@@wistd@@QEAA@XZ"}
 {"/rva":242704,"/size":0,"/vaddr":6442693648,"@id":"??_C@_0BA@NPNMNGGF@Program?5Manager@"}
 {"/rva":173168,"/size":40,"/vaddr":6442624112,"@id":"?InitializeFormat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEBGZZ"}
