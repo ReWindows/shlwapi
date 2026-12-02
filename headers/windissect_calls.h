@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1222095046U || rva >= image_size) return nullptr;
+if (live_timestamp != 28640368U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "a5b00d0f816580d17310315d9cf35360bbd99806a4b6c10ff506793f4ae99214"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "d5b43d99a8895f52b1d2cb4bc5bf4830b1de5212081b1870453237438aec2694"; }
 
 // RVA 0x1F5C; ?CalcBitmapSize@@YAKPEBUtagBITMAPINFO@@@Z; PDB internal.
 [[nodiscard]] inline std::uint32_t global_CalcBitmapSize(const void* p0) {

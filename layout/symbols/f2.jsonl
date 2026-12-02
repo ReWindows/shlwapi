@@ -1,7 +1,7 @@
 {"/rva":68512,"/size":0,"/vaddr":6442519456,"@id":"#ordinal33"}
 {"/rva":297510,"/size":0,"/vaddr":6442748454,"@id":"#ordinal565"}
 {"/rva":48820,"/size":188,"/vaddr":6442499764,"@id":"??$swap_wil@Uheap_buffer@details_abi@wil@@@wistd@@YAXAEAUheap_buffer@details_abi@wil@@0@Z"}
-{"/rva":322720,"/size":0,"/vaddr":6442773664,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
+{"/rva":322704,"/size":0,"/vaddr":6442773648,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
 {"/rva":68896,"/size":16,"/vaddr":6442519840,"@id":"PathIsFileSpecAStub"}
 {"/rva":46629,"/size":18,"/vaddr":6442497573,"@id":"__imp_load_CoInitializeEx"}
 {"/rva":277832,"/size":0,"/vaddr":6442728776,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}

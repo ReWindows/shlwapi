@@ -5,7 +5,7 @@
 {"/rva":55940,"/size":224,"/vaddr":6442506884,"@id":"?SkipValues@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAE@Z"}
 {"/rva":23120,"/size":0,"/vaddr":6442474064,"@id":"?_GetCachedViewStatePropertyBag@@YAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGKAEBU_GUID@@PEAPEAX@Z"}
 {"/rva":323288,"/size":0,"/vaddr":6442774232,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
-{"/rva":323072,"/size":0,"/vaddr":6442774016,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
+{"/rva":323056,"/size":0,"/vaddr":6442774000,"@id":"?g_threadFailureCallbacks@details@wil@@3V?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@2@A"}
 {"/rva":68464,"/size":0,"/vaddr":6442519408,"@id":"HashData"}
 {"/rva":140352,"/size":16,"/vaddr":6442591296,"@id":"SHPropertyBag_ReadInt"}
 {"/rva":109232,"/size":0,"/vaddr":6442560176,"@id":"StrRetToBSTR"}

@@ -6,7 +6,7 @@
 {"/rva":116788,"/size":552,"/vaddr":6442567732,"@id":"?SHInvokeCommandOnContextMenu2@@YAJPEAUHWND__@@PEAUIUnknown@@PEAUIContextMenu@@KIPEBDPEBGPEBUtagPOINT@@@Z"}
 {"/rva":94368,"/size":380,"/vaddr":6442545312,"@id":"?_MakeCommandString@@YAJPEAKPEBG1AEAVShStrW@@@Z"}
 {"/rva":323480,"/size":0,"/vaddr":6442774424,"@id":"?g_pbCMAP@@3PEAEEA"}
-{"/rva":323056,"/size":0,"/vaddr":6442774000,"@id":"?g_srwBags@@3U_RTL_SRWLOCK@@A"}
+{"/rva":323040,"/size":0,"/vaddr":6442773984,"@id":"?g_srwBags@@3U_RTL_SRWLOCK@@A"}
 {"/rva":30032,"/size":0,"/vaddr":6442480976,"@id":"StrCmpICA"}
 {"/rva":303944,"/size":0,"/vaddr":6442754888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-2-0"}
 {"/rva":196736,"/size":0,"/vaddr":6442647680,"@id":"__imp_PostMessageW"}

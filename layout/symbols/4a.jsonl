@@ -16,4 +16,4 @@
 {"/rva":340888,"/size":0,"/vaddr":6442791832,"@id":"__imp_CoTaskMemRealloc"}
 {"/rva":197072,"/size":0,"/vaddr":6442648016,"@id":"__imp_LocalAlloc"}
 {"/rva":198400,"/size":0,"/vaddr":6442649344,"@id":"__imp_PathCombineW"}
-{"/rva":322416,"/size":0,"/vaddr":6442773360,"@id":"g_hinstCC"}
+{"/rva":322408,"/size":0,"/vaddr":6442773352,"@id":"g_hinstCC"}

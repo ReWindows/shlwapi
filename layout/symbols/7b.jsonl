@@ -4,7 +4,7 @@
 {"/rva":144404,"/size":60,"/vaddr":6442595348,"@id":"?AppendPtr@?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAAJPEAUPROPVALUERESULT@@PEAH@Z"}
 {"/rva":52044,"/size":248,"/vaddr":6442502988,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
 {"/rva":157472,"/size":184,"/vaddr":6442608416,"@id":"?_DeleteProp@CXMLPropStore@@IEAAJPEBG@Z"}
-{"/rva":322760,"/size":0,"/vaddr":6442773704,"@id":"?objectCount_@ModuleBase@Details@WRL@Microsoft@@1KC"}
+{"/rva":322744,"/size":0,"/vaddr":6442773688,"@id":"?objectCount_@ModuleBase@Details@WRL@Microsoft@@1KC"}
 {"/rva":58220,"/size":164,"/vaddr":6442509164,"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"}
 {"/procedure_size":86,"/rva":8028,"/size":86,"/vaddr":6442458972,"@id":"CalcBitmapSize"}
 {"/rva":79984,"/size":0,"/vaddr":6442530928,"@id":"IStream_WriteStr"}

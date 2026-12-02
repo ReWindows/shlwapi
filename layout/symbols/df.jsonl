@@ -5,7 +5,7 @@
 {"/rva":253072,"/size":0,"/vaddr":6442704016,"@id":"??_C@_1CE@GBEGFIMD@?$AAI?$AAn?$AAd?$AAe?$AAx?$AAe?$AAd?$AA?2?$AAS?$AAe?$AAt?$AAt?$AAi?$AAn?$AAg?$AAs?$AA?2?$AA?$AA@"}
 {"/rva":257440,"/size":0,"/vaddr":6442708384,"@id":"??_C@_1FE@OLKBBFIA@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAC?$AAo?$AAn?$AAt@"}
 {"/rva":159628,"/size":804,"/vaddr":6442610572,"@id":"?_GetPathAndVarType@CXMLPropStore@@IEAAJAEBU_tagpropertykey@@PEAPEAGPEAG@Z"}
-{"/rva":322704,"/size":0,"/vaddr":6442773648,"@id":"?g_csrwlockRestrictions@@3VCSRWLock@@A"}
+{"/rva":322688,"/size":0,"/vaddr":6442773632,"@id":"?g_csrwlockRestrictions@@3VCSRWLock@@A"}
 {"/rva":58656,"/size":148,"/vaddr":6442509600,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
 {"/rva":108496,"/size":76,"/vaddr":6442559440,"@id":"Downlevel_DelayLoadFailureHook"}
 {"/rva":68512,"/size":16,"/vaddr":6442519456,"@id":"IsCharDigitWStub"}
