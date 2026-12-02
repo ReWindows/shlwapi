@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":272,"@id":"AssocQueryStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12736,"/size":256,"@id":"StrFormatByteSizeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":120176,"/size":192,"@id":"#ordinal202"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141904,"/size":16,"@id":"#ordinal614"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49788,"/size":68,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62032,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@WCI@EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11660,"/size":182,"@id":"?_FindNearestInheritBag@CViewStatePropertyBag@@AEAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167596,"/size":340,"@id":"?_RetrieveRootNodeAndNamespace@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98624,"/size":432,"@id":"AssocQueryStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109840,"/size":16,"@id":"StrFormatByteSizeW"}
