@@ -1,7 +1,1 @@
-{"@id":"#ordinal516","symbol_ids":["#ordinal516"]}
-{"@id":"SHEnumKeyExA","symbol_ids":["SHEnumKeyExA"]}
-{"@id":"SHRegGetBoolUSValueW","symbol_ids":["SHRegGetBoolUSValueW"]}
-{"@id":"sub_00003F04","symbol_ids":["sub_00003F04"]}
-{"@id":"sub_00012B64","symbol_ids":["sub_00012B64"]}
-{"@id":"sub_0001677C","symbol_ids":["sub_0001677C"]}
-{"@id":"sub_0002A844","symbol_ids":["sub_0002A844"]}
+{"@id":"#ordinal516","symbol_ids":["#ordinal516","SKGetValueW_Forwarder"]}

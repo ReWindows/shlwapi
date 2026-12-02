@@ -1,4 +1,3 @@
-{"@id":"#ordinal639","symbol_ids":["#ordinal639"]}
-{"@id":"sub_00007AFC","symbol_ids":["sub_00007AFC"]}
-{"@id":"sub_0000FD80","symbol_ids":["sub_0000FD80"]}
-{"@id":"sub_00021248","symbol_ids":["sub_00021248"]}
+{"@id":"#ordinal639","symbol_ids":["#ordinal639","SHInvokeCommandOnContextMenuEx_Forwarder"]}
+{"@id":"__DllMainCRTStartup$filt$1","symbol_ids":["__DllMainCRTStartup$filt$1"]}
+{"@id":"__imp_load_IShellFolder_ParseDisplayName","symbol_ids":["__imp_load_IShellFolder_ParseDisplayName"]}

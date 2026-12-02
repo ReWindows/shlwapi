@@ -1,7 +1,4 @@
-{"/procedure_size":51,"/rva":161744,"/size":51,"/vaddr":6442612688,"@id":"#ordinal540"}
-{"/rva":87984,"/size":7,"/vaddr":6442538928,"@id":"PathUnquoteSpacesA"}
-{"/rva":89904,"/size":7,"/vaddr":6442540848,"@id":"UrlCompareA"}
-{"/procedure_size":119,"/rva":84133,"/size":119,"/vaddr":6442535077,"@id":"sub_000148A5"}
-{"/procedure_size":73,"/rva":99040,"/size":73,"/vaddr":6442549984,"@id":"sub_000182E0"}
-{"/procedure_size":214,"/rva":157920,"/size":214,"/vaddr":6442608864,"@id":"sub_000268E0"}
-{"/procedure_size":109,"/rva":180108,"/size":109,"/vaddr":6442631052,"@id":"sub_0002BF8C"}
+{"/rva":18864,"/size":0,"/vaddr":6442469808,"@id":"#ordinal540"}
+{"/rva":5476,"/size":84,"/vaddr":6442456420,"@id":"IsAssocQueryKeyWPresent"}
+{"/rva":48306,"/size":0,"/vaddr":6442499250,"@id":"PathUnquoteSpacesA"}
+{"/rva":58005,"/size":0,"/vaddr":6442508949,"@id":"UrlCompareA"}

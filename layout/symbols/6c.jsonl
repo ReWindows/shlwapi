@@ -1,9 +1,5 @@
-{"/rva":361087,"/size":0,"/vaddr":6442812031,"@id":"#ordinal25"}
-{"/procedure_size":309,"/rva":47184,"/size":309,"/vaddr":6442498128,"@id":"AssocQueryKeyW"}
-{"/rva":88240,"/size":7,"/vaddr":6442539184,"@id":"SHRegEnumUSKeyA"}
-{"/procedure_size":171,"/rva":63644,"/size":171,"/vaddr":6442514588,"@id":"sub_0000F89C"}
-{"/procedure_size":113,"/rva":127840,"/size":113,"/vaddr":6442578784,"@id":"sub_0001F360"}
-{"/procedure_size":129,"/rva":178376,"/size":129,"/vaddr":6442629320,"@id":"sub_0002B8C8"}
-{"/procedure_size":109,"/rva":179636,"/size":109,"/vaddr":6442630580,"@id":"sub_0002BDB4"}
-{"/procedure_size":70,"/rva":204672,"/size":70,"/vaddr":6442655616,"@id":"sub_00031F80"}
-{"/rva":207152,"/size":9,"/vaddr":6442658096,"@id":"sub_00032930"}
+{"/rva":10832,"/size":0,"/vaddr":6442461776,"@id":"AssocQueryKeyW"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsCalculateAspectRatioPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHSetDefaultDialogFontPresent"}
+{"/rva":51484,"/size":0,"/vaddr":6442502428,"@id":"SHRegEnumUSKeyA"}
+{"/rva":70288,"/size":0,"/vaddr":6442521232,"@id":"__imp_SHClearViewStatePropertyBag"}

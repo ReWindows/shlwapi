@@ -1,3 +1,5 @@
-{"/rva":55984,"/size":7,"/vaddr":6442506928,"@id":"PathRemoveBlanksW"}
-{"/rva":102336,"/size":7,"/vaddr":6442553280,"@id":"SHDeleteKeyA"}
-{"/procedure_size":249,"/rva":198600,"/size":249,"/vaddr":6442649544,"@id":"sub_000307C8"}
+{"/rva":15360,"/size":80,"/vaddr":6442466304,"@id":"PathIsDirectoryEmptyA_Forwarder"}
+{"/rva":46971,"/size":0,"/vaddr":6442497915,"@id":"PathRemoveBlanksW"}
+{"/rva":49462,"/size":0,"/vaddr":6442500406,"@id":"SHDeleteKeyA"}
+{"/rva":22512,"/size":96,"/vaddr":6442473456,"@id":"StrRetToStrW_Forwarder"}
+{"/rva":7400,"/size":18,"/vaddr":6442458344,"@id":"__imp_load_IUnknown_CPContainerInvokeIndirect"}

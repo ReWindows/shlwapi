@@ -1,9 +1,1 @@
-{"@id":"#ordinal285","symbol_ids":["#ordinal285"]}
-{"@id":"#ordinal531","symbol_ids":["#ordinal531"]}
-{"@id":"PathCompactPathExW","symbol_ids":["PathCompactPathExW"]}
-{"@id":"PathMatchSpecExW","symbol_ids":["PathMatchSpecExW"]}
-{"@id":"StrCmpNICW","symbol_ids":["StrCmpNICW"]}
-{"@id":"sub_00007D34","symbol_ids":["sub_00007D34"]}
-{"@id":"sub_0002E624","symbol_ids":["sub_0002E624"]}
-{"@id":"sub_0002EED0","symbol_ids":["sub_0002EED0"]}
-{"@id":"sub_0003B48C","symbol_ids":["sub_0003B48C"]}
+{"@id":"PathCompactPathExW","symbol_ids":["PathCompactPathExW","PathCompactPathExW_Forwarder"]}

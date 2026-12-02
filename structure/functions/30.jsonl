@@ -1,8 +1,4 @@
-{"@id":"#ordinal6","symbol_ids":["#ordinal6"]}
-{"@id":"#ordinal636","symbol_ids":["#ordinal636"]}
-{"@id":"PathMakeSystemFolderW","symbol_ids":["PathMakeSystemFolderW"]}
-{"@id":"SHMessageBoxCheckW","symbol_ids":["SHMessageBoxCheckW"]}
-{"@id":"SHRegSetPathW","symbol_ids":["SHRegSetPathW"]}
-{"@id":"sub_0000FDA0","symbol_ids":["sub_0000FDA0"]}
-{"@id":"sub_00011180","symbol_ids":["sub_00011180"]}
-{"@id":"sub_00014EE0","symbol_ids":["sub_00014EE0"]}
+{"@id":"#ordinal6","symbol_ids":["#ordinal6","PathFindOnPathExW_Forwarder"]}
+{"@id":"PathMakeSystemFolderW","symbol_ids":["PathMakeSystemFolderW","PathMakeSystemFolderW_Forwarder"]}
+{"@id":"__imp_load_SHCreatePropertyBagOnProfileSection","symbol_ids":["__imp_load_SHCreatePropertyBagOnProfileSection"]}
+{"@id":"__imp_load_SHCreatePropertyBagOnRegKey","symbol_ids":["__imp_load_SHCreatePropertyBagOnRegKey"]}

@@ -1,6 +1,3 @@
-{"/rva":364080,"/size":0,"/vaddr":6442815024,"@id":"#ordinal404"}
-{"/rva":43680,"/size":7,"/vaddr":6442494624,"@id":"PathIsPrefixW"}
-{"/rva":89008,"/size":7,"/vaddr":6442539952,"@id":"StrChrNW"}
-{"/procedure_size":63,"/rva":71952,"/size":63,"/vaddr":6442522896,"@id":"sub_00011910"}
-{"/procedure_size":119,"/rva":84897,"/size":119,"/vaddr":6442535841,"@id":"sub_00014BA1"}
-{"/procedure_size":48,"/rva":113024,"/size":48,"/vaddr":6442563968,"@id":"sub_0001B980"}
+{"/rva":44935,"/size":0,"/vaddr":6442495879,"@id":"PathIsPrefixW"}
+{"/rva":54816,"/size":0,"/vaddr":6442505760,"@id":"StrChrNW"}
+{"/rva":6361,"/size":18,"/vaddr":6442457305,"@id":"__imp_load_PathFileExistsDefExtW"}

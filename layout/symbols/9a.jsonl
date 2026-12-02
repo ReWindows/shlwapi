@@ -1,7 +1,8 @@
-{"/rva":365424,"/size":0,"/vaddr":6442816368,"@id":"#ordinal603"}
-{"/procedure_size":134,"/rva":35344,"/size":134,"/vaddr":6442486288,"@id":"AssocCreate"}
-{"/procedure_size":286,"/rva":108944,"/size":286,"/vaddr":6442559888,"@id":"PathIsDirectoryA"}
-{"/rva":87856,"/size":7,"/vaddr":6442538800,"@id":"PathSkipRootA"}
-{"/rva":49984,"/size":7,"/vaddr":6442500928,"@id":"StrRetToBufW"}
-{"/procedure_size":373,"/rva":44276,"/size":373,"/vaddr":6442495220,"@id":"sub_0000ACF4"}
-{"/rva":207120,"/size":9,"/vaddr":6442658064,"@id":"sub_00032910"}
+{"/rva":10336,"/size":0,"/vaddr":6442461280,"@id":"AssocCreate"}
+{"/rva":15280,"/size":0,"/vaddr":6442466224,"@id":"PathIsDirectoryA"}
+{"/rva":15280,"/size":80,"/vaddr":6442466224,"@id":"PathIsDirectoryA_Forwarder"}
+{"/rva":47701,"/size":0,"/vaddr":6442498645,"@id":"PathSkipRootA"}
+{"/rva":22400,"/size":0,"/vaddr":6442473344,"@id":"StrRetToBufW"}
+{"/rva":70648,"/size":0,"/vaddr":6442521592,"@id":"__imp_AssocQueryKeyW"}
+{"/rva":6150,"/size":18,"/vaddr":6442457094,"@id":"__imp_load_SHWeakQueryInterface"}
+{"/rva":29392,"/size":0,"/vaddr":6442480336,"@id":"api-ms-win-core-shlwapi-legacy-l1-1-0_NULL_THUNK_DATA"}

@@ -1,7 +1,3 @@
-{"/rva":197264,"/size":7,"/vaddr":6442648208,"@id":"#ordinal535"}
-{"/rva":87200,"/size":7,"/vaddr":6442538144,"@id":"PathIsRootA"}
-{"/procedure_size":54,"/rva":29024,"/size":54,"/vaddr":6442479968,"@id":"SHIsChildOrSelf"}
-{"/procedure_size":30,"/rva":112460,"/size":30,"/vaddr":6442563404,"@id":"sub_0001B74C"}
-{"/procedure_size":52,"/rva":201684,"/size":52,"/vaddr":6442652628,"@id":"sub_000313D4"}
-{"/procedure_size":170,"/rva":214948,"/size":170,"/vaddr":6442665892,"@id":"sub_000347A4"}
-{"/procedure_size":437,"/rva":222772,"/size":437,"/vaddr":6442673716,"@id":"sub_00036634"}
+{"/rva":45139,"/size":0,"/vaddr":6442496083,"@id":"PathIsRootA"}
+{"/rva":19328,"/size":0,"/vaddr":6442470272,"@id":"SHIsChildOrSelf"}
+{"/rva":8475,"/size":18,"/vaddr":6442459419,"@id":"__imp_load_PathMakeSystemFolderW"}

@@ -1,9 +1,5 @@
-{"/rva":361583,"/size":0,"/vaddr":6442812527,"@id":"#ordinal113"}
-{"/rva":358608,"/size":0,"/vaddr":6442809552,"@id":"#ordinal305"}
-{"/rva":361552,"/size":0,"/vaddr":6442812496,"@id":"#ordinal486"}
-{"/procedure_size":202,"/rva":196480,"/size":202,"/vaddr":6442647424,"@id":"#ordinal626"}
-{"/rva":48720,"/size":7,"/vaddr":6442499664,"@id":"PathFileExistsW"}
-{"/procedure_size":51,"/rva":40068,"/size":51,"/vaddr":6442491012,"@id":"sub_00009C84"}
-{"/procedure_size":54,"/rva":52940,"/size":54,"/vaddr":6442503884,"@id":"sub_0000CECC"}
-{"/procedure_size":414,"/rva":99120,"/size":414,"/vaddr":6442550064,"@id":"sub_00018330"}
-{"/procedure_size":730,"/rva":219116,"/size":730,"/vaddr":6442670060,"@id":"sub_000357EC"}
+{"/rva":30640,"/size":0,"/vaddr":6442481584,"@id":"??_C@_1EA@JGABBONF@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAs?$AAh?$AAe?$AAl@"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIStream_WritePidlPresent"}
+{"/rva":43390,"/size":0,"/vaddr":6442494334,"@id":"PathFileExistsW"}
+{"/rva":8169,"/size":18,"/vaddr":6442459113,"@id":"__imp_load_DoesStringRoundTripW"}
+{"/rva":7868,"/size":18,"/vaddr":6442458812,"@id":"__imp_load_SHSendMessageBroadcastW"}

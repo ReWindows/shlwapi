@@ -1,6 +1,2 @@
-{"@id":"#ordinal626","symbol_ids":["#ordinal626"]}
-{"@id":"PathFileExistsW","symbol_ids":["PathFileExistsW"]}
-{"@id":"sub_00009C84","symbol_ids":["sub_00009C84"]}
-{"@id":"sub_0000CECC","symbol_ids":["sub_0000CECC"]}
-{"@id":"sub_00018330","symbol_ids":["sub_00018330"]}
-{"@id":"sub_000357EC","symbol_ids":["sub_000357EC"]}
+{"@id":"__imp_load_DoesStringRoundTripW","symbol_ids":["__imp_load_DoesStringRoundTripW"]}
+{"@id":"__imp_load_SHSendMessageBroadcastW","symbol_ids":["__imp_load_SHSendMessageBroadcastW"]}

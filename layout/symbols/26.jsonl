@@ -1,8 +1,4 @@
-{"/rva":363926,"/size":0,"/vaddr":6442814870,"@id":"#ordinal296"}
-{"/rva":45504,"/size":7,"/vaddr":6442496448,"@id":"SHGetValueW"}
-{"/procedure_size":369,"/rva":162640,"/size":369,"/vaddr":6442613584,"@id":"SHMessageBoxCheckA"}
-{"/rva":42352,"/size":7,"/vaddr":6442493296,"@id":"StrToIntW"}
-{"/procedure_size":429,"/rva":34800,"/size":429,"/vaddr":6442485744,"@id":"sub_000087F0"}
-{"/procedure_size":42,"/rva":179012,"/size":42,"/vaddr":6442629956,"@id":"sub_0002BB44"}
-{"/procedure_size":150,"/rva":234992,"/size":150,"/vaddr":6442685936,"@id":"sub_000395F0"}
-{"/procedure_size":87,"/rva":240608,"/size":87,"/vaddr":6442691552,"@id":"sub_0003ABE0"}
+{"/rva":50104,"/size":0,"/vaddr":6442501048,"@id":"SHGetValueW"}
+{"/rva":57485,"/size":0,"/vaddr":6442508429,"@id":"StrToIntW"}
+{"/rva":29456,"/size":0,"/vaddr":6442480400,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":69864,"/size":0,"/vaddr":6442520808,"@id":"__imp_AssocMakeProgid"}

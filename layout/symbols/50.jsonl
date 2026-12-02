@@ -1,6 +1,5 @@
-{"/rva":102752,"/size":7,"/vaddr":6442553696,"@id":"SHQueryValueExA"}
-{"/rva":88592,"/size":7,"/vaddr":6442539536,"@id":"SHRegSetUSValueA"}
-{"/rva":57776,"/size":7,"/vaddr":6442508720,"@id":"StrStrIA"}
-{"/procedure_size":213,"/rva":122224,"/size":213,"/vaddr":6442573168,"@id":"sub_0001DD70"}
-{"/procedure_size":118,"/rva":123252,"/size":118,"/vaddr":6442574196,"@id":"sub_0001E174"}
-{"/rva":243120,"/size":12,"/vaddr":6442694064,"@id":"sub_0003B5B0"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsAssocQueryStringByKeyWPresent"}
+{"/rva":50696,"/size":0,"/vaddr":6442501640,"@id":"SHQueryValueExA"}
+{"/rva":53135,"/size":0,"/vaddr":6442504079,"@id":"SHRegSetUSValueA"}
+{"/rva":56870,"/size":0,"/vaddr":6442507814,"@id":"StrStrIA"}
+{"/rva":29496,"/size":0,"/vaddr":6442480440,"@id":"__xc_a"}

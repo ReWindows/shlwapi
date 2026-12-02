@@ -1,5 +1,1 @@
-{"/rva":358630,"/size":0,"/vaddr":6442809574,"@id":"#ordinal369"}
-{"/procedure_size":133,"/rva":56404,"/size":133,"/vaddr":6442507348,"@id":"sub_0000DC54"}
-{"/procedure_size":94,"/rva":64020,"/size":94,"/vaddr":6442514964,"@id":"sub_0000FA14"}
-{"/procedure_size":30,"/rva":74672,"/size":30,"/vaddr":6442525616,"@id":"sub_000123B0"}
-{"/procedure_size":154,"/rva":186464,"/size":154,"/vaddr":6442637408,"@id":"sub_0002D860"}
+{"/rva":70512,"/size":0,"/vaddr":6442521456,"@id":"__imp_StrFromTimeIntervalW"}

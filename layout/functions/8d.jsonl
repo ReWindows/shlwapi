@@ -1,7 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":86496,"/size":7,"@id":"#ordinal34"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197520,"/size":7,"@id":"#ordinal525"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103040,"/size":7,"@id":"SHSetThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4836,"/size":207,"@id":"sub_000012E4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47136,"/size":41,"@id":"sub_0000B820"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112424,"/size":30,"@id":"sub_0001B728"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207136,"/size":9,"@id":"sub_00032920"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9616,"/size":80,"@id":"#ordinal34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8205,"/size":18,"@id":"__imp_load_PathIsDirectoryEmptyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5849,"/size":18,"@id":"__imp_load_SHSimulateDrop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4696,"/size":16,"@id":"_encoded_null"}

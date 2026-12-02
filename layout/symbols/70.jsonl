@@ -1,6 +1,2 @@
-{"/procedure_size":172,"/rva":49184,"/size":172,"/vaddr":6442500128,"@id":"#ordinal179"}
-{"/procedure_size":129,"/rva":149072,"/size":129,"/vaddr":6442600016,"@id":"#ordinal23"}
-{"/procedure_size":390,"/rva":29088,"/size":390,"/vaddr":6442480032,"@id":"IUnknown_GetWindow"}
-{"/procedure_size":119,"/rva":82269,"/size":119,"/vaddr":6442533213,"@id":"sub_0001415D"}
-{"/procedure_size":244,"/rva":95668,"/size":244,"/vaddr":6442546612,"@id":"sub_000175B4"}
-{"/procedure_size":96,"/rva":187220,"/size":96,"/vaddr":6442638164,"@id":"sub_0002DB54"}
+{"/rva":19664,"/size":0,"/vaddr":6442470608,"@id":"#ordinal179"}
+{"/rva":13104,"/size":0,"/vaddr":6442464048,"@id":"IUnknown_GetWindow"}

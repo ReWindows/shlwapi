@@ -1,6 +1,3 @@
-{"/rva":370085,"/size":0,"/vaddr":6442821029,"@id":"#ordinal501"}
-{"/rva":52432,"/size":7,"/vaddr":6442503376,"@id":"PathIsURLW"}
-{"/procedure_size":288,"/rva":39772,"/size":288,"/vaddr":6442490716,"@id":"sub_00009B5C"}
-{"/procedure_size":80,"/rva":119316,"/size":80,"/vaddr":6442570260,"@id":"sub_0001D214"}
-{"/procedure_size":157,"/rva":131168,"/size":157,"/vaddr":6442582112,"@id":"sub_00020060"}
-{"/procedure_size":435,"/rva":192908,"/size":435,"/vaddr":6442643852,"@id":"sub_0002F18C"}
+{"/rva":45879,"/size":0,"/vaddr":6442496823,"@id":"PathIsURLW"}
+{"/procedure_size":18,"/rva":23036,"/size":18,"/vaddr":6442473980,"@id":"__DllMainCRTStartup$filt$0"}
+{"/rva":30864,"/size":0,"/vaddr":6442481808,"@id":"__sz_ext_ms_win_shell_shlwapi_l1_1_2_dll"}

@@ -1,5 +1,5 @@
-{"/rva":361023,"/size":0,"/vaddr":6442811967,"@id":"#ordinal619"}
-{"/rva":56112,"/size":7,"/vaddr":6442507056,"@id":"PathRemoveExtensionW"}
-{"/procedure_size":36,"/rva":72024,"/size":36,"/vaddr":6442522968,"@id":"sub_00011958"}
-{"/procedure_size":104,"/rva":101108,"/size":104,"/vaddr":6442552052,"@id":"sub_00018AF4"}
-{"/procedure_size":257,"/rva":150584,"/size":257,"/vaddr":6442601528,"@id":"sub_00024C38"}
+{"/rva":11840,"/size":80,"/vaddr":6442462784,"@id":"DupWideToAnsi_Forwarder"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_QueryServicePropertyBagPresent"}
+{"/rva":47128,"/size":0,"/vaddr":6442498072,"@id":"PathRemoveExtensionW"}
+{"/rva":70536,"/size":0,"/vaddr":6442521480,"@id":"__imp_SHFormatDateTimeW"}
+{"/rva":7346,"/size":18,"/vaddr":6442458290,"@id":"__imp_load_StrRetToBufW"}

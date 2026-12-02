@@ -1,9 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176880,"/size":7,"@id":"#ordinal128"}
-{"/cfg_edges":[],"/instructions":[],"/rva":160624,"/size":138,"@id":"#ordinal200"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107808,"/size":8,"@id":"PathFindOnPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":110368,"/size":56,"@id":"PathRemoveArgsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165312,"/size":91,"@id":"SHStripMneumonicA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7040,"/size":34,"@id":"sub_00001B80"}
-{"/cfg_edges":[],"/instructions":[],"/rva":18896,"/size":100,"@id":"sub_000049D0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74144,"/size":131,"@id":"sub_000121A0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":245776,"/size":5,"@id":"sub_0003C010"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14320,"/size":128,"@id":"#ordinal200"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5308,"/size":84,"@id":"IsAssocCopyVerbsPresent"}

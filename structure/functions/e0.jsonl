@@ -1,8 +1,1 @@
-{"@id":"PathSetDlgItemPathW","symbol_ids":["PathSetDlgItemPathW"]}
-{"@id":"SHRegEnumUSValueW","symbol_ids":["SHRegEnumUSValueW"]}
-{"@id":"sub_0000F600","symbol_ids":["sub_0000F600"]}
-{"@id":"sub_00012574","symbol_ids":["sub_00012574"]}
-{"@id":"sub_00016978","symbol_ids":["sub_00016978"]}
-{"@id":"sub_0001BB68","symbol_ids":["sub_0001BB68"]}
-{"@id":"sub_0001E290","symbol_ids":["sub_0001E290"]}
-{"@id":"sub_0002CD20","symbol_ids":["sub_0002CD20"]}
+{"@id":"PathSetDlgItemPathW","symbol_ids":["PathSetDlgItemPathW","PathSetDlgItemPathW_Forwarder"]}

@@ -1,6 +1,3 @@
-{"/rva":361303,"/size":0,"/vaddr":6442812247,"@id":"#ordinal104"}
-{"/rva":368064,"/size":0,"/vaddr":6442819008,"@id":"SHUnicodeToAnsiCP"}
-{"/procedure_size":155,"/rva":25420,"/size":155,"/vaddr":6442476364,"@id":"sub_0000634C"}
-{"/procedure_size":75,"/rva":97772,"/size":75,"/vaddr":6442548716,"@id":"sub_00017DEC"}
-{"/rva":200240,"/size":11,"/vaddr":6442651184,"@id":"sub_00030E30"}
-{"/procedure_size":494,"/rva":236424,"/size":494,"/vaddr":6442687368,"@id":"sub_00039B88"}
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsIUnknown_ExecPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHGetIniStringWPresent"}
+{"/rva":10160,"/size":0,"/vaddr":6442461104,"@id":"SHUnicodeToAnsiCP"}

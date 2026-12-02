@@ -1,5 +1,3 @@
-{"/rva":46784,"/size":7,"/vaddr":6442497728,"@id":"SHCreateMemStream"}
-{"/rva":33536,"/size":7,"/vaddr":6442484480,"@id":"StrCmpCW"}
-{"/procedure_size":77,"/rva":90504,"/size":77,"/vaddr":6442541448,"@id":"sub_00016188"}
-{"/rva":182480,"/size":6,"/vaddr":6442633424,"@id":"sub_0002C8D0"}
-{"/procedure_size":32,"/rva":202024,"/size":32,"/vaddr":6442652968,"@id":"sub_00031528"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIUnknown_OnFocusChangeISPresent"}
+{"/rva":48774,"/size":0,"/vaddr":6442499718,"@id":"SHCreateMemStream"}
+{"/rva":54988,"/size":0,"/vaddr":6442505932,"@id":"StrCmpCW"}

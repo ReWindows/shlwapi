@@ -1,7 +1,4 @@
-{"@id":"#ordinal292","symbol_ids":["#ordinal292"]}
-{"@id":"SHRegDuplicateHKey","symbol_ids":["SHRegDuplicateHKey"]}
-{"@id":"sub_0001E8E4","symbol_ids":["sub_0001E8E4"]}
-{"@id":"sub_00020444","symbol_ids":["sub_00020444"]}
-{"@id":"sub_0002B4E0","symbol_ids":["sub_0002B4E0"]}
-{"@id":"sub_000350C4","symbol_ids":["sub_000350C4"]}
-{"@id":"sub_000376B0","symbol_ids":["sub_000376B0"]}
+{"@id":"#ordinal292","symbol_ids":["#ordinal292","SHMessageBoxCheckExW_Forwarder"]}
+{"@id":"__imp_load_AssocMakeProgid","symbol_ids":["__imp_load_AssocMakeProgid"]}
+{"@id":"__imp_load_IUnknown_EnableModeless","symbol_ids":["__imp_load_IUnknown_EnableModeless"]}
+{"@id":"__imp_load_SHInvokeDefaultCommand","symbol_ids":["__imp_load_SHInvokeDefaultCommand"]}

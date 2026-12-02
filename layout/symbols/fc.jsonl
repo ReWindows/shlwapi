@@ -1,6 +1,6 @@
-{"/rva":359824,"/size":0,"/vaddr":6442810768,"@id":"#ordinal457"}
-{"/rva":360496,"/size":0,"/vaddr":6442811440,"@id":"#ordinal95"}
-{"/rva":88720,"/size":7,"/vaddr":6442539664,"@id":"StrCSpnA"}
-{"/procedure_size":30,"/rva":153924,"/size":30,"/vaddr":6442604868,"@id":"sub_00025944"}
-{"/procedure_size":161,"/rva":157560,"/size":161,"/vaddr":6442608504,"@id":"sub_00026778"}
-{"/procedure_size":1361,"/rva":207936,"/size":1361,"/vaddr":6442658880,"@id":"sub_00032C40"}
+{"/rva":13184,"/size":64,"/vaddr":6442464128,"@id":"IUnknown_HasFocusIO_Forwarder"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIntlStrEqWorkerWPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHForwardContextMenuMsgPresent"}
+{"/rva":54154,"/size":0,"/vaddr":6442505098,"@id":"StrCSpnA"}
+{"/rva":32452,"/size":0,"/vaddr":6442483396,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_onecore_shlwapi_l1_1_0_dll"}
+{"/rva":7022,"/size":18,"/vaddr":6442457966,"@id":"__imp_load_PathCompactPathW"}

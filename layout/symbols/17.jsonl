@@ -1,12 +1,4 @@
-{"/rva":364710,"/size":0,"/vaddr":6442815654,"@id":"#ordinal555"}
-{"/rva":366863,"/size":0,"/vaddr":6442817807,"@id":"#ordinal646"}
-{"/rva":101984,"/size":7,"/vaddr":6442552928,"@id":"PathBuildRootA"}
-{"/rva":90160,"/size":7,"/vaddr":6442541104,"@id":"UrlGetPartA"}
-{"/procedure_size":404,"/rva":43864,"/size":404,"/vaddr":6442494808,"@id":"sub_0000AB58"}
-{"/procedure_size":37,"/rva":101488,"/size":37,"/vaddr":6442552432,"@id":"sub_00018C70"}
-{"/procedure_size":306,"/rva":150848,"/size":306,"/vaddr":6442601792,"@id":"sub_00024D40"}
-{"/procedure_size":161,"/rva":183600,"/size":161,"/vaddr":6442634544,"@id":"sub_0002CD30"}
-{"/procedure_size":125,"/rva":198856,"/size":125,"/vaddr":6442649800,"@id":"sub_000308C8"}
-{"/procedure_size":259,"/rva":207428,"/size":259,"/vaddr":6442658372,"@id":"sub_00032A44"}
-{"/rva":223568,"/size":6,"/vaddr":6442674512,"@id":"sub_00036950"}
-{"/procedure_size":109,"/rva":240848,"/size":109,"/vaddr":6442691792,"@id":"sub_0003ACD0"}
+{"/rva":13696,"/size":80,"/vaddr":6442464640,"@id":"IUnknown_SetOwner_Forwarder"}
+{"/rva":42539,"/size":0,"/vaddr":6442493483,"@id":"PathBuildRootA"}
+{"/rva":58500,"/size":0,"/vaddr":6442509444,"@id":"UrlGetPartA"}
+{"/rva":69728,"/size":0,"/vaddr":6442520672,"@id":"__imp_AssocGetPerceivedType"}

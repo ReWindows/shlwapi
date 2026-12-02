@@ -1,7 +1,4 @@
-{"/rva":368455,"/size":0,"/vaddr":6442819399,"@id":"#ordinal335"}
-{"/rva":365214,"/size":0,"/vaddr":6442816158,"@id":"#ordinal416"}
-{"/rva":102592,"/size":7,"/vaddr":6442553536,"@id":"SHOpenRegStream2W"}
-{"/procedure_size":158,"/rva":133152,"/size":158,"/vaddr":6442584096,"@id":"sub_00020820"}
-{"/procedure_size":185,"/rva":153732,"/size":185,"/vaddr":6442604676,"@id":"sub_00025884"}
-{"/rva":189544,"/size":54,"/vaddr":6442640488,"@id":"sub_0002E468"}
-{"/procedure_size":197,"/rva":222476,"/size":197,"/vaddr":6442673420,"@id":"sub_0003650C"}
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsAssocGetPerceivedTypePresent"}
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsStrRetToBufWPresent"}
+{"/rva":50350,"/size":0,"/vaddr":6442501294,"@id":"SHOpenRegStream2W"}
+{"/rva":59280,"/size":0,"/vaddr":6442510224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}

@@ -1,6 +1,3 @@
-{"/rva":370167,"/size":0,"/vaddr":6442821111,"@id":"#ordinal150"}
-{"/rva":364052,"/size":0,"/vaddr":6442814996,"@id":"#ordinal207"}
-{"/rva":88208,"/size":7,"/vaddr":6442539152,"@id":"SHRegDeleteUSValueW"}
-{"/procedure_size":262,"/rva":137272,"/size":262,"/vaddr":6442588216,"@id":"sub_00021838"}
-{"/procedure_size":64,"/rva":146516,"/size":64,"/vaddr":6442597460,"@id":"sub_00023C54"}
-{"/procedure_size":182,"/rva":198308,"/size":182,"/vaddr":6442649252,"@id":"sub_000306A4"}
+{"/rva":51332,"/size":0,"/vaddr":6442502276,"@id":"SHRegDeleteUSValueW"}
+{"/rva":7418,"/size":18,"/vaddr":6442458362,"@id":"__imp_load_AssocQueryStringW"}
+{"/rva":6060,"/size":18,"/vaddr":6442457004,"@id":"__imp_load_IUnknown_UIActivateIO"}

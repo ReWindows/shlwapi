@@ -1,3 +1,2 @@
-{"/procedure_size":34,"/rva":105360,"/size":34,"/vaddr":6442556304,"@id":"#ordinal453"}
-{"/rva":7360,"/size":15,"/vaddr":6442458304,"@id":"sub_00001CC0"}
-{"/procedure_size":71,"/rva":240428,"/size":71,"/vaddr":6442691372,"@id":"sub_0003AB2C"}
+{"/rva":70232,"/size":0,"/vaddr":6442521176,"@id":"__imp_SHExpandEnvironmentStringsAlloc"}
+{"/rva":7220,"/size":18,"/vaddr":6442458164,"@id":"__imp_load_PathRemoveArgsW"}

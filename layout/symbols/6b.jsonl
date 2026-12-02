@@ -1,5 +1,7 @@
-{"/rva":363898,"/size":0,"/vaddr":6442814842,"@id":"#ordinal411"}
-{"/rva":102720,"/size":7,"/vaddr":6442553664,"@id":"SHQueryInfoKeyW"}
-{"/rva":98628,"/size":22,"/vaddr":6442549572,"@id":"sub_00018144"}
-{"/procedure_size":39,"/rva":124172,"/size":39,"/vaddr":6442575116,"@id":"sub_0001E50C"}
-{"/procedure_size":109,"/rva":56288,"/size":109,"/vaddr":6442507232,"@id":"wnsprintfA"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHExpandEnvironmentStringsAllocPresent"}
+{"/rva":50630,"/size":0,"/vaddr":6442501574,"@id":"SHQueryInfoKeyW"}
+{"/rva":4336,"/size":68,"/vaddr":6442455280,"@id":"_DllMainCRTStartup"}
+{"/rva":69952,"/size":0,"/vaddr":6442520896,"@id":"__imp_AssocQueryStringByKeyW"}
+{"/rva":6914,"/size":18,"/vaddr":6442457858,"@id":"__imp_load_SHCreateWorkerWindowW"}
+{"/rva":8349,"/size":18,"/vaddr":6442459293,"@id":"__imp_load_SHRemoveDataBlock"}
+{"/rva":8944,"/size":96,"/vaddr":6442459888,"@id":"wnsprintfA"}

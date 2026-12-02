@@ -1,5 +1,2 @@
-{"@id":"#ordinal233","symbol_ids":["#ordinal233"]}
-{"@id":"#ordinal435","symbol_ids":["#ordinal435"]}
-{"@id":"PathFindSuffixArrayW","symbol_ids":["PathFindSuffixArrayW"]}
-{"@id":"sub_00003254","symbol_ids":["sub_00003254"]}
-{"@id":"sub_0001B6AC","symbol_ids":["sub_0001B6AC"]}
+{"@id":"PathFindSuffixArrayW","symbol_ids":["PathFindSuffixArrayW","PathFindSuffixArrayW_Forwarder"]}
+{"@id":"_guard_xfg_dispatch_icall_nop","symbol_ids":["_guard_xfg_dispatch_icall_nop"]}

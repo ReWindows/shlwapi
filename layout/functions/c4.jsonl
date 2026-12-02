@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":36464,"/size":317,"@id":"AssocQueryStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88464,"/size":7,"@id":"SHRegQueryInfoUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95276,"/size":44,"@id":"sub_0001742C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181220,"/size":52,"@id":"sub_0002C3E4"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182084,"/size":157,"@id":"sub_0002C744"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206736,"/size":20,"@id":"sub_00032790"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11200,"/size":128,"@id":"AssocQueryStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7508,"/size":18,"@id":"__imp_load_SHSetIniStringW"}

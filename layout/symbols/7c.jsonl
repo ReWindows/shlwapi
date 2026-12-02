@@ -1,8 +1,6 @@
-{"/procedure_size":1132,"/rva":14992,"/size":1132,"/vaddr":6442465936,"@id":"#ordinal18"}
-{"/procedure_size":155,"/rva":159456,"/size":155,"/vaddr":6442610400,"@id":"#ordinal538"}
-{"/rva":359031,"/size":0,"/vaddr":6442809975,"@id":"#ordinal61"}
-{"/procedure_size":68,"/rva":62096,"/size":68,"/vaddr":6442513040,"@id":"PathRemoveArgsW"}
-{"/procedure_size":38,"/rva":26400,"/size":38,"/vaddr":6442477344,"@id":"sub_00006720"}
-{"/procedure_size":499,"/rva":62228,"/size":499,"/vaddr":6442513172,"@id":"sub_0000F314"}
-{"/procedure_size":119,"/rva":80762,"/size":119,"/vaddr":6442531706,"@id":"sub_00013B7A"}
-{"/procedure_size":146,"/rva":123024,"/size":146,"/vaddr":6442573968,"@id":"sub_0001E090"}
+{"/rva":20144,"/size":0,"/vaddr":6442471088,"@id":"#ordinal18"}
+{"/rva":13488,"/size":0,"/vaddr":6442464432,"@id":"#ordinal538"}
+{"/rva":12384,"/size":112,"/vaddr":6442463328,"@id":"IShellFolder_GetDisplayNameOf_Forwarder"}
+{"/rva":15760,"/size":0,"/vaddr":6442466704,"@id":"PathRemoveArgsW"}
+{"/rva":7814,"/size":18,"/vaddr":6442458758,"@id":"__imp_load_SHInvokeCommandOnContextMenu"}
+{"/rva":31000,"/size":0,"/vaddr":6442481944,"@id":"__pfnDefaultDliFailureHook2"}

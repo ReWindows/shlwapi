@@ -1,5 +1,5 @@
-{"/rva":370037,"/size":0,"/vaddr":6442820981,"@id":"#ordinal367"}
-{"/rva":358860,"/size":0,"/vaddr":6442809804,"@id":"#ordinal426"}
-{"/procedure_size":34,"/rva":45728,"/size":34,"/vaddr":6442496672,"@id":"#ordinal454"}
-{"/procedure_size":191,"/rva":5052,"/size":191,"/vaddr":6442455996,"@id":"sub_000013BC"}
-{"/procedure_size":252,"/rva":130164,"/size":252,"/vaddr":6442581108,"@id":"sub_0001FC74"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHStringFromGUIDWPresent"}
+{"/rva":14784,"/size":96,"/vaddr":6442465728,"@id":"PathFileExistsDefExtAndAttributesW_Forwarder"}
+{"/rva":32644,"/size":0,"/vaddr":6442483588,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":70032,"/size":0,"/vaddr":6442520976,"@id":"__imp_PathFileExistsDefExtW"}
+{"/rva":70496,"/size":0,"/vaddr":6442521440,"@id":"__imp_SKSetValueW"}

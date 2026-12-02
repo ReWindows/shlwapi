@@ -1,6 +1,5 @@
-{"/procedure_size":297,"/rva":53008,"/size":297,"/vaddr":6442503952,"@id":"#ordinal295"}
-{"/rva":368218,"/size":0,"/vaddr":6442819162,"@id":"#ordinal434"}
-{"/rva":364136,"/size":0,"/vaddr":6442815080,"@id":"#ordinal602"}
-{"/procedure_size":136,"/rva":20564,"/size":136,"/vaddr":6442471508,"@id":"sub_00005054"}
-{"/procedure_size":350,"/rva":184292,"/size":350,"/vaddr":6442635236,"@id":"sub_0002CFE4"}
-{"/procedure_size":56,"/rva":201620,"/size":56,"/vaddr":6442652564,"@id":"sub_00031394"}
+{"/rva":20784,"/size":0,"/vaddr":6442471728,"@id":"#ordinal295"}
+{"/rva":12976,"/size":128,"/vaddr":6442463920,"@id":"IUnknown_Exec_Forwarder"}
+{"/rva":63048,"/size":0,"/vaddr":6442513992,"@id":"__hmod__ext_ms_win_shell_shlwapi_l1_1_2_dll"}
+{"/rva":70256,"/size":0,"/vaddr":6442521200,"@id":"__imp_SHSetIniStringW"}
+{"/rva":29128,"/size":0,"/vaddr":6442480072,"@id":"__imp__vsnprintf_s"}

@@ -1,8 +1,6 @@
-{"/rva":359798,"/size":0,"/vaddr":6442810742,"@id":"#ordinal458"}
-{"/procedure_size":199,"/rva":196688,"/size":199,"/vaddr":6442647632,"@id":"#ordinal472"}
-{"/rva":71168,"/size":7,"/vaddr":6442522112,"@id":"PathBuildRootW"}
-{"/procedure_size":71,"/rva":149504,"/size":71,"/vaddr":6442600448,"@id":"SHGetInverseCMAP"}
-{"/procedure_size":23,"/rva":72100,"/size":23,"/vaddr":6442523044,"@id":"sub_000119A4"}
-{"/procedure_size":102,"/rva":123424,"/size":102,"/vaddr":6442574368,"@id":"sub_0001E220"}
-{"/procedure_size":325,"/rva":128104,"/size":325,"/vaddr":6442579048,"@id":"sub_0001F468"}
-{"/rva":202604,"/size":52,"/vaddr":6442653548,"@id":"sub_0003176C"}
+{"/rva":16528,"/size":0,"/vaddr":6442467472,"@id":"#ordinal472"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsPathCompactPathExWPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHSetWindowBitsPresent"}
+{"/rva":42589,"/size":0,"/vaddr":6442493533,"@id":"PathBuildRootW"}
+{"/rva":18128,"/size":0,"/vaddr":6442469072,"@id":"SHGetInverseCMAP"}
+{"/rva":29440,"/size":0,"/vaddr":6442480384,"@id":"api-ms-win-core-util-l1-1-0_NULL_THUNK_DATA"}

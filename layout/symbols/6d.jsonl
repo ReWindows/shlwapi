@@ -1,6 +1,4 @@
-{"/rva":161600,"/size":19,"/vaddr":6442612544,"@id":"#ordinal181"}
-{"/rva":36800,"/size":13,"/vaddr":6442487744,"@id":"sub_00008FC0"}
-{"/procedure_size":111,"/rva":63524,"/size":111,"/vaddr":6442514468,"@id":"sub_0000F824"}
-{"/procedure_size":243,"/rva":150332,"/size":243,"/vaddr":6442601276,"@id":"sub_00024B3C"}
-{"/procedure_size":159,"/rva":156016,"/size":159,"/vaddr":6442606960,"@id":"sub_00026170"}
-{"/rva":243296,"/size":31,"/vaddr":6442694240,"@id":"sub_0003B660"}
+{"/rva":11728,"/size":112,"/vaddr":6442462672,"@id":"DoesStringRoundTripW_Forwarder"}
+{"/rva":15520,"/size":80,"/vaddr":6442466464,"@id":"PathIsDirectoryW_Forwarder"}
+{"/rva":15936,"/size":128,"/vaddr":6442466880,"@id":"PathUnExpandEnvStringsForUserW_Forwarder"}
+{"/rva":6006,"/size":18,"/vaddr":6442456950,"@id":"__imp_load_SHGetInverseCMAP"}

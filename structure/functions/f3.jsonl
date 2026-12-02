@@ -1,9 +1,3 @@
-{"@id":"PathIsUNCServerShareA","symbol_ids":["PathIsUNCServerShareA"]}
-{"@id":"SHCreateThread","symbol_ids":["SHCreateThread"]}
-{"@id":"sub_00005A28","symbol_ids":["sub_00005A28"]}
-{"@id":"sub_00013342","symbol_ids":["sub_00013342"]}
-{"@id":"sub_000208C4","symbol_ids":["sub_000208C4"]}
-{"@id":"sub_0002B668","symbol_ids":["sub_0002B668"]}
-{"@id":"sub_0002DC88","symbol_ids":["sub_0002DC88"]}
-{"@id":"sub_000354FC","symbol_ids":["sub_000354FC"]}
-{"@id":"sub_00039500","symbol_ids":["sub_00039500"]}
+{"@id":"__imp_load_PathUndecorateW","symbol_ids":["__imp_load_PathUndecorateW"]}
+{"@id":"__imp_load_SHGetFileDescriptionW","symbol_ids":["__imp_load_SHGetFileDescriptionW"]}
+{"@id":"__imp_load_SHQueueUserWorkItem","symbol_ids":["__imp_load_SHQueueUserWorkItem"]}

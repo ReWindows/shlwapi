@@ -1,8 +1,3 @@
-{"@id":"#ordinal545","symbol_ids":["#ordinal545"]}
-{"@id":"IStream_ReadStr","symbol_ids":["IStream_ReadStr"]}
-{"@id":"SHAutoComplete","symbol_ids":["SHAutoComplete"]}
-{"@id":"sub_0001B844","symbol_ids":["sub_0001B844"]}
-{"@id":"sub_0001C794","symbol_ids":["sub_0001C794"]}
-{"@id":"sub_00025B58","symbol_ids":["sub_00025B58"]}
-{"@id":"sub_0002C8C0","symbol_ids":["sub_0002C8C0"]}
-{"@id":"sub_00031EB0","symbol_ids":["sub_00031EB0"]}
+{"@id":"#ordinal545","symbol_ids":["#ordinal545","SHForwardContextMenuMsg_Forwarder"]}
+{"@id":"SHAutoComplete","symbol_ids":["SHAutoComplete","SHAutoComplete_Forwarder"]}
+{"@id":"_initterm_e","symbol_ids":["_initterm_e"]}

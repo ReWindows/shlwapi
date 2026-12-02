@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":196480,"/size":202,"@id":"#ordinal626"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48720,"/size":7,"@id":"PathFileExistsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40068,"/size":51,"@id":"sub_00009C84"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52940,"/size":54,"@id":"sub_0000CECC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99120,"/size":414,"@id":"sub_00018330"}
-{"/cfg_edges":[],"/instructions":[],"/rva":219116,"/size":730,"@id":"sub_000357EC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8169,"/size":18,"@id":"__imp_load_DoesStringRoundTripW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7868,"/size":18,"@id":"__imp_load_SHSendMessageBroadcastW"}

@@ -1,11 +1,2 @@
-{"@id":"#ordinal202","symbol_ids":["#ordinal202"]}
-{"@id":"#ordinal614","symbol_ids":["#ordinal614"]}
-{"@id":"AssocQueryStringA","symbol_ids":["AssocQueryStringA"]}
-{"@id":"StrFormatByteSizeW","symbol_ids":["StrFormatByteSizeW"]}
-{"@id":"sub_00025D78","symbol_ids":["sub_00025D78"]}
-{"@id":"sub_0002A1B8","symbol_ids":["sub_0002A1B8"]}
-{"@id":"sub_0002CC2C","symbol_ids":["sub_0002CC2C"]}
-{"@id":"sub_00031E10","symbol_ids":["sub_00031E10"]}
-{"@id":"sub_00036304","symbol_ids":["sub_00036304"]}
-{"@id":"sub_0003A570","symbol_ids":["sub_0003A570"]}
-{"@id":"sub_0003B328","symbol_ids":["sub_0003B328"]}
+{"@id":"AssocQueryStringA","symbol_ids":["AssocQueryStringA","AssocQueryStringA_Forwarder"]}
+{"@id":"StrFormatByteSizeW","symbol_ids":["StrFormatByteSizeW","StrFormatByteSizeW_Forwarder"]}

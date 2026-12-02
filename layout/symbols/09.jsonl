@@ -1,7 +1,5 @@
-{"/procedure_size":116,"/rva":44928,"/size":116,"/vaddr":6442495872,"@id":"#ordinal193"}
-{"/rva":86528,"/size":7,"/vaddr":6442537472,"@id":"IsInternetESCEnabled"}
-{"/rva":78790,"/size":6,"/vaddr":6442529734,"@id":"sub_000133C6"}
-{"/procedure_size":119,"/rva":83005,"/size":119,"/vaddr":6442533949,"@id":"sub_0001443D"}
-{"/procedure_size":77,"/rva":100848,"/size":77,"/vaddr":6442551792,"@id":"sub_000189F0"}
-{"/procedure_size":207,"/rva":136800,"/size":207,"/vaddr":6442587744,"@id":"sub_00021660"}
-{"/procedure_size":173,"/rva":216592,"/size":173,"/vaddr":6442667536,"@id":"sub_00034E10"}
+{"/rva":17808,"/size":0,"/vaddr":6442468752,"@id":"#ordinal193"}
+{"/rva":41919,"/size":0,"/vaddr":6442492863,"@id":"IsInternetESCEnabled"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHRestrictionLookupPresent"}
+{"/rva":29408,"/size":0,"/vaddr":6442480352,"@id":"__imp_GetTickCount"}
+{"/rva":7292,"/size":18,"/vaddr":6442458236,"@id":"__imp_load_IUnknown_GetWindow"}

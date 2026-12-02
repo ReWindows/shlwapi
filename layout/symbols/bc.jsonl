@@ -1,3 +1,3 @@
-{"/rva":358397,"/size":0,"/vaddr":6442809341,"@id":"#ordinal393"}
-{"/procedure_size":519,"/rva":140736,"/size":519,"/vaddr":6442591680,"@id":"#ordinal408"}
-{"/procedure_size":452,"/rva":237424,"/size":452,"/vaddr":6442688368,"@id":"sub_00039F70"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsFixSlashesAndColonWPresent"}
+{"/rva":5000,"/size":0,"/vaddr":6442455944,"@id":"IsIsCharDigitWPresent"}
+{"/rva":28784,"/size":0,"/vaddr":6442479728,"@id":"_load_config_used"}

@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19344,"/size":345,"@id":"#ordinal519"}
-{"/cfg_edges":[],"/instructions":[],"/rva":198256,"/size":7,"@id":"#ordinal578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48848,"/size":7,"@id":"SHStrDupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77216,"/size":12,"@id":"sub_00012DA0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112348,"/size":31,"@id":"sub_0001B6DC"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118508,"/size":262,"@id":"sub_0001CEEC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21680,"/size":128,"@id":"#ordinal519"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4404,"/size":276,"@id":"__DllMainCRTStartup"}

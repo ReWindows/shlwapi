@@ -1,11 +1,3 @@
-{"/rva":364304,"/size":0,"/vaddr":6442815248,"@id":"#ordinal492"}
-{"/rva":197904,"/size":7,"/vaddr":6442648848,"@id":"#ordinal508"}
-{"/rva":363872,"/size":0,"/vaddr":6442814816,"@id":"#ordinal576"}
-{"/rva":86688,"/size":7,"/vaddr":6442537632,"@id":"PathCanonicalizeA"}
-{"/rva":88304,"/size":7,"/vaddr":6442539248,"@id":"SHRegEnumUSValueA"}
-{"/procedure_size":186,"/rva":7084,"/size":186,"/vaddr":6442458028,"@id":"sub_00001BAC"}
-{"/rva":31656,"/size":12,"/vaddr":6442482600,"@id":"sub_00007BA8"}
-{"/procedure_size":46,"/rva":93940,"/size":46,"/vaddr":6442544884,"@id":"sub_00016EF4"}
-{"/procedure_size":131,"/rva":128728,"/size":131,"/vaddr":6442579672,"@id":"sub_0001F6D8"}
-{"/procedure_size":276,"/rva":200884,"/size":276,"/vaddr":6442651828,"@id":"sub_000310B4"}
-{"/procedure_size":195,"/rva":209312,"/size":195,"/vaddr":6442660256,"@id":"sub_000331A0"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHGetFileDescriptionWPresent"}
+{"/rva":42642,"/size":0,"/vaddr":6442493586,"@id":"PathCanonicalizeA"}
+{"/rva":51638,"/size":0,"/vaddr":6442502582,"@id":"SHRegEnumUSValueA"}

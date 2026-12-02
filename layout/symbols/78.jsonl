@@ -1,7 +1,6 @@
-{"/rva":197744,"/size":7,"/vaddr":6442648688,"@id":"#ordinal493"}
-{"/procedure_size":622,"/rva":194128,"/size":622,"/vaddr":6442645072,"@id":"#ordinal616"}
-{"/rva":177168,"/size":7,"/vaddr":6442628112,"@id":"SHUnlockShared"}
-{"/rva":39184,"/size":7,"/vaddr":6442490128,"@id":"StrChrW"}
-{"/procedure_size":114,"/rva":14592,"/size":114,"/vaddr":6442465536,"@id":"sub_00003900"}
-{"/rva":82016,"/size":6,"/vaddr":6442532960,"@id":"sub_00014060"}
-{"/procedure_size":23,"/rva":153960,"/size":23,"/vaddr":6442604904,"@id":"sub_00025968"}
+{"/rva":16432,"/size":0,"/vaddr":6442467376,"@id":"#ordinal616"}
+{"/rva":54873,"/size":0,"/vaddr":6442505817,"@id":"StrChrW"}
+{"/rva":29352,"/size":0,"/vaddr":6442480296,"@id":"__imp_SHExpandEnvironmentStringsA"}
+{"/rva":6132,"/size":18,"/vaddr":6442457076,"@id":"__imp_load_MIME_GetExtensionW"}
+{"/rva":7130,"/size":18,"/vaddr":6442458074,"@id":"__imp_load_QuerySourceCreateFromKey"}
+{"/rva":4712,"/size":229,"/vaddr":6442455656,"@id":"__security_init_cookie"}

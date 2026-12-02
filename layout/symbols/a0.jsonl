@@ -1,8 +1,5 @@
-{"/procedure_size":198,"/rva":33984,"/size":198,"/vaddr":6442484928,"@id":"#ordinal21"}
-{"/rva":38944,"/size":86,"/vaddr":6442489888,"@id":"#ordinal456"}
-{"/rva":89840,"/size":7,"/vaddr":6442540784,"@id":"UrlCanonicalizeA"}
-{"/procedure_size":49,"/rva":43084,"/size":49,"/vaddr":6442494028,"@id":"sub_0000A84C"}
-{"/procedure_size":316,"/rva":56676,"/size":316,"/vaddr":6442507620,"@id":"sub_0000DD64"}
-{"/procedure_size":371,"/rva":104712,"/size":371,"/vaddr":6442555656,"@id":"sub_00019908"}
-{"/procedure_size":162,"/rva":186624,"/size":162,"/vaddr":6442637568,"@id":"sub_0002D900"}
-{"/procedure_size":42,"/rva":204624,"/size":42,"/vaddr":6442655568,"@id":"sub_00031F50"}
+{"/rva":20304,"/size":0,"/vaddr":6442471248,"@id":"#ordinal21"}
+{"/rva":9776,"/size":0,"/vaddr":6442460720,"@id":"#ordinal456"}
+{"/rva":5560,"/size":0,"/vaddr":6442456504,"@id":"IsSHCreateShellPalettePresent"}
+{"/rva":16144,"/size":112,"/vaddr":6442467088,"@id":"QuerySourceCreateFromKey_Forwarder"}
+{"/rva":57786,"/size":0,"/vaddr":6442508730,"@id":"UrlCanonicalizeA"}

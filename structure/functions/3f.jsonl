@@ -1,10 +1,2 @@
-{"@id":"#ordinal183","symbol_ids":["#ordinal183"]}
-{"@id":"#ordinal19","symbol_ids":["#ordinal19"]}
-{"@id":"#ordinal238","symbol_ids":["#ordinal238"]}
-{"@id":"#ordinal617","symbol_ids":["#ordinal617"]}
-{"@id":"sub_00013F20","symbol_ids":["sub_00013F20"]}
-{"@id":"sub_00023740","symbol_ids":["sub_00023740"]}
-{"@id":"sub_0002E4D4","symbol_ids":["sub_0002E4D4"]}
-{"@id":"sub_00030FE4","symbol_ids":["sub_00030FE4"]}
-{"@id":"sub_00031D20","symbol_ids":["sub_00031D20"]}
-{"@id":"sub_000389E0","symbol_ids":["sub_000389E0"]}
+{"@id":"#ordinal19","symbol_ids":["#ordinal19","SHFreeDataBlockList_Forwarder"]}
+{"@id":"#ordinal617","symbol_ids":["#ordinal617","DupWideToAnsi_Forwarder"]}

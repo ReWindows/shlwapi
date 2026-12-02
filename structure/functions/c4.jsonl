@@ -1,6 +1,2 @@
-{"@id":"AssocQueryStringW","symbol_ids":["AssocQueryStringW"]}
-{"@id":"SHRegQueryInfoUSKeyA","symbol_ids":["SHRegQueryInfoUSKeyA"]}
-{"@id":"sub_0001742C","symbol_ids":["sub_0001742C"]}
-{"@id":"sub_0002C3E4","symbol_ids":["sub_0002C3E4"]}
-{"@id":"sub_0002C744","symbol_ids":["sub_0002C744"]}
-{"@id":"sub_00032790","symbol_ids":["sub_00032790"]}
+{"@id":"AssocQueryStringW","symbol_ids":["AssocQueryStringW","AssocQueryStringW_Forwarder"]}
+{"@id":"__imp_load_SHSetIniStringW","symbol_ids":["__imp_load_SHSetIniStringW"]}

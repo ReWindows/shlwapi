@@ -1,9 +1,1 @@
-{"@id":"IStream_Read","symbol_ids":["IStream_Read"]}
-{"@id":"IUnknown_SetSite","symbol_ids":["IUnknown_SetSite"]}
-{"@id":"StrChrIW","symbol_ids":["StrChrIW"]}
-{"@id":"StrFormatByteSizeEx","symbol_ids":["StrFormatByteSizeEx"]}
-{"@id":"StrRetToBufA","symbol_ids":["StrRetToBufA"]}
-{"@id":"sub_00012FF8","symbol_ids":["sub_00012FF8"]}
-{"@id":"sub_000133AE","symbol_ids":["sub_000133AE"]}
-{"@id":"sub_0002AAA8","symbol_ids":["sub_0002AAA8"]}
-{"@id":"sub_00034F08","symbol_ids":["sub_00034F08"]}
+{"@id":"StrFormatByteSizeEx","symbol_ids":["StrFormatByteSizeEx","StrFormatByteSizeEx_Forwarder"]}

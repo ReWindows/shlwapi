@@ -1,10 +1,1 @@
-{"@id":"#ordinal269","symbol_ids":["#ordinal269"]}
-{"@id":"PathIsDirectoryW","symbol_ids":["PathIsDirectoryW"]}
-{"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA"]}
-{"@id":"sub_0000C0D4","symbol_ids":["sub_0000C0D4"]}
-{"@id":"sub_00018164","symbol_ids":["sub_00018164"]}
-{"@id":"sub_0001F6B4","symbol_ids":["sub_0001F6B4"]}
-{"@id":"sub_0002456C","symbol_ids":["sub_0002456C"]}
-{"@id":"sub_00031D74","symbol_ids":["sub_00031D74"]}
-{"@id":"sub_00036110","symbol_ids":["sub_00036110"]}
-{"@id":"sub_0003A9E0","symbol_ids":["sub_0003A9E0"]}
+{"@id":"PathIsDirectoryW","symbol_ids":["PathIsDirectoryW","PathIsDirectoryW_Forwarder"]}

@@ -1,6 +1,1 @@
-{"@id":"SHAllocShared","symbol_ids":["SHAllocShared"]}
-{"@id":"SHCreateThreadRef","symbol_ids":["SHCreateThreadRef"]}
-{"@id":"sub_00011388","symbol_ids":["sub_00011388"]}
-{"@id":"sub_00015072","symbol_ids":["sub_00015072"]}
-{"@id":"sub_00016368","symbol_ids":["sub_00016368"]}
-{"@id":"sub_00032690","symbol_ids":["sub_00032690"]}
+{"@id":"IsIsCharBlankWPresent","symbol_ids":["IsIsCharBlankWPresent","IsIsCharCntrlWPresent","IsIsCharDigitWPresent","IsIsCharPunctWPresent","IsIsCharXDigitWPresent","IsPathIsValidCharAPresent","IsPathIsValidCharWPresent","IsSHExpandEnvironmentStringsAPresent","IsSHExpandEnvironmentStringsWPresent","IsSHTruncateStringPresent"]}

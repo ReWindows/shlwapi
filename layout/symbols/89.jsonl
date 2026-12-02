@@ -1,4 +1,4 @@
-{"/procedure_size":355,"/rva":230048,"/size":355,"/vaddr":6442680992,"@id":"#ordinal621"}
-{"/rva":359610,"/size":0,"/vaddr":6442810554,"@id":"#ordinal73"}
-{"/rva":86432,"/size":7,"/vaddr":6442537376,"@id":"IsCharSpaceA"}
-{"/procedure_size":69,"/rva":123176,"/size":69,"/vaddr":6442574120,"@id":"sub_0001E128"}
+{"/rva":16752,"/size":0,"/vaddr":6442467696,"@id":"#ordinal621"}
+{"/rva":41783,"/size":0,"/vaddr":6442492727,"@id":"IsCharSpaceA"}
+{"/rva":22608,"/size":140,"/vaddr":6442473552,"@id":"ZoneCheckUrlExW_Forwarder"}
+{"/rva":29216,"/size":0,"/vaddr":6442480160,"@id":"__imp_SetLastError"}

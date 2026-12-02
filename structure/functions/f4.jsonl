@@ -1,6 +1,2 @@
-{"@id":"#ordinal220","symbol_ids":["#ordinal220"]}
-{"@id":"#ordinal355","symbol_ids":["#ordinal355"]}
-{"@id":"sub_000052AC","symbol_ids":["sub_000052AC"]}
-{"@id":"sub_00025DF4","symbol_ids":["sub_00025DF4"]}
-{"@id":"sub_000269BC","symbol_ids":["sub_000269BC"]}
-{"@id":"sub_0002A120","symbol_ids":["sub_0002A120"]}
+{"@id":"#ordinal220","symbol_ids":["#ordinal220","SHSetDefaultDialogFont_Forwarder"]}
+{"@id":"#ordinal355","symbol_ids":["#ordinal355","IUnknown_EnableModeless_Forwarder"]}

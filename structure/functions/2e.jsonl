@@ -1,5 +1,2 @@
-{"@id":"#ordinal409","symbol_ids":["#ordinal409"]}
-{"@id":"sub_00007980","symbol_ids":["sub_00007980"]}
-{"@id":"sub_0001E440","symbol_ids":["sub_0001E440"]}
-{"@id":"sub_000202E0","symbol_ids":["sub_000202E0"]}
-{"@id":"sub_00035ACC","symbol_ids":["sub_00035ACC"]}
+{"@id":"#ordinal409","symbol_ids":["#ordinal409","AssocMakeApplicationByKeyW_Forwarder"]}
+{"@id":"__imp_load_SHGetShellKeyEx","symbol_ids":["__imp_load_SHGetShellKeyEx"]}

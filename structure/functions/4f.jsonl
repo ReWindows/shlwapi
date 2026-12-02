@@ -1,5 +1,2 @@
-{"@id":"PathCompactPathW","symbol_ids":["PathCompactPathW"]}
-{"@id":"sub_0000B648","symbol_ids":["sub_0000B648"]}
-{"@id":"sub_00021ABC","symbol_ids":["sub_00021ABC"]}
-{"@id":"sub_000262A0","symbol_ids":["sub_000262A0"]}
-{"@id":"sub_0003AC40","symbol_ids":["sub_0003AC40"]}
+{"@id":"PathCompactPathW","symbol_ids":["PathCompactPathW","PathCompactPathW_Forwarder"]}
+{"@id":"__imp_load_IUnknown_TranslateAcceleratorIO","symbol_ids":["__imp_load_IUnknown_TranslateAcceleratorIO"]}

@@ -1,7 +1,4 @@
-{"/procedure_size":52,"/rva":233728,"/size":52,"/vaddr":6442684672,"@id":"#ordinal229"}
-{"/procedure_size":222,"/rva":44688,"/size":222,"/vaddr":6442495632,"@id":"#ordinal271"}
-{"/procedure_size":238,"/rva":159920,"/size":238,"/vaddr":6442610864,"@id":"#ordinal575"}
-{"/rva":102944,"/size":7,"/vaddr":6442553888,"@id":"SHRegSetPathA"}
-{"/procedure_size":123,"/rva":56544,"/size":123,"/vaddr":6442507488,"@id":"sub_0000DCE0"}
-{"/rva":204400,"/size":47,"/vaddr":6442655344,"@id":"sub_00031E70"}
-{"/procedure_size":518,"/rva":224480,"/size":518,"/vaddr":6442675424,"@id":"sub_00036CE0"}
+{"/rva":18384,"/size":0,"/vaddr":6442469328,"@id":"#ordinal271"}
+{"/rva":53008,"/size":0,"/vaddr":6442503952,"@id":"SHRegSetPathA"}
+{"/rva":69784,"/size":0,"/vaddr":6442520728,"@id":"__imp_AssocIsDangerous"}
+{"/rva":70008,"/size":0,"/vaddr":6442520952,"@id":"__imp_FDSA_Initialize"}

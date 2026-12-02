@@ -1,7 +1,4 @@
-{"/procedure_size":36,"/rva":176704,"/size":36,"/vaddr":6442627648,"@id":"#ordinal124"}
-{"/rva":358526,"/size":0,"/vaddr":6442809470,"@id":"#ordinal53"}
-{"/rva":90000,"/size":7,"/vaddr":6442540944,"@id":"UrlCreateFromPathW"}
-{"/rva":64449,"/size":9,"/vaddr":6442515393,"@id":"sub_0000FBC1"}
-{"/procedure_size":45,"/rva":112804,"/size":45,"/vaddr":6442563748,"@id":"sub_0001B8A4"}
-{"/procedure_size":352,"/rva":120988,"/size":352,"/vaddr":6442571932,"@id":"sub_0001D89C"}
-{"/procedure_size":48,"/rva":201968,"/size":48,"/vaddr":6442652912,"@id":"sub_000314F0"}
+{"/rva":58179,"/size":0,"/vaddr":6442509123,"@id":"UrlCreateFromPathW"}
+{"/rva":70144,"/size":0,"/vaddr":6442521088,"@id":"__imp_SHForwardContextMenuMsg"}
+{"/rva":6541,"/size":18,"/vaddr":6442457485,"@id":"__imp_load_PathFindOnPathW"}
+{"/rva":8403,"/size":18,"/vaddr":6442459347,"@id":"__imp_load_PathIsDirectoryA"}

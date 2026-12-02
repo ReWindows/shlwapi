@@ -1,6 +1,1 @@
-{"@id":"#ordinal232","symbol_ids":["#ordinal232"]}
-{"@id":"#ordinal291","symbol_ids":["#ordinal291"]}
-{"@id":"#ordinal561","symbol_ids":["#ordinal561"]}
-{"@id":"PathFindOnPathW","symbol_ids":["PathFindOnPathW"]}
-{"@id":"PathGetCharTypeW","symbol_ids":["PathGetCharTypeW"]}
-{"@id":"sub_00023A8C","symbol_ids":["sub_00023A8C"]}
+{"@id":"PathFindOnPathW","symbol_ids":["PathFindOnPathW","PathFindOnPathW_Forwarder"]}

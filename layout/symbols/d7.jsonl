@@ -1,9 +1,5 @@
-{"/procedure_size":493,"/rva":233792,"/size":493,"/vaddr":6442684736,"@id":"#ordinal382"}
-{"/rva":366875,"/size":0,"/vaddr":6442817819,"@id":"#ordinal647"}
-{"/procedure_size":307,"/rva":33568,"/size":307,"/vaddr":6442484512,"@id":"PathFileExistsAndAttributesW"}
-{"/rva":102496,"/size":7,"/vaddr":6442553440,"@id":"SHEnumValueW"}
-{"/procedure_size":60,"/rva":148016,"/size":60,"/vaddr":6442598960,"@id":"StrNCatA"}
-{"/procedure_size":237,"/rva":134616,"/size":237,"/vaddr":6442585560,"@id":"sub_00020DD8"}
-{"/procedure_size":188,"/rva":196896,"/size":188,"/vaddr":6442647840,"@id":"sub_00030120"}
-{"/rva":215612,"/size":41,"/vaddr":6442666556,"@id":"sub_00034A3C"}
-{"/procedure_size":45,"/rva":223584,"/size":45,"/vaddr":6442674528,"@id":"sub_00036960"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsDupWideToAnsiPresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHInvokeCommandWithFlagsAndSitePresent"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHRemoveDefaultDialogFontPresent"}
+{"/rva":49890,"/size":0,"/vaddr":6442500834,"@id":"SHEnumValueW"}
+{"/rva":8223,"/size":18,"/vaddr":6442459167,"@id":"__imp_load_StrFormatByteSizeEx"}

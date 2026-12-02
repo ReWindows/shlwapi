@@ -1,6 +1,5 @@
-{"/procedure_size":303,"/rva":57040,"/size":303,"/vaddr":6442507984,"@id":"#ordinal210"}
-{"/rva":364374,"/size":0,"/vaddr":6442815318,"@id":"#ordinal324"}
-{"/rva":364262,"/size":0,"/vaddr":6442815206,"@id":"#ordinal398"}
-{"/rva":359720,"/size":0,"/vaddr":6442810664,"@id":"#ordinal75"}
-{"/rva":89648,"/size":7,"/vaddr":6442540592,"@id":"StrToInt64ExA"}
-{"/procedure_size":119,"/rva":82058,"/size":119,"/vaddr":6442533002,"@id":"sub_0001408A"}
+{"/rva":12128,"/size":0,"/vaddr":6442463072,"@id":"#ordinal210"}
+{"/rva":5392,"/size":0,"/vaddr":6442456336,"@id":"IsSHWeakReleaseInterfacePresent"}
+{"/rva":9968,"/size":112,"/vaddr":6442460912,"@id":"SHExpandEnvironmentStringsW_Forwarder"}
+{"/rva":57165,"/size":0,"/vaddr":6442508109,"@id":"StrToInt64ExA"}
+{"/rva":7562,"/size":18,"/vaddr":6442458506,"@id":"__imp_load_IUnknown_QueryServiceExec"}

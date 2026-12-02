@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":16592,"/size":1517,"@id":"#ordinal348"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65264,"/size":7,"@id":"PathIsUNCServerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":232640,"/size":282,"@id":"SHRegisterValidateTemplate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148096,"/size":63,"@id":"StrNCatW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93728,"/size":7,"@id":"sub_00016E20"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101020,"/size":82,"@id":"sub_00018A9C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200804,"/size":23,"@id":"sub_00031064"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17872,"/size":128,"@id":"#ordinal348"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8259,"/size":18,"@id":"__imp_load_SHCreatePropertyStoreOnXML"}

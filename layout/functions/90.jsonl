@@ -1,6 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176976,"/size":7,"@id":"SHAllocShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102176,"/size":7,"@id":"SHCreateThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70536,"/size":32,"@id":"sub_00011388"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86130,"/size":6,"@id":"sub_00015072"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90984,"/size":92,"@id":"sub_00016368"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206480,"/size":98,"@id":"sub_00032690"}
+{"/cfg_edges":[],"/instructions":[],"/rva":5000,"/size":84,"@id":"IsIsCharBlankWPresent"}

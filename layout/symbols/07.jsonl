@@ -1,9 +1,3 @@
-{"/rva":359264,"/size":0,"/vaddr":6442810208,"@id":"#ordinal341"}
-{"/rva":361403,"/size":0,"/vaddr":6442812347,"@id":"#ordinal376"}
-{"/procedure_size":23,"/rva":72068,"/size":23,"/vaddr":6442523012,"@id":"sub_00011984"}
-{"/procedure_size":78,"/rva":82788,"/size":78,"/vaddr":6442533732,"@id":"sub_00014364"}
-{"/rva":109576,"/size":158,"/vaddr":6442560520,"@id":"sub_0001AC08"}
-{"/procedure_size":247,"/rva":137016,"/size":247,"/vaddr":6442587960,"@id":"sub_00021738"}
-{"/procedure_size":91,"/rva":144976,"/size":91,"/vaddr":6442595920,"@id":"sub_00023650"}
-{"/procedure_size":30,"/rva":182016,"/size":30,"/vaddr":6442632960,"@id":"sub_0002C700"}
-{"/procedure_size":48,"/rva":201840,"/size":48,"/vaddr":6442652784,"@id":"sub_00031470"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHCreatePropertyStoreOnXMLPresent"}
+{"/rva":21936,"/size":128,"/vaddr":6442472880,"@id":"SKSetValueW_Forwarder"}
+{"/rva":70280,"/size":0,"/vaddr":6442521224,"@id":"__imp_IUnknown_QueryServiceExec"}

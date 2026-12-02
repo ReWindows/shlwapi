@@ -1,7 +1,2 @@
-{"@id":"#ordinal540","symbol_ids":["#ordinal540"]}
-{"@id":"PathUnquoteSpacesA","symbol_ids":["PathUnquoteSpacesA"]}
-{"@id":"UrlCompareA","symbol_ids":["UrlCompareA"]}
-{"@id":"sub_000148A5","symbol_ids":["sub_000148A5"]}
-{"@id":"sub_000182E0","symbol_ids":["sub_000182E0"]}
-{"@id":"sub_000268E0","symbol_ids":["sub_000268E0"]}
-{"@id":"sub_0002BF8C","symbol_ids":["sub_0002BF8C"]}
+{"@id":"#ordinal540","symbol_ids":["#ordinal540","SHInvokeCommandOnContextMenu_Forwarder"]}
+{"@id":"IsAssocQueryKeyWPresent","symbol_ids":["IsAssocQueryKeyWPresent"]}

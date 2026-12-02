@@ -1,9 +1,3 @@
-{"/procedure_size":1154,"/rva":126128,"/size":1154,"/vaddr":6442577072,"@id":"#ordinal349"}
-{"/rva":364934,"/size":0,"/vaddr":6442815878,"@id":"#ordinal414"}
-{"/procedure_size":764,"/rva":169616,"/size":764,"/vaddr":6442620560,"@id":"#ordinal583"}
-{"/rva":71072,"/size":7,"/vaddr":6442522016,"@id":"StrCmpLogicalW"}
-{"/procedure_size":32,"/rva":7280,"/size":32,"/vaddr":6442458224,"@id":"sub_00001C70"}
-{"/procedure_size":83,"/rva":91084,"/size":83,"/vaddr":6442542028,"@id":"sub_000163CC"}
-{"/procedure_size":705,"/rva":94452,"/size":705,"/vaddr":6442545396,"@id":"sub_000170F4"}
-{"/procedure_size":155,"/rva":156628,"/size":155,"/vaddr":6442607572,"@id":"sub_000263D4"}
-{"/procedure_size":29,"/rva":242540,"/size":29,"/vaddr":6442693484,"@id":"sub_0003B36C"}
+{"/rva":55230,"/size":0,"/vaddr":6442506174,"@id":"StrCmpLogicalW"}
+{"/rva":59300,"/size":0,"/vaddr":6442510244,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":69776,"/size":0,"/vaddr":6442520720,"@id":"__imp_SHGetShellKeyEx"}

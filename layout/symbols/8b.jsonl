@@ -1,4 +1,2 @@
-{"/rva":65328,"/size":7,"/vaddr":6442516272,"@id":"StrPBrkW"}
-{"/procedure_size":166,"/rva":107636,"/size":166,"/vaddr":6442558580,"@id":"sub_0001A474"}
-{"/procedure_size":125,"/rva":111536,"/size":125,"/vaddr":6442562480,"@id":"sub_0001B3B0"}
-{"/rva":201572,"/size":40,"/vaddr":6442652516,"@id":"sub_00031364"}
+{"/rva":56262,"/size":0,"/vaddr":6442507206,"@id":"StrPBrkW"}
+{"/rva":69976,"/size":0,"/vaddr":6442520920,"@id":"__imp_PathFileExistsAndAttributesA"}

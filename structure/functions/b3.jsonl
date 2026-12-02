@@ -1,7 +1,1 @@
-{"@id":"DllGetClassObject","symbol_ids":["DllGetClassObject"]}
-{"@id":"PathCompactPathA","symbol_ids":["PathCompactPathA"]}
-{"@id":"PathFindFileNameW","symbol_ids":["PathFindFileNameW"]}
-{"@id":"sub_00011FB0","symbol_ids":["sub_00011FB0"]}
-{"@id":"sub_0001249C","symbol_ids":["sub_0001249C"]}
-{"@id":"sub_00016144","symbol_ids":["sub_00016144"]}
-{"@id":"sub_0002A718","symbol_ids":["sub_0002A718"]}
+{"@id":"PathCompactPathA","symbol_ids":["PathCompactPathA","PathCompactPathA_Stub"]}

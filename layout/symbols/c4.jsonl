@@ -1,6 +1,5 @@
-{"/procedure_size":317,"/rva":36464,"/size":317,"/vaddr":6442487408,"@id":"AssocQueryStringW"}
-{"/rva":88464,"/size":7,"/vaddr":6442539408,"@id":"SHRegQueryInfoUSKeyA"}
-{"/procedure_size":44,"/rva":95276,"/size":44,"/vaddr":6442546220,"@id":"sub_0001742C"}
-{"/procedure_size":52,"/rva":181220,"/size":52,"/vaddr":6442632164,"@id":"sub_0002C3E4"}
-{"/procedure_size":157,"/rva":182084,"/size":157,"/vaddr":6442633028,"@id":"sub_0002C744"}
-{"/rva":206736,"/size":20,"/vaddr":6442657680,"@id":"sub_00032790"}
+{"/rva":11200,"/size":0,"/vaddr":6442462144,"@id":"AssocQueryStringW"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsColorHLSToRGBPresent"}
+{"/rva":52679,"/size":0,"/vaddr":6442503623,"@id":"SHRegQueryInfoUSKeyA"}
+{"/rva":10080,"/size":80,"/vaddr":6442461024,"@id":"SHTruncateString_Forwarder"}
+{"/rva":7508,"/size":18,"/vaddr":6442458452,"@id":"__imp_load_SHSetIniStringW"}

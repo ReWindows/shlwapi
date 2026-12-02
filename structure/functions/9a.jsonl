@@ -1,6 +1,4 @@
-{"@id":"AssocCreate","symbol_ids":["AssocCreate"]}
-{"@id":"PathIsDirectoryA","symbol_ids":["PathIsDirectoryA"]}
-{"@id":"PathSkipRootA","symbol_ids":["PathSkipRootA"]}
-{"@id":"StrRetToBufW","symbol_ids":["StrRetToBufW"]}
-{"@id":"sub_0000ACF4","symbol_ids":["sub_0000ACF4"]}
-{"@id":"sub_00032910","symbol_ids":["sub_00032910"]}
+{"@id":"AssocCreate","symbol_ids":["AssocCreate","AssocCreate_Forwarder"]}
+{"@id":"PathIsDirectoryA","symbol_ids":["PathIsDirectoryA","PathIsDirectoryA_Forwarder"]}
+{"@id":"StrRetToBufW","symbol_ids":["StrRetToBufW","StrRetToBufW_Forwarder"]}
+{"@id":"__imp_load_SHWeakQueryInterface","symbol_ids":["__imp_load_SHWeakQueryInterface"]}

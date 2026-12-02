@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":87392,"/size":5,"@id":"#ordinal455"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151520,"/size":27,"@id":"#ordinal504"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71104,"/size":7,"@id":"SHRegWriteUSValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34488,"/size":215,"@id":"sub_000086B8"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98960,"/size":25,"@id":"sub_00018290"}
+{"/cfg_edges":[],"/instructions":[],"/rva":9696,"/size":80,"@id":"#ordinal455"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8097,"/size":18,"@id":"__imp_load_PathFindOnPathExW"}

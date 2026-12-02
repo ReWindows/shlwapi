@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197616,"/size":7,"@id":"#ordinal527"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158656,"/size":6,"@id":"#ordinal542"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32528,"/size":299,"@id":"#ordinal581"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49488,"/size":357,"@id":"ColorHLSToRGB"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50976,"/size":7,"@id":"PathCanonicalizeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86752,"/size":7,"@id":"PathCommonPrefixA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131332,"/size":149,"@id":"sub_00020104"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203680,"/size":188,"@id":"sub_00031BA0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11328,"/size":96,"@id":"#ordinal581"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11504,"/size":112,"@id":"ColorHLSToRGB"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6559,"/size":18,"@id":"__imp_load_SHGetCurColorRes"}

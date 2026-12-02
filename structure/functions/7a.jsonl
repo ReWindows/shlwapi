@@ -1,9 +1,1 @@
-{"@id":"#ordinal167","symbol_ids":["#ordinal167"]}
-{"@id":"#ordinal294","symbol_ids":["#ordinal294"]}
-{"@id":"#ordinal400","symbol_ids":["#ordinal400"]}
-{"@id":"#ordinal468","symbol_ids":["#ordinal468"]}
-{"@id":"StrCmpNCW","symbol_ids":["StrCmpNCW"]}
-{"@id":"sub_0000D040","symbol_ids":["sub_0000D040"]}
-{"@id":"sub_0000ED00","symbol_ids":["sub_0000ED00"]}
-{"@id":"sub_00012AF0","symbol_ids":["sub_00012AF0"]}
-{"@id":"sub_0003491C","symbol_ids":["sub_0003491C"]}
+{"@id":"#ordinal294","symbol_ids":["#ordinal294","SHGetIniStringW_Forwarder"]}

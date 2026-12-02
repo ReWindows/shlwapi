@@ -1,8 +1,1 @@
-{"/rva":363818,"/size":0,"/vaddr":6442814762,"@id":"#ordinal118"}
-{"/procedure_size":158,"/rva":146592,"/size":158,"/vaddr":6442597536,"@id":"#ordinal438"}
-{"/rva":86944,"/size":7,"/vaddr":6442537888,"@id":"PathGetCharTypeA"}
-{"/procedure_size":119,"/rva":6912,"/size":119,"/vaddr":6442457856,"@id":"sub_00001B00"}
-{"/rva":175024,"/size":91,"/vaddr":6442625968,"@id":"sub_0002ABB0"}
-{"/procedure_size":28,"/rva":181808,"/size":28,"/vaddr":6442632752,"@id":"sub_0002C630"}
-{"/procedure_size":491,"/rva":236924,"/size":491,"/vaddr":6442687868,"@id":"sub_00039D7C"}
-{"/procedure_size":27,"/rva":242998,"/size":27,"/vaddr":6442693942,"@id":"sub_0003B536"}
+{"/rva":44094,"/size":0,"/vaddr":6442495038,"@id":"PathGetCharTypeA"}

@@ -1,7 +1,3 @@
-{"@id":"#ordinal173","symbol_ids":["#ordinal173"]}
-{"@id":"PathAddBackslashA","symbol_ids":["PathAddBackslashA"]}
-{"@id":"sub_00005E9C","symbol_ids":["sub_00005E9C"]}
-{"@id":"sub_000145EE","symbol_ids":["sub_000145EE"]}
-{"@id":"sub_00014C62","symbol_ids":["sub_00014C62"]}
-{"@id":"sub_0003297C","symbol_ids":["sub_0003297C"]}
-{"@id":"sub_000337AC","symbol_ids":["sub_000337AC"]}
+{"@id":"#ordinal173","symbol_ids":["#ordinal173","IUnknown_SetOwner_Forwarder"]}
+{"@id":"__imp_load_IStream_WritePidl","symbol_ids":["__imp_load_IStream_WritePidl"]}
+{"@id":"__imp_load_IUnknown_SetOwner","symbol_ids":["__imp_load_IUnknown_SetOwner"]}

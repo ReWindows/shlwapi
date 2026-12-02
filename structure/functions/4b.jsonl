@@ -1,13 +1,2 @@
-{"@id":"#ordinal447","symbol_ids":["#ordinal447"]}
-{"@id":"PathAddBackslashW","symbol_ids":["PathAddBackslashW"]}
-{"@id":"PathIsFileSpecA","symbol_ids":["PathIsFileSpecA"]}
-{"@id":"SHRegEnumUSKeyW","symbol_ids":["SHRegEnumUSKeyW"]}
-{"@id":"SHRegQueryInfoUSKeyW","symbol_ids":["SHRegQueryInfoUSKeyW"]}
-{"@id":"SHSkipJunction","symbol_ids":["SHSkipJunction"]}
-{"@id":"StrCSpnIW","symbol_ids":["StrCSpnIW"]}
-{"@id":"sub_00009930","symbol_ids":["sub_00009930"]}
-{"@id":"sub_00012B80","symbol_ids":["sub_00012B80"]}
-{"@id":"sub_0001BB34","symbol_ids":["sub_0001BB34"]}
-{"@id":"sub_0001E1F0","symbol_ids":["sub_0001E1F0"]}
-{"@id":"sub_0002A158","symbol_ids":["sub_0002A158"]}
-{"@id":"sub_0003ADA4","symbol_ids":["sub_0003ADA4"]}
+{"@id":"SHSkipJunction","symbol_ids":["SHSkipJunction","SHSkipJunction_Forwarder"]}
+{"@id":"__imp_load_SHStringFromGUIDW","symbol_ids":["__imp_load_SHStringFromGUIDW"]}

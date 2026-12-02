@@ -1,9 +1,1 @@
-{"@id":"SHCreateShellPalette","symbol_ids":["SHCreateShellPalette"]}
-{"@id":"StrCSpnW","symbol_ids":["StrCSpnW"]}
-{"@id":"StrRChrIW","symbol_ids":["StrRChrIW"]}
-{"@id":"sub_00008C80","symbol_ids":["sub_00008C80"]}
-{"@id":"sub_000132D6","symbol_ids":["sub_000132D6"]}
-{"@id":"sub_0001F3D8","symbol_ids":["sub_0001F3D8"]}
-{"@id":"sub_000260A4","symbol_ids":["sub_000260A4"]}
-{"@id":"sub_0002E740","symbol_ids":["sub_0002E740"]}
-{"@id":"sub_000328C0","symbol_ids":["sub_000328C0"]}
+{"@id":"SHCreateShellPalette","symbol_ids":["SHCreateShellPalette","SHCreateShellPalette_Forwarder"]}

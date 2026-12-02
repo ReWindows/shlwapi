@@ -1,8 +1,7 @@
-{"/rva":368191,"/size":0,"/vaddr":6442819135,"@id":"#ordinal135"}
-{"/procedure_size":45,"/rva":161680,"/size":45,"/vaddr":6442612624,"@id":"#ordinal363"}
-{"/rva":198064,"/size":7,"/vaddr":6442649008,"@id":"#ordinal526"}
-{"/procedure_size":660,"/rva":21288,"/size":660,"/vaddr":6442472232,"@id":"sub_00005328"}
-{"/procedure_size":119,"/rva":80191,"/size":119,"/vaddr":6442531135,"@id":"sub_0001393F"}
-{"/procedure_size":148,"/rva":111800,"/size":148,"/vaddr":6442562744,"@id":"sub_0001B4B8"}
-{"/rva":155384,"/size":8,"/vaddr":6442606328,"@id":"sub_00025EF8"}
-{"/rva":189488,"/size":49,"/vaddr":6442640432,"@id":"sub_0002E430"}
+{"/rva":19120,"/size":0,"/vaddr":6442470064,"@id":"#ordinal363"}
+{"/rva":22800,"/size":16,"/vaddr":6442473744,"@id":"PathCompactPathA_Stub"}
+{"/rva":29184,"/size":0,"/vaddr":6442480128,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":6775,"/size":139,"/vaddr":6442457719,"@id":"__imp_load_PathFileExistsAndAttributesA"}
+{"/rva":5879,"/size":0,"/vaddr":6442456823,"@id":"__tailMerge_ext_ms_win_shell_shlwapi_l1_1_1_dll"}
+{"/rva":69640,"/size":0,"/vaddr":6442520584,"@id":"ext-ms-onecore-shlwapi-l1-1-0_NULL_THUNK_DATA_DLA"}
+{"/rva":34640,"/size":0,"/vaddr":6442485584,"@id":"ext-ms-onecore-shlwapi-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -1,7 +1,5 @@
-{"/procedure_size":143,"/rva":19184,"/size":143,"/vaddr":6442470128,"@id":"#ordinal516"}
-{"/rva":102432,"/size":7,"/vaddr":6442553376,"@id":"SHEnumKeyExA"}
-{"/rva":65136,"/size":7,"/vaddr":6442516080,"@id":"SHRegGetBoolUSValueW"}
-{"/rva":16132,"/size":58,"/vaddr":6442467076,"@id":"sub_00003F04"}
-{"/rva":76644,"/size":14,"/vaddr":6442527588,"@id":"sub_00012B64"}
-{"/procedure_size":288,"/rva":92028,"/size":288,"/vaddr":6442542972,"@id":"sub_0001677C"}
-{"/procedure_size":603,"/rva":174148,"/size":603,"/vaddr":6442625092,"@id":"sub_0002A844"}
+{"/rva":21808,"/size":0,"/vaddr":6442472752,"@id":"#ordinal516"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHSetIniStringWPresent"}
+{"/rva":49710,"/size":0,"/vaddr":6442500654,"@id":"SHEnumKeyExA"}
+{"/rva":51887,"/size":0,"/vaddr":6442502831,"@id":"SHRegGetBoolUSValueW"}
+{"/rva":69888,"/size":0,"/vaddr":6442520832,"@id":"__imp_SHFindDataBlock"}

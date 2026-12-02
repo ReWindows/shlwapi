@@ -1,10 +1,4 @@
-{"/rva":368370,"/size":0,"/vaddr":6442819314,"@id":"#ordinal140"}
-{"/rva":368122,"/size":0,"/vaddr":6442819066,"@id":"#ordinal194"}
-{"/rva":361478,"/size":0,"/vaddr":6442812422,"@id":"#ordinal397"}
-{"/procedure_size":345,"/rva":19344,"/size":345,"/vaddr":6442470288,"@id":"#ordinal519"}
-{"/rva":364696,"/size":0,"/vaddr":6442815640,"@id":"#ordinal554"}
-{"/rva":198256,"/size":7,"/vaddr":6442649200,"@id":"#ordinal578"}
-{"/rva":48848,"/size":7,"/vaddr":6442499792,"@id":"SHStrDupW"}
-{"/rva":77216,"/size":12,"/vaddr":6442528160,"@id":"sub_00012DA0"}
-{"/procedure_size":31,"/rva":112348,"/size":31,"/vaddr":6442563292,"@id":"sub_0001B6DC"}
-{"/procedure_size":262,"/rva":118508,"/size":262,"/vaddr":6442569452,"@id":"sub_0001CEEC"}
+{"/rva":21680,"/size":0,"/vaddr":6442472624,"@id":"#ordinal519"}
+{"/rva":53789,"/size":0,"/vaddr":6442504733,"@id":"SHStrDupW"}
+{"/rva":4404,"/size":276,"/vaddr":6442455348,"@id":"__DllMainCRTStartup"}
+{"/rva":70312,"/size":0,"/vaddr":6442521256,"@id":"__imp_SHSkipJunction"}

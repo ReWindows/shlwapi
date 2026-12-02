@@ -1,10 +1,4 @@
-{"@id":"#ordinal170","symbol_ids":["#ordinal170"]}
-{"@id":"#ordinal464","symbol_ids":["#ordinal464"]}
-{"@id":"AssocIsDangerous","symbol_ids":["AssocIsDangerous"]}
-{"@id":"ConnectToConnectionPoint","symbol_ids":["ConnectToConnectionPoint"]}
-{"@id":"QISearch","symbol_ids":["QISearch"]}
-{"@id":"SHCopyKeyW","symbol_ids":["SHCopyKeyW"]}
-{"@id":"SHGetViewStatePropertyBag","symbol_ids":["SHGetViewStatePropertyBag"]}
-{"@id":"sub_00014F00","symbol_ids":["sub_00014F00"]}
-{"@id":"sub_00030E90","symbol_ids":["sub_00030E90"]}
-{"@id":"sub_00036EF0","symbol_ids":["sub_00036EF0"]}
+{"@id":"#ordinal464","symbol_ids":["#ordinal464","SHExpandEnvironmentStringsForUserW_Forwarder"]}
+{"@id":"AssocIsDangerous","symbol_ids":["AssocIsDangerous","AssocIsDangerous_Forwarder"]}
+{"@id":"SHGetViewStatePropertyBag","symbol_ids":["SHGetViewStatePropertyBag","SHGetViewStatePropertyBag_Forwarder"]}
+{"@id":"__imp_load_SHClearViewStatePropertyBag","symbol_ids":["__imp_load_SHClearViewStatePropertyBag"]}

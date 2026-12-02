@@ -1,9 +1,4 @@
-{"/procedure_size":282,"/rva":26736,"/size":282,"/vaddr":6442477680,"@id":"#ordinal20"}
-{"/rva":81280,"/size":6,"/vaddr":6442532224,"@id":"#ordinal344"}
-{"/procedure_size":79,"/rva":14896,"/size":79,"/vaddr":6442465840,"@id":"#ordinal4"}
-{"/procedure_size":81,"/rva":45632,"/size":81,"/vaddr":6442496576,"@id":"PathMakePrettyW"}
-{"/rva":45536,"/size":43,"/vaddr":6442496480,"@id":"sub_0000B1E0"}
-{"/procedure_size":59,"/rva":77680,"/size":59,"/vaddr":6442528624,"@id":"sub_00012F70"}
-{"/procedure_size":113,"/rva":90632,"/size":113,"/vaddr":6442541576,"@id":"sub_00016208"}
-{"/procedure_size":65,"/rva":124732,"/size":65,"/vaddr":6442575676,"@id":"sub_0001E73C"}
-{"/rva":234736,"/size":8,"/vaddr":6442685680,"@id":"sub_000394F0"}
+{"/rva":16256,"/size":0,"/vaddr":6442467200,"@id":"#ordinal20"}
+{"/rva":14880,"/size":0,"/vaddr":6442465824,"@id":"#ordinal4"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHInvokeCommandOnContextMenuExPresent"}
+{"/rva":15600,"/size":0,"/vaddr":6442466544,"@id":"PathMakePrettyW"}

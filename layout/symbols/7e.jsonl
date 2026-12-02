@@ -1,6 +1,2 @@
-{"/rva":364822,"/size":0,"/vaddr":6442815766,"@id":"#ordinal441"}
-{"/procedure_size":56,"/rva":71888,"/size":56,"/vaddr":6442522832,"@id":"sub_000118D0"}
-{"/procedure_size":38,"/rva":111956,"/size":38,"/vaddr":6442562900,"@id":"sub_0001B554"}
-{"/rva":124884,"/size":25,"/vaddr":6442575828,"@id":"sub_0001E7D4"}
-{"/procedure_size":41,"/rva":181712,"/size":41,"/vaddr":6442632656,"@id":"sub_0002C5D0"}
-{"/procedure_size":237,"/rva":211696,"/size":237,"/vaddr":6442662640,"@id":"sub_00033AF0"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsIStream_ReadPidlPresent"}
+{"/rva":7454,"/size":18,"/vaddr":6442458398,"@id":"__imp_load_SHExpandEnvironmentStringsAlloc"}

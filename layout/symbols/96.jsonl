@@ -1,11 +1,4 @@
-{"/rva":365228,"/size":0,"/vaddr":6442816172,"@id":"#ordinal243"}
-{"/rva":364402,"/size":0,"/vaddr":6442815346,"@id":"#ordinal275"}
-{"/rva":102304,"/size":7,"/vaddr":6442553248,"@id":"SHDeleteEmptyKeyW"}
-{"/rva":88112,"/size":7,"/vaddr":6442539056,"@id":"SHRegDeleteEmptyUSKeyA"}
-{"/rva":81120,"/size":6,"/vaddr":6442532064,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
-{"/procedure_size":684,"/rva":5252,"/size":684,"/vaddr":6442456196,"@id":"sub_00001484"}
-{"/procedure_size":465,"/rva":29756,"/size":465,"/vaddr":6442480700,"@id":"sub_0000743C"}
-{"/procedure_size":207,"/rva":69572,"/size":207,"/vaddr":6442520516,"@id":"sub_00010FC4"}
-{"/procedure_size":119,"/rva":72653,"/size":119,"/vaddr":6442523597,"@id":"sub_00011BCD"}
-{"/procedure_size":36,"/rva":190312,"/size":36,"/vaddr":6442641256,"@id":"sub_0002E768"}
-{"/procedure_size":27,"/rva":223520,"/size":27,"/vaddr":6442674464,"@id":"sub_00036920"}
+{"/rva":5308,"/size":0,"/vaddr":6442456252,"@id":"IsSHRemoveDataBlockPresent"}
+{"/rva":49397,"/size":0,"/vaddr":6442500341,"@id":"SHDeleteEmptyKeyW"}
+{"/rva":51071,"/size":0,"/vaddr":6442502015,"@id":"SHRegDeleteEmptyUSKeyA"}
+{"/rva":69848,"/size":0,"/vaddr":6442520792,"@id":"__imp_SKGetValueW"}

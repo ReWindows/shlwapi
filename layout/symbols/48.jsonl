@@ -1,8 +1,3 @@
-{"/rva":364150,"/size":0,"/vaddr":6442815094,"@id":"#ordinal188"}
-{"/rva":359537,"/size":0,"/vaddr":6442810481,"@id":"#ordinal70"}
-{"/rva":88176,"/size":7,"/vaddr":6442539120,"@id":"SHRegDeleteUSValueA"}
-{"/procedure_size":203,"/rva":94036,"/size":203,"/vaddr":6442544980,"@id":"sub_00016F54"}
-{"/rva":115808,"/size":3,"/vaddr":6442566752,"@id":"sub_0001C460"}
-{"/procedure_size":240,"/rva":117228,"/size":240,"/vaddr":6442568172,"@id":"sub_0001C9EC"}
-{"/procedure_size":379,"/rva":192464,"/size":379,"/vaddr":6442643408,"@id":"sub_0002EFD0"}
-{"/rva":204748,"/size":36,"/vaddr":6442655692,"@id":"sub_00031FCC"}
+{"/rva":15072,"/size":96,"/vaddr":6442466016,"@id":"PathFindOnPathW_Forwarder"}
+{"/rva":51248,"/size":0,"/vaddr":6442502192,"@id":"SHRegDeleteUSValueA"}
+{"/rva":70184,"/size":0,"/vaddr":6442521128,"@id":"__imp_MIME_GetExtensionW"}
