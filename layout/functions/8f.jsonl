@@ -1,12 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":130528,"/size":32,"@id":"#ordinal170"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13888,"/size":176,"@id":"#ordinal464"}
-{"/cfg_edges":[],"/instructions":[],"/rva":224068,"/size":692,"@id":"?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60176,"/size":48,"@id":"AssocIsDangerous"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105884,"/size":178,"@id":"CaseConvertPathExceptDBCS#1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42320,"/size":336,"@id":"ConnectToConnectionPoint"}
-{"/cfg_edges":[],"/instructions":[],"/rva":29552,"/size":32,"@id":"QISearch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104064,"/size":32,"@id":"SHCopyKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70768,"/size":1408,"@id":"SHGetViewStatePropertyBag"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86834,"/size":18,"@id":"__imp_load_GetGlyphIndicesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81939,"/size":139,"@id":"__imp_load_SHRegGetPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7036,"/size":44,"@id":"_tlgKeywordOn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":17136,"/size":128,"@id":"#ordinal464"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10512,"/size":80,"@id":"AssocIsDangerous"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18576,"/size":112,"@id":"SHGetViewStatePropertyBag"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7580,"/size":18,"@id":"__imp_load_SHClearViewStatePropertyBag"}

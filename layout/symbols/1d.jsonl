@@ -1,18 +1,7 @@
-{"/rva":362781,"/size":0,"/vaddr":6442813725,"@id":"#ordinal159"}
-{"/rva":32240,"/size":0,"/vaddr":6442483184,"@id":"#ordinal544"}
-{"/rva":277504,"/size":0,"/vaddr":6442728448,"@id":"??_C@_19GDICMEOJ@?$AA?4?$AAm?$AAd?$AAw@"}
-{"/rva":277264,"/size":0,"/vaddr":6442728208,"@id":"??_C@_19NLOKGFKA@?$AA?4?$AAm?$AAa?$AAf@"}
-{"/rva":325368,"/size":0,"/vaddr":6442776312,"@id":"??_C@_1BG@DMKHIFCL@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAI?$AAC?$AAW@"}
-{"/rva":98068,"/size":392,"/vaddr":6442549012,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
-{"/rva":199920,"/size":196,"/vaddr":6442650864,"@id":"?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"}
-{"/rva":227140,"/size":180,"/vaddr":6442678084,"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"}
-{"/rva":137300,"/size":108,"/vaddr":6442588244,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_2579646776@@@details@wil@@QEAA_NXZ"}
-{"/rva":389600,"/size":0,"/vaddr":6442840544,"@id":"?g_IERegPolicyKeyCache@@3PAUIERegCacheEntry@@A"}
-{"/rva":104000,"/size":0,"/vaddr":6442554944,"@id":"SHAnsiToAnsi"}
-{"/rva":91888,"/size":0,"/vaddr":6442542832,"@id":"StrPBrkA"}
-{"/rva":92912,"/size":32,"/vaddr":6442543856,"@id":"UrlIsOpaqueWStub"}
-{"/rva":81182,"/size":12,"/vaddr":6442532126,"@id":"__C_specific_handler"}
-{"/rva":265216,"/size":0,"/vaddr":6442716160,"@id":"__imp__set_errno"}
-{"/rva":77444,"/size":64,"/vaddr":6442528388,"@id":"__scrt_acquire_startup_lock"}
-{"/procedure_size":41,"/rva":7392,"/size":41,"/vaddr":6442458336,"@id":"`dynamic initializer for 'CViewStatePropertyBag::s_mruCachedNormalized''"}
-{"/rva":355480,"/size":0,"/vaddr":6442806424,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":16112,"/size":0,"/vaddr":6442467056,"@id":"#ordinal544"}
+{"/rva":48510,"/size":0,"/vaddr":6442499454,"@id":"SHAnsiToAnsi"}
+{"/rva":21200,"/size":96,"/vaddr":6442472144,"@id":"SHStringFromGUIDW_Forwarder"}
+{"/rva":22256,"/size":112,"/vaddr":6442473200,"@id":"StrFromTimeIntervalW_Forwarder"}
+{"/rva":56204,"/size":0,"/vaddr":6442507148,"@id":"StrPBrkA"}
+{"/rva":8529,"/size":12,"/vaddr":6442459473,"@id":"__C_specific_handler"}
+{"/rva":7256,"/size":18,"/vaddr":6442458200,"@id":"__imp_load_SHForwardContextMenuMsg"}

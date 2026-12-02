@@ -1,7 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":175424,"/size":80,"@id":"#ordinal366"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132556,"/size":188,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_2579646776@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32952,"/size":188,"@id":"?_ProcessDetach@@YAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89376,"/size":32,"@id":"PathCreateFromUrlAlloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91536,"/size":32,"@id":"StrChrNIW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92816,"/size":32,"@id":"UrlIsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129760,"/size":120,"@id":"wil_details_NtQueryWnfStateData"}

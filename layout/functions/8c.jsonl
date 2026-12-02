@@ -1,8 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51376,"/size":304,"@id":"#ordinal295"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114232,"/size":52,"@id":"??0heap_buffer@details_abi@wil@@QEAA@$$QEAU012@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":183872,"/size":264,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ViewStatePropertyBagCacheLockScope_62833251@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":97864,"/size":204,"@id":"?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118056,"/size":344,"@id":"?Iterate@RawUsageIndex@details_abi@wil@@QEBA_NV?$function@$$A6A_NPEAX_K01I@Z@wistd@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121316,"/size":88,"@id":"?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":193088,"/size":36,"@id":"?reset@?$com_ptr_t@V?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75790,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadSHORT"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20752,"/size":128,"@id":"#ordinal295"}

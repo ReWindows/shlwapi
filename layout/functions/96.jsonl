@@ -1,8 +1,0 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178704,"/size":260,"@id":"??$process@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@2@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100564,"/size":32,"@id":"?RecordLog@details@wil@@YAHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190160,"/size":32,"@id":"?evaluate@?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@EEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61956,"/size":166,"@id":"BindCtx_SetMode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104256,"/size":32,"@id":"SHDeleteEmptyKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90672,"/size":32,"@id":"SHRegDeleteEmptyUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83536,"/size":133,"@id":"SHRegGetBoolValueFromHKCUHKLM"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86399,"/size":139,"@id":"__imp_load_ApphelpCheckShellObject"}

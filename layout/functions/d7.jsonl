@@ -1,10 +1,1 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":237440,"/size":512,"@id":"#ordinal382"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100768,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155572,"/size":192,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125208,"/size":136,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188220,"/size":96,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_ViewStatePropertyBagMruLockSplit_30636909@@@details@wil@@QEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34640,"/size":320,"@id":"PathFileExistsAndAttributesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104448,"/size":32,"@id":"SHEnumValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82361,"/size":18,"@id":"__imp_load_IUnknown_Set"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84028,"/size":18,"@id":"__imp_load_SHLockShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129664,"/size":96,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8223,"/size":18,"@id":"__imp_load_StrFormatByteSizeEx"}

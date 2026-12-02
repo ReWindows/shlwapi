@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":27232,"/size":388,"@id":"#ordinal471"}
-{"/cfg_edges":[],"/instructions":[],"/rva":180788,"/size":36,"@id":"??1?$out_param_t@V?$unique_ptr@U_ITEMIDLIST_ABSOLUTE@@U?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@@wistd@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":165416,"/size":368,"@id":"?GetBITMAPINFO@CThumbnailMaker@@QEAAJPEAPEAUtagBITMAPINFO@@PEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":140160,"/size":344,"@id":"AssocQueryStringByKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74000,"/size":32,"@id":"IUnknown_GetSite"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73152,"/size":32,"@id":"SHCreateStreamOnFileW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73904,"/size":32,"@id":"StrStrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":63744,"/size":32,"@id":"UrlCombineW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88166,"/size":18,"@id":"__imp_load_GetParent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80990,"/size":12,"@id":"__std_type_info_destroy_list"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16608,"/size":112,"@id":"#ordinal471"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7760,"/size":18,"@id":"__imp_load_PathSetDlgItemPathW"}

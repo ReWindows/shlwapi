@@ -1,10 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":50096,"/size":160,"@id":"#ordinal192"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33504,"/size":96,"@id":"#ordinal239"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112768,"/size":48,"@id":"#ordinal465"}
-{"/cfg_edges":[],"/instructions":[],"/rva":227024,"/size":48,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88736,"/size":32,"@id":"ChrCmpIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73024,"/size":32,"@id":"PathRemoveFileSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":92688,"/size":32,"@id":"UrlGetLocationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86816,"/size":18,"@id":"__imp_load_GetTextExtentPointA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":76240,"/size":18,"@id":"__imp_load_PropVariantChangeType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77832,"/size":28,"@id":"__scrt_dllmain_uninitialize_critical"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18176,"/size":80,"@id":"#ordinal192"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8511,"/size":18,"@id":"__imp_load_SHGetViewStatePropertyBag"}

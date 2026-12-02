@@ -1,6 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":114480,"/size":104,"@id":"??1Completer@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188608,"/size":232,"@id":"?clear@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192716,"/size":120,"@id":"?push_node@input_archive@tson@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":37392,"/size":352,"@id":"AssocQueryStringW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91024,"/size":32,"@id":"SHRegQueryInfoUSKeyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88022,"/size":18,"@id":"__imp_load_GetWindowTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11168,"/size":128,"@id":"AssocQueryStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7508,"/size":18,"@id":"__imp_load_SHSetIniStringW"}
