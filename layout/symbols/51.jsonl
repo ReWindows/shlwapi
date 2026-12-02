@@ -1,2 +1,21 @@
-{"/rva":20576,"/size":0,"/vaddr":6442471520,"@id":"SHSendMessageBroadcastW"}
-{"/rva":29448,"/size":0,"/vaddr":6442480392,"@id":"__guard_check_icall_fptr"}
+{"/rva":60448,"/size":0,"/vaddr":6442511392,"@id":"#ordinal209"}
+{"/rva":364155,"/size":0,"/vaddr":6442815099,"@id":"#ordinal72"}
+{"/rva":92980,"/size":16,"/vaddr":6442543924,"@id":"??$?8XUprocess_heap_deleter@wil@@@wistd@@YA_NAEBV?$unique_ptr@XUprocess_heap_deleter@wil@@@0@$$T@Z"}
+{"/rva":275424,"/size":0,"/vaddr":6442726368,"@id":"??_C@_0O@CFGPNODG@?$CFSystemDrive?$CF@"}
+{"/rva":154740,"/size":0,"/vaddr":6442605684,"@id":"?InternalRelease@?$ComPtr@UIPersistStreamInit@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":154740,"/size":0,"/vaddr":6442605684,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMElement@@@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":210824,"/size":28,"/vaddr":6442661768,"@id":"?ResultFromWin32Bool@@YAJH@Z"}
+{"/rva":124572,"/size":168,"/vaddr":6442575516,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
+{"/rva":117808,"/size":0,"/vaddr":6442568752,"@id":"?enhance_reporting@?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@EEAAXAEAUTipReportingInfo@@@Z"}
+{"/rva":190528,"/size":236,"/vaddr":6442641472,"@id":"?evaluate@_tip_MruLookupTest@@QEAAXXZ"}
+{"/rva":140504,"/size":136,"/vaddr":6442591448,"@id":"InDelimitedList"}
+{"/rva":162256,"/size":48,"/vaddr":6442613200,"@id":"SHSendMessageBroadcastW"}
+{"/rva":317616,"/size":0,"/vaddr":6442768560,"@id":"_GUID_00000116_0000_0000_c000_000000000046"}
+{"/rva":346160,"/size":0,"/vaddr":6442797104,"@id":"__DELAY_IMPORT_DESCRIPTOR_windows_storage_dll"}
+{"/rva":265616,"/size":0,"/vaddr":6442716560,"@id":"__guard_check_icall_fptr"}
+{"/rva":415240,"/size":0,"/vaddr":6442866184,"@id":"__imp_CoInitializeEx"}
+{"/rva":263440,"/size":0,"/vaddr":6442714384,"@id":"__imp_PathIsUNCServerShareW"}
+{"/rva":85422,"/size":0,"/vaddr":6442536366,"@id":"__tailMerge_ext_ms_win_advapi32_safer_l1_1_0_dll"}
+{"/rva":81002,"/size":0,"/vaddr":6442531946,"@id":"_cexit"}
+{"/rva":81098,"/size":12,"/vaddr":6442532042,"@id":"_o__invalid_parameter_noinfo"}
+{"/procedure_size":185,"/rva":155764,"/size":185,"/vaddr":6442606708,"@id":"`anonymous namespace'::ScaleDialogTemplate"}

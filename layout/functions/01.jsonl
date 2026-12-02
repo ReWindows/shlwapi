@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8115,"/size":18,"@id":"__imp_load_SHInvokeCommandOnContextMenuEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236656,"/size":192,"@id":"#ordinal235"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203720,"/size":60,"@id":"??1?$CDPA_Base@UPROPVALUERESULT@@V?$CTContainer_PolicyUnOwned@UPROPVALUERESULT@@@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114444,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205136,"/size":16,"@id":"?AddRef@CXMLPropStore@@WBI@EAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192504,"/size":96,"@id":"?on_result@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXAEAUTipReportingInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82541,"/size":18,"@id":"__imp_load_IUnknown_QueryService"}

@@ -1,5 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":21568,"/size":80,"@id":"#ordinal17"}
-{"/cfg_edges":[],"/instructions":[],"/rva":9344,"/size":80,"@id":"#ordinal32"}
-{"/cfg_edges":[],"/instructions":[],"/rva":12944,"/size":128,"@id":"IUnknown_Exec"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15408,"/size":80,"@id":"PathIsDirectoryEmptyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":4947,"/size":29,"@id":"_initterm"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39472,"/size":176,"@id":"#ordinal17"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88896,"/size":32,"@id":"#ordinal32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174432,"/size":48,"@id":"#ordinal351"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33192,"/size":92,"@id":"?FreeViewStatePropertyBagCache@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165784,"/size":272,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_1981708603@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65904,"/size":1712,"@id":"?IsSameBag@CViewStatePropertyBag@@QEAAHPEBU_ITEMIDLIST_ABSOLUTE@@PEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20724,"/size":172,"@id":"?_EnsureGlobalDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36720,"/size":192,"@id":"IUnknown_Exec"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56240,"/size":264,"@id":"PathIsDirectoryEmptyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173756,"/size":88,"@id":"RtlpGetNextVerSibling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80966,"/size":12,"@id":"_initterm"}
