@@ -1,0 +1,11 @@
+{"/rva":233608,"/size":0,"/vaddr":6442684552,"@id":"??_C@_1M@DPKCEAKN@?$AAa?$AAu?$AAd?$AAi?$AAo@"}
+{"/rva":351384,"/size":0,"/vaddr":6442802328,"@id":"?s_pfnRtlNtStatusToDosErrorNoTeb@?1??RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z@4P6AKJ@_EEA"}
+{"/rva":98704,"/size":64,"/vaddr":6442549648,"@id":"FixSlashesAndColonA"}
+{"/rva":67936,"/size":20,"/vaddr":6442518880,"@id":"PathFindExtensionAStub"}
+{"/rva":43408,"/size":32,"/vaddr":6442494352,"@id":"PathIsPrefixWStub"}
+{"/rva":64752,"/size":0,"/vaddr":6442515696,"@id":"StrPBrkW"}
+{"/rva":225344,"/size":0,"/vaddr":6442676288,"@id":"__imp_FreeLibrary"}
+{"/rva":225328,"/size":0,"/vaddr":6442676272,"@id":"__imp_LoadLibraryExA"}
+{"/rva":226408,"/size":0,"/vaddr":6442677352,"@id":"__imp_PathCanonicalizeA"}
+{"/rva":225672,"/size":0,"/vaddr":6442676616,"@id":"__imp_RegCreateKeyExW"}
+{"/rva":78428,"/size":18,"/vaddr":6442529372,"@id":"__imp_load_GetTextExtentPointW"}

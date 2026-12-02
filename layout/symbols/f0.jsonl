@@ -1,0 +1,19 @@
+{"/rva":328176,"/size":0,"/vaddr":6442779120,"@id":"#ordinal161"}
+{"/rva":164256,"/size":0,"/vaddr":6442615200,"@id":"#ordinal520"}
+{"/rva":240800,"/size":0,"/vaddr":6442691744,"@id":"??_C@_19KGHJPLAF@?$AA?4?$AAg?$AAi?$AAf@"}
+{"/rva":170240,"/size":336,"/vaddr":6442621184,"@id":"?GetNameAt@CXMLPropStore@@UEAAJKPEAPEAG@Z"}
+{"/rva":170576,"/size":192,"/vaddr":6442621520,"@id":"?GetNameCount@CXMLPropStore@@UEAAJPEAK@Z"}
+{"/rva":123524,"/size":196,"/vaddr":6442574468,"@id":"?_IsMSIPerUserInstall@@YAHPEAUIQueryAssociations@@KPEBG@Z"}
+{"/rva":45696,"/size":176,"/vaddr":6442496640,"@id":"IUnknown_QueryStatus"}
+{"/rva":64352,"/size":0,"/vaddr":6442515296,"@id":"IUnknown_Set"}
+{"/rva":29248,"/size":288,"/vaddr":6442480192,"@id":"McGenControlCallbackV2"}
+{"/rva":238240,"/size":0,"/vaddr":6442689184,"@id":"Microsoft_Windows_Shell_CoreKeywords"}
+{"/rva":50112,"/size":0,"/vaddr":6442501056,"@id":"PathRemoveFileSpecW"}
+{"/rva":81936,"/size":32,"/vaddr":6442532880,"@id":"PathStripPathAStub"}
+{"/rva":164160,"/size":32,"/vaddr":6442615104,"@id":"SHCreatePropertyBagOnMemory"}
+{"/rva":23552,"/size":956,"/vaddr":6442474496,"@id":"SHGetShellKeyEx"}
+{"/rva":65872,"/size":32,"/vaddr":6442516816,"@id":"SHSetValueWStub"}
+{"/rva":224888,"/size":0,"/vaddr":6442675832,"@id":"__imp_OutputDebugStringW"}
+{"/rva":369144,"/size":0,"/vaddr":6442820088,"@id":"__imp_PSGetPropertyKeyFromName"}
+{"/rva":227816,"/size":0,"/vaddr":6442678760,"@id":"__imp_UrlCompareA"}
+{"/procedure_size":32,"/rva":37040,"/size":32,"/vaddr":6442487984,"@id":"wil::details::`dynamic initializer for 'g_featureStateManager''"}

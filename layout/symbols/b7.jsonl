@@ -1,0 +1,15 @@
+{"/rva":9824,"/size":0,"/vaddr":6442460768,"@id":"#ordinal450"}
+{"/rva":165088,"/size":0,"/vaddr":6442616032,"@id":"#ordinal528"}
+{"/rva":331794,"/size":0,"/vaddr":6442782738,"@id":"#ordinal599"}
+{"/rva":217632,"/size":0,"/vaddr":6442668576,"@id":"??_7CBasePropertyBag@@6BIPropertyBag@@@"}
+{"/rva":234904,"/size":0,"/vaddr":6442685848,"@id":"??_C@_19LMCNMCAN@?$AA?4?$AAm?$AAa?$AAs@"}
+{"/rva":282608,"/size":0,"/vaddr":6442733552,"@id":"??_C@_1BI@BKOBKEBE@?$AAL?$AAo?$AAa?$AAd?$AAW?$AAi?$AAt?$AAh?$AAS?$AAA?$AAX@"}
+{"/rva":81440,"/size":16,"/vaddr":6442532384,"@id":"PathIsValidCharAStub"}
+{"/rva":39408,"/size":240,"/vaddr":6442490352,"@id":"PathIsValidCharWStub"}
+{"/rva":159232,"/size":32,"/vaddr":6442610176,"@id":"SHFreeSharedStub"}
+{"/rva":157632,"/size":160,"/vaddr":6442608576,"@id":"WppControlCallback"}
+{"/rva":370312,"/size":0,"/vaddr":6442821256,"@id":"__imp_IUnknown_Set"}
+{"/rva":228296,"/size":0,"/vaddr":6442679240,"@id":"__imp__vsnwprintf"}
+{"/rva":69360,"/size":18,"/vaddr":6442520304,"@id":"__imp_load_PSPropertyBag_ReadStr"}
+{"/rva":237248,"/size":0,"/vaddr":6442688192,"@id":"__sz_ext_ms_win_ntuser_windowclass_l1_1_0_dll"}
+{"/rva":370904,"/size":0,"/vaddr":6442821848,"@id":"apphelp_NULL_THUNK_DATA_DLA"}

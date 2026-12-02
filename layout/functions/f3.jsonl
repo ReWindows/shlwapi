@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":27888,"/size":880,"@id":"?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121980,"/size":164,"@id":"?StringCchCatNW@@YAJPEAG_KPEBG1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81376,"/size":32,"@id":"PathIsUNCServerShareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95440,"/size":32,"@id":"SHCreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135880,"/size":360,"@id":"_StrOutW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70026,"/size":18,"@id":"__imp_load_PSGetPropertyDescription"}

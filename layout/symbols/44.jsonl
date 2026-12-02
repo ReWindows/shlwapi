@@ -1,0 +1,11 @@
+{"/rva":234544,"/size":0,"/vaddr":6442685488,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":286648,"/size":0,"/vaddr":6442737592,"@id":"??_C@_1BM@LBFDGIL@?$AAI?$AAE?$AAA?$AAK?$AAU?$AAp?$AAd?$AAa?$AAt?$AAe?$AAU?$AAr?$AAl@"}
+{"/rva":288880,"/size":0,"/vaddr":6442739824,"@id":"??_C@_1GE@DLDFJPFM@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":67648,"/size":32,"/vaddr":6442518592,"@id":"PathBuildRootWStub"}
+{"/rva":56240,"/size":32,"/vaddr":6442507184,"@id":"PathIsFileSpecWStub"}
+{"/rva":51216,"/size":32,"/vaddr":6442502160,"@id":"PathIsNetworkPathWStub"}
+{"/rva":51120,"/size":0,"/vaddr":6442502064,"@id":"PathSkipRootW"}
+{"/rva":83984,"/size":32,"/vaddr":6442534928,"@id":"UrlCompareWStub"}
+{"/rva":233944,"/size":0,"/vaddr":6442684888,"@id":"WPP_ThisDir_CTLGUID_ShellTraceCredUIProvider"}
+{"/rva":236960,"/size":0,"/vaddr":6442687904,"@id":"__sz_USERENV_dll"}
+{"/rva":76154,"/size":0,"/vaddr":6442527098,"@id":"__tailMerge_oleaut32_dll"}

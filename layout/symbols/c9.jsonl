@@ -1,0 +1,24 @@
+{"/rva":327516,"/size":0,"/vaddr":6442778460,"@id":"#ordinal117"}
+{"/rva":329058,"/size":0,"/vaddr":6442780002,"@id":"#ordinal247"}
+{"/rva":133680,"/size":0,"/vaddr":6442584624,"@id":"#ordinal269"}
+{"/rva":324665,"/size":0,"/vaddr":6442775609,"@id":"#ordinal303"}
+{"/rva":329642,"/size":0,"/vaddr":6442780586,"@id":"#ordinal627"}
+{"/rva":166936,"/size":208,"/vaddr":6442617880,"@id":"??$_InitializeHelper@V<lambda_fe718337787c493ce2d833414db25eba>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_fe718337787c493ce2d833414db25eba>@@@Z"}
+{"/rva":240928,"/size":0,"/vaddr":6442691872,"@id":"??_C@_19FEENMNMN@?$AA?4?$AAt?$AAi?$AAf@"}
+{"/rva":235256,"/size":0,"/vaddr":6442686200,"@id":"??_C@_19GPOEFJCE@?$AA?4?$AAm?$AAs?$AAt@"}
+{"/rva":62768,"/size":208,"/vaddr":6442513712,"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"}
+{"/rva":91600,"/size":168,"/vaddr":6442542544,"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"}
+{"/rva":27260,"/size":44,"/vaddr":6442478204,"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
+{"/rva":129424,"/size":48,"/vaddr":6442580368,"@id":"CharUpperNoDBCSW"}
+{"/rva":80224,"/size":32,"/vaddr":6442531168,"@id":"ChrCmpIAStub"}
+{"/rva":37856,"/size":288,"/vaddr":6442488800,"@id":"PathIsDirectoryW"}
+{"/rva":82000,"/size":0,"/vaddr":6442532944,"@id":"PathUnExpandEnvStringsA"}
+{"/rva":159296,"/size":32,"/vaddr":6442610240,"@id":"SHLockSharedExStub"}
+{"/rva":305096,"/size":0,"/vaddr":6442756040,"@id":"__DELAY_IMPORT_DESCRIPTOR_propsys_dll"}
+{"/rva":369072,"/size":0,"/vaddr":6442820016,"@id":"__imp_PSPropertyBag_ReadGUID"}
+{"/rva":226032,"/size":0,"/vaddr":6442676976,"@id":"__imp_PathCombineA"}
+{"/rva":226080,"/size":0,"/vaddr":6442677024,"@id":"__imp_PathQuoteSpacesA"}
+{"/rva":370256,"/size":0,"/vaddr":6442821200,"@id":"__imp_RegEnumKeyW"}
+{"/rva":227080,"/size":0,"/vaddr":6442678024,"@id":"__imp_StrStrIA"}
+{"/rva":368976,"/size":0,"/vaddr":6442819920,"@id":"__imp_VariantClear"}
+{"/procedure_size":12,"/rva":7280,"/size":12,"/vaddr":6442458224,"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"}

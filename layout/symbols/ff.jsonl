@@ -1,0 +1,17 @@
+{"/rva":164928,"/size":0,"/vaddr":6442615872,"@id":"#ordinal530"}
+{"/rva":219216,"/size":0,"/vaddr":6442670160,"@id":"??_7?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@UISAXErrorHandler@@@WRL@Microsoft@@6BISAXContentHandler@@@"}
+{"/rva":239528,"/size":0,"/vaddr":6442690472,"@id":"??_C@_0N@NAGBDEPH@?$CFSystemRoot?$CF@"}
+{"/rva":235752,"/size":0,"/vaddr":6442686696,"@id":"??_C@_19BLGIJNNO@?$AA?4?$AAv?$AAb?$AAs@"}
+{"/rva":240384,"/size":0,"/vaddr":6442691328,"@id":"??_C@_1BI@BNLANBPC@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAD?$AAr?$AAi?$AAv?$AAe@"}
+{"/rva":233248,"/size":0,"/vaddr":6442684192,"@id":"??_C@_1CG@KKHIJFLG@?$AAB?$AAa?$AAg?$AAs?$AA?2?$AA?$CF?$AAd?$AA?2?$AA?$CF?$AAs?$AA?2?$AAI?$AAn?$AAh?$AAe@"}
+{"/rva":142736,"/size":208,"/vaddr":6442593680,"@id":"MayExecForward"}
+{"/rva":158736,"/size":80,"/vaddr":6442609680,"@id":"RegEnumKeyExWrapW"}
+{"/rva":95696,"/size":0,"/vaddr":6442546640,"@id":"SHEnumValueA"}
+{"/rva":226664,"/size":0,"/vaddr":6442677608,"@id":"__imp_IsCharCntrlW"}
+{"/rva":225248,"/size":0,"/vaddr":6442676192,"@id":"__imp_LockResource"}
+{"/rva":369256,"/size":0,"/vaddr":6442820200,"@id":"__imp_PSPropertyBag_ReadInt"}
+{"/rva":369224,"/size":0,"/vaddr":6442820168,"@id":"__imp_PSPropertyBag_ReadLONG"}
+{"/rva":370808,"/size":0,"/vaddr":6442821752,"@id":"__imp_SHCreateThread"}
+{"/rva":370448,"/size":0,"/vaddr":6442821392,"@id":"__imp_SHGetValueA"}
+{"/rva":226720,"/size":0,"/vaddr":6442677664,"@id":"__imp_StrCSpnW"}
+{"/rva":228176,"/size":0,"/vaddr":6442679120,"@id":"msvcrt_NULL_THUNK_DATA"}

@@ -1,0 +1,15 @@
+{"/rva":321786,"/size":0,"/vaddr":6442772730,"@id":"#ordinal41"}
+{"/rva":236256,"/size":0,"/vaddr":6442687200,"@id":"??_C@_17ECHFBE@?$AA?$CK?$AA?4?$AA?$CK@"}
+{"/rva":241288,"/size":0,"/vaddr":6442692232,"@id":"??_C@_19IOLHIMCH@?$AA?4?$AAm?$AAp?$AAa@"}
+{"/rva":154640,"/size":40,"/vaddr":6442605584,"@id":"?UnregisterWinRTObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAU_RO_REGISTRATION_COOKIE@@@Z"}
+{"/rva":50928,"/size":160,"/vaddr":6442501872,"@id":"FDSA_Initialize"}
+{"/rva":164480,"/size":32,"/vaddr":6442615424,"@id":"SHPropertyBag_ReadPropertyKey"}
+{"/rva":67584,"/size":32,"/vaddr":6442518528,"@id":"SHRegWriteUSValueWStub"}
+{"/rva":82960,"/size":0,"/vaddr":6442533904,"@id":"StrChrIA"}
+{"/rva":67872,"/size":32,"/vaddr":6442518816,"@id":"StrIsIntlEqualWStub"}
+{"/rva":225536,"/size":0,"/vaddr":6442676480,"@id":"__imp_GetEnvironmentVariableA"}
+{"/rva":226296,"/size":0,"/vaddr":6442677240,"@id":"__imp_PathRemoveExtensionW"}
+{"/rva":226392,"/size":0,"/vaddr":6442677336,"@id":"__imp_PathRemoveFileSpecA"}
+{"/rva":369536,"/size":0,"/vaddr":6442820480,"@id":"__imp_StrRetToBSTR"}
+{"/rva":74005,"/size":18,"/vaddr":6442524949,"@id":"__imp_load_SHSetThreadRef"}
+{"/rva":76510,"/size":18,"/vaddr":6442527454,"@id":"__imp_load_VariantInit"}
