@@ -3,6 +3,7 @@
 {"@id":"#ordinal581","symbol_ids":["#ordinal581","CalculateAspectRatio"]}
 {"@id":"??1last_error_context@wil@@QEAA@XZ","symbol_ids":["??1last_error_context@wil@@QEAA@XZ"]}
 {"@id":"?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z","symbol_ids":["?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TestLabVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CBasePropertyBag@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"ColorHLSToRGB","symbol_ids":["ColorHLSToRGB"]}
 {"@id":"PathCanonicalizeW","symbol_ids":["PathCanonicalizeW","PathCanonicalizeWStub"]}

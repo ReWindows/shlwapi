@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":197344,"/size":32,"@id":"#ordinal495"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201552,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":203728,"/size":84,"@id":"?HrRegEnumKeyEx@@YAJPEAUHKEY__@@KPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":144048,"/size":256,"@id":"?_AllocValueString@@YAJPEAUHKEY__@@PEBD1PEAPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136656,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209104,"/size":32,"@id":"#ordinal495"}
+{"/cfg_edges":[],"/instructions":[],"/rva":213312,"/size":32,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":215488,"/size":84,"@id":"?HrRegEnumKeyEx@@YAJPEAUHKEY__@@KPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":154956,"/size":256,"@id":"?_AllocValueString@@YAJPEAUHKEY__@@PEBD1PEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143288,"/size":104,"@id":"?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z"}

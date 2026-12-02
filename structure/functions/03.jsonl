@@ -1,7 +1,9 @@
 {"@id":"#ordinal125","symbol_ids":["#ordinal125","RegOpenKeyExWrapW"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_55070915@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_55070915@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"IsOtherDir","symbol_ids":["IsOtherDir"]}
 {"@id":"PathGetDriveNumberA","symbol_ids":["PathGetDriveNumberA","PathGetDriveNumberAStub"]}
 {"@id":"StrStrNW","symbol_ids":["StrStrNW","StrStrNWStub"]}
 {"@id":"__dllonexit","symbol_ids":["__dllonexit"]}
 {"@id":"__imp_load_CoGetMalloc","symbol_ids":["__imp_load_CoGetMalloc"]}
 {"@id":"__report_rangecheckfailure","symbol_ids":["__report_rangecheckfailure"]}
+{"@id":"`anonymous namespace'::GetTextScaleFactor","symbol_ids":["`anonymous namespace'::GetTextScaleFactor"]}

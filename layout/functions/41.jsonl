@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":139632,"/size":84,"@id":"#ordinal3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":173184,"/size":272,"@id":"#ordinal539"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146272,"/size":84,"@id":"#ordinal3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184848,"/size":272,"@id":"#ordinal539"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18368,"/size":176,"@id":"??_ECRegPropertyBag@@EEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115968,"/size":128,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106224,"/size":32,"@id":"StrRStrIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127584,"/size":128,"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":117840,"/size":32,"@id":"StrRStrIA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53402,"/size":18,"@id":"__imp_load_IUnknown_GetClassID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":46306,"/size":139,"@id":"__imp_load_WNetGetResourceInformationA"}

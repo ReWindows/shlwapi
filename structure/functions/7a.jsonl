@@ -2,6 +2,7 @@
 {"@id":"#ordinal294","symbol_ids":["#ordinal294","SHGetIniStringW"]}
 {"@id":"#ordinal400","symbol_ids":["#ordinal400","StrCpyNXWStub"]}
 {"@id":"#ordinal468","symbol_ids":["#ordinal468","RunIndirectRegCommand"]}
+{"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ","symbol_ids":["?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"]}
 {"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ","symbol_ids":["?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ"]}
 {"@id":"?_IsSystemFolder@CViewStatePropertyBag@@AEAAHXZ","symbol_ids":["?_IsSystemFolder@CViewStatePropertyBag@@AEAAHXZ"]}
 {"@id":"StrCmpNCW","symbol_ids":["StrCmpNCW","StrCmpNCWStub"]}

@@ -1,4 +1,5 @@
 {"@id":"??0CStrInW@@QEAA@PEBD@Z","symbol_ids":["??0CStrInW@@QEAA@PEBD@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z","symbol_ids":["?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"]}
 {"@id":"SHGetValueW","symbol_ids":["SHGetValueW","SHGetValueWStub"]}
 {"@id":"SHMessageBoxCheckA","symbol_ids":["SHMessageBoxCheckA"]}

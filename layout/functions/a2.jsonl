@@ -1,10 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195520,"/size":240,"@id":"#ordinal626"}
-{"/cfg_edges":[],"/instructions":[],"/rva":107516,"/size":120,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207280,"/size":240,"@id":"#ordinal626"}
+{"/cfg_edges":[],"/instructions":[],"/rva":119136,"/size":120,"@id":"??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29372,"/size":78,"@id":"??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97768,"/size":32,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?UnlockAndFreeResource@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50144,"/size":11,"@id":"??_U@YAPEAX_KAEBUnothrow_t@std@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":237984,"/size":264,"@id":"?Dith15to8@@YAXPEAEPEBGHHPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4IIIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223576,"/size":228,"@id":"?_LoadDOMFromStream@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMDocument2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127128,"/size":288,"@id":"IsSystemSpecialCase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249744,"/size":264,"@id":"?Dith15to8@@YAXPEAEPEBGHHPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4IIIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235336,"/size":228,"@id":"?_LoadDOMFromStream@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMDocument2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134792,"/size":288,"@id":"IsSystemSpecialCase"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36768,"/size":32,"@id":"PathFileExistsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52612,"/size":18,"@id":"__imp_load_SHOpenRegStream2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85620,"/size":160,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94724,"/size":160,"@id":"wil_details_MapReportingKind"}

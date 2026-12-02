@@ -7,3 +7,4 @@
 {"@id":"__imp_load_GetDeviceCaps","symbol_ids":["__imp_load_GetDeviceCaps"]}
 {"@id":"__imp_load_GetTextExtentExPointI","symbol_ids":["__imp_load_GetTextExtentExPointI"]}
 {"@id":"__imp_load_SHCreateThreadWithHandle","symbol_ids":["__imp_load_SHCreateThreadWithHandle"]}
+{"@id":"`anonymous namespace'::details::GetDialogFont","symbol_ids":["`anonymous namespace'::details::GetDialogFont"]}

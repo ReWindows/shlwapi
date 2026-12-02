@@ -1,4 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15536,"/size":152,"@id":"#ordinal516"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131460,"/size":496,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118976,"/size":32,"@id":"SHEnumKeyExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":138980,"/size":496,"@id":"?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93728,"/size":60,"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TestGateImp@@@details@wil@@QEAA_NW4ReportingKind@3@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130608,"/size":32,"@id":"SHEnumKeyExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":44384,"/size":32,"@id":"SHRegGetBoolUSValueW"}

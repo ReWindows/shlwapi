@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":112228,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123844,"/size":108,"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34884,"/size":59,"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":146388,"/size":160,"@id":"ConstructMessageStringA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":139716,"/size":156,"@id":"PathFileExistsDefExtAndAttributesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119136,"/size":32,"@id":"SHOpenRegStream2W"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158056,"/size":160,"@id":"ConstructMessageStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146356,"/size":156,"@id":"PathFileExistsDefExtAndAttributesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130768,"/size":32,"@id":"SHOpenRegStream2W"}

@@ -1,20 +1,20 @@
-{"/rva":360118,"/size":0,"/vaddr":6442811062,"@id":"#ordinal252"}
-{"/rva":364236,"/size":0,"/vaddr":6442815180,"@id":"#ordinal427"}
-{"/rva":355067,"/size":0,"/vaddr":6442806011,"@id":"#ordinal90"}
-{"/rva":273160,"/size":0,"/vaddr":6442724104,"@id":"??_C@_19INIEGAMH@?$AA?4?$AAj?$AAs?$AAe@"}
-{"/rva":274112,"/size":0,"/vaddr":6442725056,"@id":"??_C@_1BE@BOMJBEEO@?$AA?4?$AAv?$AAs?$AAm?$AAa?$AAc?$AAr?$AAo?$AAs@"}
-{"/rva":319496,"/size":0,"/vaddr":6442770440,"@id":"??_C@_1CI@JBBBDLJG@?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAS?$AAe?$AAt?$AAt@"}
-{"/rva":274408,"/size":0,"/vaddr":6442725352,"@id":"??_C@_1CO@JAAPBGNJ@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
-{"/rva":109592,"/size":372,"/vaddr":6442560536,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
-{"/rva":61800,"/size":232,"/vaddr":6442512744,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/rva":81836,"/size":148,"/vaddr":6442532780,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/rva":139328,"/size":304,"/vaddr":6442590272,"@id":"PathFileExistsAndAttributesA"}
-{"/rva":104096,"/size":32,"/vaddr":6442555040,"@id":"PathIsPrefixAStub"}
-{"/rva":91328,"/size":0,"/vaddr":6442542272,"@id":"PathIsUNCA"}
+{"/rva":372918,"/size":0,"/vaddr":6442823862,"@id":"#ordinal252"}
+{"/rva":377036,"/size":0,"/vaddr":6442827980,"@id":"#ordinal427"}
+{"/rva":367867,"/size":0,"/vaddr":6442818811,"@id":"#ordinal90"}
+{"/rva":285912,"/size":0,"/vaddr":6442736856,"@id":"??_C@_19INIEGAMH@?$AA?4?$AAj?$AAs?$AAe@"}
+{"/rva":286864,"/size":0,"/vaddr":6442737808,"@id":"??_C@_1BE@BOMJBEEO@?$AA?4?$AAv?$AAs?$AAm?$AAa?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":332248,"/size":0,"/vaddr":6442783192,"@id":"??_C@_1CI@JBBBDLJG@?$AAC?$AAo?$AAn?$AAn?$AAe?$AAc?$AAt?$AAi?$AAo?$AAn?$AA?5?$AAS?$AAe?$AAt?$AAt@"}
+{"/rva":287160,"/size":0,"/vaddr":6442738104,"@id":"??_C@_1CO@JAAPBGNJ@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt@"}
+{"/rva":121212,"/size":372,"/vaddr":6442572156,"@id":"?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
+{"/rva":62280,"/size":232,"/vaddr":6442513224,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_PerfTestCen2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/rva":89044,"/size":148,"/vaddr":6442539988,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/rva":145968,"/size":304,"/vaddr":6442596912,"@id":"PathFileExistsAndAttributesA"}
+{"/rva":115712,"/size":32,"/vaddr":6442566656,"@id":"PathIsPrefixAStub"}
+{"/rva":102944,"/size":0,"/vaddr":6442553888,"@id":"PathIsUNCA"}
 {"/rva":6224,"/size":0,"/vaddr":6442457168,"@id":"SHAnsiToUnicode"}
-{"/rva":104944,"/size":0,"/vaddr":6442555888,"@id":"SHRegDeleteEmptyUSKeyW"}
+{"/rva":116560,"/size":0,"/vaddr":6442567504,"@id":"SHRegDeleteEmptyUSKeyW"}
 {"/rva":28480,"/size":20,"/vaddr":6442479424,"@id":"StrCmpNWStub"}
-{"/rva":254312,"/size":0,"/vaddr":6442705256,"@id":"__imp_ExpandEnvironmentStringsW"}
-{"/rva":256232,"/size":0,"/vaddr":6442707176,"@id":"__imp_LeaveCriticalSection"}
+{"/rva":266616,"/size":0,"/vaddr":6442717560,"@id":"__imp_ExpandEnvironmentStringsW"}
+{"/rva":268464,"/size":0,"/vaddr":6442719408,"@id":"__imp_LeaveCriticalSection"}
 {"/rva":53582,"/size":18,"/vaddr":6442504526,"@id":"__imp_load_SHUnlockShared"}
-{"/procedure_size":12,"/rva":90112,"/size":12,"/vaddr":6442541056,"@id":"`dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}
+{"/procedure_size":12,"/rva":101728,"/size":12,"/vaddr":6442552672,"@id":"`dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}
