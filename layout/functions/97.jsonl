@@ -1,4 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":40800,"/size":208,"@id":"#ordinal484"}
-{"/cfg_edges":[],"/instructions":[],"/rva":157984,"/size":48,"@id":"?UnregisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAKI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75232,"/size":32,"@id":"PathQuoteSpacesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":54499,"/size":139,"@id":"__imp_load_GetWindowLongW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41248,"/size":208,"@id":"#ordinal484"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65792,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_24_05_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180000,"/size":48,"@id":"?UnregisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAKI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95952,"/size":32,"@id":"PathQuoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":54947,"/size":139,"@id":"__imp_load_GetWindowLongW"}

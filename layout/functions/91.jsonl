@@ -1,4 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204896,"/size":48,"@id":"#ordinal234"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158656,"/size":44,"@id":"?OnChangedCallback@@YAJPEAUIUnknown@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":15204,"/size":40,"@id":"?_CanAccessUserDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210804,"/size":108,"@id":"GetTokenIL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226912,"/size":48,"@id":"#ordinal234"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67416,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70632,"/size":184,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_22_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180672,"/size":44,"@id":"?OnChangedCallback@@YAJPEAUIUnknown@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15300,"/size":40,"@id":"?_CanAccessUserDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232820,"/size":108,"@id":"GetTokenIL"}

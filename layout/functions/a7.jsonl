@@ -1,3 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":28460,"/size":204,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61984,"/size":32,"@id":"PathCombineA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51858,"/size":18,"@id":"__imp_load_SHGetValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28844,"/size":204,"@id":"??1FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60224,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ID47274802@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71256,"/size":220,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_03_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82656,"/size":32,"@id":"PathCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52306,"/size":18,"@id":"__imp_load_SHGetValueW"}

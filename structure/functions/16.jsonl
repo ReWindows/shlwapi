@@ -4,3 +4,4 @@
 {"@id":"SHRegGetBoolUSValueA","symbol_ids":["SHRegGetBoolUSValueA","SHRegGetBoolUSValueAStub"]}
 {"@id":"__imp_load_PSPropertyBag_WritePropertyKey","symbol_ids":["__imp_load_PSPropertyBag_WritePropertyKey"]}
 {"@id":"__imp_load_VariantToPropVariant","symbol_ids":["__imp_load_VariantToPropVariant"]}
+{"@id":"wil_details_RecordCachedUsage","symbol_ids":["wil_details_RecordCachedUsage"]}

@@ -333,6 +333,7 @@ extern "C" {
 // Export: SHRegGetCLSIDKey (ABI unverified)
 // Export: #ordinal631 (ABI unverified)
 // Export: SHRegSetValue (ABI unverified)
+// Export: ShellMessageBoxInternal (ABI unverified)
 // Export: GetAcceptLanguagesW (ABI unverified)
 // Export: GetAcceptLanguagesWStub (ABI unverified)
 // Export: PathAddBackslashW (ABI unverified)
