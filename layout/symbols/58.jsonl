@@ -1,12 +1,4 @@
-{"/rva":175440,"/size":0,"/vaddr":6442626384,"@id":"#ordinal124"}
-{"/rva":354078,"/size":0,"/vaddr":6442805022,"@id":"#ordinal53"}
-{"/rva":198812,"/size":0,"/vaddr":6442649756,"@id":"??1?$CComPtr@UIXMLDOMElement@@@ATL@@QEAA@XZ"}
-{"/rva":89884,"/size":32,"/vaddr":6442540828,"@id":"??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/rva":269012,"/size":0,"/vaddr":6442719956,"@id":"??_C@_15FBMLFFBN@?$AA?$CF?$AA1@"}
-{"/rva":107988,"/size":268,"/vaddr":6442558932,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
-{"/rva":25292,"/size":164,"/vaddr":6442476236,"@id":"?_EnsureUserDefaultsBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
-{"/rva":39968,"/size":176,"/vaddr":6442490912,"@id":"SHWriteDataBlockList"}
-{"/procedure_size":133,"/rva":69352,"/size":133,"/vaddr":6442520296,"@id":"StringVPrintfWorkerW"}
-{"/rva":87760,"/size":0,"/vaddr":6442538704,"@id":"UrlCreateFromPathW"}
-{"/rva":257352,"/size":0,"/vaddr":6442708296,"@id":"__imp_UrlGetLocationW"}
-{"/rva":71868,"/size":18,"/vaddr":6442522812,"@id":"__imp_load_PSPropertyBag_ReadRECTL"}
+{"/rva":58179,"/size":0,"/vaddr":6442509123,"@id":"UrlCreateFromPathW"}
+{"/rva":70144,"/size":0,"/vaddr":6442521088,"@id":"__imp_SHForwardContextMenuMsg"}
+{"/rva":6541,"/size":18,"/vaddr":6442457485,"@id":"__imp_load_PathFindOnPathW"}
+{"/rva":8403,"/size":18,"/vaddr":6442459347,"@id":"__imp_load_PathIsDirectoryA"}

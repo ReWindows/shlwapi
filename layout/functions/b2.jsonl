@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30112,"/size":672,"@id":"#ordinal288"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205960,"/size":44,"@id":"?SafeUnknownDecrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213748,"/size":908,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85328,"/size":32,"@id":"PathQuoteSpacesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45648,"/size":248,"@id":"SHStripMneumonicW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12768,"/size":96,"@id":"#ordinal288"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21296,"/size":80,"@id":"SHStripMneumonicW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7184,"/size":18,"@id":"__imp_load_AssocCreate"}

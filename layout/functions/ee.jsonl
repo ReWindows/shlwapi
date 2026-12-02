@@ -1,7 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":105564,"/size":376,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122224,"/size":64,"@id":"?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156272,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_25_06_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123928,"/size":216,"@id":"?get@?$static_lazy@VFeatureLogging@details@wil@@@details@wil@@QEAAPEAVFeatureLogging@23@P6AXXZ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":115008,"/size":560,"@id":"PathCompactPathExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71634,"/size":18,"@id":"__imp_load_PSPropertyBag_WriteSHORT"}
-{"/cfg_edges":[],"/instructions":[],"/rva":77651,"/size":18,"@id":"__imp_load_SHCreateMemStream"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8313,"/size":18,"@id":"__imp_load_AssocCopyVerbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":8133,"/size":18,"@id":"__imp_load_IUnknown_OnFocusChangeIS"}
