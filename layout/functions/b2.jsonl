@@ -1,5 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":35488,"/size":112,"@id":"#ordinal288"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38508,"/size":758,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":126512,"/size":328,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57040,"/size":16,"@id":"PathQuoteSpacesW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":17184,"/size":160,"@id":"SHStripMneumonicW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44320,"/size":144,"@id":"#ordinal288"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76884,"/size":924,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89856,"/size":327,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36176,"/size":208,"@id":"SHStripMneumonicW"}

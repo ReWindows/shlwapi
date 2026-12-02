@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":15136,"/size":648,"@id":"#ordinal548"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142268,"/size":800,"@id":"?_GetPathAndVarType@CXMLPropStore@@IEAAJAEBU_tagpropertykey@@PEAPEAGPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":104224,"/size":32,"@id":"MLLoadLibraryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58144,"/size":16,"@id":"StrRChrIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58192,"/size":16,"@id":"StrSpnA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49255,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40319,"/size":12,"@id":"__imp_load_PSPropertyBag_WritePOINTS"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44103,"/size":12,"@id":"__imp_load_SHDeleteKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85676,"/size":868,"@id":"?_GetPathAndVarType@CXMLPropStore@@IEAAJAEBU_tagpropertykey@@PEAPEAGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107479,"/size":102,"@id":"__DllMainCRTStartup$filt$7"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105499,"/size":133,"@id":"__imp_load_SelectObject"}

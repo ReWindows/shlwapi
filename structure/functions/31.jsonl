@@ -1,4 +1,2 @@
-{"@id":"#ordinal365","symbol_ids":["#ordinal365","DoesStringRoundTripW"]}
 {"@id":"?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@U?$InterfaceList@UISAXErrorHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z"]}
-{"@id":"SHDeleteValueA","symbol_ids":["SHDeleteValueA","SHDeleteValueAStub"]}
-{"@id":"StrFormatByteSize64A","symbol_ids":["StrFormatByteSize64A"]}
+{"@id":"IShellFolder_GetDisplayNameOf","symbol_ids":["IShellFolder_GetDisplayNameOf"]}

@@ -1,13 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":30912,"/size":16,"@id":"?GetClassID@CXMLPropStore@@UEAAJPEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":100500,"/size":124,"@id":"?IUnknown_SetOptions@@YAJPEAUIUnknown@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130728,"/size":48,"@id":"?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJAEBV123@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":134256,"/size":80,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79992,"/size":324,"@id":"?_AssocIsDangerous@@YAHPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121640,"/size":100,"@id":"?_ReadItemPositions@CDesktopUpgradePropertyBag@@AEAAJPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56448,"/size":16,"@id":"PathAddExtensionW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":67584,"/size":16,"@id":"SHStrDupA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57904,"/size":16,"@id":"StrCmpCA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44488,"/size":12,"@id":"__imp_load_IStream_ReadStr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40415,"/size":12,"@id":"__imp_load_PSPropertyBag_ReadGUID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39850,"/size":12,"@id":"__imp_load_SHCreateItemFromIDList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44740,"/size":12,"@id":"__imp_load_SHReleaseThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74272,"/size":16,"@id":"?GetClassID@CXMLPropStore@@UEAAJPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87216,"/size":80,"@id":"?Release@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48036,"/size":396,"@id":"?_ReadItemPositions@CDesktopUpgradePropertyBag@@AEAAJPEAUtagVARIANT@@@Z"}

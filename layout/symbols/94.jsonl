@@ -1,22 +1,9 @@
-{"/rva":276279,"/size":0,"/vaddr":6442727223,"@id":"#ordinal26"}
-{"/rva":56288,"/size":0,"/vaddr":6442507232,"@id":"#ordinal30"}
-{"/rva":283444,"/size":0,"/vaddr":6442734388,"@id":"#ordinal338"}
-{"/rva":285051,"/size":0,"/vaddr":6442735995,"@id":"#ordinal391"}
-{"/rva":196656,"/size":0,"/vaddr":6442647600,"@id":"??_C@_1M@IGHNNCBM@?$AAH?$AAK?$AAL?$AAM?$AA?3?$AA?$AA@"}
-{"/rva":120464,"/size":32,"/vaddr":6442571408,"@id":"?ViewState_ReleaseBag@@YAHPEAX0@Z"}
-{"/rva":85064,"/size":376,"/vaddr":6442536008,"@id":"IsTypeInList"}
-{"/rva":56400,"/size":16,"/vaddr":6442507344,"@id":"ParseURLAStub"}
-{"/rva":56944,"/size":0,"/vaddr":6442507888,"@id":"PathMatchSpecA"}
-{"/rva":119904,"/size":48,"/vaddr":6442570848,"@id":"RegOpenKeyWrapW"}
-{"/rva":57568,"/size":0,"/vaddr":6442508512,"@id":"SHRegOpenUSKeyA"}
-{"/rva":57632,"/size":16,"/vaddr":6442508576,"@id":"SHRegQueryUSValueAStub"}
-{"/rva":67616,"/size":0,"/vaddr":6442518560,"@id":"SHUnicodeToUnicode"}
-{"/rva":67616,"/size":8,"/vaddr":6442518560,"@id":"SHUnicodeToUnicodeStub"}
-{"/rva":93632,"/size":0,"/vaddr":6442544576,"@id":"Shlwapi_StrNCatW"}
-{"/rva":34832,"/size":0,"/vaddr":6442485776,"@id":"StrRChrW"}
-{"/rva":237488,"/size":0,"/vaddr":6442688432,"@id":"_GUID_886d8eeb_8cf2_4446_8d02_cdba1dbdcf99"}
-{"/rva":239136,"/size":0,"/vaddr":6442690080,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":180608,"/size":0,"/vaddr":6442631552,"@id":"__imp_LoadStringA"}
-{"/rva":319936,"/size":0,"/vaddr":6442770880,"@id":"__imp_PSPropertyBag_ReadPropertyKey"}
-{"/rva":181936,"/size":0,"/vaddr":6442632880,"@id":"__imp_PathSearchAndQualifyW"}
-{"/procedure_size":38,"/rva":4192,"/size":38,"/vaddr":6442455136,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}
+{"/rva":49040,"/size":32,"/vaddr":6442499984,"@id":"?ViewState_ReleaseBag@@YAHPEAX0@Z"}
+{"/rva":6348,"/size":348,"/vaddr":6442457292,"@id":"IsTypeInList"}
+{"/rva":152213,"/size":0,"/vaddr":6442603157,"@id":"PathMatchSpecA"}
+{"/rva":158908,"/size":0,"/vaddr":6442609852,"@id":"SHRegOpenUSKeyA"}
+{"/rva":160439,"/size":0,"/vaddr":6442611383,"@id":"SHUnicodeToUnicode"}
+{"/rva":163068,"/size":0,"/vaddr":6442614012,"@id":"StrRChrW"}
+{"/rva":129288,"/size":0,"/vaddr":6442580232,"@id":"_GUID_886d8eeb_8cf2_4446_8d02_cdba1dbdcf99"}
+{"/rva":129664,"/size":0,"/vaddr":6442580608,"@id":"__ResolveDelayLoadedAPIFlags"}
+{"/procedure_size":38,"/rva":4144,"/size":38,"/vaddr":6442455088,"@id":"wil::details::`dynamic initializer for 'g_threadFailureCallbacks''"}

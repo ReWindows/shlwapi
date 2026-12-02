@@ -1,10 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":33424,"/size":160,"@id":"#ordinal192"}
-{"/cfg_edges":[],"/instructions":[],"/rva":14576,"/size":76,"@id":"#ordinal239"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74448,"/size":48,"@id":"#ordinal465"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59120,"/size":144,"@id":"??_GNode@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167560,"/size":92,"@id":"?StringCchLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148816,"/size":20,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56224,"/size":16,"@id":"ChrCmpIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57136,"/size":16,"@id":"PathRemoveFileSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58512,"/size":16,"@id":"UrlGetLocationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40463,"/size":12,"@id":"__imp_load_PropVariantChangeType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34880,"/size":160,"@id":"#ordinal192"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35296,"/size":96,"@id":"#ordinal239"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89120,"/size":32,"@id":"?_StandardDestroyCB@?$CDPA_Base@GVCTContainer_PolicyCoTaskMem@@@@CAHPEAGPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34224,"/size":60,"@id":"SHWeakReleaseInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99120,"/size":12,"@id":"__imp_load_PropVariantChangeType"}

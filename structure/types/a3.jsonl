@@ -1,1 +1,1 @@
-{"@id":"CIniPropertyBag","confidence":"certain","evidence_symbol":"SHCreatePropertyBagOnCachedProfileSection","identity":"vftable","kind":"allocation-size-evidence","name":"CIniPropertyBag","size":48,"source":"pe-allocation-vftable-dataflow"}
+{"@id":"CIniPropertyBag","confidence":"certain","evidence_symbol":"SHCreatePropertyBagOnProfileSection","identity":"vftable","kind":"allocation-size-evidence","name":"CIniPropertyBag","size":48,"source":"pe-allocation-vftable-dataflow"}

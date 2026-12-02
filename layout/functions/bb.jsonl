@@ -1,5 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":159424,"/size":176,"@id":"#ordinal230"}
-{"/cfg_edges":[],"/instructions":[],"/rva":131408,"/size":44,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167652,"/size":532,"@id":"IERegGetBool"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19872,"/size":16,"@id":"SHCreateWorkerWindowW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44644,"/size":12,"@id":"__imp_load_SHQueryInfoKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84928,"/size":112,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58640,"/size":324,"@id":"SHCreatePropertyBagOnRegKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102960,"/size":6,"@id":"SHCreateWorkerWindowW"}

@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":17008,"/size":176,"@id":"#ordinal21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56928,"/size":16,"@id":"#ordinal456"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154268,"/size":240,"@id":"GetSafeSaveStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58368,"/size":16,"@id":"UrlCanonicalizeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":44969,"/size":12,"@id":"__imp_load_PathBuildRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47072,"/size":176,"@id":"#ordinal21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62372,"/size":240,"@id":"GetSafeSaveStream"}

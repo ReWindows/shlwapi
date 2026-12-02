@@ -5,8 +5,8 @@
 class CIniPropertyBag {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Init@CIniPropertyBag@@QEAAJPEAUICachedPrivateProfile@@PEBG@Z
-    long Init(ICachedPrivateProfile *, unsigned short const *);
+    // Symbol: ?Init@CIniPropertyBag@@QEAAJPEBG0@Z
+    long Init(unsigned short const *, unsigned short const *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Read@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z
     virtual long Read(unsigned short const *, tagVARIANT *, IErrorLog *);

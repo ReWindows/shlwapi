@@ -15,9 +15,9 @@ private:
     // Symbol: ?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z
     long _ReadBinary(unsigned short const *, tagVARIANT *, unsigned short, unsigned long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?_ReadULONGLONG@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@@Z
-    long _ReadULONGLONG(unsigned short const *, tagVARIANT *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?_WriteStream@CRegPropertyBag@@AEAAJPEBGPEAUIStream@@@Z
     long _WriteStream(unsigned short const *, IStream *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CRegPropertyBag@@EEAA@XZ
+    virtual ~CRegPropertyBag();
 };

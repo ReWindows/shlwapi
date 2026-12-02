@@ -3,8 +3,8 @@
 
 // Reconstructed from shlwapi.dll by Windissect. 1 member(s).
 class CStrIn {
-protected:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Init@CStrIn@@IEAAXPEBGH@Z
-    void Init(unsigned short const *, int);
+public:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CStrIn@@QEAA@PEBG@Z
+    CStrIn(unsigned short const *);
 };

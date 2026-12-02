@@ -1,18 +1,11 @@
-{"/rva":283472,"/size":0,"/vaddr":6442734416,"@id":"#ordinal139"}
-{"/rva":35488,"/size":0,"/vaddr":6442486432,"@id":"#ordinal288"}
-{"/rva":279794,"/size":0,"/vaddr":6442730738,"@id":"#ordinal461"}
-{"/rva":173840,"/size":0,"/vaddr":6442624784,"@id":"??_7CIniPropertyBag@@6BIPropertyBag2@@@"}
-{"/rva":38508,"/size":0,"/vaddr":6442489452,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
-{"/rva":306496,"/size":0,"/vaddr":6442757440,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
-{"/rva":82240,"/size":192,"/vaddr":6442533184,"@id":"AssocMakeApplicationByKeyA"}
-{"/procedure_size":328,"/rva":126512,"/size":328,"/vaddr":6442577456,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"}
-{"/rva":57040,"/size":0,"/vaddr":6442507984,"@id":"PathQuoteSpacesW"}
-{"/rva":57280,"/size":16,"/vaddr":6442508224,"@id":"PathUnExpandEnvStringsAStub"}
-{"/rva":17184,"/size":160,"/vaddr":6442468128,"@id":"SHStripMneumonicW"}
-{"/rva":58336,"/size":16,"/vaddr":6442509280,"@id":"UrlApplySchemeAStub"}
-{"/rva":58576,"/size":16,"/vaddr":6442509520,"@id":"UrlIsAStub"}
-{"/rva":259288,"/size":0,"/vaddr":6442710232,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_thread_l1_1_0_dll"}
-{"/rva":239136,"/size":0,"/vaddr":6442690080,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
-{"/rva":320416,"/size":0,"/vaddr":6442771360,"@id":"__imp_CoTaskMemAlloc"}
-{"/rva":320560,"/size":0,"/vaddr":6442771504,"@id":"__imp_SHStrDupA"}
-{"/rva":182256,"/size":0,"/vaddr":6442633200,"@id":"__imp_StrToIntA"}
+{"/rva":44320,"/size":0,"/vaddr":6442495264,"@id":"#ordinal288"}
+{"/rva":110912,"/size":0,"/vaddr":6442561856,"@id":"??_7CIniPropertyBag@@6BIPropertyBag2@@@"}
+{"/rva":76884,"/size":924,"/vaddr":6442527828,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
+{"/rva":178504,"/size":0,"/vaddr":6442629448,"@id":"?g_processShutdownInProgress@details@wil@@3_NA"}
+{"/procedure_size":327,"/rva":89856,"/size":327,"/vaddr":6442540800,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_c32ea9d04d44c9d53167aa51405444a2> >"}
+{"/rva":152735,"/size":0,"/vaddr":6442603679,"@id":"PathQuoteSpacesW"}
+{"/rva":36176,"/size":208,"/vaddr":6442487120,"@id":"SHStripMneumonicW"}
+{"/rva":136976,"/size":0,"/vaddr":6442587920,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_thread_l1_1_0_dll"}
+{"/rva":129664,"/size":0,"/vaddr":6442580608,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":188808,"/size":0,"/vaddr":6442639752,"@id":"__imp_CoTaskMemAlloc"}
+{"/rva":116024,"/size":0,"/vaddr":6442566968,"@id":"__imp_SHStrDupA"}

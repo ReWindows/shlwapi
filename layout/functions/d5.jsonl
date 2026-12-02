@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34384,"/size":256,"@id":"#ordinal519"}
-{"/cfg_edges":[],"/instructions":[],"/rva":125568,"/size":16,"@id":"#ordinal578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":91288,"/size":204,"@id":"??0CStrOutW@@QEAA@PEADH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81456,"/size":68,"@id":"?_TryEnvSubst@@YAHAEAVShStrW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20560,"/size":16,"@id":"SHStrDupW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":41248,"/size":588,"@id":"__DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39680,"/size":304,"@id":"#ordinal519"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7624,"/size":384,"@id":"?_TryEnvSubst@@YAHAEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102128,"/size":490,"@id":"SHStrDupW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99888,"/size":588,"@id":"__DllMainCRTStartup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106345,"/size":12,"@id":"__imp_load_ReleaseDC"}
