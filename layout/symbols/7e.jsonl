@@ -1,3 +1,14 @@
-{"/rva":56288,"/size":0,"/vaddr":6442507232,"@id":"??_C@_1CA@BLKEKOHA@?$AAF?$AAD?$AAS?$AAA?$AA_?$AAI?$AAn?$AAs?$AAe?$AAr?$AAt?$AAI?$AAt?$AAe?$AAm@"}
-{"/rva":6024,"/size":0,"/vaddr":6442456968,"@id":"IsIStream_ReadPidlPresent"}
-{"/rva":8170,"/size":18,"/vaddr":6442459114,"@id":"__imp_load_SHExpandEnvironmentStringsAlloc"}
+{"/rva":354070,"/size":0,"/vaddr":6442805014,"@id":"#ordinal441"}
+{"/rva":264504,"/size":0,"/vaddr":6442715448,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
+{"/rva":39328,"/size":32,"/vaddr":6442490272,"@id":"?AddRef@CBasePropertyBag@@UEAAKXZ"}
+{"/rva":183520,"/size":16,"/vaddr":6442634464,"@id":"?AddRef@CBasePropertyBag@@WBA@EAAKXZ"}
+{"/rva":174384,"/size":432,"/vaddr":6442625328,"@id":"?Scale@CThumbnailMaker@@QEBAJPEAY02EIHPEAY02$$CBEIH@Z"}
+{"/rva":26616,"/size":104,"/vaddr":6442477560,"@id":"?_ReadFolderDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
+{"/rva":118288,"/size":36,"/vaddr":6442569232,"@id":"?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/rva":81216,"/size":32,"/vaddr":6442532160,"@id":"PathCommonPrefixAStub"}
+{"/rva":188768,"/size":32,"/vaddr":6442639712,"@id":"SHPropertyBag_WriteStr"}
+{"/rva":183040,"/size":32,"/vaddr":6442633984,"@id":"SHUnlockSharedStub"}
+{"/rva":397360,"/size":0,"/vaddr":6442848304,"@id":"__imp_CreatePalette"}
+{"/rva":249456,"/size":0,"/vaddr":6442700400,"@id":"__imp_IsDebuggerPresent"}
+{"/rva":250736,"/size":0,"/vaddr":6442701680,"@id":"__imp_PathAddBackslashA"}
+{"/rva":250496,"/size":0,"/vaddr":6442701440,"@id":"__imp_SHRegEnumUSKeyA"}

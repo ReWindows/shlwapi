@@ -1,1 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8116,"/size":18,"@id":"__imp_load_IUnknown_CPContainerInvokeIndirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106328,"/size":60,"@id":"??1TraceLoggingProvider@wil@@MEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92688,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204592,"/size":412,"@id":"?_CreateSchemaCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAUIXMLDOMSchemaCollection@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56352,"/size":32,"@id":"PathRemoveBlanksW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95984,"/size":32,"@id":"SHDeleteKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80208,"/size":18,"@id":"__imp_load_RemoveMenu"}

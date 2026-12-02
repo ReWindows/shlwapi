@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":7095,"/size":18,"@id":"__imp_load_SHSetWindowBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185912,"/size":56,"@id":"??0CIniPropertyBag@@QEAA@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122080,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186640,"/size":240,"@id":"?Write@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186880,"/size":176,"@id":"?_GetSectionAndName@CIniPropertyBag@@AEAAJPEBGPEAGI1I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95888,"/size":32,"@id":"SHCreateThreadWithHandle"}

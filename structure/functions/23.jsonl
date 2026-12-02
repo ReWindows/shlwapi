@@ -1,1 +1,8 @@
-{"@id":"#ordinal481","symbol_ids":["#ordinal481","IUnknown_HasFocusIO_Forwarder"]}
+{"@id":"#ordinal178","symbol_ids":["#ordinal178","SHPropagateMessage"]}
+{"@id":"#ordinal481","symbol_ids":["#ordinal481","IUnknown_HasFocusIO"]}
+{"@id":"?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z","symbol_ids":["?CountProperties@CBasePropertyBag@@UEAAJPEAK@Z","?GetPropertyInfo@CBasePropertyBag@@UEAAJKKPEAUtagPROPBAG2@@PEAK@Z","?LoadObject@CBasePropertyBag@@UEAAJPEBGKPEAUIUnknown@@PEAUIErrorLog@@@Z","?Read@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUIErrorLog@@PEAUtagVARIANT@@PEAJ@Z","?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z","?Write@CDesktopUpgradePropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AVSyncLockExclusive@Details@234@PEAU_RTL_SRWLOCK@@@Z","symbol_ids":["?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AVSyncLockExclusive@Details@234@PEAU_RTL_SRWLOCK@@@Z"]}
+{"@id":"__imp_load_GetWindowThreadProcessId","symbol_ids":["__imp_load_GetWindowThreadProcessId"]}
+{"@id":"__imp_load_SHEnumValueW","symbol_ids":["__imp_load_SHEnumValueW"]}
+{"@id":"__imp_load_SHWindowsPolicyGetValue","symbol_ids":["__imp_load_SHWindowsPolicyGetValue"]}

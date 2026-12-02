@@ -1,1 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8939,"/size":18,"@id":"__imp_load_StrFormatByteSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":224096,"/size":512,"@id":"#ordinal382"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127396,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92640,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164148,"/size":192,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116680,"/size":128,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36224,"/size":320,"@id":"PathFileExistsAndAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96144,"/size":32,"@id":"SHEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74457,"/size":18,"@id":"__imp_load_IUnknown_Set"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76124,"/size":18,"@id":"__imp_load_SHLockShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121184,"/size":96,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

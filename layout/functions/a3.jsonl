@@ -1,2 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8993,"/size":18,"@id":"__imp_load_AssocMakeApplicationByKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":8404,"/size":18,"@id":"__imp_load_DupWideToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182816,"/size":32,"@id":"#ordinal130"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183104,"/size":140,"@id":"#ordinal263"}
+{"/cfg_edges":[],"/instructions":[],"/rva":130036,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_07_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55712,"/size":608,"@id":"?IERegQueryInfoKey@@YAJPEBGHPEAK1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144584,"/size":68,"@id":"?Reset@ShStrW@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92732,"/size":44,"@id":"?ResultStringSize@details@wil@@YA_KPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15432,"/size":83,"@id":"StringCopyWorkerW#1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80442,"/size":18,"@id":"__imp_load_EndDialog"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76088,"/size":18,"@id":"__imp_load_SHAllocShared"}

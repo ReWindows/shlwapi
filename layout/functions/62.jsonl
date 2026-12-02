@@ -1,3 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":19632,"/size":272,"@id":"#ordinal173"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7455,"/size":18,"@id":"__imp_load_IStream_WritePidl"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7828,"/size":18,"@id":"__imp_load_IUnknown_SetOwner"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51872,"/size":144,"@id":"#ordinal173"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84912,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131092,"/size":264,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81056,"/size":32,"@id":"PathAddBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74385,"/size":18,"@id":"__imp_load_IStream_Write"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76998,"/size":18,"@id":"__imp_load_SysAllocStringByteLen"}

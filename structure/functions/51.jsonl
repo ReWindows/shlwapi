@@ -1,1 +1,7 @@
-{"@id":"SHSendMessageBroadcastW","symbol_ids":["SHSendMessageBroadcastW","SHSendMessageBroadcastW_Forwarder"]}
+{"@id":"#ordinal209","symbol_ids":["#ordinal209","FDSA_Destroy"]}
+{"@id":"??$?8XUprocess_heap_deleter@wil@@@wistd@@YA_NAEBV?$unique_ptr@XUprocess_heap_deleter@wil@@@0@$$T@Z","symbol_ids":["??$?8XUprocess_heap_deleter@wil@@@wistd@@YA_NAEBV?$unique_ptr@XUprocess_heap_deleter@wil@@@0@$$T@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
+{"@id":"?ResultFromWin32Bool@@YAJH@Z","symbol_ids":["?ResultFromWin32Bool@@YAJH@Z"]}
+{"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"]}
+{"@id":"InDelimitedList","symbol_ids":["InDelimitedList"]}
+{"@id":"SHSendMessageBroadcastW","symbol_ids":["SHSendMessageBroadcastW"]}
