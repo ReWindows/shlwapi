@@ -1,5 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":198064,"/size":32,"@id":"#ordinal508"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148136,"/size":120,"@id":"DupAnsiToAnsi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86544,"/size":32,"@id":"PathCanonicalizeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88160,"/size":32,"@id":"SHRegEnumUSValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243158,"/size":27,"@id":"`operator new'::`1'::catch$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197904,"/size":7,"@id":"#ordinal508"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86688,"/size":7,"@id":"PathCanonicalizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88304,"/size":7,"@id":"SHRegEnumUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7084,"/size":186,"@id":"sub_00001BAC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31656,"/size":12,"@id":"sub_00007BA8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93940,"/size":46,"@id":"sub_00016EF4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128728,"/size":131,"@id":"sub_0001F6D8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200884,"/size":276,"@id":"sub_000310B4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209312,"/size":195,"@id":"sub_000331A0"}

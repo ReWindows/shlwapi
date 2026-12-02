@@ -1,8 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":198128,"/size":32,"@id":"#ordinal497"}
-{"/cfg_edges":[],"/instructions":[],"/rva":135936,"/size":156,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86928,"/size":32,"@id":"PathIsLFNFileSpecA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65824,"/size":32,"@id":"PathParseIconLocationW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87584,"/size":32,"@id":"PathRemoveExtensionA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":34304,"/size":80,"@id":"__delayLoadHelper2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80799,"/size":18,"@id":"__imp_load_SHRegGetValueW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83144,"/size":18,"@id":"__imp_load_UnregisterClassA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197968,"/size":7,"@id":"#ordinal497"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87072,"/size":7,"@id":"PathIsLFNFileSpecA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65792,"/size":7,"@id":"PathParseIconLocationW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87728,"/size":7,"@id":"PathRemoveExtensionA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":59056,"/size":162,"@id":"sub_0000E6B0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79535,"/size":119,"@id":"sub_000136AF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146300,"/size":207,"@id":"sub_00023B7C"}

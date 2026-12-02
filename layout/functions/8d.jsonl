@@ -1,10 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":86352,"/size":32,"@id":"#ordinal34"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197680,"/size":32,"@id":"#ordinal525"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154232,"/size":464,"@id":"?ACGetLists@@YAPEAUIUnknown@@KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109028,"/size":144,"@id":"?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":98768,"/size":32,"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71808,"/size":72,"@id":"?_ExpandedEnvironmentStringsCheckForTruncation@@YAKKPEBGPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223744,"/size":52,"@id":"?_TerminateParsing@CXMLPropStoreSaxParser@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239872,"/size":288,"@id":"SHFusionInitializeFromModuleID"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102848,"/size":32,"@id":"SHSetThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":241124,"/size":96,"@id":"_GetProcFromComCtl32"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86496,"/size":7,"@id":"#ordinal34"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197520,"/size":7,"@id":"#ordinal525"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103040,"/size":7,"@id":"SHSetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4836,"/size":207,"@id":"sub_000012E4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47136,"/size":41,"@id":"sub_0000B820"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112424,"/size":30,"@id":"sub_0001B728"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207136,"/size":9,"@id":"sub_00032920"}

@@ -1,6 +1,7 @@
-{"@id":"#ordinal352","symbol_ids":["#ordinal352","VerQueryValueWrapW"]}
+{"@id":"#ordinal352","symbol_ids":["#ordinal352"]}
 {"@id":"GetMenuPosFromID","symbol_ids":["GetMenuPosFromID"]}
-{"@id":"IUnknown_FindConnectionPoint","symbol_ids":["IUnknown_FindConnectionPoint"]}
-{"@id":"__imp_load_IStream_Read","symbol_ids":["__imp_load_IStream_Read"]}
-{"@id":"__imp_load_SHSetValueW","symbol_ids":["__imp_load_SHSetValueW"]}
-{"@id":"capture_current_context","symbol_ids":["capture_current_context"]}
+{"@id":"sub_00013372","symbol_ids":["sub_00013372"]}
+{"@id":"sub_00016134","symbol_ids":["sub_00016134"]}
+{"@id":"sub_0001617C","symbol_ids":["sub_0001617C"]}
+{"@id":"sub_00017FB0","symbol_ids":["sub_00017FB0"]}
+{"@id":"sub_0001E7B0","symbol_ids":["sub_0001E7B0"]}

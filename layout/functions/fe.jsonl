@@ -1,5 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":195436,"/size":56,"@id":"??0CIniPropertyBag@@QEAA@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":128404,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196208,"/size":256,"@id":"?Write@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":196464,"/size":176,"@id":"?_GetSectionAndName@CIniPropertyBag@@AEAAJPEBGPEAGI1I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102048,"/size":32,"@id":"SHCreateThreadWithHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102240,"/size":7,"@id":"SHCreateThreadWithHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":6704,"/size":189,"@id":"sub_00001A30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41200,"/size":578,"@id":"sub_0000A0F0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114036,"/size":49,"@id":"sub_0001BD74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158248,"/size":27,"@id":"sub_00026A28"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171540,"/size":201,"@id":"sub_00029E14"}
+{"/cfg_edges":[],"/instructions":[],"/rva":195332,"/size":125,"@id":"sub_0002FB04"}

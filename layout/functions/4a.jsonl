@@ -1,8 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":57072,"/size":320,"@id":"#ordinal210"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200676,"/size":120,"@id":"??0PROPVALUERESULT@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202272,"/size":32,"@id":"?AddRef@CXMLPropStore@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190516,"/size":836,"@id":"?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAUtest_flag@tip2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52368,"/size":96,"@id":"DPA_DeletePtr"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145044,"/size":172,"@id":"DisplayNameOfW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89504,"/size":32,"@id":"StrToInt64ExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243408,"/size":31,"@id":"`dynamic atexit destructor for 'CViewStatePropertyBag::s_mruCachedNormalized''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57040,"/size":303,"@id":"#ordinal210"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89648,"/size":7,"@id":"StrToInt64ExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82058,"/size":119,"@id":"sub_0001408A"}

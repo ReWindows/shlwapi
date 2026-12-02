@@ -1,6 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":235152,"/size":156,"@id":"?ConfigureDialogWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156784,"/size":44,"@id":"?InternalRelease@?$ComPtr@UIAutoComplete2@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211856,"/size":244,"@id":"?_AddSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIXMLDOMDocument2@@PEBGPEAUIXMLDOMSchemaCollection2@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":120816,"/size":128,"@id":"PathMakePrettyA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":48208,"/size":32,"@id":"UrlGetPartW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78502,"/size":12,"@id":"_get_errno"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109776,"/size":114,"@id":"PathMakePrettyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48176,"/size":7,"@id":"UrlGetPartW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92668,"/size":23,"@id":"sub_000169FC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194756,"/size":75,"@id":"sub_0002F8C4"}

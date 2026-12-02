@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":161920,"/size":64,"@id":"#ordinal540"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181936,"/size":48,"@id":"??1?$merged_data@U_tip_PidlNormalizationTest@@U1@@details@tip2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101196,"/size":100,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71332,"/size":347,"@id":"IERegInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87840,"/size":32,"@id":"PathUnquoteSpacesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174936,"/size":160,"@id":"RtlpGetFirstVerChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89760,"/size":32,"@id":"UrlCompareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161744,"/size":51,"@id":"#ordinal540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87984,"/size":7,"@id":"PathUnquoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89904,"/size":7,"@id":"UrlCompareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84133,"/size":119,"@id":"sub_000148A5"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99040,"/size":73,"@id":"sub_000182E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157920,"/size":214,"@id":"sub_000268E0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180108,"/size":109,"@id":"sub_0002BF8C"}

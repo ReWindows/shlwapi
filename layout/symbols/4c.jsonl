@@ -1,16 +1,10 @@
-{"/rva":177088,"/size":0,"/vaddr":6442628032,"@id":"#ordinal127"}
-{"/rva":369713,"/size":0,"/vaddr":6442820657,"@id":"#ordinal298"}
-{"/rva":118864,"/size":0,"/vaddr":6442569808,"@id":"#ordinal5"}
-{"/rva":275488,"/size":0,"/vaddr":6442726432,"@id":"??_C@_1FC@LJBODJDM@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
-{"/rva":388320,"/size":0,"/vaddr":6442839264,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@_EEA"}
-{"/rva":388912,"/size":0,"/vaddr":6442839856,"@id":"?g_tbCanAccessHKCULS@@3W4TRIBIT@@A"}
-{"/rva":70368,"/size":0,"/vaddr":6442521312,"@id":"PathUnquoteSpacesW"}
-{"/rva":89600,"/size":0,"/vaddr":6442540544,"@id":"StrToIntExA"}
-{"/rva":260408,"/size":0,"/vaddr":6442711352,"@id":"__imp_InitializeCriticalSectionEx"}
-{"/rva":411432,"/size":0,"/vaddr":6442862376,"@id":"__imp_SHRegSetPathA"}
-{"/rva":259968,"/size":0,"/vaddr":6442710912,"@id":"__imp_StrTrimW"}
-{"/rva":261232,"/size":0,"/vaddr":6442712176,"@id":"__imp__initterm_e"}
-{"/rva":75600,"/size":220,"/vaddr":6442526544,"@id":"__report_gsfailure"}
-{"/rva":261632,"/size":0,"/vaddr":6442712576,"@id":"__xc_z"}
-{"/procedure_size":44,"/rva":45440,"/size":44,"/vaddr":6442496384,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
-{"/rva":343008,"/size":0,"/vaddr":6442793952,"@id":"SHELL32_NULL_THUNK_DATA_DLN"}
+{"/rva":176912,"/size":7,"/vaddr":6442627856,"@id":"#ordinal127"}
+{"/rva":370001,"/size":0,"/vaddr":6442820945,"@id":"#ordinal298"}
+{"/procedure_size":671,"/rva":107824,"/size":671,"/vaddr":6442558768,"@id":"#ordinal5"}
+{"/rva":70432,"/size":7,"/vaddr":6442521376,"@id":"PathUnquoteSpacesW"}
+{"/rva":89744,"/size":7,"/vaddr":6442540688,"@id":"StrToIntExA"}
+{"/procedure_size":59,"/rva":39648,"/size":59,"/vaddr":6442490592,"@id":"sub_00009AE0"}
+{"/procedure_size":29,"/rva":73728,"/size":29,"/vaddr":6442524672,"@id":"sub_00012000"}
+{"/procedure_size":104,"/rva":95164,"/size":104,"/vaddr":6442546108,"@id":"sub_000173BC"}
+{"/procedure_size":157,"/rva":131004,"/size":157,"/vaddr":6442581948,"@id":"sub_0001FFBC"}
+{"/procedure_size":80,"/rva":206848,"/size":80,"/vaddr":6442657792,"@id":"sub_00032800"}

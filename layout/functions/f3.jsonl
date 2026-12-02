@@ -1,7 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":177944,"/size":144,"@id":"??$?RV?$nvp@AEAD@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAD@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106312,"/size":160,"@id":"?EnsureSubscribedToFeatureConfigurationChangesImpl@EnabledStateManager@details@wil@@AEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":27136,"/size":896,"@id":"?Read@CRegPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87184,"/size":32,"@id":"PathIsUNCServerShareA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102016,"/size":32,"@id":"SHCreateThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151400,"/size":360,"@id":"_StrOutW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":73464,"/size":18,"@id":"__imp_load_PSGetPropertyDescription"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87328,"/size":7,"@id":"PathIsUNCServerShareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102208,"/size":7,"@id":"SHCreateThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":23080,"/size":1004,"@id":"sub_00005A28"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78658,"/size":6,"@id":"sub_00013342"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133316,"/size":202,"@id":"sub_000208C4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177768,"/size":135,"@id":"sub_0002B668"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187528,"/size":198,"@id":"sub_0002DC88"}
+{"/cfg_edges":[],"/instructions":[],"/rva":218364,"/size":746,"@id":"sub_000354FC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":234752,"/size":231,"@id":"sub_00039500"}

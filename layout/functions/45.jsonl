@@ -1,6 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":46848,"/size":320,"@id":"#ordinal572"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202128,"/size":56,"@id":"??_ECXMLPropStoreSaxParser@@EEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":192208,"/size":160,"@id":"?serialize@?$merged_data@U_tip_MruLookupTest@@U1@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87296,"/size":32,"@id":"PathMatchSpecExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47536,"/size":20,"@id":"SHCreateStreamOnFileEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79963,"/size":18,"@id":"__imp_load_SHEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46816,"/size":303,"@id":"#ordinal572"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87440,"/size":7,"@id":"PathMatchSpecExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47504,"/size":7,"@id":"SHCreateStreamOnFileEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52336,"/size":79,"@id":"sub_0000CC70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58256,"/size":269,"@id":"sub_0000E390"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81126,"/size":119,"@id":"sub_00013CE6"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99892,"/size":54,"@id":"sub_00018634"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100672,"/size":167,"@id":"sub_00018940"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136524,"/size":266,"@id":"sub_0002154C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181280,"/size":97,"@id":"sub_0002C420"}

@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":32352,"/size":48,"@id":"#ordinal544"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95928,"/size":396,"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197056,"/size":196,"@id":"?ReadData@CBasePropertyBag@@UEAAJHIQEBQEBGQEAUtagVARIANT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":223796,"/size":180,"@id":"?_ValidateRoot@CXMLPropStore@@IEAAJPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101856,"/size":32,"@id":"SHAnsiToAnsi"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89184,"/size":32,"@id":"StrPBrkA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78622,"/size":12,"@id":"__C_specific_handler"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74564,"/size":64,"@id":"__scrt_acquire_startup_lock"}
-{"/cfg_edges":[],"/instructions":[],"/rva":7504,"/size":12,"@id":"`dynamic initializer for 'CViewStatePropertyBag::s_mruCachedNormalized''"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32240,"/size":40,"@id":"#ordinal544"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102048,"/size":7,"@id":"SHAnsiToAnsi"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89328,"/size":7,"@id":"StrPBrkA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144804,"/size":161,"@id":"sub_000235A4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174928,"/size":88,"@id":"sub_0002AB50"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178644,"/size":112,"@id":"sub_0002B9D4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235572,"/size":268,"@id":"sub_00039834"}

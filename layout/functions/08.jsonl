@@ -1,3 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":190472,"/size":44,"@id":"?reset@?$unique_ptr@U_ITEMIDLIST_ABSOLUTE@@U?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@@wistd@@QEAAXPEAU_ITEMIDLIST_ABSOLUTE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":23192,"/size":1012,"@id":"?s_GetMRUSlots@CViewStatePropertyBag@@CAJPEBU_ITEMIDLIST_ABSOLUTE@@KPEAUHKEY__@@QEAKKPEAKPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":101952,"/size":32,"@id":"SHCreateStreamOnFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":102144,"/size":7,"@id":"SHCreateStreamOnFileA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78730,"/size":6,"@id":"sub_0001338A"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217936,"/size":419,"@id":"sub_00035350"}

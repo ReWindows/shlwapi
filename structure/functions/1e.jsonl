@@ -1,13 +1,7 @@
-{"@id":"#ordinal363","symbol_ids":["#ordinal363","SHInvokeCommand"]}
-{"@id":"#ordinal526","symbol_ids":["#ordinal526","SHPropertyBag_WritePOINTS"]}
-{"@id":"?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z"]}
-{"@id":"?Commit@CXMLPropStore@@UEAAJXZ","symbol_ids":["?Commit@CXMLPropStore@@UEAAJXZ"]}
-{"@id":"?SHTraceSQMStream@@YAXPEBU_EVENT_DESCRIPTOR@@KPEAU_SHSQM_STREAM_ENTRY@@K@Z","symbol_ids":["?SHTraceSQMStream@@YAXPEBU_EVENT_DESCRIPTOR@@KPEAU_SHSQM_STREAM_ENTRY@@K@Z"]}
-{"@id":"?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z","symbol_ids":["?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"]}
-{"@id":"?_InitXPathProps@CXMLPropStore@@IEAAJXZ","symbol_ids":["?_InitXPathProps@CXMLPropStore@@IEAAJXZ"]}
-{"@id":"IsSystemSpecialCase#1","symbol_ids":["IsSystemSpecialCase"]}
-{"@id":"__imp_load_PathBuildRootW","symbol_ids":["__imp_load_PathBuildRootW"]}
-{"@id":"__imp_load_RealizePalette","symbol_ids":["__imp_load_RealizePalette"]}
-{"@id":"_onexit","symbol_ids":["_onexit"]}
-{"@id":"`dynamic atexit destructor for 'CViewStatePropertyBag::s_viewStateCachedNormalized''","symbol_ids":["`dynamic atexit destructor for 'CViewStatePropertyBag::s_viewStateCachedNormalized''"]}
-{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}
+{"@id":"#ordinal363","symbol_ids":["#ordinal363"]}
+{"@id":"#ordinal526","symbol_ids":["#ordinal526"]}
+{"@id":"sub_00005328","symbol_ids":["sub_00005328"]}
+{"@id":"sub_0001393F","symbol_ids":["sub_0001393F"]}
+{"@id":"sub_0001B4B8","symbol_ids":["sub_0001B4B8"]}
+{"@id":"sub_00025EF8","symbol_ids":["sub_00025EF8"]}
+{"@id":"sub_0002E430","symbol_ids":["sub_0002E430"]}

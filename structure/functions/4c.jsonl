@@ -1,6 +1,9 @@
-{"@id":"#ordinal127","symbol_ids":["#ordinal127","RegQueryValueWrapW"]}
-{"@id":"#ordinal5","symbol_ids":["#ordinal5","PathFindOnPathExA"]}
-{"@id":"PathUnquoteSpacesW","symbol_ids":["PathUnquoteSpacesW","PathUnquoteSpacesWStub"]}
-{"@id":"StrToIntExA","symbol_ids":["StrToIntExA","StrToIntExAStub"]}
-{"@id":"__report_gsfailure","symbol_ids":["__report_gsfailure"]}
-{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"]}
+{"@id":"#ordinal127","symbol_ids":["#ordinal127"]}
+{"@id":"#ordinal5","symbol_ids":["#ordinal5"]}
+{"@id":"PathUnquoteSpacesW","symbol_ids":["PathUnquoteSpacesW"]}
+{"@id":"StrToIntExA","symbol_ids":["StrToIntExA"]}
+{"@id":"sub_00009AE0","symbol_ids":["sub_00009AE0"]}
+{"@id":"sub_00012000","symbol_ids":["sub_00012000"]}
+{"@id":"sub_000173BC","symbol_ids":["sub_000173BC"]}
+{"@id":"sub_0001FFBC","symbol_ids":["sub_0001FFBC"]}
+{"@id":"sub_00032800","symbol_ids":["sub_00032800"]}

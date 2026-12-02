@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":62048,"/size":80,"@id":"#ordinal209"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90276,"/size":16,"@id":"??$?8XUprocess_heap_deleter@wil@@@wistd@@YA_NAEBV?$unique_ptr@XUprocess_heap_deleter@wil@@@0@$$T@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":129080,"/size":252,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":207360,"/size":28,"@id":"?ResultFromWin32Bool@@YAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112972,"/size":180,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187892,"/size":236,"@id":"?evaluate@_tip_MruLookupTest@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141864,"/size":136,"@id":"InDelimitedList"}
-{"/cfg_edges":[],"/instructions":[],"/rva":164864,"/size":48,"@id":"SHSendMessageBroadcastW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78442,"/size":12,"@id":"_cexit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":158096,"/size":214,"@id":"`anonymous namespace'::ScaleDialogTemplate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62016,"/size":65,"@id":"#ordinal209"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164688,"/size":37,"@id":"SHSendMessageBroadcastW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41028,"/size":154,"@id":"sub_0000A044"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48752,"/size":50,"@id":"sub_0000BE70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121956,"/size":260,"@id":"sub_0001DC64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":171760,"/size":48,"@id":"sub_00029EF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185296,"/size":156,"@id":"sub_0002D3D0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188164,"/size":593,"@id":"sub_0002DF04"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205540,"/size":930,"@id":"sub_000322E4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227344,"/size":1895,"@id":"sub_00037810"}

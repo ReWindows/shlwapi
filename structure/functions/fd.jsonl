@@ -1,6 +1,7 @@
-{"@id":"#ordinal228","symbol_ids":["#ordinal228","ZoneCheckUrlA"]}
-{"@id":"?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z","symbol_ids":["?RetrieveUsageUnderLock@FeatureStateData@details_abi@wil@@AEAAXAEAUUsageIndexes@23@@Z"]}
-{"@id":"IDListContainerIsConsistent","symbol_ids":["IDListContainerIsConsistent"]}
-{"@id":"IStream_Write","symbol_ids":["IStream_Write","IStream_WriteStub"]}
-{"@id":"__imp_load_IsOS","symbol_ids":["__imp_load_IsOS"]}
-{"@id":"__imp_load_PSPropertyBag_WriteStream","symbol_ids":["__imp_load_PSPropertyBag_WriteStream"]}
+{"@id":"#ordinal228","symbol_ids":["#ordinal228"]}
+{"@id":"IStream_Write","symbol_ids":["IStream_Write"]}
+{"@id":"sub_00002944","symbol_ids":["sub_00002944"]}
+{"@id":"sub_000101A4","symbol_ids":["sub_000101A4"]}
+{"@id":"sub_000127A4","symbol_ids":["sub_000127A4"]}
+{"@id":"sub_000134FC","symbol_ids":["sub_000134FC"]}
+{"@id":"sub_000365D8","symbol_ids":["sub_000365D8"]}

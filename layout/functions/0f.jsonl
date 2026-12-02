@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":64944,"/size":16,"@id":"?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":114336,"/size":88,"@id":"?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20676,"/size":144,"@id":"?_LookupKnownTypeByExt@@YAPEBUKNOWNTYPE@@PEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85986,"/size":14,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174324,"/size":603,"@id":"RtlpFindVersionResource"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88608,"/size":32,"@id":"StrCSpnIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32260,"/size":92,"@id":"UninitializeShellKeys"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72407,"/size":18,"@id":"__imp_load_ILGetSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85860,"/size":18,"@id":"__imp_load_IsChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88752,"/size":7,"@id":"StrCSpnIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7456,"/size":12,"@id":"sub_00001D20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36400,"/size":27,"@id":"sub_00008E30"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73684,"/size":8,"@id":"sub_00011FD4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116060,"/size":337,"@id":"sub_0001C55C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135488,"/size":257,"@id":"sub_00021140"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183412,"/size":63,"@id":"sub_0002CC74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202208,"/size":9,"@id":"sub_000315E0"}

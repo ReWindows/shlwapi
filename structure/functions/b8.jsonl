@@ -1,9 +1,9 @@
-{"@id":"#ordinal20","symbol_ids":["#ordinal20","SHAddDataBlock"]}
-{"@id":"#ordinal344","symbol_ids":["#ordinal344","SHRegGetCLSIDKey"]}
-{"@id":"#ordinal4","symbol_ids":["#ordinal4","PathFileExistsDefExtW"]}
-{"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z","symbol_ids":["?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"]}
-{"@id":"?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z","symbol_ids":["?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z"]}
+{"@id":"#ordinal20","symbol_ids":["#ordinal20"]}
+{"@id":"#ordinal344","symbol_ids":["#ordinal344"]}
+{"@id":"#ordinal4","symbol_ids":["#ordinal4"]}
 {"@id":"PathMakePrettyW","symbol_ids":["PathMakePrettyW"]}
-{"@id":"__imp_load_GetPaletteEntries","symbol_ids":["__imp_load_GetPaletteEntries"]}
-{"@id":"__imp_load_LoadMenuW","symbol_ids":["__imp_load_LoadMenuW"]}
-{"@id":"__imp_load_PSPropertyBag_ReadUnknown","symbol_ids":["__imp_load_PSPropertyBag_ReadUnknown"]}
+{"@id":"sub_0000B1E0","symbol_ids":["sub_0000B1E0"]}
+{"@id":"sub_00012F70","symbol_ids":["sub_00012F70"]}
+{"@id":"sub_00016208","symbol_ids":["sub_00016208"]}
+{"@id":"sub_0001E73C","symbol_ids":["sub_0001E73C"]}
+{"@id":"sub_000394F0","symbol_ids":["sub_000394F0"]}

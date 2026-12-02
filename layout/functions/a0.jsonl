@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":208,"@id":"#ordinal21"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38928,"/size":240,"@id":"#ordinal456"}
-{"/cfg_edges":[],"/instructions":[],"/rva":178088,"/size":84,"@id":"??$?RV?$nvp@AEAE@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAE@1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":93604,"/size":40,"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":106472,"/size":56,"@id":"?EnterCriticalSection@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@PEAU_RTL_CRITICAL_SECTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229408,"/size":272,"@id":"GetSafeSaveStream"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89696,"/size":32,"@id":"UrlCanonicalizeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80853,"/size":18,"@id":"__imp_load_PathBuildRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123440,"/size":80,"@id":"wil_details_RtlUnregisterFeatureConfigurationChangeNotification"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33984,"/size":198,"@id":"#ordinal21"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38944,"/size":86,"@id":"#ordinal456"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89840,"/size":7,"@id":"UrlCanonicalizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43084,"/size":49,"@id":"sub_0000A84C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56676,"/size":316,"@id":"sub_0000DD64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104712,"/size":371,"@id":"sub_00019908"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186624,"/size":162,"@id":"sub_0002D900"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204624,"/size":42,"@id":"sub_00031F50"}

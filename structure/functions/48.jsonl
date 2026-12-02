@@ -1,7 +1,6 @@
-{"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z","symbol_ids":["?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"]}
-{"@id":"ApplyDefaultExts","symbol_ids":["ApplyDefaultExts"]}
-{"@id":"SHRegDeleteUSValueA","symbol_ids":["SHRegDeleteUSValueA","SHRegDeleteUSValueAStub"]}
-{"@id":"StringVPrintfWorkerW#1","symbol_ids":["StringVPrintfWorkerW"]}
-{"@id":"__scrt_dllmain_uninitialize_c","symbol_ids":["__scrt_dllmain_uninitialize_c"]}
-{"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_featureStateManager''"]}
-{"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_processLocalData''"]}
+{"@id":"SHRegDeleteUSValueA","symbol_ids":["SHRegDeleteUSValueA"]}
+{"@id":"sub_00016F54","symbol_ids":["sub_00016F54"]}
+{"@id":"sub_0001C460","symbol_ids":["sub_0001C460"]}
+{"@id":"sub_0001C9EC","symbol_ids":["sub_0001C9EC"]}
+{"@id":"sub_0002EFD0","symbol_ids":["sub_0002EFD0"]}
+{"@id":"sub_00031FCC","symbol_ids":["sub_00031FCC"]}

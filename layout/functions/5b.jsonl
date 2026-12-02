@@ -1,6 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":181840,"/size":48,"@id":"??1?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208020,"/size":60,"@id":"?SafeUnknownIncrementReference@Details@WRL@Microsoft@@YAKAECJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":185680,"/size":36,"@id":"?advance@read_buffer@tson@@QEAAPEAEXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":28800,"/size":336,"@id":"AssocQueryStringByKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":65456,"/size":32,"@id":"SHEnumKeyExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83977,"/size":139,"@id":"__imp_load_GetCurrentHwProfileW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":28688,"/size":317,"@id":"AssocQueryStringByKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65424,"/size":7,"@id":"SHEnumKeyExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121708,"/size":96,"@id":"sub_0001DB6C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":179520,"/size":108,"@id":"sub_0002BD40"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184136,"/size":148,"@id":"sub_0002CF48"}

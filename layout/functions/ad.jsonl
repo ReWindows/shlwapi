@@ -1,5 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":154696,"/size":252,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_GatePerf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":88768,"/size":32,"@id":"StrChrIA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195000,"/size":84,"@id":"TestReport"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79765,"/size":18,"@id":"__imp_load_SHSetThreadRef"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82288,"/size":18,"@id":"__imp_load_VariantInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88912,"/size":7,"@id":"StrChrIA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92444,"/size":37,"@id":"sub_0001691C"}

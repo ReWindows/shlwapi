@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":51936,"/size":148,"@id":"#ordinal173"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130300,"/size":84,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130916,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86448,"/size":32,"@id":"PathAddBackslashA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":79729,"/size":18,"@id":"__imp_load_IStream_Write"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82342,"/size":18,"@id":"__imp_load_SysAllocStringByteLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51904,"/size":140,"@id":"#ordinal173"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86592,"/size":7,"@id":"PathAddBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24220,"/size":18,"@id":"sub_00005E9C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83438,"/size":119,"@id":"sub_000145EE"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85090,"/size":119,"@id":"sub_00014C62"}
+{"/cfg_edges":[],"/instructions":[],"/rva":207228,"/size":192,"@id":"sub_0003297C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210860,"/size":154,"@id":"sub_000337AC"}

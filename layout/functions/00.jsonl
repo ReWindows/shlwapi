@@ -1,3 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":131376,"/size":316,"@id":"?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58256,"/size":32,"@id":"PathFileExistsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71216,"/size":32,"@id":"SHFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58224,"/size":7,"@id":"PathFileExistsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71360,"/size":7,"@id":"SHFormatDateTimeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24728,"/size":46,"@id":"sub_00006098"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77004,"/size":183,"@id":"sub_00012CCC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122600,"/size":173,"@id":"sub_0001DEE8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128544,"/size":60,"@id":"sub_0001F620"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128672,"/size":12,"@id":"sub_0001F6A0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220528,"/size":698,"@id":"sub_00035D70"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235848,"/size":268,"@id":"sub_00039948"}

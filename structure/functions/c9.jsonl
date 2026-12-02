@@ -1,9 +1,10 @@
-{"@id":"#ordinal269","symbol_ids":["#ordinal269","GUIDFromStringA"]}
-{"@id":"??$_InitializeHelper@V<lambda_fe718337787c493ce2d833414db25eba>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_fe718337787c493ce2d833414db25eba>@@@Z","symbol_ids":["??$_InitializeHelper@V<lambda_fe718337787c493ce2d833414db25eba>@@@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBGPEADAEBV<lambda_fe718337787c493ce2d833414db25eba>@@@Z"]}
-{"@id":"??$save_nothrow@AEAU_tip_BagsComparisonTest@@@tson@@YAXAEAVoutput_archive@0@AEAV?$nvp@AEAU_tip_BagsComparisonTest@@@0@@Z","symbol_ids":["??$save_nothrow@AEAU_tip_BagsComparisonTest@@@tson@@YAXAEAVoutput_archive@0@AEAV?$nvp@AEAU_tip_BagsComparisonTest@@@0@@Z"]}
-{"@id":"?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z","symbol_ids":["?GetEntirePrivateProfileStringAorW@@YAPEAXPEBX00H@Z"]}
-{"@id":"?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z","symbol_ids":["?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z"]}
-{"@id":"?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ","symbol_ids":["?_CanAccessFolderDefaultsBag@CViewStatePropertyBag@@AEAAHXZ"]}
+{"@id":"#ordinal269","symbol_ids":["#ordinal269"]}
 {"@id":"PathIsDirectoryW","symbol_ids":["PathIsDirectoryW"]}
-{"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA","PathUnExpandEnvStringsAStub"]}
-{"@id":"wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''","symbol_ids":["wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''"]}
+{"@id":"PathUnExpandEnvStringsA","symbol_ids":["PathUnExpandEnvStringsA"]}
+{"@id":"sub_0000C0D4","symbol_ids":["sub_0000C0D4"]}
+{"@id":"sub_00018164","symbol_ids":["sub_00018164"]}
+{"@id":"sub_0001F6B4","symbol_ids":["sub_0001F6B4"]}
+{"@id":"sub_0002456C","symbol_ids":["sub_0002456C"]}
+{"@id":"sub_00031D74","symbol_ids":["sub_00031D74"]}
+{"@id":"sub_00036110","symbol_ids":["sub_00036110"]}
+{"@id":"sub_0003A9E0","symbol_ids":["sub_0003A9E0"]}

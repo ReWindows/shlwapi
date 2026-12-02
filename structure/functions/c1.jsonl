@@ -1,5 +1,7 @@
-{"@id":"#ordinal348","symbol_ids":["#ordinal348","SHGetFileDescriptionW"]}
-{"@id":"??0?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@IEAA@XZ","symbol_ids":["??0?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@IEAA@XZ"]}
-{"@id":"IsUnregisterClassAPresent","symbol_ids":["IsUnregisterClassAPresent","IsUnregisterClassWPresent"]}
-{"@id":"PathIsUNCServerW","symbol_ids":["PathIsUNCServerW","PathIsUNCServerWStub"]}
+{"@id":"#ordinal348","symbol_ids":["#ordinal348"]}
+{"@id":"PathIsUNCServerW","symbol_ids":["PathIsUNCServerW"]}
 {"@id":"SHRegisterValidateTemplate","symbol_ids":["SHRegisterValidateTemplate"]}
+{"@id":"StrNCatW","symbol_ids":["StrNCatW"]}
+{"@id":"sub_00016E20","symbol_ids":["sub_00016E20"]}
+{"@id":"sub_00018A9C","symbol_ids":["sub_00018A9C"]}
+{"@id":"sub_00031064","symbol_ids":["sub_00031064"]}

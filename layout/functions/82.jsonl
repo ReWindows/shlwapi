@@ -1,6 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":198000,"/size":32,"@id":"#ordinal499"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47168,"/size":48,"@id":"?<lambda_invoker_cdecl>@<lambda_5f1dd388c03885d19ee806198d2ac5ef>@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123888,"/size":1120,"@id":"?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56176,"/size":32,"@id":"PathGetDriveNumberW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70272,"/size":32,"@id":"SHRegCloseUSKey"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122512,"/size":128,"@id":"wil_RtlStagingConfig_RecordFeatureUsage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197840,"/size":7,"@id":"#ordinal499"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56144,"/size":7,"@id":"PathGetDriveNumberW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70336,"/size":7,"@id":"SHRegCloseUSKey"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77196,"/size":14,"@id":"sub_00012D8C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77272,"/size":8,"@id":"sub_00012DD8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136300,"/size":62,"@id":"sub_0002146C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168580,"/size":414,"@id":"sub_00029284"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178120,"/size":112,"@id":"sub_0002B7C8"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178512,"/size":124,"@id":"sub_0002B950"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185616,"/size":155,"@id":"sub_0002D510"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225040,"/size":1794,"@id":"sub_00036F10"}

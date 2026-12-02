@@ -1,5 +1,5 @@
-{"@id":"?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z","symbol_ids":["?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z"]}
-{"@id":"?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ","symbol_ids":["?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXXZ"]}
-{"@id":"ConstructMessageStringA","symbol_ids":["ConstructMessageStringA"]}
-{"@id":"PathFileExistsDefExtAndAttributesA","symbol_ids":["PathFileExistsDefExtAndAttributesA"]}
-{"@id":"SHOpenRegStream2W","symbol_ids":["SHOpenRegStream2W","SHOpenRegStream2WStub"]}
+{"@id":"SHOpenRegStream2W","symbol_ids":["SHOpenRegStream2W"]}
+{"@id":"sub_00020820","symbol_ids":["sub_00020820"]}
+{"@id":"sub_00025884","symbol_ids":["sub_00025884"]}
+{"@id":"sub_0002E468","symbol_ids":["sub_0002E468"]}
+{"@id":"sub_0003650C","symbol_ids":["sub_0003650C"]}

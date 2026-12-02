@@ -1,8 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":176848,"/size":32,"@id":"#ordinal125"}
-{"/cfg_edges":[],"/instructions":[],"/rva":143684,"/size":208,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_55070915@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187488,"/size":32,"@id":"?evaluate@?$merged_data@U_tip_BagsComparisonTest@@U1@@details@tip2@@EEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":86864,"/size":32,"@id":"PathGetDriveNumberA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":89472,"/size":32,"@id":"StrStrNW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81836,"/size":18,"@id":"__imp_load_CoGetMalloc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":75820,"/size":28,"@id":"__report_rangecheckfailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":156056,"/size":153,"@id":"`anonymous namespace'::GetTextScaleFactor"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176672,"/size":7,"@id":"#ordinal125"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87008,"/size":7,"@id":"PathGetDriveNumberA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":89616,"/size":7,"@id":"StrStrNW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193352,"/size":35,"@id":"sub_0002F348"}

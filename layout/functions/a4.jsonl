@@ -1,6 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":200496,"/size":180,"@id":"??0CXMLPropStoreSaxParser@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":202256,"/size":16,"@id":"?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@W7EAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":210568,"/size":172,"@id":"?VarTypeFromStringCch@@YAJPEBGHPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":136368,"/size":216,"@id":"?_AllowExeVerb@@YAHPEBGPEBUQUERYEXECB@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":57840,"/size":32,"@id":"PathCommonPrefixW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51680,"/size":256,"@id":"SHPackDispParamsV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57808,"/size":7,"@id":"PathCommonPrefixW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51648,"/size":236,"@id":"SHPackDispParamsV"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98608,"/size":12,"@id":"sub_00018130"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177692,"/size":69,"@id":"sub_0002B61C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178240,"/size":129,"@id":"sub_0002B840"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182368,"/size":61,"@id":"sub_0002C860"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227184,"/size":154,"@id":"sub_00037770"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243031,"/size":27,"@id":"sub_0003B557"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243248,"/size":31,"@id":"sub_0003B630"}
