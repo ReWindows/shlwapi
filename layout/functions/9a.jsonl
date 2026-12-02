@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":111808,"/size":188,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24624,"/size":96,"@id":"AssocCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205556,"/size":92,"@id":"DPA_DestroyCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102288,"/size":288,"@id":"PathIsDirectoryA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":82224,"/size":32,"@id":"PathSkipRootA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32768,"/size":20,"@id":"StrRetToBufW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74312,"/size":44,"@id":"??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115204,"/size":188,"@id":"?_SetStr@ShStrW@@AEAAJPEBDK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30512,"/size":96,"@id":"AssocCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":210400,"/size":104,"@id":"DPA_DestroyCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93040,"/size":288,"@id":"PathIsDirectoryA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71232,"/size":32,"@id":"PathSkipRootA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35440,"/size":32,"@id":"StrRetToBufW"}

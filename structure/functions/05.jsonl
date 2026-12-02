@@ -4,6 +4,7 @@
 {"@id":"?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"DllMain","symbol_ids":["DllMain"]}
+{"@id":"SHIsLowMemoryMachine","symbol_ids":["SHIsLowMemoryMachine"]}
 {"@id":"SHRegQueryUSValueW","symbol_ids":["SHRegQueryUSValueW","SHRegQueryUSValueWStub"]}
 {"@id":"ShellMessageBoxA","symbol_ids":["ShellMessageBoxA"]}
 {"@id":"VariantChangeTypeForRead","symbol_ids":["VariantChangeTypeForRead"]}
@@ -11,4 +12,3 @@
 {"@id":"__imp_load_SHDeleteValueA","symbol_ids":["__imp_load_SHDeleteValueA"]}
 {"@id":"__imp_load_SHGetThreadRef","symbol_ids":["__imp_load_SHGetThreadRef"]}
 {"@id":"__imp_load_SHUnicodeToUnicode","symbol_ids":["__imp_load_SHUnicodeToUnicode"]}
-{"@id":"wil_details_NtUpdateWnfStateData","symbol_ids":["wil_details_NtUpdateWnfStateData"]}

@@ -37,7 +37,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetValue@CXMLPropStore@@UEAAJAEBU_tagpropertykey@@PEAUtagPROPVARIANT@@@Z
     virtual long GetValue(_tagpropertykey const &, tagPROPVARIANT *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?InitNew@CXMLPropStore@@UEAAJXZ
     virtual long InitNew();
     // Category: Method | Source: PDB Internal

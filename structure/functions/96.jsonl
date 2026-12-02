@@ -1,4 +1,5 @@
 {"@id":"?RecordLog@details@wil@@YAHJ@Z","symbol_ids":["?RecordLog@details@wil@@YAHJ@Z"]}
+{"@id":"BindCtx_SetMode","symbol_ids":["BindCtx_SetMode"]}
 {"@id":"SHDeleteEmptyKeyW","symbol_ids":["SHDeleteEmptyKeyW","SHDeleteEmptyKeyWStub"]}
 {"@id":"SHRegDeleteEmptyUSKeyA","symbol_ids":["SHRegDeleteEmptyUSKeyA","SHRegDeleteEmptyUSKeyAStub"]}
 {"@id":"SHRegGetBoolValueFromHKCUHKLM","symbol_ids":["SHRegGetBoolValueFromHKCUHKLM"]}

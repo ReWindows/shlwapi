@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":149196,"/size":212,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":200760,"/size":308,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":90568,"/size":80,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124720,"/size":608,"@id":"ShellMessageBoxW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":84656,"/size":32,"@id":"UrlCombineA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45280,"/size":52,"@id":"_ValidateImageBase"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42336,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
-{"/cfg_edges":[],"/instructions":[],"/rva":49314,"/size":18,"@id":"__imp_load_PropVariantClear"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153132,"/size":228,"@id":"??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62550,"/size":250,"@id":"?ConfigureDialogButtonsWithMessageBoxFlags@@YAJKPEAU_TASKDIALOGCONFIG@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82376,"/size":80,"@id":"?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":16,"@id":"?endDocument@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127312,"/size":608,"@id":"ShellMessageBoxW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73696,"/size":32,"@id":"UrlCombineA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49376,"/size":52,"@id":"_ValidateImageBase"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46361,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadBOOL"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53410,"/size":18,"@id":"__imp_load_PropVariantClear"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":160656,"/size":32,"@id":"#ordinal577"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56440,"/size":128,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":167304,"/size":48,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":81808,"/size":32,"@id":"PathParseIconLocationA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":52596,"/size":28,"@id":"__imp_load_DefWindowProcW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165184,"/size":32,"@id":"#ordinal577"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172600,"/size":56,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85672,"/size":104,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70848,"/size":32,"@id":"PathParseIconLocationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56740,"/size":28,"@id":"__imp_load_DefWindowProcW"}

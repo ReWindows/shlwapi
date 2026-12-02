@@ -1,7 +1,6 @@
 {"@id":"#ordinal186","symbol_ids":["#ordinal186","SHSimulateDrop"]}
 {"@id":"?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z","symbol_ids":["?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z"]}
 {"@id":"?Release@CBasePropertyBag@@UEAAKXZ","symbol_ids":["?Release@CBasePropertyBag@@UEAAKXZ"]}
-{"@id":"?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z","symbol_ids":["?ReportFailure_GetLastError@details@wil@@YAKPEAXIPEBD110W4FailureType@2@@Z"]}
 {"@id":"SHCopyKeyA","symbol_ids":["SHCopyKeyA","SHCopyKeyAStub"]}
 {"@id":"SHQueryValueExW","symbol_ids":["SHQueryValueExW","SHQueryValueExWStub"]}
 {"@id":"SHRegCreateUSKeyA","symbol_ids":["SHRegCreateUSKeyA","SHRegCreateUSKeyAStub"]}

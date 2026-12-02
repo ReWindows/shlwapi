@@ -7,4 +7,3 @@
 {"@id":"SHRegGetUSValueW","symbol_ids":["SHRegGetUSValueW","SHRegGetUSValueWStub"]}
 {"@id":"StringCchCatA","symbol_ids":["StringCchCatA"]}
 {"@id":"__imp_load_PSStrFormatByteSizeEx","symbol_ids":["__imp_load_PSStrFormatByteSizeEx"]}
-{"@id":"wil_details_RtlSubscribeWnfStateChangeNotification","symbol_ids":["wil_details_RtlSubscribeWnfStateChangeNotification"]}

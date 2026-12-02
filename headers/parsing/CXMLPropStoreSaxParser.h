@@ -24,28 +24,28 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?endElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z
     virtual long endElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?endPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z
     virtual long endPrefixMapping(unsigned short const *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?error@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z
     virtual long error(ISAXLocator *, unsigned short const *, long);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?fatalError@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z
     virtual long fatalError(ISAXLocator *, unsigned short const *, long);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ignorableWarning@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z
     virtual long ignorableWarning(ISAXLocator *, unsigned short const *, long);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ignorableWhitespace@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z
     virtual long ignorableWhitespace(unsigned short const *, int);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?processingInstruction@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z
     virtual long processingInstruction(unsigned short const *, int, unsigned short const *, int);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?putDocumentLocator@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@@Z
     virtual long putDocumentLocator(ISAXLocator *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?skippedEntity@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z
     virtual long skippedEntity(unsigned short const *, int);
     // Category: Method | Source: PDB Internal
@@ -54,7 +54,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?startElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0HPEAUISAXAttributes@@@Z
     virtual long startElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int, ISAXAttributes *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?startPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z
     virtual long startPrefixMapping(unsigned short const *, int, unsigned short const *, int);
 private:

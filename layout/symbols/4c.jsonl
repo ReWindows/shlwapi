@@ -1,15 +1,16 @@
-{"/rva":154560,"/size":0,"/vaddr":6442605504,"@id":"#ordinal127"}
-{"/rva":325375,"/size":0,"/vaddr":6442776319,"@id":"#ordinal298"}
-{"/rva":101168,"/size":0,"/vaddr":6442552112,"@id":"#ordinal5"}
-{"/rva":234912,"/size":0,"/vaddr":6442685856,"@id":"??_C@_1FC@LJBODJDM@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
-{"/rva":343016,"/size":0,"/vaddr":6442793960,"@id":"?g_tbCanAccessHKCULS@@3W4TRIBIT@@A"}
-{"/rva":39872,"/size":0,"/vaddr":6442490816,"@id":"PathUnquoteSpacesW"}
-{"/rva":84496,"/size":0,"/vaddr":6442535440,"@id":"StrToIntExA"}
-{"/rva":219096,"/size":0,"/vaddr":6442670040,"@id":"__imp_InitializeCriticalSectionEx"}
-{"/rva":362232,"/size":0,"/vaddr":6442813176,"@id":"__imp_SHRegSetPathA"}
-{"/rva":218736,"/size":0,"/vaddr":6442669680,"@id":"__imp_StrTrimW"}
-{"/rva":44208,"/size":376,"/vaddr":6442495152,"@id":"__report_gsfailure"}
-{"/rva":220208,"/size":0,"/vaddr":6442671152,"@id":"__xc_z"}
-{"/rva":45593,"/size":12,"/vaddr":6442496537,"@id":"_lock"}
-{"/procedure_size":44,"/rva":4096,"/size":44,"/vaddr":6442455040,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
-{"/rva":298760,"/size":0,"/vaddr":6442749704,"@id":"SHELL32_NULL_THUNK_DATA_DLN"}
+{"/rva":158912,"/size":0,"/vaddr":6442609856,"@id":"#ordinal127"}
+{"/rva":332703,"/size":0,"/vaddr":6442783647,"@id":"#ordinal298"}
+{"/rva":91920,"/size":0,"/vaddr":6442542864,"@id":"#ordinal5"}
+{"/rva":243184,"/size":0,"/vaddr":6442694128,"@id":"??_C@_1FC@LJBODJDM@?$AA?2?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":351152,"/size":0,"/vaddr":6442802096,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@_EEA"}
+{"/rva":351216,"/size":0,"/vaddr":6442802160,"@id":"?g_tbCanAccessHKCULS@@3W4TRIBIT@@A"}
+{"/rva":71456,"/size":0,"/vaddr":6442522400,"@id":"PathUnquoteSpacesW"}
+{"/rva":73536,"/size":0,"/vaddr":6442524480,"@id":"StrToIntExA"}
+{"/rva":227464,"/size":0,"/vaddr":6442678408,"@id":"__imp_InitializeCriticalSectionEx"}
+{"/rva":370440,"/size":0,"/vaddr":6442821384,"@id":"__imp_SHRegSetPathA"}
+{"/rva":227040,"/size":0,"/vaddr":6442677984,"@id":"__imp_StrTrimW"}
+{"/rva":48288,"/size":376,"/vaddr":6442499232,"@id":"__report_gsfailure"}
+{"/rva":228536,"/size":0,"/vaddr":6442679480,"@id":"__xc_z"}
+{"/rva":49670,"/size":12,"/vaddr":6442500614,"@id":"_lock"}
+{"/procedure_size":44,"/rva":4112,"/size":44,"/vaddr":6442455056,"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''"}
+{"/rva":306096,"/size":0,"/vaddr":6442757040,"@id":"SHELL32_NULL_THUNK_DATA_DLN"}

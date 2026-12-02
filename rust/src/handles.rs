@@ -8,6 +8,15 @@ pub struct ATL { _opaque: [u8; 0] }
 pub struct ATL_CComBSTR { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtr_class_CXMLPropStore { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_IObjectWithRegistryKey { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_IPropertyDescription { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtr_struct_IStream { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -17,6 +26,9 @@ pub struct ATL_CComPtr_struct_IXMLDOMAttribute { _opaque: [u8; 0] }
 pub struct ATL_CComPtr_struct_IXMLDOMDocument { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ATL_CComPtr_struct_IXMLDOMDocument2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ATL_CComPtr_struct_IXMLDOMElement { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -24,6 +36,9 @@ pub struct ATL_CComPtr_struct_IXMLDOMNode { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComPtr_struct_IXMLDOMNodeList { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct ATL_CComPtr_struct_IXMLDOMText { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ATL_CComVariant { _opaque: [u8; 0] }
@@ -101,6 +116,9 @@ pub struct CXmlPropSimpleXPathParser { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_ComPtr_class_CXMLPropStoreSaxParser { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_ComPtr_struct_IAutoComplete2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_ComPtr_struct_IContextMenuForProgInvoke { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -140,6 +158,9 @@ pub struct Microsoft_WRL_Details_DefaultModule_1 { _opaque: [u8; 0] }
 pub struct Microsoft_WRL_Details_ModuleBase { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct Microsoft_WRL_Details_RuntimeClassBaseT_2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct Microsoft_WRL_Details_RuntimeClassImpl_struct_Microsoft__WRL__RuntimeClassFlags_2___1__0__0__struct_ISAXContentHandler { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -167,7 +188,7 @@ pub struct ShStrW { _opaque: [u8; 0] }
 pub struct Windows_Internal_NativeString_class_Windows__Internal__CoTaskMemPolicy_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_0ae89f7ca77040da3af7dd229dfecfb4 { _opaque: [u8; 0] }
+pub struct lambda_0374aa0a5d1201b2358c6bce99369c58 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
@@ -176,16 +197,22 @@ pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
 pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_1c34188375db90f340125b75aaaf55b8 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_5035b992506f4af81a770c5842624510 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_5f1dd388c03885d19ee806198d2ac5ef { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_72f7f8dfba68a50f6bfa0de8aa5b9ff6 { _opaque: [u8; 0] }
+pub struct lambda_7231eddedfda81c4fc45d67c49edc006 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct lambda_c7de25ca03c6ef4abbadffd08df9d502 { _opaque: [u8; 0] }
+pub struct lambda_d51448ba32f8ef42e59400edd4566183 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }

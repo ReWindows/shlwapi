@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":85816,"/size":104,"@id":"??1SemaphoreValue@details_abi@wil@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123728,"/size":52,"@id":"?Free@CConvertStrW@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":206172,"/size":80,"@id":"?IERegGetValue@@YAJIPEAKPEAX00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":170176,"/size":96,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":155412,"/size":304,"@id":"?_GetOldDesktopViewStream@CDesktopUpgradePropertyBag@@AEAAPEAUIStream@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":33104,"/size":32,"@id":"PathGetArgsW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38576,"/size":32,"@id":"PathIsRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38480,"/size":32,"@id":"PathStripToRootW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51522,"/size":18,"@id":"__imp_load_SetMapMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126320,"/size":52,"@id":"?Free@CConvertStrW@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211080,"/size":80,"@id":"?IERegGetValue@@YAJIPEAKPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175504,"/size":112,"@id":"?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159620,"/size":304,"@id":"?_GetOldDesktopViewStream@CDesktopUpgradePropertyBag@@AEAAPEAUIStream@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36336,"/size":32,"@id":"PathGetArgsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36368,"/size":32,"@id":"PathIsRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43360,"/size":32,"@id":"PathStripToRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55618,"/size":18,"@id":"__imp_load_SetMapMode"}

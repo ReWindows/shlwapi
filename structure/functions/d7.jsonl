@@ -2,6 +2,7 @@
 {"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z","symbol_ids":["?ReleaseMutex@details@wil@@YAXPEAX@Z"]}
 {"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z","symbol_ids":["?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"]}
 {"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
+{"@id":"?endPrefixMapping@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z","symbol_ids":["?endPrefixMapping@CStubSaxParser2@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z","?endPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z"]}
 {"@id":"PathFileExistsAndAttributesW","symbol_ids":["PathFileExistsAndAttributesW"]}
 {"@id":"SHEnumValueW","symbol_ids":["SHEnumValueW","SHEnumValueWStub"]}
 {"@id":"__imp_load_IUnknown_Set","symbol_ids":["__imp_load_IUnknown_Set"]}

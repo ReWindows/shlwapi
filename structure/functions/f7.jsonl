@@ -2,6 +2,7 @@
 {"@id":"#ordinal201","symbol_ids":["#ordinal201","MayExecForward"]}
 {"@id":"#ordinal534","symbol_ids":["#ordinal534","SHPropertyBag_ReadBOOL"]}
 {"@id":"?Append@CComBSTR@ATL@@QEAAJPEBGH@Z","symbol_ids":["?Append@CComBSTR@ATL@@QEAAJPEBGH@Z"]}
+{"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FileExplorerDarkTheme@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z","symbol_ids":["?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_FileExplorerDarkTheme@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"]}
 {"@id":"?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z","symbol_ids":["?GetLocal@?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUThreadLocalData@23@_N@Z"]}
 {"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ","symbol_ids":["?ProcessShutdownInProgress@wil@@YA_NXZ"]}
 {"@id":"InitPropVariantFromStringEx","symbol_ids":["InitPropVariantFromStringEx"]}

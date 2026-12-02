@@ -1,16 +1,16 @@
-{"/rva":316701,"/size":0,"/vaddr":6442767645,"@id":"#ordinal104"}
-{"/rva":40868,"/size":160,"/vaddr":6442491812,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":280000,"/size":0,"/vaddr":6442730944,"@id":"??_C@_1HG@BEMFKIOF@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
-{"/rva":57220,"/size":52,"/vaddr":6442508164,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
-{"/rva":37936,"/size":0,"/vaddr":6442488880,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
-{"/rva":62968,"/size":160,"/vaddr":6442513912,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
-{"/rva":342800,"/size":0,"/vaddr":6442793744,"@id":"HotPatchSpareGlobal10"}
-{"/rva":140272,"/size":304,"/vaddr":6442591216,"@id":"SHMessageBoxCheckExA"}
-{"/rva":323462,"/size":0,"/vaddr":6442774406,"@id":"SHUnicodeToAnsiCP"}
-{"/rva":219176,"/size":0,"/vaddr":6442670120,"@id":"__imp_CreateEventExW"}
-{"/rva":218344,"/size":0,"/vaddr":6442669288,"@id":"__imp_PathIsUNCServerA"}
-{"/rva":51450,"/size":18,"/vaddr":6442502394,"@id":"__imp_load_CreateSolidBrush"}
-{"/rva":42390,"/size":18,"/vaddr":6442493334,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
-{"/rva":42462,"/size":18,"/vaddr":6442493406,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
-{"/procedure_size":25,"/rva":4272,"/size":25,"/vaddr":6442455216,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
-{"/rva":306432,"/size":0,"/vaddr":6442757376,"@id":"MrmCoreR_NULL_THUNK_DATA_DLB"}
+{"/rva":324029,"/size":0,"/vaddr":6442774973,"@id":"#ordinal104"}
+{"/rva":27040,"/size":240,"/vaddr":6442477984,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
+{"/rva":288368,"/size":0,"/vaddr":6442739312,"@id":"??_C@_1HG@BEMFKIOF@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
+{"/rva":98036,"/size":52,"/vaddr":6442548980,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":42896,"/size":0,"/vaddr":6442493840,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
+{"/rva":104916,"/size":144,"/vaddr":6442555860,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/procedure_size":167,"/rva":29524,"/size":167,"/vaddr":6442480468,"@id":"Microsoft::WRL::Details::TerminateMap"}
+{"/rva":144800,"/size":304,"/vaddr":6442595744,"@id":"SHMessageBoxCheckExA"}
+{"/rva":330790,"/size":0,"/vaddr":6442781734,"@id":"SHUnicodeToAnsiCP"}
+{"/rva":227480,"/size":0,"/vaddr":6442678424,"@id":"__imp_CreateEventExW"}
+{"/rva":226648,"/size":0,"/vaddr":6442677592,"@id":"__imp_PathIsUNCServerA"}
+{"/rva":55546,"/size":18,"/vaddr":6442506490,"@id":"__imp_load_CreateSolidBrush"}
+{"/rva":46415,"/size":18,"/vaddr":6442497359,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
+{"/rva":46487,"/size":18,"/vaddr":6442497431,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
+{"/procedure_size":25,"/rva":4352,"/size":25,"/vaddr":6442455296,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
+{"/rva":313768,"/size":0,"/vaddr":6442764712,"@id":"MrmCoreR_NULL_THUNK_DATA_DLB"}

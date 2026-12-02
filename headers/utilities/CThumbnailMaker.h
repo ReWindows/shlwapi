@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from shlwapi.dll by Windissect. 5 member(s).
+// Reconstructed from shlwapi.dll by Windissect. 6 member(s).
 class CThumbnailMaker {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,4 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Scale@CThumbnailMaker@@QEBAJPEAY02EIHPEAY02$$CBEIH@Z
     long Scale(unsigned char (*)[3], unsigned int, int, unsigned char const (*)[3], unsigned int, int) const;
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1CThumbnailMaker@@QEAA@XZ
+    ~CThumbnailMaker();
 };

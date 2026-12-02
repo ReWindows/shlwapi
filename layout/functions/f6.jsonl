@@ -1,9 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":118048,"/size":48,"@id":"#ordinal448"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142544,"/size":112,"@id":"#ordinal518"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69636,"/size":144,"@id":"??$EnsureCoalescedTimer@VEnabledStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVEnabledStateManager@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72156,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_FixBG18030CharTruncatedInDelDialog@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":59868,"/size":192,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38544,"/size":32,"@id":"PathFindNextComponentW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":102816,"/size":68,"@id":"PathIsSystemFolderA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45104,"/size":80,"@id":"_FindPESection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51890,"/size":18,"@id":"__imp_load_SetupDiEnumDeviceInterfaces"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121488,"/size":48,"@id":"#ordinal448"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147088,"/size":128,"@id":"#ordinal518"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101532,"/size":184,"@id":"?RecordFeatureUsage@FeatureStateData@details_abi@wil@@QEAA_NIW4wil_details_ServiceReportingKind@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43424,"/size":32,"@id":"PathFindNextComponentW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93568,"/size":68,"@id":"PathIsSystemFolderA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":49200,"/size":80,"@id":"_FindPESection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55986,"/size":18,"@id":"__imp_load_SetupDiEnumDeviceInterfaces"}
