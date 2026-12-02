@@ -5,5 +5,5 @@
 {"/rva":90776,"/size":152,"/vaddr":6442541720,"@id":"PathFileExistsDefExtAndAttributesA"}
 {"/rva":86320,"/size":0,"/vaddr":6442537264,"@id":"SHOpenRegStream2W"}
 {"/rva":286768,"/size":0,"/vaddr":6442737712,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
-{"/rva":173720,"/size":0,"/vaddr":6442624664,"@id":"__imp_SHRegDeleteEmptyUSKeyA"}
+{"/rva":173608,"/size":0,"/vaddr":6442624552,"@id":"__imp_SHRegDeleteEmptyUSKeyA"}
 {"/rva":321000,"/size":0,"/vaddr":6442771944,"@id":"__imp_SHReleaseThreadRef"}

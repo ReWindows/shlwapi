@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":122432,"/size":224,"@id":"#ordinal195"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51728,"/size":192,"@id":"#ordinal317"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121776,"/size":16,"@id":"#ordinal342"}
-{"/cfg_edges":[],"/instructions":[],"/rva":163940,"/size":168,"@id":"IContextMenu_SetInvokeVerbs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163928,"/size":168,"@id":"IContextMenu_SetInvokeVerbs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86288,"/size":16,"@id":"SHGetValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84720,"/size":16,"@id":"SHRegCreateUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69200,"/size":32,"@id":"__imp_load_SetWindowLongPtrA"}

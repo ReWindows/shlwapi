@@ -1,11 +1,11 @@
 {"/rva":52352,"/size":0,"/vaddr":6442503296,"@id":"#ordinal209"}
 {"/rva":275665,"/size":0,"/vaddr":6442726609,"@id":"#ordinal72"}
-{"/rva":194248,"/size":0,"/vaddr":6442645192,"@id":"??_C@_17ECHFBE@?$AA?$CK?$AA?4?$AA?$CK?$AA?$AA@"}
+{"/rva":194312,"/size":0,"/vaddr":6442645256,"@id":"??_C@_17ECHFBE@?$AA?$CK?$AA?4?$AA?$CK?$AA?$AA@"}
 {"/rva":240888,"/size":0,"/vaddr":6442691832,"@id":"??_C@_1CE@PNKGJIEC@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?$AA@"}
 {"/rva":4772,"/size":0,"/vaddr":6442455716,"@id":"?InternalRelease@?$ComPtr@UIPersistStreamInit@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":4772,"/size":0,"/vaddr":6442455716,"@id":"?InternalRelease@?$ComPtr@UIXMLDOMElement@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":53408,"/size":48,"/vaddr":6442504352,"@id":"SHSendMessageBroadcastW"}
-{"/rva":231376,"/size":0,"/vaddr":6442682320,"@id":"_GUID_00000116_0000_0000_c000_000000000046"}
+{"/rva":231440,"/size":0,"/vaddr":6442682384,"@id":"_GUID_00000116_0000_0000_c000_000000000046"}
 {"/rva":176032,"/size":0,"/vaddr":6442626976,"@id":"__guard_check_icall_fptr"}
 {"/rva":320424,"/size":0,"/vaddr":6442771368,"@id":"__imp_CoInitializeEx"}
 {"/rva":174280,"/size":0,"/vaddr":6442625224,"@id":"__imp_PathIsUNCServerShareW"}

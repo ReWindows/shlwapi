@@ -2,12 +2,12 @@
 {"/rva":235912,"/size":0,"/vaddr":6442686856,"@id":"??_C@_1BI@KIAFJAPF@?$AAa?$AAb?$AAo?$AAu?$AAt?$AA?3?$AAb?$AAl?$AAa?$AAn?$AAk?$AA?$AA@"}
 {"/rva":71456,"/size":0,"/vaddr":6442522400,"@id":"?characters@CStubSaxParser@@UEAAJPEBGH@Z"}
 {"/rva":83824,"/size":16,"/vaddr":6442534768,"@id":"PathAddExtensionWStub"}
-{"/rva":164968,"/size":184,"/vaddr":6442615912,"@id":"ResourceCStrToStrA"}
-{"/procedure_size":172,"/rva":158000,"/size":172,"/vaddr":6442608944,"@id":"RtlpFindNamedVerChild"}
-{"/rva":133520,"/size":0,"/vaddr":6442584464,"@id":"SHAllocShared"}
+{"/rva":164956,"/size":184,"/vaddr":6442615900,"@id":"ResourceCStrToStrA"}
+{"/procedure_size":172,"/rva":157984,"/size":172,"/vaddr":6442608928,"@id":"RtlpFindNamedVerChild"}
+{"/rva":133504,"/size":0,"/vaddr":6442584448,"@id":"SHAllocShared"}
 {"/rva":53488,"/size":0,"/vaddr":6442504432,"@id":"SHCreateThreadRef"}
 {"/rva":304152,"/size":0,"/vaddr":6442755096,"@id":"__hmod__SHELL32_dll"}
-{"/rva":175232,"/size":0,"/vaddr":6442626176,"@id":"__imp_GetWindowsDirectoryA"}
+{"/rva":175224,"/size":0,"/vaddr":6442626168,"@id":"__imp_GetWindowsDirectoryA"}
 {"/rva":172376,"/size":0,"/vaddr":6442623320,"@id":"__imp_SendNotifyMessageW"}
 {"/rva":174704,"/size":0,"/vaddr":6442625648,"@id":"__imp_StrSpnA"}
 {"/rva":70304,"/size":32,"/vaddr":6442521248,"@id":"__imp_load_SetupDiGetClassDevsW"}

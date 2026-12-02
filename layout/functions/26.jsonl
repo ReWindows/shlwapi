@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":167800,"/size":312,"@id":"??$_ExecuteForAllSubkeys@V<lambda_390c66c2908903922ef572b807d19e3b>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_390c66c2908903922ef572b807d19e3b>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":167788,"/size":312,"@id":"??$_ExecuteForAllSubkeys@V<lambda_390c66c2908903922ef572b807d19e3b>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_390c66c2908903922ef572b807d19e3b>@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108100,"/size":76,"@id":"??0CStrInW@@QEAA@PEBD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":148776,"/size":232,"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148760,"/size":232,"@id":"?WritePrivateProfileStringMultiW@@YAHPEBG0PEAGAEAVCStrUTF7@@00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51552,"/size":16,"@id":"SHGetValueW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122752,"/size":320,"@id":"SHMessageBoxCheckA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109488,"/size":64,"@id":"Shlwapi_StrCatW"}

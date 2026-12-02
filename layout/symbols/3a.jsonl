@@ -1,6 +1,6 @@
 {"/rva":4524,"/size":0,"/vaddr":6442455468,"@id":"?LoadStreamFromResourceHandle@@YAJPEAUHINSTANCE__@@PEAUHRSRC__@@PEAPEAUIStream@@@Z"}
 {"/rva":5584,"/size":200,"/vaddr":6442456528,"@id":"?RetrieveRootNodeAndNamespace@CStubSaxParser@@QEAAJPEAPEAG0@Z"}
-{"/rva":17536,"/size":0,"/vaddr":6442468480,"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
+{"/rva":17336,"/size":0,"/vaddr":6442468280,"@id":"?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"}
 {"/procedure_size":167,"/rva":103704,"/size":167,"/vaddr":6442554648,"@id":"CaseConvertPathExceptDBCS"}
 {"/rva":52752,"/size":176,"/vaddr":6442503696,"@id":"IUnknown_SetOwner"}
 {"/rva":84112,"/size":16,"/vaddr":6442535056,"@id":"PathIsRelativeAStub"}
@@ -10,7 +10,7 @@
 {"/rva":53136,"/size":0,"/vaddr":6442504080,"@id":"StrCmpCW"}
 {"/rva":183832,"/size":0,"/vaddr":6442634776,"@id":"_GUID_00000000_0000_0000_c000_000000000046"}
 {"/rva":319760,"/size":0,"/vaddr":6442770704,"@id":"__imp_PSPropertyBag_ReadStrAlloc"}
-{"/rva":175552,"/size":0,"/vaddr":6442626496,"@id":"__imp_PathCreateFromUrlAlloc"}
+{"/rva":175520,"/size":0,"/vaddr":6442626464,"@id":"__imp_PathCreateFromUrlAlloc"}
 {"/rva":174536,"/size":0,"/vaddr":6442625480,"@id":"__imp_StrStrW"}
 {"/rva":172056,"/size":0,"/vaddr":6442623000,"@id":"__imp_StretchDIBits"}
 {"/rva":67216,"/size":32,"/vaddr":6442518160,"@id":"__imp_load_ExpandEnvironmentStringsForUserA"}

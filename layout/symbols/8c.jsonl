@@ -1,4 +1,4 @@
-{"/rva":149184,"/size":0,"/vaddr":6442600128,"@id":"#ordinal295"}
+{"/rva":149168,"/size":0,"/vaddr":6442600112,"@id":"#ordinal295"}
 {"/rva":284304,"/size":0,"/vaddr":6442735248,"@id":"#ordinal434"}
 {"/rva":280222,"/size":0,"/vaddr":6442731166,"@id":"#ordinal602"}
 {"/rva":186400,"/size":0,"/vaddr":6442637344,"@id":"??_C@_1EK@JHOMBJFL@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAn?$AAt?$AAu?$AAs?$AAe?$AAr?$AA?9?$AAw?$AAi?$AAn?$AAd?$AAo?$AAw?$AAc?$AAl?$AAa?$AAs?$AAs?$AA?9?$AAl?$AA1@"}
@@ -7,5 +7,5 @@
 {"/rva":86464,"/size":16,"/vaddr":6442537408,"@id":"SHRegGetPathAStub"}
 {"/rva":320720,"/size":0,"/vaddr":6442771664,"@id":"__imp_SHDeleteEmptyKeyA"}
 {"/rva":174904,"/size":0,"/vaddr":6442625848,"@id":"__imp_StrTrimA"}
-{"/rva":173360,"/size":0,"/vaddr":6442624304,"@id":"__imp_TerminateProcess"}
+{"/rva":173400,"/size":0,"/vaddr":6442624344,"@id":"__imp_TerminateProcess"}
 {"/rva":59360,"/size":32,"/vaddr":6442510304,"@id":"__imp_load_PSPropertyBag_ReadSHORT"}

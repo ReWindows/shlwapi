@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":168448,"/size":51,"@id":"<lambda_390c66c2908903922ef572b807d19e3b>::operator()"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168436,"/size":51,"@id":"<lambda_390c66c2908903922ef572b807d19e3b>::operator()"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19492,"/size":48,"@id":"??8@YAHAEBU_tagpropertykey@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159488,"/size":160,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159472,"/size":160,"@id":"?Append@ShStrW@@QEAAJPEBGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101392,"/size":256,"@id":"AssocQueryKeyA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84096,"/size":16,"@id":"PathIsPrefixA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93744,"/size":68,"@id":"PathUnmakeSystemFolderA"}

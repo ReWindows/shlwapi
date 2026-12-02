@@ -1,4 +1,4 @@
-{"/rva":133600,"/size":0,"/vaddr":6442584544,"@id":"#ordinal11"}
+{"/rva":133584,"/size":0,"/vaddr":6442584528,"@id":"#ordinal11"}
 {"/rva":280530,"/size":0,"/vaddr":6442731474,"@id":"#ordinal321"}
 {"/rva":281062,"/size":0,"/vaddr":6442732006,"@id":"#ordinal385"}
 {"/rva":281160,"/size":0,"/vaddr":6442732104,"@id":"#ordinal387"}
@@ -6,10 +6,10 @@
 {"/rva":182432,"/size":0,"/vaddr":6442633376,"@id":"??_C@_17GMPJMPF@?$AA?$CF?$AAs?$AA?5?$AA?$AA@"}
 {"/rva":71376,"/size":16,"/vaddr":6442522320,"@id":"?Release@CXMLPropStore@@WBI@EAAKXZ"}
 {"/rva":98860,"/size":404,"/vaddr":6442549804,"@id":"?_TrySubst@@YAHAEAVShStrW@@PEBG@Z"}
-{"/procedure_size":66,"/rva":167272,"/size":66,"/vaddr":6442618216,"@id":"CharsToByte"}
-{"/rva":159296,"/size":192,"/vaddr":6442610240,"@id":"DllGetVersion"}
+{"/procedure_size":66,"/rva":167260,"/size":66,"/vaddr":6442618204,"@id":"CharsToByte"}
+{"/rva":159280,"/size":192,"/vaddr":6442610224,"@id":"DllGetVersion"}
 {"/rva":53648,"/size":16,"/vaddr":6442504592,"@id":"IsOSStub"}
-{"/rva":137904,"/size":16,"/vaddr":6442588848,"@id":"SHPropertyBag_WritePOINTL"}
+{"/rva":137888,"/size":16,"/vaddr":6442588832,"@id":"SHPropertyBag_WritePOINTL"}
 {"/rva":46704,"/size":0,"/vaddr":6442497648,"@id":"UrlIsW"}
 {"/rva":286968,"/size":0,"/vaddr":6442737912,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-obsolete-l1-3-0"}
 {"/rva":172176,"/size":0,"/vaddr":6442623120,"@id":"__imp_CreateCompatibleDC"}

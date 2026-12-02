@@ -1,10 +1,10 @@
-{"/rva":133056,"/size":0,"/vaddr":6442584000,"@id":"#ordinal120"}
+{"/rva":133040,"/size":0,"/vaddr":6442583984,"@id":"#ordinal120"}
 {"/rva":274074,"/size":0,"/vaddr":6442725018,"@id":"#ordinal37"}
 {"/rva":117760,"/size":0,"/vaddr":6442568704,"@id":"#ordinal436"}
 {"/rva":276554,"/size":0,"/vaddr":6442727498,"@id":"#ordinal96"}
-{"/rva":189344,"/size":0,"/vaddr":6442640288,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd?$AA?$AA@"}
+{"/rva":189408,"/size":0,"/vaddr":6442640352,"@id":"??_C@_19BDKLHPGC@?$AA?4?$AAc?$AAm?$AAd?$AA?$AA@"}
 {"/rva":239016,"/size":0,"/vaddr":6442689960,"@id":"??_C@_19GFDACHI@?$AAI?$AAn?$AAf?$AAo?$AA?$AA@"}
-{"/rva":192912,"/size":0,"/vaddr":6442643856,"@id":"??_C@_19LKKOIHJI@?$AA?4?$AAt?$AAm?$AAp?$AA?$AA@"}
+{"/rva":192976,"/size":0,"/vaddr":6442643920,"@id":"??_C@_19LKKOIHJI@?$AA?4?$AAt?$AAm?$AAp?$AA?$AA@"}
 {"/rva":57888,"/size":16,"/vaddr":6442508832,"@id":"SHRegGetUSValueWStub"}
 {"/rva":65376,"/size":32,"/vaddr":6442516320,"@id":"__imp_load_IStream_WriteStr"}
 {"/rva":64896,"/size":32,"/vaddr":6442515840,"@id":"__imp_load_SHRegGetIntW"}

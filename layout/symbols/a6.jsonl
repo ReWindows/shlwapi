@@ -1,10 +1,10 @@
 {"/rva":277431,"/size":0,"/vaddr":6442728375,"@id":"#ordinal309"}
 {"/rva":122240,"/size":0,"/vaddr":6442573184,"@id":"#ordinal541"}
 {"/rva":182120,"/size":0,"/vaddr":6442633064,"@id":"??_7CXMLPropStore@@6BIXMLPropertyStoreInit@@@"}
-{"/rva":142672,"/size":392,"/vaddr":6442593616,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
+{"/rva":142656,"/size":392,"/vaddr":6442593600,"@id":"?_CreateAttributes@CXMLPropStore@@IEAAJPEAUIXMLDOMElement@@PEAG@Z"}
 {"/procedure_size":139,"/rva":23536,"/size":139,"/vaddr":6442474480,"@id":"CViewStatePropertyBag::Write"}
-{"/procedure_size":513,"/rva":15424,"/size":513,"/vaddr":6442466368,"@id":"CXMLPropStoreSaxParser::characters"}
-{"/rva":132576,"/size":116,"/vaddr":6442583520,"@id":"IStream_WritePidl"}
+{"/procedure_size":513,"/rva":12144,"/size":513,"/vaddr":6442463088,"@id":"CXMLPropStoreSaxParser::characters"}
+{"/rva":132560,"/size":116,"/vaddr":6442583504,"@id":"IStream_WritePidl"}
 {"/rva":106848,"/size":80,"/vaddr":6442557792,"@id":"PathUnmakeSystemFolderW"}
 {"/rva":84768,"/size":16,"/vaddr":6442535712,"@id":"SHRegDeleteUSValueAStub"}
 {"/rva":39744,"/size":160,"/vaddr":6442490688,"@id":"SHWeakQueryInterface"}

@@ -1,8 +1,8 @@
 {"/rva":280208,"/size":0,"/vaddr":6442731152,"@id":"#ordinal470"}
 {"/rva":5288,"/size":136,"/vaddr":6442456232,"@id":"??0CStubSaxParser@@QEAA@XZ"}
-{"/rva":189312,"/size":0,"/vaddr":6442640256,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
+{"/rva":189376,"/size":0,"/vaddr":6442640320,"@id":"??_C@_19DOGDICKI@?$AA?4?$AAe?$AAx?$AAe?$AA?$AA@"}
 {"/rva":70960,"/size":16,"/vaddr":6442521904,"@id":"?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
-{"/rva":166336,"/size":544,"/vaddr":6442617280,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
+{"/rva":166324,"/size":544,"/vaddr":6442617268,"@id":"?_InitPropVariantFromParsedString@@YAJPEBGPEAUtagPROPVARIANT@@@Z"}
 {"/rva":46720,"/size":16,"/vaddr":6442497664,"@id":"PathFindExtensionWStub"}
 {"/rva":84128,"/size":16,"/vaddr":6442535072,"@id":"PathIsRootAStub"}
 {"/rva":84144,"/size":16,"/vaddr":6442535088,"@id":"PathIsSameRootAStub"}
@@ -10,7 +10,7 @@
 {"/rva":33564,"/size":108,"/vaddr":6442484508,"@id":"SHActivateContext"}
 {"/rva":84800,"/size":16,"/vaddr":6442535744,"@id":"SHRegEnumUSKeyAStub"}
 {"/rva":85440,"/size":16,"/vaddr":6442536384,"@id":"StrRChrAStub"}
-{"/rva":172816,"/size":0,"/vaddr":6442623760,"@id":"__imp_FindNextFileW"}
+{"/rva":172776,"/size":0,"/vaddr":6442623720,"@id":"__imp_FindNextFileW"}
 {"/rva":172592,"/size":0,"/vaddr":6442623536,"@id":"__imp_GetSubMenu"}
 {"/rva":173016,"/size":0,"/vaddr":6442623960,"@id":"__imp_MulDiv"}
 {"/rva":172416,"/size":0,"/vaddr":6442623360,"@id":"__imp_SetWindowTextA"}

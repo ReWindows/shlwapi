@@ -1,9 +1,9 @@
 {"/rva":282550,"/size":0,"/vaddr":6442733494,"@id":"#ordinal313"}
 {"/rva":122304,"/size":0,"/vaddr":6442573248,"@id":"#ordinal640"}
-{"/rva":192504,"/size":0,"/vaddr":6442643448,"@id":"??_C@_1BA@DEBFAPJE@?$AA?4?$AAm?$AAs?$AAh?$AAx?$AAm?$AAl?$AA?$AA@"}
-{"/rva":168512,"/size":48,"/vaddr":6442619456,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@VNil@Details@23@V5623@V5623@V5623@V5623@V5623@V5623@V5623@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/rva":192568,"/size":0,"/vaddr":6442643512,"@id":"??_C@_1BA@DEBFAPJE@?$AA?4?$AAm?$AAs?$AAh?$AAx?$AAm?$AAl?$AA?$AA@"}
+{"/rva":168496,"/size":48,"/vaddr":6442619440,"@id":"??_G?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@VNil@Details@23@V5623@V5623@V5623@V5623@V5623@V5623@V5623@@WRL@Microsoft@@UEAAPEAXI@Z"}
 {"/rva":71360,"/size":16,"/vaddr":6442522304,"@id":"?Release@CXMLPropStore@@WBA@EAAKXZ"}
-{"/rva":134316,"/size":288,"/vaddr":6442585260,"@id":"?_PruneMRUTree@CViewStatePropertyBag@@AEAAXXZ"}
+{"/rva":134300,"/size":288,"/vaddr":6442585244,"@id":"?_PruneMRUTree@CViewStatePropertyBag@@AEAAXXZ"}
 {"/rva":53616,"/size":0,"/vaddr":6442504560,"@id":"SHDeleteValueW"}
 {"/rva":53136,"/size":16,"/vaddr":6442504080,"@id":"StrCmpCWStub"}
 {"/rva":85456,"/size":16,"/vaddr":6442536400,"@id":"StrRChrIAStub"}
@@ -11,7 +11,7 @@
 {"/rva":286848,"/size":0,"/vaddr":6442737792,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-shlwapi-legacy-l1-1-0"}
 {"/rva":319864,"/size":0,"/vaddr":6442770808,"@id":"__imp_PSPropertyBag_ReadBOOL"}
 {"/rva":173280,"/size":0,"/vaddr":6442624224,"@id":"__imp_PathCchRemoveFileSpec"}
-{"/rva":173512,"/size":0,"/vaddr":6442624456,"@id":"__imp_RegQueryValueExW"}
+{"/rva":173480,"/size":0,"/vaddr":6442624424,"@id":"__imp_RegQueryValueExW"}
 {"/rva":175688,"/size":0,"/vaddr":6442626632,"@id":"__imp_RoOriginateError"}
 {"/rva":59456,"/size":32,"/vaddr":6442510400,"@id":"__imp_load_PSPropertyBag_WriteLONG"}
 {"/rva":64032,"/size":32,"/vaddr":6442514976,"@id":"__imp_load_SHRegSetPathA"}

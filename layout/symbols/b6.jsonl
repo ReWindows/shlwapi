@@ -4,10 +4,10 @@
 {"/rva":5048,"/size":0,"/vaddr":6442455992,"@id":"?InternalRelease@?$ComPtr@VCXMLPropStoreSaxParser@@@WRL@Microsoft@@IEAAKXZ"}
 {"/rva":71024,"/size":0,"/vaddr":6442521968,"@id":"?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z"}
 {"/procedure_size":62,"/rva":42164,"/size":62,"/vaddr":6442493108,"@id":"FreeViewStatePropertyBagCache"}
-{"/rva":132260,"/size":124,"/vaddr":6442583204,"@id":"IConnectionPoint_InvokeParamV"}
-{"/rva":137792,"/size":16,"/vaddr":6442588736,"@id":"SHPropertyBag_ReadUnknown"}
+{"/rva":132244,"/size":124,"/vaddr":6442583188,"@id":"IConnectionPoint_InvokeParamV"}
+{"/rva":137776,"/size":16,"/vaddr":6442588720,"@id":"SHPropertyBag_ReadUnknown"}
 {"/rva":85920,"/size":0,"/vaddr":6442536864,"@id":"UrlIsOpaqueW"}
 {"/rva":319888,"/size":0,"/vaddr":6442770832,"@id":"__imp_PSPropertyBag_WritePOINTL"}
 {"/rva":319696,"/size":0,"/vaddr":6442770640,"@id":"__imp_PSStrFormatByteSizeEx"}
-{"/rva":173824,"/size":0,"/vaddr":6442624768,"@id":"__imp_PathUnExpandEnvStringsW"}
+{"/rva":173840,"/size":0,"/vaddr":6442624784,"@id":"__imp_PathUnExpandEnvStringsW"}
 {"/rva":68112,"/size":32,"/vaddr":6442519056,"@id":"__imp_load_PropVariantCopy"}

@@ -1,9 +1,9 @@
 {"/rva":281286,"/size":0,"/vaddr":6442732230,"@id":"#ordinal417"}
 {"/rva":274591,"/size":0,"/vaddr":6442725535,"@id":"#ordinal52"}
-{"/rva":190556,"/size":0,"/vaddr":6442641500,"@id":"??_C@_04CHAOBCAN@?4?4?4?1?$AA@"}
+{"/rva":190620,"/size":0,"/vaddr":6442641564,"@id":"??_C@_04CHAOBCAN@?4?4?4?1?$AA@"}
 {"/rva":238112,"/size":0,"/vaddr":6442689056,"@id":"??_C@_1BI@PPEELMEM@?$AAD?$AAi?$AAs?$AAa?$AAb?$AAl?$AAe?$AAR?$AAI?$AAE?$AAD?$AA?$AA@"}
 {"/rva":184712,"/size":0,"/vaddr":6442635656,"@id":"??_C@_1CI@BNPGCIHJ@?$AA?$CF?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAF?$AAi?$AAl?$AAe?$AAs?$AA?$CI?$AAx?$AA8?$AA6?$AA?$CJ?$AA?$CF?$AA?$AA@"}
-{"/rva":131384,"/size":48,"/vaddr":6442582328,"@id":"?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AV?$SyncLockT@USRWLockExclusiveTraits@HandleTraits@Wrappers@WRL@Microsoft@@@Details@234@PEAU_RTL_SRWLOCK@@@Z"}
+{"/rva":131384,"/size":56,"/vaddr":6442582328,"@id":"?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AV?$SyncLockT@USRWLockExclusiveTraits@HandleTraits@Wrappers@WRL@Microsoft@@@Details@234@PEAU_RTL_SRWLOCK@@@Z"}
 {"/rva":97980,"/size":120,"/vaddr":6442548924,"@id":"?_AssocOpenRegKey@@YAJPEAUHKEY__@@PEBGKPEAPEAU1@H@Z"}
 {"/rva":21888,"/size":0,"/vaddr":6442472832,"@id":"IStream_Size"}
 {"/rva":260736,"/size":0,"/vaddr":6442711680,"@id":"__DELAY_IMPORT_DESCRIPTOR_msiltcfg_dll"}

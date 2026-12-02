@@ -6,7 +6,7 @@
 {"/rva":53792,"/size":16,"/vaddr":6442504736,"@id":"PathRemoveExtensionWStub"}
 {"/rva":52336,"/size":16,"/vaddr":6442503280,"@id":"PathRemoveFileSpecWStub"}
 {"/rva":86256,"/size":16,"/vaddr":6442537200,"@id":"SHEnumValueWStub"}
-{"/rva":133552,"/size":16,"/vaddr":6442584496,"@id":"SHGetSizeSharedStub"}
+{"/rva":133536,"/size":16,"/vaddr":6442584480,"@id":"SHGetSizeSharedStub"}
 {"/rva":62720,"/size":80,"/vaddr":6442513664,"@id":"_FindPESection"}
 {"/rva":305780,"/size":0,"/vaddr":6442756724,"@id":"__@@_PchSym_@00@hsvooUhsodzkrUhixUlyquivUznwGEUkireOlyq@shlwlib"}
 {"/rva":287108,"/size":0,"/vaddr":6442738052,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}

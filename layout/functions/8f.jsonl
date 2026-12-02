@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":95376,"/size":32,"@id":"#ordinal170"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36736,"/size":120,"@id":"#ordinal464"}
-{"/cfg_edges":[],"/instructions":[],"/rva":11148,"/size":605,"@id":"?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15324,"/size":605,"@id":"?_InitializeResultDPA@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99536,"/size":32,"@id":"AssocIsDangerous"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103704,"/size":167,"@id":"CaseConvertPathExceptDBCS#1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47376,"/size":368,"@id":"ConnectToConnectionPoint"}

@@ -1,10 +1,10 @@
 {"/rva":284277,"/size":0,"/vaddr":6442735221,"@id":"#ordinal135"}
 {"/rva":121792,"/size":0,"/vaddr":6442572736,"@id":"#ordinal363"}
-{"/rva":137920,"/size":0,"/vaddr":6442588864,"@id":"#ordinal526"}
-{"/rva":192072,"/size":0,"/vaddr":6442643016,"@id":"??_C@_19INIEGAMH@?$AA?4?$AAj?$AAs?$AAe?$AA?$AA@"}
-{"/rva":138608,"/size":368,"/vaddr":6442589552,"@id":"?Commit@CXMLPropStore@@UEAAJXZ"}
-{"/rva":149516,"/size":564,"/vaddr":6442600460,"@id":"?SHTraceSQMStream@@YAXPEBU_EVENT_DESCRIPTOR@@KPEAU_SHSQM_STREAM_ENTRY@@K@Z"}
-{"/rva":133872,"/size":144,"/vaddr":6442584816,"@id":"?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
+{"/rva":137904,"/size":0,"/vaddr":6442588848,"@id":"#ordinal526"}
+{"/rva":192136,"/size":0,"/vaddr":6442643080,"@id":"??_C@_19INIEGAMH@?$AA?4?$AAj?$AAs?$AAe?$AA?$AA@"}
+{"/rva":138592,"/size":368,"/vaddr":6442589536,"@id":"?Commit@CXMLPropStore@@UEAAJXZ"}
+{"/rva":149500,"/size":564,"/vaddr":6442600444,"@id":"?SHTraceSQMStream@@YAXPEBU_EVENT_DESCRIPTOR@@KPEAU_SHSQM_STREAM_ENTRY@@K@Z"}
+{"/rva":133856,"/size":144,"/vaddr":6442584800,"@id":"?_EnsureReadBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
 {"/rva":7200,"/size":0,"/vaddr":6442458144,"@id":"?_InitXPathProps@CXMLPropStore@@IEAAJXZ"}
 {"/procedure_size":251,"/rva":103880,"/size":251,"/vaddr":6442554824,"@id":"IsSystemSpecialCase#1"}
 {"/rva":47248,"/size":16,"/vaddr":6442498192,"@id":"PathGetCharTypeWStub"}

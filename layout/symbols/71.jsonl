@@ -1,11 +1,11 @@
 {"/rva":274716,"/size":0,"/vaddr":6442725660,"@id":"#ordinal369"}
 {"/rva":180152,"/size":0,"/vaddr":6442631096,"@id":"??_C@_1BA@PNAKKKJG@?$AAs?$AAc?$AAh?$AAe?$AAm?$AAa?$AAs?$AA?$AA@"}
-{"/rva":231880,"/size":0,"/vaddr":6442682824,"@id":"??_C@_1O@HBKDAIGN@?$AAP?$AAr?$AAo?$AAp?$AAI?$AAD?$AA?$AA@"}
+{"/rva":231944,"/size":0,"/vaddr":6442682888,"@id":"??_C@_1O@HBKDAIGN@?$AAP?$AAr?$AAo?$AAp?$AAI?$AAD?$AA?$AA@"}
 {"/procedure_size":415,"/rva":44912,"/size":415,"/vaddr":6442495856,"@id":"EnumConnectionPointSinks"}
 {"/rva":85648,"/size":16,"/vaddr":6442536592,"@id":"UrlApplySchemeWStub"}
 {"/rva":286568,"/size":0,"/vaddr":6442737512,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
 {"/rva":286748,"/size":0,"/vaddr":6442737692,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-rtlsupport-l1-2-0"}
-{"/rva":175576,"/size":0,"/vaddr":6442626520,"@id":"__imp_GetAcceptLanguagesW"}
+{"/rva":175544,"/size":0,"/vaddr":6442626488,"@id":"__imp_GetAcceptLanguagesW"}
 {"/rva":172208,"/size":0,"/vaddr":6442623152,"@id":"__imp_GetGlyphIndicesW"}
 {"/rva":320208,"/size":0,"/vaddr":6442771152,"@id":"__imp_SHLockShared"}
 {"/rva":60160,"/size":32,"/vaddr":6442511104,"@id":"__imp_load_InitPropVariantFromStringAsVector"}

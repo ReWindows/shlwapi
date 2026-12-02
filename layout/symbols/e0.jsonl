@@ -1,6 +1,6 @@
 {"/rva":281742,"/size":0,"/vaddr":6442732686,"@id":"#ordinal133"}
 {"/rva":275644,"/size":0,"/vaddr":6442726588,"@id":"#ordinal71"}
-{"/rva":188992,"/size":0,"/vaddr":6442639936,"@id":"??_C@_19PBJFKIJE@?$AA?4?$AAw?$AAm?$AAx?$AA?$AA@"}
+{"/rva":189056,"/size":0,"/vaddr":6442640000,"@id":"??_C@_19PBJFKIJE@?$AA?4?$AAw?$AAm?$AAx?$AA?$AA@"}
 {"/procedure_size":569,"/rva":7200,"/size":569,"/vaddr":6442458144,"@id":"CXMLPropStore::_InitXPathProps"}
 {"/rva":83840,"/size":16,"/vaddr":6442534784,"@id":"PathAppendAStub"}
 {"/rva":84064,"/size":16,"/vaddr":6442535008,"@id":"PathIsLFNFileSpecAStub"}
@@ -10,7 +10,7 @@
 {"/rva":84880,"/size":16,"/vaddr":6442535824,"@id":"SHRegGetUSValueAStub"}
 {"/rva":123984,"/size":112,"/vaddr":6442574928,"@id":"SHRegisterClassA"}
 {"/rva":46704,"/size":16,"/vaddr":6442497648,"@id":"UrlIsWStub"}
-{"/rva":175416,"/size":0,"/vaddr":6442626360,"@id":"__imp_PathCreateFromUrlW"}
+{"/rva":175440,"/size":0,"/vaddr":6442626384,"@id":"__imp_PathCreateFromUrlW"}
 {"/rva":175792,"/size":0,"/vaddr":6442626736,"@id":"__imp__XcptFilter"}
 {"/rva":62604,"/size":32,"/vaddr":6442513548,"@id":"atexit"}
 {"/rva":172864,"/size":0,"/vaddr":6442623808,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}

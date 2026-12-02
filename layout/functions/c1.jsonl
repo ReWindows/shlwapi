@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54672,"/size":824,"@id":"#ordinal348"}
-{"/cfg_edges":[],"/instructions":[],"/rva":16220,"/size":129,"@id":"??$_ExecuteForAllSubkeys@V<lambda_e974c21b25106426d4b8b7302ae6bfcd>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_e974c21b25106426d4b8b7302ae6bfcd>@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":168624,"/size":12,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12940,"/size":129,"@id":"??$_ExecuteForAllSubkeys@V<lambda_e974c21b25106426d4b8b7302ae6bfcd>@@@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@AEBV<lambda_e974c21b25106426d4b8b7302ae6bfcd>@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168608,"/size":12,"@id":"?AddRef@?$RuntimeClass@U?$InterfaceList@UISAXContentHandler@@VNil@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@U?$RuntimeClassFlags@$01@34@$00$0A@$0A@@Details@WRL@Microsoft@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":69044,"/size":92,"@id":"IsUnregisterClassAPresent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84240,"/size":16,"@id":"PathIsUNCServerW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70608,"/size":16,"@id":"PostMessageA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150736,"/size":256,"@id":"SHRegisterValidateTemplate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150720,"/size":256,"@id":"SHRegisterValidateTemplate"}

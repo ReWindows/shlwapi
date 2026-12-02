@@ -1,6 +1,6 @@
 {"/rva":83680,"/size":0,"/vaddr":6442534624,"@id":"#ordinal33"}
 {"/rva":280614,"/size":0,"/vaddr":6442731558,"@id":"#ordinal565"}
-{"/rva":305864,"/size":0,"/vaddr":6442756808,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
+{"/rva":305880,"/size":0,"/vaddr":6442756824,"@id":"?isInitialized@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@0_NA"}
 {"/rva":84048,"/size":16,"/vaddr":6442534992,"@id":"PathIsFileSpecAStub"}
 {"/rva":68240,"/size":32,"/vaddr":6442519184,"@id":"__imp_load_CoInitializeEx"}
 {"/rva":260968,"/size":0,"/vaddr":6442711912,"@id":"ADVAPI32_NULL_THUNK_DATA_DLN"}
