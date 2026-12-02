@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":26816,"/size":256,"@id":"#ordinal267"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39793,"/size":18,"@id":"__imp_load_SHRegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11328,"/size":112,"@id":"#ordinal267"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30116,"/size":92,"@id":"?_CopyStreamIntoBuff@CRegPropertyBag@@AEAAJPEAUIStream@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32144,"/size":32,"@id":"PathIsNetworkPathW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39408,"/size":32,"@id":"StrTrimW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50950,"/size":18,"@id":"__imp_load_GetDIBits"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47451,"/size":18,"@id":"__imp_load_SHEnumValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47868,"/size":18,"@id":"__imp_load_SHRegisterClassW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44619,"/size":21,"@id":"_amsg_exit"}

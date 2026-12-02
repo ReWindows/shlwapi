@@ -1,3 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":6768,"/size":320,"@id":"#ordinal260"}
-{"/cfg_edges":[],"/instructions":[],"/rva":13792,"/size":256,"@id":"#ordinal279"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40616,"/size":18,"@id":"__imp_load_SHStripMneumonicW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118224,"/size":48,"@id":"#ordinal279"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183316,"/size":80,"@id":"DPA_Destroy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64192,"/size":32,"@id":"UrlFixupW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41912,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadPOINTL"}
