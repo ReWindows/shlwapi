@@ -1,5 +1,6 @@
 {"@id":"#ordinal350","symbol_ids":["#ordinal350","GetFileVersionInfoSizeWrapW"]}
 {"@id":"?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ","symbol_ids":["?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ"]}
+{"@id":"?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z","symbol_ids":["?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z"]}
 {"@id":"PathIsDirectoryEmptyA","symbol_ids":["PathIsDirectoryEmptyA"]}
 {"@id":"SHDeleteEmptyKeyA","symbol_ids":["SHDeleteEmptyKeyA","SHDeleteEmptyKeyAStub"]}
 {"@id":"SHOpenRegStream2A","symbol_ids":["SHOpenRegStream2A","SHOpenRegStream2AStub"]}

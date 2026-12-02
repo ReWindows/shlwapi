@@ -1,6 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":158736,"/size":144,"@id":"#ordinal126"}
-{"/cfg_edges":[],"/instructions":[],"/rva":159072,"/size":32,"@id":"#ordinal510"}
-{"/cfg_edges":[],"/instructions":[],"/rva":40464,"/size":160,"@id":"?EnumInvokeCallback@@YAJPEAUIUnknown@@_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":147216,"/size":16,"@id":"WhichPlatform"}
-{"/cfg_edges":[],"/instructions":[],"/rva":130672,"/size":252,"@id":"_StrFromTimeInterval"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56240,"/size":18,"@id":"__imp_load_SendMessageA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159792,"/size":144,"@id":"#ordinal126"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160128,"/size":32,"@id":"#ordinal510"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168908,"/size":32,"@id":"??1?$MakeAllocator@VCXMLPropStoreSaxParser@@@Details@WRL@Microsoft@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41024,"/size":160,"@id":"?EnumInvokeCallback@@YAJPEAUIUnknown@@_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":147840,"/size":16,"@id":"WhichPlatform"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128208,"/size":252,"@id":"_StrFromTimeInterval"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56800,"/size":18,"@id":"__imp_load_SendMessageA"}

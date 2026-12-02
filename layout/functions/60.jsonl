@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":29476,"/size":48,"@id":"??1?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172656,"/size":284,"@id":"?Load@CXMLPropStore@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":32848,"/size":320,"@id":"SHCreateShellPalette"}
-{"/cfg_edges":[],"/instructions":[],"/rva":124720,"/size":112,"@id":"SHExpandEnvironmentStringsForSystemW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":72416,"/size":32,"@id":"StrCSpnW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42016,"/size":32,"@id":"StrRChrIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29652,"/size":48,"@id":"??1?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":173120,"/size":284,"@id":"?Load@CXMLPropStore@@UEAAJPEAUIPropertyBag@@PEAUIErrorLog@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33024,"/size":320,"@id":"SHCreateShellPalette"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122480,"/size":112,"@id":"SHExpandEnvironmentStringsForSystemW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75872,"/size":32,"@id":"StrCSpnW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42576,"/size":32,"@id":"StrRChrIW"}

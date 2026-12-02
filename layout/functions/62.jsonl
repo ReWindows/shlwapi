@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44368,"/size":176,"@id":"#ordinal173"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95456,"/size":96,"@id":"?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":74240,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99708,"/size":84,"@id":"?OnTimer@EnabledStateManager@details@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":43600,"/size":32,"@id":"PathAddBackslashA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":50815,"/size":18,"@id":"__imp_load_IStream_Write"}
-{"/cfg_edges":[],"/instructions":[],"/rva":53428,"/size":18,"@id":"__imp_load_SysAllocStringByteLen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44928,"/size":176,"@id":"#ordinal173"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77216,"/size":72,"@id":"??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44160,"/size":32,"@id":"PathAddBackslashA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51375,"/size":18,"@id":"__imp_load_IStream_Write"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53988,"/size":18,"@id":"__imp_load_SysAllocStringByteLen"}

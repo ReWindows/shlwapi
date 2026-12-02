@@ -1,15 +1,15 @@
-{"/rva":327030,"/size":0,"/vaddr":6442777974,"@id":"#ordinal492"}
-{"/rva":165312,"/size":0,"/vaddr":6442616256,"@id":"#ordinal508"}
-{"/rva":326598,"/size":0,"/vaddr":6442777542,"@id":"#ordinal576"}
-{"/rva":240392,"/size":0,"/vaddr":6442691336,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDe@"}
-{"/rva":236240,"/size":0,"/vaddr":6442687184,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
-{"/rva":241248,"/size":0,"/vaddr":6442692192,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp@"}
-{"/rva":128328,"/size":120,"/vaddr":6442579272,"@id":"DupAnsiToAnsi"}
-{"/rva":233984,"/size":0,"/vaddr":6442684928,"@id":"POLID_HighRiskFileTypes"}
-{"/rva":69888,"/size":0,"/vaddr":6442520832,"@id":"PathCanonicalizeA"}
-{"/rva":71808,"/size":0,"/vaddr":6442522752,"@id":"SHRegEnumUSValueA"}
-{"/rva":279352,"/size":0,"/vaddr":6442730296,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
-{"/procedure_size":309,"/rva":6604,"/size":309,"/vaddr":6442457548,"@id":"_PathUnExpandEnvStrings"}
-{"/rva":226768,"/size":0,"/vaddr":6442677712,"@id":"__imp_StrChrIA"}
-{"/rva":225544,"/size":0,"/vaddr":6442676488,"@id":"__imp_WritePrivateProfileStringW"}
-{"/procedure_size":32,"/rva":58935,"/size":32,"/vaddr":6442509879,"@id":"`operator new'::`1'::catch$0"}
+{"/rva":329254,"/size":0,"/vaddr":6442780198,"@id":"#ordinal492"}
+{"/rva":165728,"/size":0,"/vaddr":6442616672,"@id":"#ordinal508"}
+{"/rva":328822,"/size":0,"/vaddr":6442779766,"@id":"#ordinal576"}
+{"/rva":242632,"/size":0,"/vaddr":6442693576,"@id":"??_C@_0CJ@BLIJNFAO@?2StringFileInfo?2?$CF04X?$CF04X?2FileDe@"}
+{"/rva":236352,"/size":0,"/vaddr":6442687296,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
+{"/rva":243488,"/size":0,"/vaddr":6442694432,"@id":"??_C@_19LKBKABBO@?$AA?4?$AAg?$AAr?$AAp@"}
+{"/rva":125944,"/size":120,"/vaddr":6442576888,"@id":"DupAnsiToAnsi"}
+{"/rva":234064,"/size":0,"/vaddr":6442685008,"@id":"POLID_HighRiskFileTypes"}
+{"/rva":74000,"/size":0,"/vaddr":6442524944,"@id":"PathCanonicalizeA"}
+{"/rva":75328,"/size":0,"/vaddr":6442526272,"@id":"SHRegEnumUSValueA"}
+{"/rva":282824,"/size":0,"/vaddr":6442733768,"@id":"_GUID_00000117_0000_0000_c000_000000000046"}
+{"/procedure_size":309,"/rva":6556,"/size":309,"/vaddr":6442457500,"@id":"_PathUnExpandEnvStrings"}
+{"/rva":226952,"/size":0,"/vaddr":6442677896,"@id":"__imp_StrChrIA"}
+{"/rva":225616,"/size":0,"/vaddr":6442676560,"@id":"__imp_WritePrivateProfileStringW"}
+{"/procedure_size":32,"/rva":60199,"/size":32,"/vaddr":6442511143,"@id":"`operator new'::`1'::catch$0"}

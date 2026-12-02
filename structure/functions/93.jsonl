@@ -2,3 +2,4 @@
 {"@id":"?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z","symbol_ids":["?_GetGenericPropsNode@CXMLPropStore@@IEAAJPEAPEAUIXMLDOMNode@@@Z"]}
 {"@id":"SHSetValueA","symbol_ids":["SHSetValueA","SHSetValueAStub"]}
 {"@id":"__imp_load_SHCreateThreadRef","symbol_ids":["__imp_load_SHCreateThreadRef"]}
+{"@id":"_tlgWriteTransfer_EtwEventWriteTransfer","symbol_ids":["_tlgWriteTransfer_EtwEventWriteTransfer"]}

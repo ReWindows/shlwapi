@@ -1,7 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":44192,"/size":176,"@id":"#ordinal536"}
-{"/cfg_edges":[],"/instructions":[],"/rva":24500,"/size":76,"@id":"?StringCbLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197408,"/size":64,"@id":"?s_PropVariantResultClear@CXMLPropStoreSaxParser@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":122944,"/size":192,"@id":"PathIsContentTypeW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70336,"/size":32,"@id":"PathIsLFNFileSpecW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":56276,"/size":18,"@id":"__imp_load_GetWindowTextA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46091,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadBSTR"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44752,"/size":176,"@id":"#ordinal536"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58208,"/size":120,"@id":"?<lambda_invoker_cdecl>@<lambda_120d0c6b51dc644cb63ed5c7fc62f6c3>@@CA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":24664,"/size":72,"@id":"?StringCbLengthW@@YAJPEBG_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197856,"/size":64,"@id":"?s_PropVariantResultClear@CXMLPropStoreSaxParser@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121456,"/size":192,"@id":"PathIsContentTypeW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74288,"/size":32,"@id":"PathIsLFNFileSpecW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56836,"/size":18,"@id":"__imp_load_GetWindowTextA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46651,"/size":18,"@id":"__imp_load_PSPropertyBag_ReadBSTR"}

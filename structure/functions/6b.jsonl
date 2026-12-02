@@ -5,4 +5,5 @@
 {"@id":"StringCchCopyW","symbol_ids":["StringCchCopyW"]}
 {"@id":"_DllMainCRTStartup","symbol_ids":["_DllMainCRTStartup"]}
 {"@id":"__imp_load_SHCreateWorkerWindowW","symbol_ids":["__imp_load_SHCreateWorkerWindowW"]}
+{"@id":"_tlgEnableCallback","symbol_ids":["_tlgEnableCallback"]}
 {"@id":"wnsprintfA","symbol_ids":["wnsprintfA"]}
