@@ -1,12 +1,12 @@
-{"/rva":325088,"/size":0,"/vaddr":6442776032,"@id":"??_C@_1BO@PBBNDBNF@?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
-{"/rva":124472,"/size":256,"/vaddr":6442575416,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
+{"/rva":325216,"/size":0,"/vaddr":6442776160,"@id":"??_C@_1BO@PBBNDBNF@?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAF?$AAi?$AAl?$AAe?$AAI?$AAn?$AAf?$AAo@"}
+{"/rva":124376,"/size":256,"/vaddr":6442575320,"@id":"?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z"}
 {"/rva":397048,"/size":0,"/vaddr":6442847992,"@id":"?impl@?1??GetImpl@?$Feature@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@wil@@CAAEAV?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_10_NonSec@@@details@3@XZ@4V453@A"}
-{"/rva":175568,"/size":288,"/vaddr":6442626512,"@id":"GetStringType3ExW"}
+{"/rva":175472,"/size":288,"/vaddr":6442626416,"@id":"GetStringType3ExW"}
 {"/rva":36800,"/size":32,"/vaddr":6442487744,"@id":"SHExpandEnvironmentStringsWStub"}
-{"/rva":209008,"/size":32,"/vaddr":6442659952,"@id":"SHPropertyBag_WriteSHORT"}
-{"/rva":131088,"/size":32,"/vaddr":6442582032,"@id":"SHReleaseThreadRefStub"}
+{"/rva":208912,"/size":32,"/vaddr":6442659856,"@id":"SHPropertyBag_WriteSHORT"}
+{"/rva":130992,"/size":32,"/vaddr":6442581936,"@id":"SHReleaseThreadRefStub"}
 {"/rva":5952,"/size":32,"/vaddr":6442456896,"@id":"SHUnicodeToAnsiStub"}
-{"/rva":117616,"/size":0,"/vaddr":6442568560,"@id":"StrDupA"}
+{"/rva":117520,"/size":0,"/vaddr":6442568464,"@id":"StrDupA"}
 {"/rva":267208,"/size":0,"/vaddr":6442718152,"@id":"__imp_PathAddBackslashW"}
 {"/rva":267464,"/size":0,"/vaddr":6442718408,"@id":"__imp_PathAppendW"}
 {"/rva":267224,"/size":0,"/vaddr":6442718168,"@id":"__imp_PathIsFileSpecA"}
@@ -14,6 +14,6 @@
 {"/rva":419648,"/size":0,"/vaddr":6442870592,"@id":"__imp_SHEnumValueW"}
 {"/rva":57380,"/size":18,"/vaddr":6442508324,"@id":"__imp_load_GetSystemMetrics"}
 {"/rva":55122,"/size":18,"/vaddr":6442506066,"@id":"__imp_load_RegisterClassA"}
-{"/rva":351304,"/size":0,"/vaddr":6442802248,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":351376,"/size":0,"/vaddr":6442802320,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":351424,"/size":0,"/vaddr":6442802368,"@id":"api-ms-win-core-winrt-error-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":351496,"/size":0,"/vaddr":6442802440,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":420152,"/size":0,"/vaddr":6442871096,"@id":"ext-ms-win-ntuser-windowclass-l1-1-0_NULL_THUNK_DATA_DLA"}
