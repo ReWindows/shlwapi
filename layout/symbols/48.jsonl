@@ -1,18 +1,18 @@
-{"/rva":350566,"/size":0,"/vaddr":6442801510,"@id":"#ordinal188"}
-{"/rva":345953,"/size":0,"/vaddr":6442796897,"@id":"#ordinal70"}
-{"/rva":264424,"/size":0,"/vaddr":6442715368,"@id":"??_C@_13COJANIEC@?$AA0@"}
-{"/rva":304248,"/size":0,"/vaddr":6442755192,"@id":"??_C@_1BI@HCCAONKE@?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
-{"/rva":312960,"/size":0,"/vaddr":6442763904,"@id":"??_C@_1GO@CNDLDCGB@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
-{"/rva":253856,"/size":0,"/vaddr":6442704800,"@id":"??_C@_1IG@IMIHJMPD@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":358886,"/size":0,"/vaddr":6442809830,"@id":"#ordinal188"}
+{"/rva":354273,"/size":0,"/vaddr":6442805217,"@id":"#ordinal70"}
+{"/rva":272656,"/size":0,"/vaddr":6442723600,"@id":"??_C@_13COJANIEC@?$AA0@"}
+{"/rva":312432,"/size":0,"/vaddr":6442763376,"@id":"??_C@_1BI@HCCAONKE@?$AAF?$AAi?$AAl?$AAe?$AAV?$AAe?$AAr?$AAs?$AAi?$AAo?$AAn@"}
+{"/rva":321184,"/size":0,"/vaddr":6442772128,"@id":"??_C@_1GO@CNDLDCGB@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr@"}
+{"/rva":262064,"/size":0,"/vaddr":6442713008,"@id":"??_C@_1IG@IMIHJMPD@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":24520,"/size":304,"/vaddr":6442475464,"@id":"?IsValidDataBlock@@YAHPEAUtagDATABLOCKHEADER@@@Z"}
 {"/rva":14752,"/size":156,"/vaddr":6442465696,"@id":"?_EnsureUpgradeBag@CViewStatePropertyBag@@AEAAHKAEBU_GUID@@@Z"}
 {"/procedure_size":843,"/rva":7576,"/size":843,"/vaddr":6442458520,"@id":"ApplyDefaultExts"}
 {"/rva":36288,"/size":32,"/vaddr":6442487232,"@id":"PathParseIconLocationWStub"}
-{"/rva":84048,"/size":32,"/vaddr":6442534992,"@id":"SHCreateStreamOnFileWStub"}
-{"/rva":96496,"/size":0,"/vaddr":6442547440,"@id":"SHRegDeleteUSValueA"}
-{"/procedure_size":94,"/rva":83842,"/size":94,"/vaddr":6442534786,"@id":"StringVPrintfWorkerW#1"}
-{"/rva":248160,"/size":0,"/vaddr":6442699104,"@id":"__imp_GetWindowsDirectoryW"}
-{"/rva":393504,"/size":0,"/vaddr":6442844448,"@id":"__imp_VariantChangeType"}
-{"/rva":377752,"/size":0,"/vaddr":6442828696,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
-{"/procedure_size":12,"/rva":81600,"/size":12,"/vaddr":6442532544,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
-{"/procedure_size":12,"/rva":81504,"/size":12,"/vaddr":6442532448,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}
+{"/rva":92528,"/size":32,"/vaddr":6442543472,"@id":"SHCreateStreamOnFileWStub"}
+{"/rva":104976,"/size":0,"/vaddr":6442555920,"@id":"SHRegDeleteUSValueA"}
+{"/procedure_size":94,"/rva":92322,"/size":94,"/vaddr":6442543266,"@id":"StringVPrintfWorkerW#1"}
+{"/rva":256344,"/size":0,"/vaddr":6442707288,"@id":"__imp_GetWindowsDirectoryW"}
+{"/rva":405792,"/size":0,"/vaddr":6442856736,"@id":"__imp_VariantChangeType"}
+{"/rva":385944,"/size":0,"/vaddr":6442836888,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}
+{"/procedure_size":12,"/rva":90080,"/size":12,"/vaddr":6442541024,"@id":"wil::details::`dynamic atexit destructor for 'g_featureStateManager''"}
+{"/procedure_size":12,"/rva":89984,"/size":12,"/vaddr":6442540928,"@id":"wil::details::`dynamic atexit destructor for 'g_processLocalData''"}

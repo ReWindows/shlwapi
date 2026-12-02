@@ -1,5 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":187760,"/size":32,"@id":"#ordinal577"}
-{"/cfg_edges":[],"/instructions":[],"/rva":195224,"/size":56,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109816,"/size":96,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95920,"/size":32,"@id":"PathParseIconLocationA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196928,"/size":32,"@id":"#ordinal577"}
+{"/cfg_edges":[],"/instructions":[],"/rva":204392,"/size":56,"@id":"?InlineIsEqualGUID@@YAHAEBU_GUID@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78728,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_01_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118296,"/size":96,"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104400,"/size":32,"@id":"PathParseIconLocationA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57748,"/size":28,"@id":"__imp_load_DefWindowProcW"}

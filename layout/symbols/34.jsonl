@@ -1,16 +1,16 @@
-{"/rva":347719,"/size":0,"/vaddr":6442798663,"@id":"#ordinal104"}
+{"/rva":356039,"/size":0,"/vaddr":6442806983,"@id":"#ordinal104"}
 {"/rva":27360,"/size":196,"/vaddr":6442478304,"@id":"??0FeatureStateManager@details@wil@@QEAA@XZ"}
-{"/rva":311840,"/size":0,"/vaddr":6442762784,"@id":"??_C@_1HG@BEMFKIOF@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
-{"/rva":125332,"/size":52,"/vaddr":6442576276,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
+{"/rva":320064,"/size":0,"/vaddr":6442771008,"@id":"??_C@_1HG@BEMFKIOF@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd?$AAo@"}
+{"/rva":126756,"/size":52,"/vaddr":6442577700,"@id":"?GetSize@UsageIndexProperty@details_abi@wil@@QEBA_KXZ"}
 {"/rva":43888,"/size":0,"/vaddr":6442494832,"@id":"?InvokeWithCancelProc@@YAJPEAUIDispatch@@PEAUSHINVOKEPARAMS@@@Z"}
-{"/rva":132180,"/size":156,"/vaddr":6442583124,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
+{"/rva":133948,"/size":156,"/vaddr":6442584892,"@id":"?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z"}
 {"/procedure_size":167,"/rva":30068,"/size":167,"/vaddr":6442481012,"@id":"Microsoft::WRL::Details::TerminateMap"}
-{"/rva":167984,"/size":304,"/vaddr":6442618928,"@id":"SHMessageBoxCheckExA"}
-{"/rva":354480,"/size":0,"/vaddr":6442805424,"@id":"SHUnicodeToAnsiCP"}
-{"/rva":248032,"/size":0,"/vaddr":6442698976,"@id":"__imp_CreateEventExW"}
-{"/rva":247200,"/size":0,"/vaddr":6442698144,"@id":"__imp_PathIsUNCServerA"}
+{"/rva":177104,"/size":304,"/vaddr":6442628048,"@id":"SHMessageBoxCheckExA"}
+{"/rva":362800,"/size":0,"/vaddr":6442813744,"@id":"SHUnicodeToAnsiCP"}
+{"/rva":256224,"/size":0,"/vaddr":6442707168,"@id":"__imp_CreateEventExW"}
+{"/rva":255392,"/size":0,"/vaddr":6442706336,"@id":"__imp_PathIsUNCServerA"}
 {"/rva":56538,"/size":18,"/vaddr":6442507482,"@id":"__imp_load_CreateSolidBrush"}
 {"/rva":47407,"/size":18,"/vaddr":6442498351,"@id":"__imp_load_PSPropertyBag_WritePOINTL"}
 {"/rva":47479,"/size":18,"/vaddr":6442498423,"@id":"__imp_load_PSPropertyBag_WriteRECTL"}
 {"/procedure_size":25,"/rva":4368,"/size":25,"/vaddr":6442455312,"@id":"wil::details::`dynamic initializer for 'g_enabledStateManager''"}
-{"/rva":337448,"/size":0,"/vaddr":6442788392,"@id":"MrmCoreR_NULL_THUNK_DATA_DLB"}
+{"/rva":345760,"/size":0,"/vaddr":6442796704,"@id":"MrmCoreR_NULL_THUNK_DATA_DLB"}

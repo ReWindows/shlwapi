@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":160340,"/size":44,"@id":"?GetMsgBoxCheckRegPath@@YAPEBGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":182224,"/size":32,"@id":"SHFreeShared"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96784,"/size":32,"@id":"SHRegOpenUSKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169460,"/size":44,"@id":"?GetMsgBoxCheckRegPath@@YAPEBGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":191392,"/size":32,"@id":"SHFreeShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105264,"/size":32,"@id":"SHRegOpenUSKeyW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37216,"/size":32,"@id":"UrlIsNoHistoryW"}

@@ -7,3 +7,4 @@
 {"@id":"IsSystemSpecialCase","symbol_ids":["IsSystemSpecialCase"]}
 {"@id":"PathFileExistsW","symbol_ids":["PathFileExistsW","PathFileExistsWStub"]}
 {"@id":"__imp_load_SHOpenRegStream2W","symbol_ids":["__imp_load_SHOpenRegStream2W"]}
+{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}

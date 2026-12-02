@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":188292,"/size":164,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@123@AEBU_GUID@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190372,"/size":68,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":95360,"/size":32,"@id":"PathCreateFromUrlA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118176,"/size":352,"@id":"PathSetDlgItemPathA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96880,"/size":32,"@id":"SHRegQueryUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197460,"/size":164,"@id":"??$AsIID@V?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@@?$RuntimeClassBaseT@$01@Details@WRL@Microsoft@@KAJPEAV?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@123@AEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":199540,"/size":68,"@id":"??0CComVariant@ATL@@QEAA@PEAUIUnknown@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103840,"/size":32,"@id":"PathCreateFromUrlA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142448,"/size":352,"@id":"PathSetDlgItemPathA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105360,"/size":32,"@id":"SHRegQueryUSValueA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52576,"/size":18,"@id":"__imp_load_SHQueryValueExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4608,"/size":12,"@id":"`dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''"}

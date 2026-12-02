@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":43248,"/size":288,"@id":"#ordinal519"}
-{"/cfg_edges":[],"/instructions":[],"/rva":188240,"/size":32,"@id":"#ordinal578"}
-{"/cfg_edges":[],"/instructions":[],"/rva":151404,"/size":216,"@id":"??0CStrOutW@@QEAA@PEADH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":123464,"/size":40,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":103856,"/size":52,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":109628,"/size":56,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142404,"/size":76,"@id":"?_TryEnvSubst@@YAHAEAVShStrW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197408,"/size":32,"@id":"#ordinal578"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160524,"/size":216,"@id":"??0CStrOutW@@QEAA@PEADH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124896,"/size":40,"@id":"?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112336,"/size":52,"@id":"?GetLastErrorFailHr@details@wil@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118108,"/size":56,"@id":"?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151412,"/size":76,"@id":"?_TryEnvSubst@@YAHAEAVShStrW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5920,"/size":32,"@id":"SHStrDupW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48548,"/size":618,"@id":"__DllMainCRTStartup"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57171,"/size":18,"@id":"__imp_load_ReleaseDC"}
