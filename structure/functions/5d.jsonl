@@ -1,1 +1,3 @@
-{"@id":"__imp_load_SHWriteDataBlockList","symbol_ids":["__imp_load_SHWriteDataBlockList"]}
+{"@id":"PathIsContentTypeA","symbol_ids":["PathIsContentTypeA"]}
+{"@id":"StrCmpNA","symbol_ids":["StrCmpNA","StrCmpNAStub"]}
+{"@id":"StrToInt64ExW","symbol_ids":["StrToInt64ExW","StrToInt64ExWStub"]}

@@ -1,3 +1,10 @@
-{"/rva":37160,"/size":0,"/vaddr":6442488104,"@id":"IsSHCreatePropertyStoreOnXMLPresent"}
-{"/rva":22624,"/size":272,"/vaddr":6442473568,"@id":"SKSetValueW_Forwarder"}
-{"/rva":94848,"/size":0,"/vaddr":6442545792,"@id":"__imp_IUnknown_QueryServiceExec"}
+{"/rva":278166,"/size":0,"/vaddr":6442729110,"@id":"#ordinal341"}
+{"/rva":280305,"/size":0,"/vaddr":6442731249,"@id":"#ordinal376"}
+{"/rva":243736,"/size":0,"/vaddr":6442694680,"@id":"??_C@_0BD@MLKENMFK@TaskDialogIndirect@"}
+{"/rva":191840,"/size":0,"/vaddr":6442642784,"@id":"??_C@_1CG@IMCEDDEK@?$AAB?$AAa?$AAg?$AAs?$AA?2?$AAA?$AAl?$AAl?$AAF?$AAo?$AAl?$AAd?$AAe?$AAr?$AAs@"}
+{"/rva":33696,"/size":160,"/vaddr":6442484640,"@id":"SHGetMenuFromID"}
+{"/rva":66880,"/size":16,"/vaddr":6442517824,"@id":"SHOpenRegStreamAStub"}
+{"/rva":95840,"/size":144,"/vaddr":6442546784,"@id":"StringCchCopyW#1"}
+{"/rva":310352,"/size":0,"/vaddr":6442761296,"@id":"WPP_REGISTRATION_GUIDS"}
+{"/rva":323968,"/size":0,"/vaddr":6442774912,"@id":"__imp_PSPropertyBag_ReadRECTL"}
+{"/rva":38623,"/size":18,"/vaddr":6442489567,"@id":"__imp_load_PSPropertyBag_WriteStr"}

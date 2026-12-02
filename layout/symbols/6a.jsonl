@@ -1,8 +1,16 @@
-{"/rva":45600,"/size":0,"/vaddr":6442496544,"@id":"??_C@_1EG@HDCIEOMI@?$AAS?$AAH?$AAE?$AAx?$AAp?$AAa?$AAn?$AAd?$AAE?$AAn?$AAv?$AAi?$AAr?$AAo?$AAn@"}
-{"/rva":37244,"/size":0,"/vaddr":6442488188,"@id":"IsAssocCreatePresent"}
-{"/rva":37328,"/size":84,"/vaddr":6442488272,"@id":"IsSHGetInverseCMAPPresent"}
-{"/rva":77317,"/size":0,"/vaddr":6442528261,"@id":"StrCmpIW"}
-{"/rva":81150,"/size":0,"/vaddr":6442532094,"@id":"UrlUnescapeA"}
-{"/rva":81264,"/size":0,"/vaddr":6442532208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-eventing-provider-l1-1-0"}
-{"/rva":38525,"/size":18,"/vaddr":6442489469,"@id":"__imp_load_MayQSForward"}
-{"/rva":38435,"/size":18,"/vaddr":6442489379,"@id":"__imp_load_SHIsExpandableFolder"}
+{"/rva":283556,"/size":0,"/vaddr":6442734500,"@id":"#ordinal356"}
+{"/rva":279022,"/size":0,"/vaddr":6442729966,"@id":"#ordinal368"}
+{"/rva":288951,"/size":0,"/vaddr":6442739895,"@id":"#ordinal502"}
+{"/rva":199648,"/size":0,"/vaddr":6442650592,"@id":"??_C@_19BBFGAFEC@?$AA?4?$AAh?$AAp?$AAj@"}
+{"/rva":237664,"/size":0,"/vaddr":6442688608,"@id":"??_C@_19OGDDIBJJ@?$AAb?$AAy?$AAt?$AAe@"}
+{"/rva":247056,"/size":0,"/vaddr":6442698000,"@id":"??_C@_1BI@CNEGPLEC@?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AAT?$AAa?$AAb@"}
+{"/rva":237744,"/size":0,"/vaddr":6442688688,"@id":"??_C@_1O@LPCNCNGG@?$AAu?$AAi?$AAn?$AAt?$AA6?$AA4@"}
+{"/rva":192896,"/size":0,"/vaddr":6442643840,"@id":"CLSID_XMLPropertyStore"}
+{"/procedure_size":328,"/rva":128024,"/size":328,"/vaddr":6442578968,"@id":"CXMLPropStoreSaxParser::_ExecuteForAllSubkeys<<lambda_3c597c234693fb915e2b87e16ce091e3> >"}
+{"/rva":39545,"/size":12,"/vaddr":6442490489,"@id":"RtlWakeAllConditionVariable"}
+{"/rva":127296,"/size":16,"/vaddr":6442578240,"@id":"SHPropertyBag_ReadLONG"}
+{"/rva":4944,"/size":0,"/vaddr":6442455888,"@id":"StrCmpIW"}
+{"/rva":57792,"/size":0,"/vaddr":6442508736,"@id":"UrlUnescapeA"}
+{"/rva":185104,"/size":0,"/vaddr":6442636048,"@id":"__imp_GetCurrentThread"}
+{"/rva":44164,"/size":18,"/vaddr":6442495108,"@id":"__imp_load_SHCreateStreamOnFileA"}
+{"/rva":194192,"/size":0,"/vaddr":6442645136,"@id":"__sz_msiltcfg_dll"}

@@ -1,2 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":10448,"/size":256,"@id":"#ordinal179"}
-{"/cfg_edges":[],"/instructions":[],"/rva":20352,"/size":240,"@id":"IUnknown_GetWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34096,"/size":160,"@id":"#ordinal179"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95984,"/size":128,"@id":"#ordinal23"}
+{"/cfg_edges":[],"/instructions":[],"/rva":60032,"/size":68,"@id":"?GetCurrentModuleName@details@wil@@YAPEBDXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152104,"/size":192,"@id":"?_NodeFromXPath@CXMLPropStore@@IEAAJPEBGAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21040,"/size":272,"@id":"IUnknown_GetWindow"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45869,"/size":18,"@id":"__imp_load_CLSIDFromProgID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45887,"/size":18,"@id":"__imp_load_CLSIDFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43485,"/size":18,"@id":"__imp_load_SHUnicodeToAnsi"}
