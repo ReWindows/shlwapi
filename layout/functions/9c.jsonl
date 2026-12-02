@@ -1,4 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":191104,"/size":48,"@id":"#ordinal198"}
-{"/cfg_edges":[],"/instructions":[],"/rva":58464,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":142820,"/size":52,"@id":"?WilApi_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117888,"/size":32,"@id":"SHRegWriteUSValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146720,"/size":48,"@id":"#ordinal198"}
+{"/cfg_edges":[],"/instructions":[],"/rva":104640,"/size":112,"@id":"?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82704,"/size":32,"@id":"SHRegWriteUSValueA"}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":188256,"/size":64,"@id":"#ordinal540"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87228,"/size":148,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":256980,"/size":347,"@id":"IERegInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":117184,"/size":32,"@id":"PathUnquoteSpacesA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":201840,"/size":160,"@id":"RtlpGetFirstVerChild"}
-{"/cfg_edges":[],"/instructions":[],"/rva":118944,"/size":32,"@id":"UrlCompareA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":144064,"/size":64,"@id":"#ordinal540"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94776,"/size":100,"@id":"?wil_details_GetKernelBaseProcAddress@@YAP6A_JXZPEBD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67956,"/size":347,"@id":"IERegInit"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82032,"/size":32,"@id":"PathUnquoteSpacesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156972,"/size":160,"@id":"RtlpGetFirstVerChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83952,"/size":32,"@id":"UrlCompareA"}

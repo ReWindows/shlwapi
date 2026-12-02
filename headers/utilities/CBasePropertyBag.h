@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from shlwapi.dll by Windissect. 17 member(s).
+// Reconstructed from shlwapi.dll by Windissect. 18 member(s).
 class CBasePropertyBag {
 public:
     // Category: Refcount | Source: PDB Internal
@@ -31,4 +31,8 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Write@CBasePropertyBag@@UEAAJKPEAUtagPROPBAG2@@PEAUtagVARIANT@@@Z
     virtual long Write(unsigned long, tagPROPBAG2*, tagVARIANT *);
+protected:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CBasePropertyBag@@IEAA@K@Z
+    CBasePropertyBag(unsigned long);
 };

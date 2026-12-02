@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from shlwapi.dll by Windissect. 29 member(s).
+// Reconstructed from shlwapi.dll by Windissect. 31 member(s).
 class CViewStatePropertyBag {
 public:
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CViewStatePropertyBag@@QEAA@XZ
+    CViewStatePropertyBag();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Init@CViewStatePropertyBag@@QEAAJPEBU_ITEMIDLIST_ABSOLUTE@@PEBGK@Z
     long Init(_ITEMIDLIST_ABSOLUTE const *, unsigned short const *, unsigned long);
@@ -69,14 +72,17 @@ private:
     // Symbol: ?_PruneMRUTree@CViewStatePropertyBag@@AEAAXXZ
     void _PruneMRUTree();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?_ReadPidlBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z
-    long _ReadPidlBag(unsigned short const *, tagVARIANT *, IErrorLog *);
+    // Symbol: ?_ReadFolderDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z
+    long _ReadFolderDefaultsBag(unsigned short const *, tagVARIANT *, IErrorLog *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_ReadGlobalDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z
+    long _ReadGlobalDefaultsBag(unsigned short const *, tagVARIANT *, IErrorLog *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?_ReadUpgradeBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z
     long _ReadUpgradeBag(unsigned short const *, tagVARIANT *, IErrorLog *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?_ReadUserDefaultsBag@CViewStatePropertyBag@@AEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z
-    long _ReadUserDefaultsBag(unsigned short const *, tagVARIANT *, IErrorLog *);
+    // Symbol: ?_ResetTryAgainFlag@CViewStatePropertyBag@@AEAAXXZ
+    void _ResetTryAgainFlag();
     // Category: Method | Source: PDB Internal
     // Symbol: ?s_ClearRegKey@CViewStatePropertyBag@@CAJPEAUHKEY__@@KPEBG@Z
     static long s_ClearRegKey(HKEY__*, unsigned long, unsigned short const *);

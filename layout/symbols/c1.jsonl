@@ -1,8 +1,9 @@
-{"/rva":38560,"/size":0,"/vaddr":6442489504,"@id":"#ordinal348"}
-{"/rva":285472,"/size":0,"/vaddr":6442736416,"@id":"??_C@_19MOLOCKB@?$AA?4?$AAm?$AAa?$AAm@"}
-{"/rva":55140,"/size":0,"/vaddr":6442506084,"@id":"IsUnregisterClassAPresent"}
-{"/rva":44592,"/size":32,"/vaddr":6442495536,"@id":"PathAddBackslashAStub"}
-{"/rva":103776,"/size":0,"/vaddr":6442554720,"@id":"PathIsUNCServerW"}
-{"/rva":248976,"/size":288,"/vaddr":6442699920,"@id":"SHRegisterValidateTemplate"}
-{"/rva":175472,"/size":80,"/vaddr":6442626416,"@id":"StrNCatW"}
-{"/rva":271008,"/size":0,"/vaddr":6442721952,"@id":"__imp_SHRegQueryInfoUSKeyW"}
+{"/rva":17712,"/size":0,"/vaddr":6442468656,"@id":"#ordinal348"}
+{"/rva":167164,"/size":20,"/vaddr":6442618108,"@id":"??0?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@UISAXErrorHandler@@@Details@WRL@Microsoft@@IEAA@XZ"}
+{"/rva":234856,"/size":0,"/vaddr":6442685800,"@id":"??_C@_19MOLOCKB@?$AA?4?$AAm?$AAa?$AAm@"}
+{"/rva":77300,"/size":0,"/vaddr":6442528244,"@id":"IsUnregisterClassAPresent"}
+{"/rva":80640,"/size":32,"/vaddr":6442531584,"@id":"PathAddBackslashAStub"}
+{"/rva":64688,"/size":0,"/vaddr":6442515632,"@id":"PathIsUNCServerW"}
+{"/rva":199328,"/size":288,"/vaddr":6442650272,"@id":"SHRegisterValidateTemplate"}
+{"/rva":132816,"/size":80,"/vaddr":6442583760,"@id":"StrNCatW"}
+{"/rva":225744,"/size":0,"/vaddr":6442676688,"@id":"__imp_SHRegQueryInfoUSKeyW"}

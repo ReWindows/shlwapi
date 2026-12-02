@@ -4,7 +4,6 @@
 {"@id":"?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z"]}
 {"@id":"?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z","symbol_ids":["?UnsubscribeProcessWideUsageFlush@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"]}
 {"@id":"DllMain","symbol_ids":["DllMain"]}
-{"@id":"SHIsLowMemoryMachine","symbol_ids":["SHIsLowMemoryMachine"]}
 {"@id":"SHRegQueryUSValueW","symbol_ids":["SHRegQueryUSValueW","SHRegQueryUSValueWStub"]}
 {"@id":"ShellMessageBoxA","symbol_ids":["ShellMessageBoxA"]}
 {"@id":"VariantChangeTypeForRead","symbol_ids":["VariantChangeTypeForRead"]}

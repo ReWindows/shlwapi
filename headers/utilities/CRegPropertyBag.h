@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from shlwapi.dll by Windissect. 8 member(s).
+// Reconstructed from shlwapi.dll by Windissect. 9 member(s).
 class CRegPropertyBag {
 public:
     // Category: Method | Source: PDB Internal
@@ -14,6 +14,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?_CopyStreamIntoBuff@CRegPropertyBag@@AEAAJPEAUIStream@@PEAEK@Z
     long _CopyStreamIntoBuff(IStream *, unsigned char *, unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_GetStreamSize@CRegPropertyBag@@AEAAJPEAUIStream@@PEAK@Z
+    long _GetStreamSize(IStream *, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?_ReadBinary@CRegPropertyBag@@AEAAJPEBGPEAUtagVARIANT@@GK@Z
     long _ReadBinary(unsigned short const *, tagVARIANT *, unsigned short, unsigned long);

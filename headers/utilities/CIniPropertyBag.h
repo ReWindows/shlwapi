@@ -4,9 +4,9 @@
 // Reconstructed from shlwapi.dll by Windissect. 7 member(s).
 class CIniPropertyBag {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Init@CIniPropertyBag@@QEAAJPEAUICachedPrivateProfile@@PEBG@Z
-    long Init(ICachedPrivateProfile *, unsigned short const *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0CIniPropertyBag@@QEAA@K@Z
+    CIniPropertyBag(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Read@CIniPropertyBag@@UEAAJPEBGPEAUtagVARIANT@@PEAUIErrorLog@@@Z
     virtual long Read(unsigned short const *, tagVARIANT *, IErrorLog *);

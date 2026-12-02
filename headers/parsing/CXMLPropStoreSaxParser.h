@@ -24,28 +24,28 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?endElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0H@Z
     virtual long endElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?endPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z
     virtual long endPrefixMapping(unsigned short const *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?error@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z
     virtual long error(ISAXLocator *, unsigned short const *, long);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?fatalError@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z
     virtual long fatalError(ISAXLocator *, unsigned short const *, long);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?ignorableWarning@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@PEBGJ@Z
     virtual long ignorableWarning(ISAXLocator *, unsigned short const *, long);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?ignorableWhitespace@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z
     virtual long ignorableWhitespace(unsigned short const *, int);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?processingInstruction@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z
     virtual long processingInstruction(unsigned short const *, int, unsigned short const *, int);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?putDocumentLocator@CXMLPropStoreSaxParser@@UEAAJPEAUISAXLocator@@@Z
     virtual long putDocumentLocator(ISAXLocator *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?skippedEntity@CXMLPropStoreSaxParser@@UEAAJPEBGH@Z
     virtual long skippedEntity(unsigned short const *, int);
     // Category: Method | Source: PDB Internal
@@ -54,7 +54,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?startElement@CXMLPropStoreSaxParser@@UEAAJPEBGH0H0HPEAUISAXAttributes@@@Z
     virtual long startElement(unsigned short const *, int, unsigned short const *, int, unsigned short const *, int, ISAXAttributes *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?startPrefixMapping@CXMLPropStoreSaxParser@@UEAAJPEBGH0H@Z
     virtual long startPrefixMapping(unsigned short const *, int, unsigned short const *, int);
 private:
@@ -67,9 +67,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?_AddEntryForOpenMetadata@CXMLPropStoreSaxParser@@AEAAJPEAUHKEY__@@@Z
     long _AddEntryForOpenMetadata(HKEY__*);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?_AddResourceSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUHINSTANCE__@@HPEBG1PEAUIXMLDOMSchemaCollection2@@@Z
-    long _AddResourceSchemaToCollection(HINSTANCE__*, int, unsigned short const *, unsigned short const *, IXMLDOMSchemaCollection2*);
     // Category: Method | Source: PDB Internal
     // Symbol: ?_AddSchemaToCollection@CXMLPropStoreSaxParser@@AEAAJPEAUIXMLDOMDocument2@@PEBGPEAUIXMLDOMSchemaCollection2@@@Z
     long _AddSchemaToCollection(IXMLDOMDocument2*, unsigned short const *, IXMLDOMSchemaCollection2*);
@@ -97,6 +94,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?_LoadResourceString@CXMLPropStoreSaxParser@@AEAAJPEBG0PEAG_K@Z
     long _LoadResourceString(unsigned short const *, unsigned short const *, unsigned short *, uint64_t);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?_ReportEvent@CXMLPropStoreSaxParser@@AEAAXPEBGHH@Z
+    void _ReportEvent(unsigned short const *, int, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?_RetrieveRootNodeAndNamespace@CXMLPropStoreSaxParser@@AEAAJPEAUIStream@@PEAPEAG1@Z
     long _RetrieveRootNodeAndNamespace(IStream *, unsigned short * *, unsigned short * *);

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":204768,"/size":32,"@id":"#ordinal265"}
-{"/cfg_edges":[],"/instructions":[],"/rva":39920,"/size":160,"@id":"#ordinal287"}
-{"/cfg_edges":[],"/instructions":[],"/rva":172896,"/size":108,"@id":"#ordinal413"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211132,"/size":252,"@id":"??$ReportFailure_Msg@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":213780,"/size":276,"@id":"??1CXMLPropStoreSaxParser@@EEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":214464,"/size":48,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@UISAXErrorHandler@@@WRL@Microsoft@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":236988,"/size":308,"@id":"?_LoadResourceString@CXMLPropStoreSaxParser@@AEAAJPEBG0PEAG_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":36016,"/size":20,"@id":"PathRemoveBackslashW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":159424,"/size":32,"@id":"#ordinal265"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51248,"/size":224,"@id":"#ordinal287"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131744,"/size":108,"@id":"#ordinal413"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165528,"/size":252,"@id":"??$ReportFailure_Msg@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168092,"/size":228,"@id":"??1CXMLPropStoreSaxParser@@EEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168704,"/size":48,"@id":"??_E?$RuntimeClass@U?$RuntimeClassFlags@$01@WRL@Microsoft@@UISAXContentHandler@@UISAXErrorHandler@@@WRL@Microsoft@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188996,"/size":308,"@id":"?_LoadResourceString@CXMLPropStoreSaxParser@@AEAAJPEBG0PEAG_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51472,"/size":32,"@id":"PathRemoveBackslashW"}

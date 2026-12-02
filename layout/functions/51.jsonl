@@ -1,7 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":42464,"/size":80,"@id":"#ordinal209"}
-{"/cfg_edges":[],"/instructions":[],"/rva":132492,"/size":36,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_RTL_CRITICAL_SECTION@@P6AXPEAU1@@Z$1?LeaveCriticalSection@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":61056,"/size":232,"@id":"?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ImplVal@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":83672,"/size":224,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_ValConf@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":141272,"/size":172,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":5024,"/size":44,"@id":"SHSendMessageBroadcastW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":99160,"/size":185,"@id":"`anonymous namespace'::ScaleDialogTemplate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62048,"/size":80,"@id":"#ordinal209"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84468,"/size":16,"@id":"??$?8XUprocess_heap_deleter@wil@@@wistd@@YA_NAEBV?$unique_ptr@XUprocess_heap_deleter@wil@@@0@$$T@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":174112,"/size":28,"@id":"?ResultFromWin32Bool@@YAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127880,"/size":136,"@id":"InDelimitedList"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146816,"/size":48,"@id":"SHSendMessageBroadcastW"}
