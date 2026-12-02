@@ -1,5 +1,5 @@
-{"/rva":375954,"/size":0,"/vaddr":6442826898,"@id":"#ordinal141"}
-{"/rva":366051,"/size":0,"/vaddr":6442816995,"@id":"#ordinal51"}
+{"/rva":375970,"/size":0,"/vaddr":6442826914,"@id":"#ordinal141"}
+{"/rva":366067,"/size":0,"/vaddr":6442817011,"@id":"#ordinal51"}
 {"/rva":45184,"/size":0,"/vaddr":6442496128,"@id":"#ordinal536"}
 {"/rva":60160,"/size":128,"/vaddr":6442511104,"@id":"?<lambda_invoker_cdecl>@<lambda_120d0c6b51dc644cb63ed5c7fc62f6c3>@@CA@XZ"}
 {"/rva":279624,"/size":0,"/vaddr":6442730568,"@id":"??_C@_19FBNAJGAK@?$AA?4?$AAr?$AAm?$AAi@"}
@@ -7,12 +7,12 @@
 {"/rva":86192,"/size":148,"/vaddr":6442537136,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_Dcr_23_05_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":89596,"/size":148,"/vaddr":6442540540,"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_24_12_NonSec@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"}
 {"/rva":24824,"/size":72,"/vaddr":6442475768,"@id":"?StringCbLengthW@@YAJPEBG_KPEA_K@Z"}
-{"/rva":240448,"/size":64,"/vaddr":6442691392,"@id":"?s_PropVariantResultClear@CXMLPropStoreSaxParser@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}
-{"/rva":114704,"/size":32,"/vaddr":6442565648,"@id":"IsCharSpaceAStub"}
-{"/rva":169392,"/size":192,"/vaddr":6442620336,"@id":"PathIsContentTypeW"}
-{"/rva":115184,"/size":0,"/vaddr":6442566128,"@id":"PathIsLFNFileSpecW"}
-{"/rva":117440,"/size":32,"/vaddr":6442568384,"@id":"StrStrNWStub"}
-{"/rva":377876,"/size":0,"/vaddr":6442828820,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":241696,"/size":64,"/vaddr":6442692640,"@id":"?s_PropVariantResultClear@CXMLPropStoreSaxParser@@CAHPEAUPROPVALUERESULT@@PEAX@Z"}
+{"/rva":115344,"/size":32,"/vaddr":6442566288,"@id":"IsCharSpaceAStub"}
+{"/rva":170032,"/size":192,"/vaddr":6442620976,"@id":"PathIsContentTypeW"}
+{"/rva":115824,"/size":0,"/vaddr":6442566768,"@id":"PathIsLFNFileSpecW"}
+{"/rva":118080,"/size":32,"/vaddr":6442569024,"@id":"StrStrNWStub"}
+{"/rva":377892,"/size":0,"/vaddr":6442828836,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":267504,"/size":0,"/vaddr":6442718448,"@id":"__imp_PathStripPathW"}
 {"/rva":266960,"/size":0,"/vaddr":6442717904,"@id":"__imp_SHRegDeleteUSValueA"}
 {"/rva":268456,"/size":0,"/vaddr":6442719400,"@id":"__imp_SetEvent"}

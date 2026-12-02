@@ -1,6 +1,6 @@
 {"/rva":44160,"/size":0,"/vaddr":6442495104,"@id":"#ordinal178"}
-{"/rva":371550,"/size":0,"/vaddr":6442822494,"@id":"#ordinal329"}
-{"/rva":107120,"/size":0,"/vaddr":6442558064,"@id":"#ordinal481"}
+{"/rva":371566,"/size":0,"/vaddr":6442822510,"@id":"#ordinal329"}
+{"/rva":107760,"/size":0,"/vaddr":6442558704,"@id":"#ordinal481"}
 {"/rva":60304,"/size":20,"/vaddr":6442511248,"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z"}
 {"/rva":285680,"/size":0,"/vaddr":6442736624,"@id":"??_C@_19LBDCJILD@?$AA?4?$AAc?$AAr?$AAt@"}
 {"/rva":333128,"/size":0,"/vaddr":6442784072,"@id":"??_C@_1BI@PEPNHFIJ@?$AAP?$AAr?$AAo?$AAg?$AAr?$AAa?$AAm?$AAs?$AAT?$AAa?$AAb@"}
@@ -11,7 +11,7 @@
 {"/rva":44320,"/size":32,"/vaddr":6442495264,"@id":"PathStripToRootWStub"}
 {"/rva":31728,"/size":192,"/vaddr":6442482672,"@id":"SHRemoveDataBlock"}
 {"/rva":36128,"/size":32,"/vaddr":6442487072,"@id":"UrlEscapeWStub"}
-{"/rva":117792,"/size":32,"/vaddr":6442568736,"@id":"UrlGetLocationAStub"}
+{"/rva":118432,"/size":32,"/vaddr":6442569376,"@id":"UrlGetLocationAStub"}
 {"/rva":57286,"/size":18,"/vaddr":6442508230,"@id":"__imp_load_GetWindowThreadProcessId"}
 {"/rva":51951,"/size":18,"/vaddr":6442502895,"@id":"__imp_load_SHEnumValueW"}
 {"/rva":53294,"/size":18,"/vaddr":6442504238,"@id":"__imp_load_SHWindowsPolicyGetValue"}

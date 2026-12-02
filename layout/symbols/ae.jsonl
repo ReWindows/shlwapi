@@ -1,6 +1,6 @@
-{"/rva":366746,"/size":0,"/vaddr":6442817690,"@id":"#ordinal299"}
-{"/rva":202224,"/size":0,"/vaddr":6442653168,"@id":"#ordinal366"}
-{"/rva":372376,"/size":0,"/vaddr":6442823320,"@id":"#ordinal440"}
+{"/rva":366762,"/size":0,"/vaddr":6442817706,"@id":"#ordinal299"}
+{"/rva":203472,"/size":0,"/vaddr":6442654416,"@id":"#ordinal366"}
+{"/rva":372392,"/size":0,"/vaddr":6442823336,"@id":"#ordinal440"}
 {"/rva":29056,"/size":32,"/vaddr":6442480000,"@id":"??1?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@IEAA@XZ"}
 {"/rva":286672,"/size":0,"/vaddr":6442737616,"@id":"??_C@_19PPBDOHLC@?$AA?4?$AAs?$AAc?$AAf@"}
 {"/rva":325496,"/size":0,"/vaddr":6442776440,"@id":"??_C@_1BE@CKKDHEH@?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn@"}
@@ -8,10 +8,10 @@
 {"/rva":326432,"/size":0,"/vaddr":6442777376,"@id":"??_C@_1CK@NJCDOKAF@?$AAt?$AAa?$AAr?$AAg?$AAe?$AAt?$AAN?$AAa?$AAm?$AAe?$AAs?$AAp?$AAa?$AAc?$AAe@"}
 {"/rva":25188,"/size":0,"/vaddr":6442476132,"@id":"?_ProcessDetach@@YAXH@Z"}
 {"/rva":42464,"/size":80,"/vaddr":6442493408,"@id":"FDSA_Destroy"}
-{"/rva":114992,"/size":0,"/vaddr":6442565936,"@id":"PathCreateFromUrlAlloc"}
-{"/rva":116928,"/size":0,"/vaddr":6442567872,"@id":"StrChrNIW"}
-{"/rva":117952,"/size":0,"/vaddr":6442568896,"@id":"UrlIsA"}
+{"/rva":115632,"/size":0,"/vaddr":6442566576,"@id":"PathCreateFromUrlAlloc"}
+{"/rva":117568,"/size":0,"/vaddr":6442568512,"@id":"StrChrNIW"}
+{"/rva":118592,"/size":0,"/vaddr":6442569536,"@id":"UrlIsA"}
 {"/rva":418440,"/size":0,"/vaddr":6442869384,"@id":"__imp_PSPropertyBag_ReadStr"}
 {"/rva":266856,"/size":0,"/vaddr":6442717800,"@id":"__imp_SHRegOpenUSKeyW"}
 {"/rva":59368,"/size":148,"/vaddr":6442510312,"@id":"wil_details_NtQueryWnfStateData"}
-{"/rva":351296,"/size":0,"/vaddr":6442802240,"@id":"USERENV_NULL_THUNK_DATA_DLN"}
+{"/rva":351312,"/size":0,"/vaddr":6442802256,"@id":"USERENV_NULL_THUNK_DATA_DLN"}

@@ -1,4 +1,4 @@
-{"/rva":115904,"/size":0,"/vaddr":6442566848,"@id":"#ordinal459"}
+{"/rva":116544,"/size":0,"/vaddr":6442567488,"@id":"#ordinal459"}
 {"/rva":258448,"/size":0,"/vaddr":6442709392,"@id":"??_7CViewStatePropertyBag@@6BIPropertyBag2@@@"}
 {"/rva":277048,"/size":0,"/vaddr":6442727992,"@id":"??_C@_08KFPKLAKH@ReturnHr@"}
 {"/rva":287104,"/size":0,"/vaddr":6442738048,"@id":"??_C@_1CC@NMPAEEBA@?$AAs?$AAh?$AAe?$AAl?$AAl?$AA?2?$AA?$CF?$AAs?$AA?2?$AAc?$AAo?$AAm?$AAm?$AAa?$AAn@"}
@@ -8,12 +8,12 @@
 {"/rva":83224,"/size":224,"/vaddr":6442534168,"@id":"?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxConfTest@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z"}
 {"/rva":37568,"/size":32,"/vaddr":6442488512,"@id":"?GetFirstEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ"}
 {"/rva":16096,"/size":80,"/vaddr":6442467040,"@id":"?_GetViewStateKey@CViewStatePropertyBag@@AEAAPEAUHKEY__@@KK@Z"}
-{"/rva":183968,"/size":208,"/vaddr":6442634912,"@id":"IUnknown_HandleIRestrict"}
-{"/rva":114864,"/size":0,"/vaddr":6442565808,"@id":"PathAddExtensionA"}
-{"/rva":115024,"/size":32,"/vaddr":6442565968,"@id":"PathGetArgsAStub"}
-{"/rva":103712,"/size":32,"/vaddr":6442554656,"@id":"SHGetValueAStub"}
-{"/procedure_size":35,"/rva":100941,"/size":35,"/vaddr":6442551885,"@id":"__DllMainCRTStartup$fin$8"}
-{"/rva":378456,"/size":0,"/vaddr":6442829400,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":184608,"/size":208,"/vaddr":6442635552,"@id":"IUnknown_HandleIRestrict"}
+{"/rva":115504,"/size":0,"/vaddr":6442566448,"@id":"PathAddExtensionA"}
+{"/rva":115664,"/size":32,"/vaddr":6442566608,"@id":"PathGetArgsAStub"}
+{"/rva":104352,"/size":32,"/vaddr":6442555296,"@id":"SHGetValueAStub"}
+{"/procedure_size":35,"/rva":101581,"/size":35,"/vaddr":6442552525,"@id":"__DllMainCRTStartup$fin$8"}
+{"/rva":378472,"/size":0,"/vaddr":6442829416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
 {"/rva":266688,"/size":0,"/vaddr":6442717632,"@id":"__imp_OpenProcessToken"}
 {"/rva":418760,"/size":0,"/vaddr":6442869704,"@id":"__imp_SHRegGetBoolValueFromHKCUHKLM"}
 {"/rva":57434,"/size":18,"/vaddr":6442508378,"@id":"__imp_load_SystemParametersInfoW"}
