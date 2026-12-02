@@ -1,6 +1,9 @@
-{"@id":"#ordinal211","symbol_ids":["#ordinal211","FDSA_DeleteItem_Forwarder"]}
-{"@id":"#ordinal31","symbol_ids":["#ordinal31","IsCharPunctW_Forwarder"]}
-{"@id":"#ordinal316","symbol_ids":["#ordinal316","IShellFolder_GetDisplayNameOf_Forwarder"]}
-{"@id":"#ordinal460","symbol_ids":["#ordinal460","SHExpandEnvironmentStringsW_Forwarder"]}
-{"@id":"__imp_load_IUnknown_Exec","symbol_ids":["__imp_load_IUnknown_Exec"]}
-{"@id":"__imp_load_SHFreeDataBlockList","symbol_ids":["__imp_load_SHFreeDataBlockList"]}
+{"@id":"#ordinal211","symbol_ids":["#ordinal211","FDSA_DeleteItem"]}
+{"@id":"#ordinal31","symbol_ids":["#ordinal31","IsCharPunctWStub"]}
+{"@id":"#ordinal316","symbol_ids":["#ordinal316","IShellFolder_GetDisplayNameOf"]}
+{"@id":"#ordinal460","symbol_ids":["#ordinal460","SHExpandEnvironmentStringsWStub"]}
+{"@id":"?GetBatteryState@@YAKXZ","symbol_ids":["?GetBatteryState@@YAKXZ"]}
+{"@id":"?QueryInterface@CXMLPropStore@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z","symbol_ids":["?QueryInterface@CXMLPropStore@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z"]}
+{"@id":"SHRegGetUSValueA","symbol_ids":["SHRegGetUSValueA","SHRegGetUSValueAStub"]}
+{"@id":"__imp_load_CreatePopupMenu","symbol_ids":["__imp_load_CreatePopupMenu"]}
+{"@id":"initialize_msvcrt_compatibility","symbol_ids":["initialize_msvcrt_compatibility"]}

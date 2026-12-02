@@ -1,1 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":8223,"/size":18,"@id":"__imp_load_StrFormatByteSizeEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":232080,"/size":512,"@id":"#ordinal382"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97856,"/size":48,"@id":"?ReleaseMutex@details@wil@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156568,"/size":192,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122328,"/size":124,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33600,"/size":320,"@id":"PathFileExistsAndAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101536,"/size":32,"@id":"SHEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79593,"/size":18,"@id":"__imp_load_IUnknown_Set"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81260,"/size":18,"@id":"__imp_load_SHLockShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126768,"/size":96,"@id":"wil_StagingConfig_LogStagedFeatureUsage"}

@@ -1,2 +1,11 @@
-{"/rva":16912,"/size":0,"/vaddr":6442467856,"@id":"SHCreateWorkerWindowW"}
-{"/rva":70408,"/size":0,"/vaddr":6442521352,"@id":"__imp_SHWriteDataBlockList"}
+{"/rva":231648,"/size":0,"/vaddr":6442682592,"@id":"#ordinal230"}
+{"/rva":180408,"/size":0,"/vaddr":6442631352,"@id":"??1?$CComPtr@UIObjectWithRegistryKey@@@ATL@@QEAA@XZ"}
+{"/rva":203168,"/size":48,"/vaddr":6442654112,"@id":"?Initialize@CXMLPropStore@@UEAAJPEAUIXMLDOMNode@@K@Z"}
+{"/rva":97400,"/size":192,"/vaddr":6442548344,"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"}
+{"/rva":240092,"/size":548,"/vaddr":6442691036,"@id":"IERegGetBool"}
+{"/rva":86464,"/size":32,"/vaddr":6442537408,"@id":"PathCreateFromUrlAllocStub"}
+{"/rva":24496,"/size":388,"/vaddr":6442475440,"@id":"SHCreatePropertyBagOnRegKey"}
+{"/rva":70352,"/size":0,"/vaddr":6442521296,"@id":"SHCreateWorkerWindowW"}
+{"/rva":77184,"/size":16,"/vaddr":6442528128,"@id":"__crt_debugger_hook"}
+{"/rva":407120,"/size":0,"/vaddr":6442858064,"@id":"__imp_CLSIDFromString"}
+{"/rva":80218,"/size":18,"/vaddr":6442531162,"@id":"__imp_load_SHQueryInfoKeyW"}
