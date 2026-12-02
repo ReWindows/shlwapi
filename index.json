@@ -335,6 +335,24 @@
       "first_windows": "10.0.19044.3570",
       "key": "1432756902-C7D3703BB5D1B5C3F53B2DE3BB5F4FFA-1",
       "sha256": "f0d0ae17a4b8de236db57faf5c613a4ebfb3031a9556c409aaf643377b6411eb"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19044.3693",
+      "key": "567656019-5A4827D8860C21382AEE1C9BB683EF5A-1",
+      "sha256": "1eb76d97c491684a89199c923cc479055af2313b1f4ce5b70758661c8c77ff27"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19044.4529",
+      "key": "1783206983-36EB20DF8C2B695E344D486E052A3CE7-1",
+      "sha256": "a87b901c4c89549086c151bb0841b21ddb8e7866b61a48a723578105371c6620"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.19044.6093",
+      "key": "3910120694-4A43B5B29B626AB240198F6AC051A46A-1",
+      "sha256": "b3b1a195f97d25d32920678a291b1fff8b3bc9cc9b19e8fdfa90dc8dc6a88af7"
     }
   ],
   "format": 2,

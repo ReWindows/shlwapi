@@ -1,2 +1,11 @@
-{"/rva":79979,"/size":0,"/vaddr":6442530923,"@id":"SHRegWriteUSValueW"}
-{"/rva":41403,"/size":18,"/vaddr":6442492347,"@id":"__imp_load_PathFindOnPathExW"}
+{"/rva":80384,"/size":0,"/vaddr":6442531328,"@id":"#ordinal455"}
+{"/rva":128080,"/size":0,"/vaddr":6442579024,"@id":"#ordinal504"}
+{"/rva":165288,"/size":16,"/vaddr":6442616232,"@id":"?InternalAddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UISAXContentHandler@@@Details@WRL@Microsoft@@IEAAKXZ"}
+{"/rva":343220,"/size":0,"/vaddr":6442794164,"@id":"?s_cErrorCount@?1??RecordException@details@wil@@YAHJ@Z@4JC"}
+{"/rva":99648,"/size":84,"/vaddr":6442550592,"@id":"PathFileExistsDefExtA"}
+{"/rva":22816,"/size":160,"/vaddr":6442473760,"@id":"SHExpandEnvironmentStringsForUserW"}
+{"/rva":81920,"/size":0,"/vaddr":6442532864,"@id":"SHRegWriteUSValueW"}
+{"/rva":362632,"/size":0,"/vaddr":6442813576,"@id":"__imp_SHCreateThreadRef"}
+{"/rva":361208,"/size":0,"/vaddr":6442812152,"@id":"__imp_SetupDiDestroyDeviceInfoList"}
+{"/rva":218424,"/size":0,"/vaddr":6442669368,"@id":"__imp_StrSpnW"}
+{"/rva":52804,"/size":18,"/vaddr":6442503748,"@id":"__imp_load_SetPropW"}

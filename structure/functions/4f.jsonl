@@ -1,2 +1,6 @@
-{"@id":"PathCompactPathW","symbol_ids":["PathCompactPathW","PathCompactPathW_Forwarder"]}
-{"@id":"__imp_load_IUnknown_TranslateAcceleratorIO","symbol_ids":["__imp_load_IUnknown_TranslateAcceleratorIO"]}
+{"@id":"?_Concat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z","symbol_ids":["?_Concat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z"]}
+{"@id":"PathCompactPathW","symbol_ids":["PathCompactPathW"]}
+{"@id":"__imp_load_CreateBindCtx","symbol_ids":["__imp_load_CreateBindCtx"]}
+{"@id":"__imp_load_GetMenuItemCount","symbol_ids":["__imp_load_GetMenuItemCount"]}
+{"@id":"__imp_load_SHGetValueA","symbol_ids":["__imp_load_SHGetValueA"]}
+{"@id":"__imp_load_SHLockSharedEx","symbol_ids":["__imp_load_SHLockSharedEx"]}

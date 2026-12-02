@@ -1,1 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":39901,"/size":18,"@id":"__imp_load_SHFindDataBlock"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53296,"/size":32,"@id":"?<lambda_invoker_cdecl>@<lambda_0ae89f7ca77040da3af7dd229dfecfb4>@@CAJU__WIL__WNF_STATE_NAME@@KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108036,"/size":284,"@id":"?Trim@ShStrW@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96840,"/size":380,"@id":"?_PathUnExpandEnvStrings@@YAHP6AKPEAXPEBDPEADK@Z012I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41172,"/size":52,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83328,"/size":32,"@id":"UrlApplySchemeW"}
