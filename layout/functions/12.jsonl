@@ -1,3 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":53192,"/size":268,"@id":"?Record@UsageIndexes@details_abi@wil@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70320,"/size":16,"@id":"IntlStrEqWorkerW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":70480,"/size":16,"@id":"StrStrNIW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13968,"/size":256,"@id":"IntlStrEqWorkerW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36936,"/size":84,"@id":"IsSHUnicodeToAnsiCPPresent"}

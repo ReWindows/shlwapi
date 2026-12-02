@@ -1,6 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":121984,"/size":176,"@id":"#ordinal195"}
-{"/cfg_edges":[],"/instructions":[],"/rva":30832,"/size":144,"@id":"#ordinal317"}
-{"/cfg_edges":[],"/instructions":[],"/rva":121360,"/size":16,"@id":"#ordinal342"}
-{"/cfg_edges":[],"/instructions":[],"/rva":80400,"/size":16,"@id":"SHGetValueA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69584,"/size":16,"@id":"SHRegCreateUSKeyW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112816,"/size":80,"@id":"wnsprintfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33024,"/size":256,"@id":"#ordinal195"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18304,"/size":304,"@id":"#ordinal317"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39690,"/size":18,"@id":"__imp_load_ColorHLSToRGB"}

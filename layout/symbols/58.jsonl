@@ -1,11 +1,4 @@
-{"/rva":134864,"/size":0,"/vaddr":6442585808,"@id":"#ordinal124"}
-{"/rva":291508,"/size":0,"/vaddr":6442742452,"@id":"#ordinal53"}
-{"/rva":142932,"/size":0,"/vaddr":6442593876,"@id":"??1?$CComPtr@UIXMLDOMElement@@@ATL@@QEAA@XZ"}
-{"/rva":54120,"/size":264,"/vaddr":6442505064,"@id":"?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z"}
-{"/procedure_size":128,"/rva":132828,"/size":128,"/vaddr":6442583772,"@id":"RtlpGetVerValue"}
-{"/rva":28992,"/size":144,"/vaddr":6442479936,"@id":"SHWriteDataBlockList"}
-{"/procedure_size":87,"/rva":78384,"/size":87,"/vaddr":6442529328,"@id":"StringVPrintfWorkerW"}
-{"/rva":70720,"/size":0,"/vaddr":6442521664,"@id":"UrlCreateFromPathW"}
-{"/rva":200120,"/size":0,"/vaddr":6442651064,"@id":"__imp_RtlAcquireSRWLockExclusive"}
-{"/rva":199696,"/size":0,"/vaddr":6442650640,"@id":"__imp_UrlGetLocationW"}
-{"/rva":39495,"/size":18,"/vaddr":6442490439,"@id":"__imp_load_PSPropertyBag_ReadRECTL"}
+{"/rva":81372,"/size":0,"/vaddr":6442532316,"@id":"UrlCreateFromPathW"}
+{"/rva":95160,"/size":0,"/vaddr":6442546104,"@id":"__imp_SHForwardContextMenuMsg"}
+{"/rva":38309,"/size":18,"/vaddr":6442489253,"@id":"__imp_load_PathFindOnPathW"}
+{"/rva":40014,"/size":18,"/vaddr":6442490958,"@id":"__imp_load_PathIsDirectoryA"}

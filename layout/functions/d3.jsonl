@@ -1,8 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":134672,"/size":16,"@id":"#ordinal347"}
-{"/cfg_edges":[],"/instructions":[],"/rva":150088,"/size":212,"@id":"?RetrieveRootNodeAndNamespace@CStubSaxParser2@CXMLPropStoreSaxParser@@QEAAJPEAPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68832,"/size":16,"@id":"PathGetArgsA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":68976,"/size":16,"@id":"PathIsRelativeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":60884,"/size":97,"@id":"__GSHandlerCheckCommon"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46611,"/size":18,"@id":"__imp_load_CoWaitForMultipleHandles"}
-{"/cfg_edges":[],"/instructions":[],"/rva":47378,"/size":18,"@id":"__imp_load_GetWindowLongPtrW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":45516,"/size":18,"@id":"__imp_load_SHUnicodeToAnsiCP"}
+{"/cfg_edges":[],"/instructions":[],"/rva":40208,"/size":112,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37020,"/size":140,"@id":"__imp_load_SHUnicodeToAnsiCP"}
