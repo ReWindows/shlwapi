@@ -1,12 +1,15 @@
-{"/rva":297820,"/size":0,"/vaddr":6442748764,"@id":"#ordinal441"}
-{"/rva":33472,"/size":32,"/vaddr":6442484416,"@id":"?AddRef@CBasePropertyBag@@UEAAKXZ"}
-{"/rva":53216,"/size":16,"/vaddr":6442504160,"@id":"?AddRef@CBasePropertyBag@@WBA@EAAKXZ"}
-{"/rva":124192,"/size":432,"/vaddr":6442575136,"@id":"?Scale@CThumbnailMaker@@QEBAJPEAY02EIHPEAY02$$CBEIH@Z"}
-{"/procedure_size":149,"/rva":26292,"/size":149,"/vaddr":6442477236,"@id":"Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::~Module<1,Microsoft::WRL::Details::DefaultModule<1> >"}
-{"/rva":60304,"/size":32,"/vaddr":6442511248,"@id":"PathCommonPrefixAStub"}
-{"/rva":139056,"/size":32,"/vaddr":6442590000,"@id":"SHPropertyBag_WriteStr"}
-{"/rva":132800,"/size":32,"/vaddr":6442583744,"@id":"SHUnlockSharedStub"}
-{"/rva":335920,"/size":0,"/vaddr":6442786864,"@id":"__imp_CreatePalette"}
-{"/rva":196040,"/size":0,"/vaddr":6442646984,"@id":"__imp_IsDebuggerPresent"}
-{"/rva":197328,"/size":0,"/vaddr":6442648272,"@id":"__imp_PathAddBackslashA"}
-{"/rva":197008,"/size":0,"/vaddr":6442647952,"@id":"__imp_SHRegEnumUSKeyA"}
+{"/rva":320092,"/size":0,"/vaddr":6442771036,"@id":"#ordinal441"}
+{"/rva":228080,"/size":0,"/vaddr":6442679024,"@id":"??_C@_0BF@NPHHEHP@NtUpdateWnfStateData@"}
+{"/rva":33632,"/size":32,"/vaddr":6442484576,"@id":"?AddRef@CBasePropertyBag@@UEAAKXZ"}
+{"/rva":72528,"/size":16,"/vaddr":6442523472,"@id":"?AddRef@CBasePropertyBag@@WBA@EAAKXZ"}
+{"/rva":58112,"/size":256,"/vaddr":6442509056,"@id":"?MakeAndInitialize@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z"}
+{"/rva":144144,"/size":432,"/vaddr":6442595088,"@id":"?Scale@CThumbnailMaker@@QEBAJPEAY02EIHPEAY02$$CBEIH@Z"}
+{"/rva":64768,"/size":48,"/vaddr":6442515712,"@id":"?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z"}
+{"/procedure_size":149,"/rva":26452,"/size":149,"/vaddr":6442477396,"@id":"Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::~Module<1,Microsoft::WRL::Details::DefaultModule<1> >"}
+{"/rva":79648,"/size":32,"/vaddr":6442530592,"@id":"PathCommonPrefixAStub"}
+{"/rva":159008,"/size":32,"/vaddr":6442609952,"@id":"SHPropertyBag_WriteStr"}
+{"/rva":152752,"/size":32,"/vaddr":6442603696,"@id":"SHUnlockSharedStub"}
+{"/rva":360496,"/size":0,"/vaddr":6442811440,"@id":"__imp_CreatePalette"}
+{"/rva":216600,"/size":0,"/vaddr":6442667544,"@id":"__imp_IsDebuggerPresent"}
+{"/rva":217712,"/size":0,"/vaddr":6442668656,"@id":"__imp_PathAddBackslashA"}
+{"/rva":217640,"/size":0,"/vaddr":6442668584,"@id":"__imp_SHRegEnumUSKeyA"}

@@ -167,11 +167,26 @@ pub struct ShStrW { _opaque: [u8; 0] }
 pub struct Windows_Internal_NativeString_class_Windows__Internal__CoTaskMemPolicy_unsigned_short { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_0ae89f7ca77040da3af7dd229dfecfb4 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_5f1dd388c03885d19ee806198d2ac5ef { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct lambda_72f7f8dfba68a50f6bfa0de8aa5b9ff6 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_c7de25ca03c6ef4abbadffd08df9d502 { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 

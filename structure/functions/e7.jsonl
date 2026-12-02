@@ -3,4 +3,5 @@
 {"@id":"?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z","symbol_ids":["?GetClassIdentity@CXMLPropStore@@UEAAJPEAPEAG@Z"]}
 {"@id":"?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ","symbol_ids":["?GetShared@?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAPEAUProcessLocalData@23@XZ"]}
 {"@id":"?SHTraceSQMCreateStringStreamEntry@@YAXPEAU_SHSQM_STREAM_ENTRY@@PEBG@Z","symbol_ids":["?SHTraceSQMCreateStringStreamEntry@@YAXPEAU_SHSQM_STREAM_ENTRY@@PEBG@Z"]}
+{"@id":"?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z","symbol_ids":["?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z"]}
 {"@id":"IUnknown_QueryService","symbol_ids":["IUnknown_QueryService","IUnknown_QueryServiceStub"]}

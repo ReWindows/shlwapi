@@ -2,3 +2,4 @@
 {"@id":"CCDllGetVersion","symbol_ids":["CCDllGetVersion","DllGetVersion"]}
 {"@id":"StrCmpW","symbol_ids":["StrCmpW","StrCmpWStub"]}
 {"@id":"_StrFromTimeIntervalW","symbol_ids":["_StrFromTimeIntervalW"]}
+{"@id":"wil_details_StagingConfig_Free","symbol_ids":["wil_details_StagingConfig_Free"]}

@@ -1,11 +1,12 @@
-{"/rva":132048,"/size":0,"/vaddr":6442582992,"@id":"#ordinal120"}
-{"/rva":290986,"/size":0,"/vaddr":6442741930,"@id":"#ordinal37"}
-{"/rva":114112,"/size":0,"/vaddr":6442565056,"@id":"#ordinal436"}
-{"/rva":293466,"/size":0,"/vaddr":6442744410,"@id":"#ordinal96"}
-{"/rva":249440,"/size":0,"/vaddr":6442700384,"@id":"??_C@_1O@DGBBOFII@?$AAs?$AAt?$AAr?$AAi?$AAn?$AAg@"}
-{"/rva":62256,"/size":32,"/vaddr":6442513200,"@id":"SHRegGetUSValueWStub"}
-{"/rva":323284,"/size":0,"/vaddr":6442774228,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUhsvooUoryUhvxfgroUlyquivUznwGEUkxsOlyq@secutil"}
-{"/rva":47014,"/size":18,"/vaddr":6442497958,"@id":"__imp_load_IStream_WriteStr"}
-{"/rva":46906,"/size":18,"/vaddr":6442497850,"@id":"__imp_load_SHRegGetIntW"}
-{"/rva":48521,"/size":18,"/vaddr":6442499465,"@id":"__imp_load_SysFreeString"}
-{"/procedure_size":72,"/rva":4144,"/size":72,"/vaddr":6442455088,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}
+{"/rva":152000,"/size":0,"/vaddr":6442602944,"@id":"#ordinal120"}
+{"/rva":313258,"/size":0,"/vaddr":6442764202,"@id":"#ordinal37"}
+{"/rva":134064,"/size":0,"/vaddr":6442585008,"@id":"#ordinal436"}
+{"/rva":315738,"/size":0,"/vaddr":6442766682,"@id":"#ordinal96"}
+{"/rva":54972,"/size":52,"/vaddr":6442505916,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
+{"/rva":270736,"/size":0,"/vaddr":6442721680,"@id":"??_C@_1O@DGBBOFII@?$AAs?$AAt?$AAr?$AAi?$AAn?$AAg@"}
+{"/rva":81600,"/size":32,"/vaddr":6442532544,"@id":"SHRegGetUSValueWStub"}
+{"/rva":344340,"/size":0,"/vaddr":6442795284,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxulmvxlivUhsvooUoryUhvxfgroUlyquivUznwGEUkxsOlyq@secutil"}
+{"/rva":47542,"/size":18,"/vaddr":6442498486,"@id":"__imp_load_IStream_WriteStr"}
+{"/rva":47434,"/size":18,"/vaddr":6442498378,"@id":"__imp_load_SHRegGetIntW"}
+{"/rva":49049,"/size":18,"/vaddr":6442499993,"@id":"__imp_load_SysFreeString"}
+{"/procedure_size":86,"/rva":4144,"/size":86,"/vaddr":6442455088,"@id":"wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''"}

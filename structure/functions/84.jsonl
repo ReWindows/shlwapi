@@ -8,3 +8,4 @@
 {"@id":"SHFusionLoadLibrary","symbol_ids":["SHFusionLoadLibrary"]}
 {"@id":"UrlCreateFromPathA","symbol_ids":["UrlCreateFromPathA","UrlCreateFromPathAStub"]}
 {"@id":"WppInitUm","symbol_ids":["WppInitUm"]}
+{"@id":"wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''","symbol_ids":["wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''"]}

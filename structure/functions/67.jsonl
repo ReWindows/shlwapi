@@ -5,3 +5,4 @@
 {"@id":"PathFindFileNameA","symbol_ids":["PathFindFileNameA","PathFindFileNameAStub"]}
 {"@id":"__imp_load_GetIconInfo","symbol_ids":["__imp_load_GetIconInfo"]}
 {"@id":"__imp_load_SHFreeShared","symbol_ids":["__imp_load_SHFreeShared"]}
+{"@id":"wil_details_StagingConfig_QueryFeatureState","symbol_ids":["wil_details_StagingConfig_QueryFeatureState"]}

@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":109456,"/size":152,"@id":"#ordinal160"}
-{"/cfg_edges":[],"/instructions":[],"/rva":96848,"/size":48,"@id":"#ordinal452"}
-{"/cfg_edges":[],"/instructions":[],"/rva":112264,"/size":48,"@id":"?InternalRelease@?$ComPtr@UIContextMenuForProgInvoke@@@WRL@Microsoft@@IEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105024,"/size":128,"@id":"StrFormatKBSizeA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":42190,"/size":18,"@id":"__imp_load_PSPropertyKeyFromString"}
-{"/cfg_edges":[],"/instructions":[],"/rva":46245,"/size":18,"@id":"__imp_load_SHQueryInfoKeyA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129408,"/size":152,"@id":"#ordinal160"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116672,"/size":48,"@id":"#ordinal452"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132216,"/size":48,"@id":"?InternalRelease@?$ComPtr@UIContextMenuForProgInvoke@@@WRL@Microsoft@@IEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124976,"/size":128,"@id":"StrFormatKBSizeA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42714,"/size":18,"@id":"__imp_load_PSPropertyKeyFromString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46773,"/size":18,"@id":"__imp_load_SHQueryInfoKeyA"}
