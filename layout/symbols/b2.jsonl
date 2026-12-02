@@ -1,0 +1,15 @@
+{"/rva":284352,"/size":0,"/vaddr":6442735296,"@id":"#ordinal139"}
+{"/rva":30608,"/size":0,"/vaddr":6442481552,"@id":"#ordinal288"}
+{"/rva":280674,"/size":0,"/vaddr":6442731618,"@id":"#ordinal461"}
+{"/rva":190240,"/size":0,"/vaddr":6442641184,"@id":"??_7CIniPropertyBag@@6BIPropertyBag2@@@"}
+{"/rva":144524,"/size":856,"/vaddr":6442595468,"@id":"?_EnsurePropDSA@CXMLPropStore@@IEAAJXZ"}
+{"/rva":99584,"/size":192,"/vaddr":6442550528,"@id":"AssocMakeApplicationByKeyA"}
+{"/rva":53840,"/size":0,"/vaddr":6442504784,"@id":"PathQuoteSpacesW"}
+{"/rva":84640,"/size":16,"/vaddr":6442535584,"@id":"PathUnExpandEnvStringsAStub"}
+{"/rva":46656,"/size":160,"/vaddr":6442497600,"@id":"SHStripMneumonicW"}
+{"/rva":85648,"/size":16,"/vaddr":6442536592,"@id":"UrlApplySchemeAStub"}
+{"/rva":85888,"/size":16,"/vaddr":6442536832,"@id":"UrlIsAStub"}
+{"/rva":260240,"/size":0,"/vaddr":6442711184,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_shcore_thread_l1_1_0_dll"}
+{"/rva":320456,"/size":0,"/vaddr":6442771400,"@id":"__imp_CoTaskMemAlloc"}
+{"/rva":320600,"/size":0,"/vaddr":6442771544,"@id":"__imp_SHStrDupA"}
+{"/rva":174688,"/size":0,"/vaddr":6442625632,"@id":"__imp_StrToIntA"}

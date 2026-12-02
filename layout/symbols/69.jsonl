@@ -1,0 +1,16 @@
+{"/rva":280086,"/size":0,"/vaddr":6442731030,"@id":"#ordinal404"}
+{"/rva":182064,"/size":0,"/vaddr":6442633008,"@id":"??_7CXMLPropStore@@6BIPersistPropertyBag@@@"}
+{"/rva":189000,"/size":0,"/vaddr":6442639944,"@id":"??_C@_19DELFNHLM@?$AA?4?$AAz?$AAi?$AAp?$AA?$AA@"}
+{"/rva":179896,"/size":0,"/vaddr":6442630840,"@id":"??_C@_1CA@FBDBHEFP@?$AAR?$AAe?$AAs?$AAo?$AAu?$AAr?$AAc?$AAe?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg?$AAs?$AA?$AA@"}
+{"/rva":153176,"/size":272,"/vaddr":6442604120,"@id":"?Dith16to8@@YAXPEAEPEBGHHPEBUtagRGBQUAD@@PEBEPEAUERRBUF@@4IIIH@Z"}
+{"/rva":17416,"/size":48,"/vaddr":6442468360,"@id":"?_EnsureCount@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAXXZ"}
+{"/rva":85984,"/size":16,"/vaddr":6442536928,"@id":"IStream_WriteStub"}
+{"/rva":21616,"/size":16,"/vaddr":6442472560,"@id":"PathCommonPrefixWStub"}
+{"/rva":51280,"/size":0,"/vaddr":6442502224,"@id":"PathIsPrefixW"}
+{"/rva":84528,"/size":16,"/vaddr":6442535472,"@id":"PathSearchAndQualifyAStub"}
+{"/rva":85232,"/size":0,"/vaddr":6442536176,"@id":"StrChrNW"}
+{"/rva":305600,"/size":0,"/vaddr":6442756544,"@id":"__hmod__api_ms_win_shcore_obsolete_l1_1_0_dll"}
+{"/rva":321232,"/size":0,"/vaddr":6442772176,"@id":"__imp_CreateBindCtx"}
+{"/rva":175536,"/size":0,"/vaddr":6442626480,"@id":"__imp_UrlIsNoHistoryW"}
+{"/rva":175640,"/size":0,"/vaddr":6442626584,"@id":"__imp_VerQueryValueW"}
+{"/rva":66592,"/size":32,"/vaddr":6442517536,"@id":"__imp_load_SHLoadRegUIStringW"}

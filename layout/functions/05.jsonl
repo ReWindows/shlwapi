@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":83776,"/size":16,"@id":"#ordinal562"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155424,"/size":440,"@id":"?DithScan8to8@@YAXPEAEPEBEPEBUtagRGBQUAD@@21PEAUERRBUF@@3III@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":71200,"/size":16,"@id":"?QueryInterface@CXMLPropStore@@W7EAAJAEBU_GUID@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":131896,"/size":56,"@id":"DllMain"}
+{"/cfg_edges":[],"/instructions":[],"/rva":84992,"/size":16,"@id":"SHRegQueryUSValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":95424,"/size":716,"@id":"ShellMessageBoxA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":165532,"/size":308,"@id":"VariantChangeTypeForRead"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63760,"/size":32,"@id":"__imp_load_SHCopyKeyW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64880,"/size":32,"@id":"__imp_load_SHDeleteValueA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63568,"/size":32,"@id":"__imp_load_SHGetThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65296,"/size":32,"@id":"__imp_load_SHUnicodeToUnicode"}

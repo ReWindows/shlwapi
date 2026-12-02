@@ -1,0 +1,17 @@
+{"/rva":277327,"/size":0,"/vaddr":6442728271,"@id":"#ordinal105"}
+{"/rva":137984,"/size":0,"/vaddr":6442588928,"@id":"#ordinal495"}
+{"/rva":183680,"/size":0,"/vaddr":6442634624,"@id":"??_7CViewStatePropertyBag@@6BIPropertyBag@@@"}
+{"/rva":238872,"/size":0,"/vaddr":6442689816,"@id":"??_C@_1BC@CHELLOFH@?$AAN?$AAo?$AAN?$AAa?$AAv?$AAB?$AAa?$AAr?$AA?$AA@"}
+{"/rva":194024,"/size":0,"/vaddr":6442644968,"@id":"??_C@_1DE@OHGJHIMF@?$AAU?$AAs?$AAe?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAF?$AAo?$AAr?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AAF?$AAo?$AAl?$AAd?$AAe?$AAr?$AAs?$AA?$AA@"}
+{"/rva":16404,"/size":0,"/vaddr":6442467348,"@id":"?HrRegEnumKeyEx@@YAJPEAUHKEY__@@KPEAGPEAK@Z"}
+{"/rva":94004,"/size":236,"/vaddr":6442544948,"@id":"?_AllocValueString@@YAJPEAUHKEY__@@PEBD1PEAPEAD@Z"}
+{"/rva":83952,"/size":16,"/vaddr":6442534896,"@id":"PathFileExistsAStub"}
+{"/rva":84000,"/size":16,"/vaddr":6442534944,"@id":"PathFindNextComponentWStub"}
+{"/rva":51984,"/size":160,"/vaddr":6442502928,"@id":"SHMenuIndexFromID"}
+{"/rva":84912,"/size":16,"/vaddr":6442535856,"@id":"SHRegOpenUSKeyAStub"}
+{"/rva":85392,"/size":16,"/vaddr":6442536336,"@id":"StrDupAStub"}
+{"/rva":85584,"/size":16,"/vaddr":6442536528,"@id":"StrToInt64ExWStub"}
+{"/rva":320528,"/size":0,"/vaddr":6442771472,"@id":"__imp_RegQueryValueW"}
+{"/rva":172504,"/size":0,"/vaddr":6442623448,"@id":"__imp_RemovePropW"}
+{"/rva":174152,"/size":0,"/vaddr":6442625096,"@id":"__imp_SHExpandEnvironmentStringsW"}
+{"/rva":321224,"/size":0,"/vaddr":6442772168,"@id":"msiltcfg_NULL_THUNK_DATA_DLA"}

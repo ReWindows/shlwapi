@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":151680,"/size":400,"@id":"#ordinal382"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162716,"/size":164,"@id":"?SHBoolSystemParametersInfoEx@@YAHIIPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38896,"/size":192,"@id":"PathFileExistsAndAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86272,"/size":16,"@id":"SHEnumValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64592,"/size":32,"@id":"__imp_load_IUnknown_Set"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66976,"/size":32,"@id":"__imp_load_SHLockShared"}

@@ -1,0 +1,16 @@
+{"/rva":137872,"/size":0,"/vaddr":6442588816,"@id":"#ordinal497"}
+{"/rva":274916,"/size":0,"/vaddr":6442725860,"@id":"#ordinal59"}
+{"/rva":231424,"/size":0,"/vaddr":6442682368,"@id":"??_C@_08EEOHOBEO@Settings?$AA@"}
+{"/rva":159600,"/size":148,"/vaddr":6442610544,"@id":"?SetSize@ShStrW@@QEAAJK@Z"}
+{"/procedure_size":47,"/rva":8984,"/size":47,"/vaddr":6442459928,"@id":"CXMLPropStoreSaxParser::_EnsureTypeFromAttributes"}
+{"/procedure_size":35,"/rva":21380,"/size":35,"/vaddr":6442472324,"@id":"Microsoft::WRL::ComPtr<IXMLDOMSchemaCollection2>::InternalRelease"}
+{"/rva":53296,"/size":16,"/vaddr":6442504240,"@id":"ParseURLWStub"}
+{"/rva":84080,"/size":0,"/vaddr":6442535024,"@id":"PathIsLFNFileSpecA"}
+{"/rva":51456,"/size":0,"/vaddr":6442502400,"@id":"PathParseIconLocationW"}
+{"/rva":84464,"/size":0,"/vaddr":6442535408,"@id":"PathRemoveExtensionA"}
+{"/rva":86288,"/size":16,"/vaddr":6442537232,"@id":"SHGetThreadRefStub"}
+{"/rva":48656,"/size":64,"/vaddr":6442499600,"@id":"__delayLoadHelper2"}
+{"/rva":320160,"/size":0,"/vaddr":6442771104,"@id":"__imp_SHRegisterClassW"}
+{"/rva":64624,"/size":32,"/vaddr":6442515568,"@id":"__imp_load_SHRegGetValueW"}
+{"/rva":69088,"/size":32,"/vaddr":6442520032,"@id":"__imp_load_UnregisterClassA"}
+{"/procedure_size":52,"/rva":60304,"/size":52,"/vaddr":6442511248,"@id":"pre_c_init"}

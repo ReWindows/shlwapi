@@ -1,0 +1,5 @@
+{"@id":"ResourceCStrToStrA","symbol_ids":["ResourceCStrToStrA"]}
+{"@id":"RtlpFindNamedVerChild","symbol_ids":["RtlpFindNamedVerChild"]}
+{"@id":"SHAllocShared","symbol_ids":["SHAllocShared","SHAllocSharedStub"]}
+{"@id":"SHCreateThreadRef","symbol_ids":["SHCreateThreadRef","SHCreateThreadRefStub"]}
+{"@id":"__imp_load_SetupDiGetClassDevsW","symbol_ids":["__imp_load_SetupDiGetClassDevsW"]}

@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":152080,"/size":348,"@id":"#ordinal383"}
+{"/cfg_edges":[],"/instructions":[],"/rva":86368,"/size":16,"@id":"SHOpenRegStreamW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85168,"/size":16,"@id":"StrCatChainW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67328,"/size":32,"@id":"__imp_load_CoTaskMemFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65136,"/size":32,"@id":"__imp_load_SHDeleteValueW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69648,"/size":128,"@id":"__tailMerge_apphelp_dll"}

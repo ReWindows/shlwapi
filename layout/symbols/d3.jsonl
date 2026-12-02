@@ -1,0 +1,15 @@
+{"/rva":133104,"/size":0,"/vaddr":6442584048,"@id":"#ordinal347"}
+{"/rva":192024,"/size":0,"/vaddr":6442642968,"@id":"??_C@_19DDEPFFFK@?$AA?4?$AAm?$AAa?$AAw?$AA?$AA@"}
+{"/rva":193040,"/size":0,"/vaddr":6442643984,"@id":"??_C@_1CI@IEPCHCDP@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAC?$AAl?$AAi?$AAe?$AAn?$AAt?$AAs?$AA?2?$AA?$CF?$AAs?$AA?$AA@"}
+{"/rva":38640,"/size":80,"/vaddr":6442489584,"@id":"PathFileExistsDefExtW"}
+{"/rva":84016,"/size":0,"/vaddr":6442534960,"@id":"PathGetArgsA"}
+{"/rva":84128,"/size":0,"/vaddr":6442535072,"@id":"PathIsRelativeA"}
+{"/rva":85216,"/size":16,"/vaddr":6442536160,"@id":"StrChrNIWStub"}
+{"/rva":260080,"/size":0,"/vaddr":6442711024,"@id":"__DELAY_IMPORT_DESCRIPTOR_MPR_dll"}
+{"/rva":70704,"/size":106,"/vaddr":6442521648,"@id":"__GSHandlerCheckCommon"}
+{"/rva":172128,"/size":0,"/vaddr":6442623072,"@id":"__imp_CreateFontIndirectA"}
+{"/rva":320552,"/size":0,"/vaddr":6442771496,"@id":"__imp_IUnknown_SetSite"}
+{"/rva":320808,"/size":0,"/vaddr":6442771752,"@id":"__imp_SHEnumKeyExW"}
+{"/rva":172384,"/size":0,"/vaddr":6442623328,"@id":"__imp_SendNotifyMessageA"}
+{"/rva":68288,"/size":32,"/vaddr":6442519232,"@id":"__imp_load_CoWaitForMultipleHandles"}
+{"/rva":66528,"/size":32,"/vaddr":6442517472,"@id":"__imp_load_SHUnicodeToAnsiCP"}

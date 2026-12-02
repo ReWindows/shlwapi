@@ -1,0 +1,6 @@
+{"@id":"?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEAUHKEY__@@PEBG@Z","symbol_ids":["?Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEAUHKEY__@@PEBG@Z","Windows::Internal::NativeString<Windows::Internal::CoTaskMemPolicy<unsigned short> >::Initialize"]}
+{"@id":"?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z","symbol_ids":["?_AlreadyUpgraded@CDesktopUpgradePropertyBag@@AEAAHPEAUHKEY__@@@Z"]}
+{"@id":"AssocQueryStringByKeyW","symbol_ids":["AssocQueryStringByKeyW"]}
+{"@id":"PostMessageW","symbol_ids":["PostMessageW"]}
+{"@id":"SHEnumKeyExW","symbol_ids":["SHEnumKeyExW","SHEnumKeyExWStub"]}
+{"@id":"__imp_load_GetCurrentHwProfileW","symbol_ids":["__imp_load_GetCurrentHwProfileW"]}

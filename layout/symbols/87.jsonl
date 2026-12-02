@@ -1,0 +1,16 @@
+{"/rva":151440,"/size":0,"/vaddr":6442602384,"@id":"#ordinal232"}
+{"/rva":123088,"/size":0,"/vaddr":6442574032,"@id":"#ordinal291"}
+{"/rva":99312,"/size":0,"/vaddr":6442550256,"@id":"#ordinal561"}
+{"/rva":239152,"/size":0,"/vaddr":6442690096,"@id":"??_C@_1GA@DLMGGKOE@?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AA?5?$AAE?$AAx?$AAp?$AAl?$AAo?$AAr?$AAe?$AAr?$AA?2?$AAL?$AAo?$AAw?$AA?5@"}
+{"/rva":19588,"/size":0,"/vaddr":6442470532,"@id":"?InitPropVariantFromStringEx@@YAJPEBGGPEAUtagPROPVARIANT@@@Z"}
+{"/rva":57888,"/size":16,"/vaddr":6442508832,"@id":"PathFindOnPathW"}
+{"/rva":47168,"/size":0,"/vaddr":6442498112,"@id":"PathGetCharTypeW"}
+{"/rva":48640,"/size":16,"/vaddr":6442499584,"@id":"StrRetToBufWStub"}
+{"/procedure_size":205,"/rva":55604,"/size":205,"/vaddr":6442506548,"@id":"_AllocValueString"}
+{"/procedure_size":39,"/rva":38456,"/size":39,"/vaddr":6442489400,"@id":"_ExpandedEnvironmentStringsCheckForTruncation"}
+{"/rva":172352,"/size":0,"/vaddr":6442623296,"@id":"__imp_GetDlgItem"}
+{"/rva":320936,"/size":0,"/vaddr":6442771880,"@id":"__imp_IStream_Size"}
+{"/rva":172328,"/size":0,"/vaddr":6442623272,"@id":"__imp_IsDlgButtonChecked"}
+{"/rva":319840,"/size":0,"/vaddr":6442770784,"@id":"__imp_PSPropertyBag_WriteDWORD"}
+{"/rva":319976,"/size":0,"/vaddr":6442770920,"@id":"__imp_PSPropertyBag_WriteGUID"}
+{"/rva":320608,"/size":0,"/vaddr":6442771552,"@id":"api-ms-win-shcore-obsolete-l1-1-0_NULL_THUNK_DATA_DLA"}

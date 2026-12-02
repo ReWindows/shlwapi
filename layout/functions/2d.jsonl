@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":161256,"/size":52,"@id":"?Free@CConvertStrW@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168904,"/size":80,"@id":"?IERegGetValue@@YAJIPEAKPEAX00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53424,"/size":16,"@id":"PathGetArgsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53632,"/size":16,"@id":"PathIsRootW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56784,"/size":16,"@id":"PathStripToRootW"}

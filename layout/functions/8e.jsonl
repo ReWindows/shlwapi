@@ -1,0 +1,6 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":94448,"/size":944,"@id":"#ordinal349"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128832,"/size":704,"@id":"#ordinal583"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48392,"/size":168,"@id":"?_CoTaskMemSize@CTCoAllocPolicy@@CA_KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":35536,"/size":96,"@id":"DPA_Create"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85264,"/size":16,"@id":"StrCmpLogicalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70448,"/size":32,"@id":"__imp_load_SetupDiGetDeviceInterfaceDetailW"}

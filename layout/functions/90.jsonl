@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":164856,"/size":184,"@id":"ResourceCStrToStrA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157888,"/size":172,"@id":"RtlpFindNamedVerChild"}
+{"/cfg_edges":[],"/instructions":[],"/rva":133520,"/size":16,"@id":"SHAllocShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":53408,"/size":16,"@id":"SHCreateThreadRef"}
+{"/cfg_edges":[],"/instructions":[],"/rva":70256,"/size":32,"@id":"__imp_load_SetupDiGetClassDevsW"}
